@@ -1,0 +1,68 @@
+{
+  "builder": "demo/data/build_heldout.py --fresh",
+  "status": "PREPARED, NOT RUN (no model has seen these items in this project)",
+  "seed": 20261102,
+  "rng_stream": "random.Random(f'{seed}:{source}:test:fresh')",
+  "excludes": {
+    "heldout_v1.jsonl": "source id + normalized text + overlapping CUAD excerpt span",
+    "dev_calib_v1.jsonl": "normalized text (TRAIN split, so ids are disjoint by construction)",
+    "demo_live_50.jsonl": "normalized text"
+  },
+  "args": {
+    "seed": 20261102,
+    "banking77": 450,
+    "clinc_oos": 300,
+    "gsm8k": 300,
+    "extraction_source": "cuad",
+    "extraction": 300,
+    "cuad_neg_frac": 0.2,
+    "cuad_window": 3000
+  },
+  "sizes": {
+    "banking77": {
+      "asked": 450,
+      "got": 450
+    },
+    "clinc150": {
+      "asked": 300,
+      "got": 300
+    },
+    "gsm8k": {
+      "asked": 300,
+      "got": 300
+    },
+    "cuad": {
+      "asked": 300,
+      "got": 300
+    }
+  },
+  "shortfall": {},
+  "counts": {
+    "total": 1350,
+    "by_source_slice": {
+      "banking77/faq": 450,
+      "clinc150/out_of_scope": 300,
+      "gsm8k/reasoning": 300,
+      "cuad/extraction": 300
+    },
+    "clusters": 759,
+    "cuad_contracts": 82,
+    "cuad_positive": 240,
+    "cuad_contracts_also_in_v1": 77
+  },
+  "overlap_check": {
+    "new_x_old_heldout_source_ids": 0,
+    "new_x_old_heldout_text": 0,
+    "new_x_old_heldout_cuad_excerpt_overlap": 0,
+    "new_x_dev_source_ids": 0,
+    "new_x_dev_text": 0,
+    "new_x_dev_cuad_contracts": 0,
+    "new_x_live50_text": 0,
+    "new_internal_text_dupes": 0,
+    "new_internal_source_id_dupes": 0,
+    "new_non_test_rows": 0
+  },
+  "sha256": {
+    "heldout_v2.jsonl": "a6ed2ec188cd9d02c1c2083af049a5d71705342cfd116ebfa05abc0501458e34"
+  }
+}

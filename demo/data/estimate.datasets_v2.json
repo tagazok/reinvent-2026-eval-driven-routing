@@ -1,0 +1,625 @@
+{
+ "prices_per_1M": {
+  "sonnet-5.5": [
+   2.0,
+   10.0
+  ],
+  "opus-5.5": [
+   4.4,
+   22.0
+  ],
+  "haiku-4.5": [
+   1.0,
+   5.0
+  ],
+  "gpt-6-luna": [
+   0.1,
+   0.5
+  ]
+ },
+ "opus_judge_price_per_1M": [
+  4.4,
+  22.0
+ ],
+ "missing_prices": [],
+ "math_vs_gsm8k_solution_chars": [
+  866,
+  286,
+  3.03
+ ],
+ "cells": {
+  "always Opus 5.5 medium (reference)": {
+   "per_type": {
+    "math_hard": {
+     "model": "opus-5.5:medium",
+     "n": 90,
+     "in_tok_mean": 238,
+     "out_tok_mean": 377,
+     "answers_usd": 0.841,
+     "answers_worst_usd": 15.934,
+     "opus_judge_usd": 0.127,
+     "opus_judge_worst_usd": 5.71,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 8000
+    },
+    "code": {
+     "model": "opus-5.5:medium",
+     "n": 80,
+     "in_tok_mean": 283,
+     "out_tok_mean": 310,
+     "answers_usd": 0.645,
+     "answers_worst_usd": 7.14,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "long_doc_qa": {
+     "model": "opus-5.5:medium",
+     "n": 60,
+     "in_tok_mean": 8529,
+     "out_tok_mean": 125,
+     "answers_usd": 2.416,
+     "answers_worst_usd": 7.532,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "multi_turn": {
+     "model": "opus-5.5:medium",
+     "n": 78,
+     "in_tok_mean": 470,
+     "out_tok_mean": 533,
+     "answers_usd": 1.076,
+     "answers_worst_usd": 5.309,
+     "opus_judge_usd": 0.893,
+     "opus_judge_worst_usd": 3.373,
+     "sol_per_item_usd": 0.00502,
+     "sol_per_item_worst_usd": 0.03346,
+     "cap": 3000
+    },
+    "summarization": {
+     "model": "opus-5.5:medium",
+     "n": 60,
+     "in_tok_mean": 2667,
+     "out_tok_mean": 701,
+     "answers_usd": 1.63,
+     "answers_worst_usd": 4.664,
+     "opus_judge_usd": 1.225,
+     "opus_judge_worst_usd": 3.231,
+     "sol_per_item_usd": 0.01119,
+     "sol_per_item_worst_usd": 0.03936,
+     "cap": 3000
+    },
+    "translation": {
+     "model": "opus-5.5:medium",
+     "n": 60,
+     "in_tok_mean": 454,
+     "out_tok_mean": 472,
+     "answers_usd": 0.743,
+     "answers_worst_usd": 4.08,
+     "opus_judge_usd": 0.564,
+     "opus_judge_worst_usd": 2.63,
+     "sol_per_item_usd": 0.00506,
+     "sol_per_item_worst_usd": 0.0338,
+     "cap": 3000
+    }
+   },
+   "total": {
+    "answers_usd": 7.351,
+    "answers_worst_usd": 44.659,
+    "opus_judge_usd": 2.809,
+    "opus_judge_worst_usd": 14.944
+   }
+  },
+  "always Sonnet 5.5 medium (baseline)": {
+   "per_type": {
+    "math_hard": {
+     "model": "sonnet-5.5:medium",
+     "n": 90,
+     "in_tok_mean": 238,
+     "out_tok_mean": 269,
+     "answers_usd": 0.285,
+     "answers_worst_usd": 7.243,
+     "opus_judge_usd": 0.114,
+     "opus_judge_worst_usd": 5.71,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 8000
+    },
+    "code": {
+     "model": "sonnet-5.5:medium",
+     "n": 80,
+     "in_tok_mean": 283,
+     "out_tok_mean": 184,
+     "answers_usd": 0.192,
+     "answers_worst_usd": 3.245,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "long_doc_qa": {
+     "model": "sonnet-5.5:medium",
+     "n": 60,
+     "in_tok_mean": 8529,
+     "out_tok_mean": 89,
+     "answers_usd": 1.077,
+     "answers_worst_usd": 3.423,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "multi_turn": {
+     "model": "sonnet-5.5:medium",
+     "n": 78,
+     "in_tok_mean": 470,
+     "out_tok_mean": 416,
+     "answers_usd": 0.398,
+     "answers_worst_usd": 2.413,
+     "opus_judge_usd": 0.853,
+     "opus_judge_worst_usd": 3.373,
+     "sol_per_item_usd": 0.00473,
+     "sol_per_item_worst_usd": 0.03346,
+     "cap": 3000
+    },
+    "summarization": {
+     "model": "sonnet-5.5:medium",
+     "n": 60,
+     "in_tok_mean": 2667,
+     "out_tok_mean": 415,
+     "answers_usd": 0.569,
+     "answers_worst_usd": 2.12,
+     "opus_judge_usd": 1.15,
+     "opus_judge_worst_usd": 3.231,
+     "sol_per_item_usd": 0.01049,
+     "sol_per_item_worst_usd": 0.03936,
+     "cap": 3000
+    },
+    "translation": {
+     "model": "sonnet-5.5:medium",
+     "n": 60,
+     "in_tok_mean": 454,
+     "out_tok_mean": 280,
+     "answers_usd": 0.222,
+     "answers_worst_usd": 1.854,
+     "opus_judge_usd": 0.513,
+     "opus_judge_worst_usd": 2.63,
+     "sol_per_item_usd": 0.00459,
+     "sol_per_item_worst_usd": 0.0338,
+     "cap": 3000
+    }
+   },
+   "total": {
+    "answers_usd": 2.743,
+    "answers_worst_usd": 20.298,
+    "opus_judge_usd": 2.63,
+    "opus_judge_worst_usd": 14.944
+   }
+  },
+  "always GPT-6 Luna none (cheap)": {
+   "per_type": {
+    "math_hard": {
+     "model": "gpt-6-luna:none",
+     "n": 90,
+     "in_tok_mean": 168,
+     "out_tok_mean": 152,
+     "answers_usd": 0.008,
+     "answers_worst_usd": 0.362,
+     "opus_judge_usd": 0.1,
+     "opus_judge_worst_usd": 5.71,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 8000
+    },
+    "code": {
+     "model": "gpt-6-luna:none",
+     "n": 80,
+     "in_tok_mean": 196,
+     "out_tok_mean": 113,
+     "answers_usd": 0.006,
+     "answers_worst_usd": 0.162,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "long_doc_qa": {
+     "model": "gpt-6-luna:none",
+     "n": 60,
+     "in_tok_mean": 5243,
+     "out_tok_mean": 50,
+     "answers_usd": 0.033,
+     "answers_worst_usd": 0.151,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "multi_turn": {
+     "model": "gpt-6-luna:none",
+     "n": 78,
+     "in_tok_mean": 311,
+     "out_tok_mean": 67,
+     "answers_usd": 0.005,
+     "answers_worst_usd": 0.119,
+     "opus_judge_usd": 0.733,
+     "opus_judge_worst_usd": 3.373,
+     "sol_per_item_usd": 0.00388,
+     "sol_per_item_worst_usd": 0.03346,
+     "cap": 3000
+    },
+    "summarization": {
+     "model": "gpt-6-luna:none",
+     "n": 60,
+     "in_tok_mean": 1655,
+     "out_tok_mean": 257,
+     "answers_usd": 0.018,
+     "answers_worst_usd": 0.1,
+     "opus_judge_usd": 1.108,
+     "opus_judge_worst_usd": 3.231,
+     "sol_per_item_usd": 0.0101,
+     "sol_per_item_worst_usd": 0.03936,
+     "cap": 3000
+    },
+    "translation": {
+     "model": "gpt-6-luna:none",
+     "n": 60,
+     "in_tok_mean": 300,
+     "out_tok_mean": 173,
+     "answers_usd": 0.007,
+     "answers_worst_usd": 0.092,
+     "opus_judge_usd": 0.485,
+     "opus_judge_worst_usd": 2.63,
+     "sol_per_item_usd": 0.00433,
+     "sol_per_item_worst_usd": 0.0338,
+     "cap": 3000
+    }
+   },
+   "total": {
+    "answers_usd": 0.077,
+    "answers_worst_usd": 0.986,
+    "opus_judge_usd": 2.426,
+    "opus_judge_worst_usd": 14.944
+   }
+  },
+  "always Haiku 4.5 off": {
+   "per_type": {
+    "math_hard": {
+     "model": "haiku-4.5:off",
+     "n": 90,
+     "in_tok_mean": 173,
+     "out_tok_mean": 376,
+     "answers_usd": 0.185,
+     "answers_worst_usd": 3.616,
+     "opus_judge_usd": 0.127,
+     "opus_judge_worst_usd": 5.71,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 8000
+    },
+    "code": {
+     "model": "haiku-4.5:off",
+     "n": 80,
+     "in_tok_mean": 204,
+     "out_tok_mean": 127,
+     "answers_usd": 0.067,
+     "answers_worst_usd": 1.616,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "long_doc_qa": {
+     "model": "haiku-4.5:off",
+     "n": 60,
+     "in_tok_mean": 5777,
+     "out_tok_mean": 124,
+     "answers_usd": 0.384,
+     "answers_worst_usd": 1.547,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "multi_turn": {
+     "model": "haiku-4.5:off",
+     "n": 78,
+     "in_tok_mean": 331,
+     "out_tok_mean": 167,
+     "answers_usd": 0.091,
+     "answers_worst_usd": 1.196,
+     "opus_judge_usd": 0.767,
+     "opus_judge_worst_usd": 3.373,
+     "sol_per_item_usd": 0.00412,
+     "sol_per_item_worst_usd": 0.03346,
+     "cap": 3000
+    },
+    "summarization": {
+     "model": "haiku-4.5:off",
+     "n": 60,
+     "in_tok_mean": 1815,
+     "out_tok_mean": 288,
+     "answers_usd": 0.195,
+     "answers_worst_usd": 1.009,
+     "opus_judge_usd": 1.116,
+     "opus_judge_worst_usd": 3.231,
+     "sol_per_item_usd": 0.01018,
+     "sol_per_item_worst_usd": 0.03936,
+     "cap": 3000
+    },
+    "translation": {
+     "model": "haiku-4.5:off",
+     "n": 60,
+     "in_tok_mean": 319,
+     "out_tok_mean": 194,
+     "answers_usd": 0.077,
+     "answers_worst_usd": 0.919,
+     "opus_judge_usd": 0.491,
+     "opus_judge_worst_usd": 2.63,
+     "sol_per_item_usd": 0.00438,
+     "sol_per_item_worst_usd": 0.0338,
+     "cap": 3000
+    }
+   },
+   "total": {
+    "answers_usd": 0.999,
+    "answers_worst_usd": 9.903,
+    "opus_judge_usd": 2.501,
+    "opus_judge_worst_usd": 14.944
+   }
+  },
+  "router (config a, ASSUMED class mapping)": {
+   "per_type": {
+    "math_hard": {
+     "model": "gpt-6-luna:none",
+     "n": 90,
+     "in_tok_mean": 168,
+     "out_tok_mean": 152,
+     "answers_usd": 0.008,
+     "answers_worst_usd": 0.362,
+     "opus_judge_usd": 0.1,
+     "opus_judge_worst_usd": 5.71,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 8000
+    },
+    "code": {
+     "model": "gpt-6-luna:none",
+     "n": 80,
+     "in_tok_mean": 196,
+     "out_tok_mean": 113,
+     "answers_usd": 0.006,
+     "answers_worst_usd": 0.162,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "long_doc_qa": {
+     "model": "sonnet-5.5:high",
+     "n": 60,
+     "in_tok_mean": 8529,
+     "out_tok_mean": 96,
+     "answers_usd": 1.081,
+     "answers_worst_usd": 3.423,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "multi_turn": {
+     "model": "sonnet-5.5:low",
+     "n": 78,
+     "in_tok_mean": 470,
+     "out_tok_mean": 411,
+     "answers_usd": 0.394,
+     "answers_worst_usd": 2.413,
+     "opus_judge_usd": 0.851,
+     "opus_judge_worst_usd": 3.373,
+     "sol_per_item_usd": 0.00472,
+     "sol_per_item_worst_usd": 0.03346,
+     "cap": 3000
+    },
+    "summarization": {
+     "model": "sonnet-5.5:high",
+     "n": 60,
+     "in_tok_mean": 2667,
+     "out_tok_mean": 691,
+     "answers_usd": 0.735,
+     "answers_worst_usd": 2.12,
+     "opus_judge_usd": 1.222,
+     "opus_judge_worst_usd": 3.231,
+     "sol_per_item_usd": 0.01117,
+     "sol_per_item_worst_usd": 0.03936,
+     "cap": 3000
+    },
+    "translation": {
+     "model": "sonnet-5.5:high",
+     "n": 60,
+     "in_tok_mean": 454,
+     "out_tok_mean": 465,
+     "answers_usd": 0.333,
+     "answers_worst_usd": 1.854,
+     "opus_judge_usd": 0.562,
+     "opus_judge_worst_usd": 2.63,
+     "sol_per_item_usd": 0.00504,
+     "sol_per_item_worst_usd": 0.0338,
+     "cap": 3000
+    }
+   },
+   "total": {
+    "answers_usd": 2.557,
+    "answers_worst_usd": 10.334,
+    "opus_judge_usd": 2.735,
+    "opus_judge_worst_usd": 14.944
+   }
+  }
+ },
+ "plans": {
+  "left_usd": 43.95,
+  "spent_usd": 156.05,
+  "steps": {
+   "dev, priority 3 cells, all 428": {
+    "typical": 18.04,
+    "worst": 110.78
+   },
+   "dev, priority 3 cells, 40/type (240)": {
+    "typical": 10.95,
+    "worst": 60.29
+   },
+   "dev, Opus + Sonnet only, 40/type (240)": {
+    "typical": 9.42,
+    "worst": 51.59
+   },
+   "held-out v3, priority 3 cells, all 871": {
+    "typical": 39.3,
+    "worst": 221.0
+   },
+   "held-out v3, Opus + Sonnet only, all 871": {
+    "typical": 33.52,
+    "worst": 188.17
+   },
+   "dev, priority 3 cells, 30/type (180)": {
+    "typical": 8.21,
+    "worst": 45.22
+   },
+   "held-out v3, priority 3 cells, 70/type fixed-seed subsample (420)": {
+    "typical": 19.16,
+    "worst": 105.51
+   },
+   "router on held-out (replay of the 3 cells)": {
+    "typical": 0.0,
+    "worst": 0.0
+   },
+   "Sol second judge, held-out, 40/type x 3 types x Opus+Sonnet": {
+    "typical": 1.64,
+    "worst": 8.53
+   },
+   "Sol second judge, held-out, 20/type x 3 types x Opus+Sonnet": {
+    "typical": 0.82,
+    "worst": 4.26
+   },
+   "config-a router as its own cell (Sonnet low/high + Luna), held-out": {
+    "typical": 11.88,
+    "worst": 53.14
+   },
+   "ORIGINAL held-out (heldout_v2, 1,350): routed Sonnet medium@0.98 + always-Opus + always-Sonnet medium, Opus judge": {
+    "typical": 58.39,
+    "worst": 516.39
+   },
+   "ORIGINAL held-out, always-Sonnet reusing the routed run's Sonnet first-tier answers (needs Luca's OK)": {
+    "typical": 45.55,
+    "worst": 432.14
+   }
+  },
+  "plans": {
+   "A  original + v2 full (dev 428 + held-out v3 871 + Sol 40/type)": {
+    "parts": [
+     "ORIGINAL held-out (heldout_v2, 1,350): routed Sonnet medium@0.98 + always-Opus + always-Sonnet medium, Opus judge",
+     "dev, priority 3 cells, all 428",
+     "held-out v3, priority 3 cells, all 871",
+     "router on held-out (replay of the 3 cells)",
+     "Sol second judge, held-out, 40/type x 3 types x Opus+Sonnet"
+    ],
+    "typical": 117.37,
+    "high": 152.58,
+    "worst": 856.7,
+    "typical_fits": false,
+    "worst_fits": false,
+    "cap_needed_typical": 273.42,
+    "cap_needed_high_guard": 311.63,
+    "cap_raise_needed_for_worst": 812.75
+   },
+   "B  original + v2 lean dev (dev 40/type + held-out v3 871 + Sol 40/type)": {
+    "parts": [
+     "ORIGINAL held-out (heldout_v2, 1,350): routed Sonnet medium@0.98 + always-Opus + always-Sonnet medium, Opus judge",
+     "dev, priority 3 cells, 40/type (240)",
+     "held-out v3, priority 3 cells, all 871",
+     "router on held-out (replay of the 3 cells)",
+     "Sol second judge, held-out, 40/type x 3 types x Opus+Sonnet"
+    ],
+    "typical": 110.28,
+    "high": 143.36,
+    "worst": 806.21,
+    "typical_fits": false,
+    "worst_fits": false,
+    "cap_needed_typical": 266.33,
+    "cap_needed_high_guard": 302.41,
+    "cap_raise_needed_for_worst": 762.26
+   },
+   "C  original + v2 small (dev 30/type + held-out v3 70/type + Sol 20/type)": {
+    "parts": [
+     "ORIGINAL held-out (heldout_v2, 1,350): routed Sonnet medium@0.98 + always-Opus + always-Sonnet medium, Opus judge",
+     "dev, priority 3 cells, 30/type (180)",
+     "held-out v3, priority 3 cells, 70/type fixed-seed subsample (420)",
+     "router on held-out (replay of the 3 cells)",
+     "Sol second judge, held-out, 20/type x 3 types x Opus+Sonnet"
+    ],
+    "typical": 86.58,
+    "high": 112.55,
+    "worst": 671.38,
+    "typical_fits": false,
+    "worst_fits": false,
+    "cap_needed_typical": 242.63,
+    "cap_needed_high_guard": 271.6,
+    "cap_raise_needed_for_worst": 627.43
+   },
+   "D  original + v2 dev 40/type now; held-out v3 stays sealed for a later full run": {
+    "parts": [
+     "ORIGINAL held-out (heldout_v2, 1,350): routed Sonnet medium@0.98 + always-Opus + always-Sonnet medium, Opus judge",
+     "dev, priority 3 cells, 40/type (240)"
+    ],
+    "typical": 69.34,
+    "high": 90.14,
+    "worst": 576.68,
+    "typical_fits": false,
+    "worst_fits": false,
+    "cap_needed_typical": 225.39,
+    "cap_needed_high_guard": 249.19,
+    "cap_raise_needed_for_worst": 532.73
+   },
+   "D30  original + v2 dev 30/type now; held-out v3 sealed": {
+    "parts": [
+     "ORIGINAL held-out (heldout_v2, 1,350): routed Sonnet medium@0.98 + always-Opus + always-Sonnet medium, Opus judge",
+     "dev, priority 3 cells, 30/type (180)"
+    ],
+    "typical": 66.6,
+    "high": 86.58,
+    "worst": 561.61,
+    "typical_fits": false,
+    "worst_fits": false,
+    "cap_needed_typical": 222.65,
+    "cap_needed_high_guard": 245.63,
+    "cap_raise_needed_for_worst": 517.66
+   },
+   "D30-reuse  original (Sonnet reuse) + v2 dev 30/type; held-out v3 sealed": {
+    "parts": [
+     "ORIGINAL held-out, always-Sonnet reusing the routed run's Sonnet first-tier answers (needs Luca's OK)",
+     "dev, priority 3 cells, 30/type (180)"
+    ],
+    "typical": 53.76,
+    "high": 69.89,
+    "worst": 477.36,
+    "typical_fits": false,
+    "worst_fits": false,
+    "cap_needed_typical": 209.81,
+    "cap_needed_high_guard": 228.94,
+    "cap_raise_needed_for_worst": 433.41
+   }
+  }
+ }
+}

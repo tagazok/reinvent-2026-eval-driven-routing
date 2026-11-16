@@ -1,0 +1,149 @@
+{
+ "_label": "ESTIMATE ($0; dev token counts and PRICING.md / config.json rates; held-out files not opened)",
+ "rule": "final",
+ "heldout_n": {
+  "faq": 450,
+  "extraction": 300,
+  "reasoning": 300,
+  "out_of_scope": 300
+ },
+ "dev_confusion": {
+  "faq": {
+   "faq": 0.6333333333333333,
+   "out_of_scope": 0.35,
+   "reasoning": 0.016666666666666666
+  },
+  "out_of_scope": {
+   "out_of_scope": 0.975,
+   "reasoning": 0.0125,
+   "faq": 0.0125
+  },
+  "reasoning": {
+   "reasoning": 1.0
+  },
+  "extraction": {
+   "extraction": 1.0
+  }
+ },
+ "a": {
+  "rows": {
+   "faq -> sonnet-5.5:low": {
+    "items": 288.75,
+    "typical": 2.260922694444445,
+    "high": 2.9391995027777784,
+    "worst_all_items": 77.25839419444445
+   },
+   "extraction -> sonnet-5.5:high": {
+    "items": 300.0,
+    "typical": 2.8677924444444445,
+    "high": 3.728130177777778,
+    "worst_all_items": 198.67598719444442
+   },
+   "reasoning -> gpt-6-luna:none": {
+    "items": 311.25,
+    "typical": 0.5316009207465278,
+    "high": 0.6910811969704861,
+    "worst_all_items": 38.85488147027778
+   },
+   "out_of_scope -> nova-micro:none": {
+    "items": 450.0,
+    "typical": 0.9800719265104166,
+    "high": 1.2740935044635417,
+    "worst_all_items": 34.72232468104166
+   },
+   "always-Opus reference -> opus-5.5:medium": {
+    "items": 1350,
+    "typical": 18.69400837777778,
+    "high": 24.302210891111116,
+    "worst_all_items": 216.9943499277778
+   }
+  },
+  "typical": 25.334396363923613,
+  "high": 32.9347152731007,
+  "worst": 566.5059374679861
+ },
+ "b": {
+  "rows": {
+   "gpt-5.6-luna:high": {
+    "typical": 4.209395313888888,
+    "high": 5.472213908055554,
+    "worst": 57.36898381138889
+   },
+   "gpt-5.6-luna:low": {
+    "typical": 3.894485022222222,
+    "high": 5.062830528888888,
+    "worst": 42.65892777472222
+   },
+   "gpt-5.6-luna:medium": {
+    "typical": 4.1856578763888885,
+    "high": 5.4413552393055555,
+    "worst": 47.604649716388884
+   },
+   "gpt-5.6-luna:none": {
+    "typical": 3.903784530555556,
+    "high": 5.0749198897222225,
+    "worst": 40.27984644055555
+   },
+   "gpt-6-luna:high": {
+    "typical": 3.856399358333334,
+    "high": 5.013319165833334,
+    "worst": 45.872948595833336
+   },
+   "gpt-6-luna:low": {
+    "typical": 3.6512790444444447,
+    "high": 4.746662757777778,
+    "worst": 39.823225754444444
+   },
+   "gpt-6-luna:medium": {
+    "typical": 3.8307611888888884,
+    "high": 4.979989545555555,
+    "worst": 41.83585942888889
+   },
+   "gpt-6-luna:none": {
+    "typical": 3.6360404902777783,
+    "high": 4.726852637361112,
+    "worst": 38.85488147027778
+   },
+   "haiku-4.5:budget_1024": {
+    "typical": 6.789380555555556,
+    "high": 8.826194722222223,
+    "worst": 52.56708068055555
+   },
+   "haiku-4.5:off": {
+    "typical": 5.397896666666667,
+    "high": 7.017265666666668,
+    "worst": 45.64205029166667
+   },
+   "nova-micro:none": {
+    "typical": 3.3814724966666665,
+    "high": 4.395914245666667,
+    "worst": 34.72232468104166
+   },
+   "opus-5.5:low": {
+    "typical": 16.95175148888889,
+    "high": 22.037276935555557,
+    "worst": 127.81560653888889
+   },
+   "opus-5.5:medium": {
+    "typical": 18.69400837777778,
+    "high": 24.302210891111116,
+    "worst": 216.9943499277778
+   },
+   "sonnet-5.5:high": {
+    "typical": 9.883637444444444,
+    "high": 12.848728677777778,
+    "worst": 198.67598719444442
+   },
+   "sonnet-5.5:low": {
+    "typical": 8.946107444444445,
+    "high": 11.629939677777779,
+    "worst": 77.25839419444445
+   }
+  },
+  "typical": 101.21205729944445,
+  "high": 131.5756744892778,
+  "worst": 1107.9751165013195
+ },
+ "ledger": 88.12663081000008,
+ "cap": 200.0
+}

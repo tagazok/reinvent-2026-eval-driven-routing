@@ -1,0 +1,161 @@
+{
+ "_label": "ESTIMATE ($0): dev measured per-item costs x heldout_v2 slice counts; NOT RUN",
+ "config": "routed:sonnet-5.5:medium@0.98",
+ "pick": {
+  "faq": [
+   "sonnet-5.5:medium+ministral-3-14b:none",
+   "always_small"
+  ],
+  "extraction": [
+   "sonnet-5.5:medium+ministral-3-14b:none",
+   "static:0.9"
+  ],
+  "reasoning": [
+   "sonnet-5.5:medium+ministral-3-14b:none",
+   "always_small"
+  ],
+  "out_of_scope": [
+   "sonnet-5.5:medium+ministral-3-14b:none",
+   "always_small"
+  ]
+ },
+ "source": "data/generic/frontier.dev.no_nova.opus_only.json",
+ "heldout_v2_n": {
+  "faq": 450,
+  "out_of_scope": 300,
+  "reasoning": 300,
+  "extraction": 300
+ },
+ "per_item_dev_mean": {
+  "routed_answers": {
+   "faq": 0.0045186,
+   "extraction": 0.011781775,
+   "reasoning": 0.0013624499999999999,
+   "out_of_scope": 0.0038949749999999997
+  },
+  "opus_answers": {
+   "faq": 0.01251492,
+   "extraction": 0.012805705,
+   "reasoning": 0.00378719,
+   "out_of_scope": 0.01227842
+  },
+  "sol_judge_routed": {
+   "faq": 0.0033952,
+   "extraction": 0.0035402000000000003,
+   "reasoning": 0.0014791000000000001,
+   "out_of_scope": 0.0034662
+  },
+  "opus_judge_routed": {
+   "faq": 0.008382036666666667,
+   "extraction": 0.01014343,
+   "reasoning": 0.0028821100000000002,
+   "out_of_scope": 0.00941611
+  },
+  "sol_judge_opus": {
+   "faq": 0.0034913,
+   "extraction": 0.00353575,
+   "reasoning": 0.001488,
+   "out_of_scope": 0.00405605
+  },
+  "opus_judge_opus": {
+   "faq": 0.00855833,
+   "extraction": 0.010200685000000001,
+   "reasoning": 0.002892505,
+   "out_of_scope": 0.010035575
+  },
+  "escalated_share": {
+   "faq": 0.0,
+   "extraction": 0.875,
+   "reasoning": 0.0,
+   "out_of_scope": 0.0
+  }
+ },
+ "totals_by_component": {
+  "routed_answers": 7.14513,
+  "opus_answers": 14.2931085,
+  "sol_judge_routed": 4.0734900000000005,
+  "opus_judge_routed": 10.5044115,
+  "sol_judge_opus": 4.295025,
+  "opus_judge_opus": 10.789878,
+  "warmup_routed": 0.03672966666666667,
+  "warmup_opus": 0.10587487777777778
+ },
+ "decider_usd": 0.0,
+ "ledger_spent_usd": 156.05365040999982,
+ "cap_usd": 200.0,
+ "remaining_usd": 43.94634959000018,
+ "table": [
+  {
+   "answers": "routed only",
+   "judging": "opus_only",
+   "answer_usd": 7.181859666666667,
+   "judge_usd": 10.5044115,
+   "typical_usd": 17.686271166666668,
+   "high_usd": 22.992152516666668,
+   "fits_typical": true,
+   "fits_high": true,
+   "fits_guard": true,
+   "spent_after_high": 179.04580292666648
+  },
+  {
+   "answers": "routed only",
+   "judging": "sol_only",
+   "answer_usd": 7.181859666666667,
+   "judge_usd": 4.0734900000000005,
+   "typical_usd": 11.255349666666667,
+   "high_usd": 14.631954566666668,
+   "fits_typical": true,
+   "fits_high": true,
+   "fits_guard": true,
+   "spent_after_high": 170.6856049766665
+  },
+  {
+   "answers": "routed only",
+   "judging": "sol_and_opus",
+   "answer_usd": 7.181859666666667,
+   "judge_usd": 14.5779015,
+   "typical_usd": 21.759761166666667,
+   "high_usd": 28.287689516666667,
+   "fits_typical": true,
+   "fits_high": true,
+   "fits_guard": true,
+   "spent_after_high": 184.34133992666648
+  },
+  {
+   "answers": "routed + always-Opus baseline",
+   "judging": "opus_only",
+   "answer_usd": 21.580843044444446,
+   "judge_usd": 21.294289499999998,
+   "typical_usd": 42.87513254444444,
+   "high_usd": 55.73767230777777,
+   "fits_typical": true,
+   "fits_high": false,
+   "fits_guard": false,
+   "spent_after_high": 211.79132271777758
+  },
+  {
+   "answers": "routed + always-Opus baseline",
+   "judging": "sol_only",
+   "answer_usd": 21.580843044444446,
+   "judge_usd": 8.368515,
+   "typical_usd": 29.949358044444445,
+   "high_usd": 38.93416545777778,
+   "fits_typical": true,
+   "fits_high": true,
+   "fits_guard": true,
+   "spent_after_high": 194.9878158677776
+  },
+  {
+   "answers": "routed + always-Opus baseline",
+   "judging": "sol_and_opus",
+   "answer_usd": 21.580843044444446,
+   "judge_usd": 29.6628045,
+   "typical_usd": 51.24364754444444,
+   "high_usd": 66.61674180777777,
+   "fits_typical": false,
+   "fits_high": false,
+   "fits_guard": false,
+   "spent_after_high": 222.6703922177776
+  }
+ ]
+}

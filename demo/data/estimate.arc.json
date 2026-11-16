@@ -1,0 +1,264 @@
+{
+ "_label": "ESTIMATE ($0): actual ARC prompts x v1-dev input-token fit x plan D heldout_v2 reasoning output-token distributions; NOT RUN. No judge.",
+ "n_dev": 40,
+ "n_heldout": 300,
+ "n_items": 340,
+ "warmup_n_per_arm": 10,
+ "analogue": {
+  "slice": "reasoning",
+  "source": "plan D heldout_v2 answers",
+  "by_arm": {
+   "routed": {
+    "n": 300,
+    "mean_in": 246.51,
+    "mean_out": 97.83666666666667,
+    "p25_out": 71.0,
+    "p50_out": 86.0,
+    "p75_out": 118.0,
+    "p95_out": 168,
+    "mean_usd": 0.0014713866666666666
+   },
+   "opus": {
+    "n": 300,
+    "mean_in": 246.51,
+    "mean_out": 150.51666666666668,
+    "p25_out": 106.25,
+    "p50_out": 132.0,
+    "p75_out": 173.5,
+    "p95_out": 289,
+    "mean_usd": 0.004396010666666667
+   },
+   "sonnet": {
+    "n": 300,
+    "mean_in": 246.51,
+    "mean_out": 96.9,
+    "p25_out": 71.0,
+    "p50_out": 86.0,
+    "p75_out": 115.0,
+    "p95_out": 167,
+    "mean_usd": 0.00146202
+   }
+  },
+  "routed_cell_share": {
+   "sonnet-5.5:medium": 0.8118518518518518,
+   "opus-5.5:medium": 0.18814814814814815
+  },
+  "routed_analogue_cell_share": {
+   "sonnet-5.5:medium": 1.0,
+   "opus-5.5:medium": 0.0
+  }
+ },
+ "input_token_fit": {
+  "opus-5.5:medium": {
+   "intercept": 160.35238361236748,
+   "per_char": 0.3352005159670692,
+   "mean_prompt_chars": 329.8529411764706,
+   "mean_in": 270.91925968797574
+  },
+  "sonnet-5.5:medium": {
+   "intercept": 160.35238361236748,
+   "per_char": 0.3352005159670692,
+   "mean_prompt_chars": 329.8529411764706,
+   "mean_in": 270.91925968797574
+  }
+ },
+ "prices_per_1M": {
+  "opus-5.5:medium": [
+   4.4,
+   22.0
+  ],
+  "sonnet-5.5:medium": [
+   2.0,
+   10.0
+  ]
+ },
+ "max_tokens_cap": 6000,
+ "scenarios": {
+  "low": {
+   "always-Opus 5.5 medium": {
+    "cell": "opus-5.5:medium",
+    "calls": 350,
+    "mean_in": 270.91925968797574,
+    "out_tokens": 106.25,
+    "usd": 1.2353406599194827,
+    "per_item_usd": 0.0035295447426270934
+   },
+   "always-Sonnet 5.5 medium": {
+    "cell": "sonnet-5.5:medium",
+    "calls": 350,
+    "mean_in": 270.91925968797574,
+    "out_tokens": 71.0,
+    "usd": 0.438143481781583,
+    "per_item_usd": 0.0012518385193759514
+   },
+   "routed (all Sonnet, frozen always_small assumption)": {
+    "sonnet_items": 340.0,
+    "opus_items": 0.0,
+    "warmup_n": 10,
+    "usd": 0.438143481781583,
+    "sonnet": {
+     "cell": "sonnet-5.5:medium",
+     "calls": 350.0,
+     "mean_in": 270.91925968797574,
+     "out_tokens": 71.0,
+     "usd": 0.438143481781583,
+     "per_item_usd": 0.0012518385193759514
+    },
+    "opus": {
+     "cell": "opus-5.5:medium",
+     "calls": 0.0,
+     "mean_in": 270.91925968797574,
+     "out_tokens": 106.25,
+     "usd": 0.0,
+     "per_item_usd": 0.0035295447426270934
+    }
+   }
+  },
+  "expected": {
+   "always-Opus 5.5 medium": {
+    "cell": "opus-5.5:medium",
+    "calls": 350,
+    "mean_in": 270.91925968797574,
+    "out_tokens": 150.51666666666668,
+    "usd": 1.576193993252816,
+    "per_item_usd": 0.00450341140929376
+   },
+   "always-Sonnet 5.5 medium": {
+    "cell": "sonnet-5.5:medium",
+    "calls": 350,
+    "mean_in": 270.91925968797574,
+    "out_tokens": 96.9,
+    "usd": 0.5287934817815829,
+    "per_item_usd": 0.0015108385193759513
+   },
+   "routed (all Sonnet, frozen always_small assumption)": {
+    "sonnet_items": 340.0,
+    "opus_items": 0.0,
+    "warmup_n": 10,
+    "usd": 0.5287934817815829,
+    "sonnet": {
+     "cell": "sonnet-5.5:medium",
+     "calls": 350.0,
+     "mean_in": 270.91925968797574,
+     "out_tokens": 96.9,
+     "usd": 0.5287934817815829,
+     "per_item_usd": 0.0015108385193759513
+    },
+    "opus": {
+     "cell": "opus-5.5:medium",
+     "calls": 0.0,
+     "mean_in": 270.91925968797574,
+     "out_tokens": 150.51666666666668,
+     "usd": 0.0,
+     "per_item_usd": 0.00450341140929376
+    }
+   }
+  },
+  "high": {
+   "always-Opus 5.5 medium": {
+    "cell": "opus-5.5:medium",
+    "calls": 350,
+    "mean_in": 270.91925968797574,
+    "out_tokens": 289,
+    "usd": 2.6425156599194826,
+    "per_item_usd": 0.007550044742627093
+   },
+   "always-Sonnet 5.5 medium": {
+    "cell": "sonnet-5.5:medium",
+    "calls": 350,
+    "mean_in": 270.91925968797574,
+    "out_tokens": 167,
+    "usd": 0.774143481781583,
+    "per_item_usd": 0.0022118385193759514
+   },
+   "routed (all Sonnet, frozen always_small assumption)": {
+    "sonnet_items": 340.0,
+    "opus_items": 0.0,
+    "warmup_n": 10,
+    "usd": 0.774143481781583,
+    "sonnet": {
+     "cell": "sonnet-5.5:medium",
+     "calls": 350.0,
+     "mean_in": 270.91925968797574,
+     "out_tokens": 167,
+     "usd": 0.774143481781583,
+     "per_item_usd": 0.0022118385193759514
+    },
+    "opus": {
+     "cell": "opus-5.5:medium",
+     "calls": 0.0,
+     "mean_in": 270.91925968797574,
+     "out_tokens": 289,
+     "usd": 0.0,
+     "per_item_usd": 0.007550044742627093
+    }
+   },
+   "routed (plan D overall Opus share, sensitivity)": {
+    "sonnet_items": 276.0296296296296,
+    "opus_items": 63.97037037037037,
+    "warmup_n": 10,
+    "usd": 1.1156305109963744,
+    "sonnet": {
+     "cell": "sonnet-5.5:medium",
+     "calls": 286.0296296296296,
+     "mean_in": 270.91925968797574,
+     "out_tokens": 167,
+     "usd": 0.6326513524976517,
+     "per_item_usd": 0.0022118385193759514
+    },
+    "opus": {
+     "cell": "opus-5.5:medium",
+     "calls": 63.97037037037037,
+     "mean_in": 270.91925968797574,
+     "out_tokens": 289,
+     "usd": 0.48297915849872275,
+     "per_item_usd": 0.007550044742627093
+    }
+   }
+  }
+ },
+ "total": {
+  "low": 2.111627623482649,
+  "expected": 2.633780956815982,
+  "high": 4.53228965269744,
+  "high_all_sonnet_routed": 4.190802623482648,
+  "worst_at_cap": 88.99650262348266
+ },
+ "crosscheck_plan_d_per_item_reasoning": {
+  "always-Opus 5.5 medium": {
+   "per_item_usd": 0.004396010666666667,
+   "items": 340,
+   "warmup_n": 10,
+   "usd": 1.5386037333333333
+  },
+  "always-Sonnet 5.5 medium": {
+   "per_item_usd": 0.00146202,
+   "items": 340,
+   "warmup_n": 10,
+   "usd": 0.511707
+  },
+  "routed (analogue per-item)": {
+   "per_item_usd": 0.0014713866666666666,
+   "items": 340,
+   "warmup_n": 10,
+   "usd": 0.5149853333333333
+  },
+  "total_three_arms": 2.565296066666667
+ },
+ "ledger_spent_usd": 226.02992560999792,
+ "cap_usd": 500.0,
+ "remaining_usd": 273.9700743900021,
+ "flag_expected_exceeds_50": false,
+ "flag_high_exceeds_50": false,
+ "flag_worst_exceeds_50": true,
+ "frozen_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+ "assumptions": [
+  "Output tokens taken from plan D heldout_v2 reasoning (GSM8K) answers of the same cell; ARC is also a short question with a short answer, under the same generic prompt and medium effort.",
+  "Routed expected: frozen policy always_small for faq / reasoning / out_of_scope, so all Sonnet. ARC science QA is expected to be classified as reasoning or out_of_scope, not extraction.",
+  "Routed high sensitivity uses the plan D overall Opus share (0.1881), measured on heldout_v2 (driven by the extraction rule), not on ARC.",
+  "High output tokens = max(p95, mean x 1.3) of the analogue slice, same 1.3 multiplier as plan D headline estimates.",
+  "Worst case (every output at the frozen 6000-token cap) is reported but is not the high estimate.",
+  "10 discarded warmup calls per arm are included (same as heldout_headline.py).",
+  "No Opus judge: ARC is scored by exact-match letter."
+ ]
+}

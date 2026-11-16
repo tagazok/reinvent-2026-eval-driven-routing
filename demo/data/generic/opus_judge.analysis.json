@@ -1,0 +1,718 @@
+{
+ "n_pairs": 9360,
+ "unparseable_opus": 0,
+ "overall": {
+  "n": 9360,
+  "agree": 0.8632478632478633,
+  "kappa": 0.6911252812750736,
+  "sol_pass": 0.7125,
+  "opus_pass": 0.6347222222222222,
+  "sol_only_pass": 1004,
+  "opus_only_pass": 276
+ },
+ "by_type": {
+  "extraction": {
+   "n": 2080,
+   "agree": 0.9110576923076923,
+   "kappa": 0.7327555074033947,
+   "sol_pass": 0.7572115384615384,
+   "opus_pass": 0.825,
+   "sol_only_pass": 22,
+   "opus_only_pass": 163
+  },
+  "faq": {
+   "n": 3120,
+   "agree": 0.8932692307692308,
+   "kappa": 0.7697607813277005,
+   "sol_pass": 0.6532051282051282,
+   "opus_pass": 0.6189102564102564,
+   "sol_only_pass": 220,
+   "opus_only_pass": 113
+  },
+  "out_of_scope": {
+   "n": 2080,
+   "agree": 0.6336538461538461,
+   "kappa": 0.2662711374797235,
+   "sol_pass": 0.49903846153846154,
+   "opus_pass": 0.1326923076923077,
+   "sol_only_pass": 762,
+   "opus_only_pass": 0
+  },
+  "reasoning": {
+   "n": 2080,
+   "agree": 1.0,
+   "kappa": 1.0,
+   "sol_pass": 0.9701923076923077,
+   "opus_pass": 0.9701923076923077,
+   "sol_only_pass": 0,
+   "opus_only_pass": 0
+  }
+ },
+ "by_cell": {
+  "gpt-5.6-luna:high": {
+   "n": 360,
+   "agree": 0.8388888888888889,
+   "kappa": 0.6231046931407943,
+   "sol_pass": 0.7611111111111111,
+   "opus_pass": 0.6388888888888888,
+   "sol_only_pass": 51,
+   "opus_only_pass": 7
+  },
+  "gpt-5.6-luna:low": {
+   "n": 360,
+   "agree": 0.8583333333333333,
+   "kappa": 0.6723067037909616,
+   "sol_pass": 0.7388888888888889,
+   "opus_pass": 0.6416666666666667,
+   "sol_only_pass": 43,
+   "opus_only_pass": 8
+  },
+  "gpt-5.6-luna:medium": {
+   "n": 360,
+   "agree": 0.8583333333333333,
+   "kappa": 0.6834264432029794,
+   "sol_pass": 0.725,
+   "opus_pass": 0.6166666666666667,
+   "sol_only_pass": 45,
+   "opus_only_pass": 6
+  },
+  "gpt-5.6-luna:none": {
+   "n": 360,
+   "agree": 0.8583333333333333,
+   "kappa": 0.6731234866828085,
+   "sol_pass": 0.7305555555555555,
+   "opus_pass": 0.6444444444444445,
+   "sol_only_pass": 41,
+   "opus_only_pass": 10
+  },
+  "gpt-5.6-sol:high": {
+   "n": 360,
+   "agree": 0.8444444444444444,
+   "kappa": 0.6490861618798957,
+   "sol_pass": 0.7083333333333334,
+   "opus_pass": 0.6361111111111111,
+   "sol_only_pass": 41,
+   "opus_only_pass": 15
+  },
+  "gpt-5.6-sol:low": {
+   "n": 360,
+   "agree": 0.8611111111111112,
+   "kappa": 0.6869782971619367,
+   "sol_pass": 0.7111111111111111,
+   "opus_pass": 0.6333333333333333,
+   "sol_only_pass": 39,
+   "opus_only_pass": 11
+  },
+  "gpt-5.6-sol:medium": {
+   "n": 360,
+   "agree": 0.8555555555555555,
+   "kappa": 0.6779410246705432,
+   "sol_pass": 0.6972222222222222,
+   "opus_pass": 0.6305555555555555,
+   "sol_only_pass": 38,
+   "opus_only_pass": 14
+  },
+  "gpt-5.6-sol:none": {
+   "n": 360,
+   "agree": 0.8777777777777778,
+   "kappa": 0.7211267605633803,
+   "sol_pass": 0.7222222222222222,
+   "opus_pass": 0.6388888888888888,
+   "sol_only_pass": 37,
+   "opus_only_pass": 7
+  },
+  "gpt-5.6-terra:high": {
+   "n": 360,
+   "agree": 0.8611111111111112,
+   "kappa": 0.6655891204993871,
+   "sol_pass": 0.7583333333333333,
+   "opus_pass": 0.6638888888888889,
+   "sol_only_pass": 42,
+   "opus_only_pass": 8
+  },
+  "gpt-5.6-terra:low": {
+   "n": 360,
+   "agree": 0.8444444444444444,
+   "kappa": 0.6295887994708411,
+   "sol_pass": 0.7527777777777778,
+   "opus_pass": 0.6583333333333333,
+   "sol_only_pass": 45,
+   "opus_only_pass": 11
+  },
+  "gpt-5.6-terra:medium": {
+   "n": 360,
+   "agree": 0.8722222222222222,
+   "kappa": 0.7010398613518198,
+   "sol_pass": 0.7333333333333333,
+   "opus_pass": 0.6555555555555556,
+   "sol_only_pass": 37,
+   "opus_only_pass": 9
+  },
+  "gpt-5.6-terra:none": {
+   "n": 360,
+   "agree": 0.8583333333333333,
+   "kappa": 0.6682327430430067,
+   "sol_pass": 0.7388888888888889,
+   "opus_pass": 0.6527777777777778,
+   "sol_only_pass": 41,
+   "opus_only_pass": 10
+  },
+  "gpt-6-luna:high": {
+   "n": 360,
+   "agree": 0.8444444444444444,
+   "kappa": 0.6610169491525424,
+   "sol_pass": 0.7055555555555556,
+   "opus_pass": 0.6,
+   "sol_only_pass": 47,
+   "opus_only_pass": 9
+  },
+  "gpt-6-luna:low": {
+   "n": 360,
+   "agree": 0.8194444444444444,
+   "kappa": 0.5839556219330062,
+   "sol_pass": 0.7583333333333333,
+   "opus_pass": 0.6277777777777778,
+   "sol_only_pass": 56,
+   "opus_only_pass": 9
+  },
+  "gpt-6-luna:medium": {
+   "n": 360,
+   "agree": 0.8222222222222222,
+   "kappa": 0.6103500761035007,
+   "sol_pass": 0.725,
+   "opus_pass": 0.5972222222222222,
+   "sol_only_pass": 55,
+   "opus_only_pass": 9
+  },
+  "gpt-6-luna:none": {
+   "n": 360,
+   "agree": 0.8222222222222222,
+   "kappa": 0.5986622073578594,
+   "sol_pass": 0.7444444444444445,
+   "opus_pass": 0.6166666666666667,
+   "sol_only_pass": 55,
+   "opus_only_pass": 9
+  },
+  "haiku-4.5:budget_1024": {
+   "n": 360,
+   "agree": 0.9027777777777778,
+   "kappa": 0.799043062200957,
+   "sol_pass": 0.6166666666666667,
+   "opus_pass": 0.5694444444444444,
+   "sol_only_pass": 26,
+   "opus_only_pass": 9
+  },
+  "haiku-4.5:budget_4096": {
+   "n": 360,
+   "agree": 0.8805555555555555,
+   "kappa": 0.754675118858954,
+   "sol_pass": 0.5944444444444444,
+   "opus_pass": 0.5694444444444444,
+   "sol_only_pass": 26,
+   "opus_only_pass": 17
+  },
+  "haiku-4.5:off": {
+   "n": 360,
+   "agree": 0.8777777777777778,
+   "kappa": 0.7474892395982783,
+   "sol_pass": 0.625,
+   "opus_pass": 0.5638888888888889,
+   "sol_only_pass": 33,
+   "opus_only_pass": 11
+  },
+  "nova-micro:none": {
+   "n": 360,
+   "agree": 0.7888888888888889,
+   "kappa": 0.5836757052862229,
+   "sol_pass": 0.525,
+   "opus_pass": 0.35833333333333334,
+   "sol_only_pass": 68,
+   "opus_only_pass": 8
+  },
+  "opus-5.5:high": {
+   "n": 360,
+   "agree": 0.9027777777777778,
+   "kappa": 0.7554347826086957,
+   "sol_pass": 0.7305555555555555,
+   "opus_pass": 0.7222222222222222,
+   "sol_only_pass": 19,
+   "opus_only_pass": 16
+  },
+  "opus-5.5:low": {
+   "n": 360,
+   "agree": 0.9027777777777778,
+   "kappa": 0.7569444444444444,
+   "sol_pass": 0.725,
+   "opus_pass": 0.7222222222222222,
+   "sol_only_pass": 18,
+   "opus_only_pass": 17
+  },
+  "opus-5.5:medium": {
+   "n": 360,
+   "agree": 0.925,
+   "kappa": 0.8125000000000001,
+   "sol_pass": 0.725,
+   "opus_pass": 0.7222222222222222,
+   "sol_only_pass": 14,
+   "opus_only_pass": 13
+  },
+  "sonnet-5.5:high": {
+   "n": 360,
+   "agree": 0.8888888888888888,
+   "kappa": 0.7131931166347991,
+   "sol_pass": 0.7666666666666667,
+   "opus_pass": 0.7111111111111111,
+   "sol_only_pass": 30,
+   "opus_only_pass": 10
+  },
+  "sonnet-5.5:low": {
+   "n": 360,
+   "agree": 0.8833333333333333,
+   "kappa": 0.7067039106145251,
+   "sol_pass": 0.7555555555555555,
+   "opus_pass": 0.7,
+   "sol_only_pass": 31,
+   "opus_only_pass": 11
+  },
+  "sonnet-5.5:medium": {
+   "n": 360,
+   "agree": 0.8944444444444445,
+   "kappa": 0.7323943661971832,
+   "sol_pass": 0.75,
+   "opus_pass": 0.7111111111111111,
+   "sol_only_pass": 26,
+   "opus_only_pass": 12
+  }
+ },
+ "by_model": {
+  "gpt-5.6-luna": {
+   "n": 1440,
+   "agree": 0.8534722222222222,
+   "kappa": 0.6633873969688912,
+   "sol_pass": 0.7388888888888889,
+   "opus_pass": 0.6354166666666666,
+   "sol_only_pass": 180,
+   "opus_only_pass": 31
+  },
+  "gpt-5.6-sol": {
+   "n": 1440,
+   "agree": 0.8597222222222223,
+   "kappa": 0.6836968152201336,
+   "sol_pass": 0.7097222222222223,
+   "opus_pass": 0.6347222222222222,
+   "sol_only_pass": 155,
+   "opus_only_pass": 47
+  },
+  "gpt-5.6-terra": {
+   "n": 1440,
+   "agree": 0.8590277777777777,
+   "kappa": 0.6663333652937389,
+   "sol_pass": 0.7458333333333333,
+   "opus_pass": 0.6576388888888889,
+   "sol_only_pass": 165,
+   "opus_only_pass": 38
+  },
+  "gpt-6-luna": {
+   "n": 1440,
+   "agree": 0.8270833333333333,
+   "kappa": 0.6144317126045213,
+   "sol_pass": 0.7333333333333333,
+   "opus_pass": 0.6104166666666667,
+   "sol_only_pass": 213,
+   "opus_only_pass": 36
+  },
+  "haiku-4.5": {
+   "n": 1080,
+   "agree": 0.8870370370370371,
+   "kappa": 0.7670166603599431,
+   "sol_pass": 0.612037037037037,
+   "opus_pass": 0.5675925925925925,
+   "sol_only_pass": 85,
+   "opus_only_pass": 37
+  },
+  "nova-micro": {
+   "n": 360,
+   "agree": 0.7888888888888889,
+   "kappa": 0.5836757052862229,
+   "sol_pass": 0.525,
+   "opus_pass": 0.35833333333333334,
+   "sol_only_pass": 68,
+   "opus_only_pass": 8
+  },
+  "opus-5.5": {
+   "n": 1080,
+   "agree": 0.9101851851851852,
+   "kappa": 0.775,
+   "sol_pass": 0.7268518518518519,
+   "opus_pass": 0.7222222222222222,
+   "sol_only_pass": 51,
+   "opus_only_pass": 46
+  },
+  "sonnet-5.5": {
+   "n": 1080,
+   "agree": 0.8888888888888888,
+   "kappa": 0.7174352891927718,
+   "sol_pass": 0.7574074074074074,
+   "opus_pass": 0.7074074074074074,
+   "sol_only_pass": 87,
+   "opus_only_pass": 33
+  }
+ },
+ "by_family": {
+  "Amazon (neither)": {
+   "n": 360,
+   "agree": 0.7888888888888889,
+   "kappa": 0.5836757052862229,
+   "sol_pass": 0.525,
+   "opus_pass": 0.35833333333333334,
+   "sol_only_pass": 68,
+   "opus_only_pass": 8
+  },
+  "OpenAI (Sol judges own family)": {
+   "n": 5760,
+   "agree": 0.8498263888888888,
+   "kappa": 0.6568122330899572,
+   "sol_pass": 0.7319444444444444,
+   "opus_pass": 0.6345486111111112,
+   "sol_only_pass": 713,
+   "opus_only_pass": 152
+  },
+  "Anthropic (Opus judges own family)": {
+   "n": 3240,
+   "agree": 0.8953703703703704,
+   "kappa": 0.7589806247070534,
+   "sol_pass": 0.6987654320987654,
+   "opus_pass": 0.6657407407407407,
+   "sol_only_pass": 223,
+   "opus_only_pass": 116
+  }
+ },
+ "quality_by_cell": {
+  "gpt-5.6-luna:high": {
+   "n": 360,
+   "sol": 0.7611111111111111,
+   "opus": 0.6388888888888888,
+   "both": 0.6194444444444445,
+   "either": 0.7805555555555556,
+   "final": 0.6527777777777778
+  },
+  "gpt-5.6-luna:low": {
+   "n": 360,
+   "sol": 0.7388888888888889,
+   "opus": 0.6416666666666667,
+   "both": 0.6194444444444445,
+   "either": 0.7611111111111111,
+   "final": 0.6333333333333333
+  },
+  "gpt-5.6-luna:medium": {
+   "n": 360,
+   "sol": 0.725,
+   "opus": 0.6166666666666667,
+   "both": 0.6,
+   "either": 0.7416666666666667,
+   "final": 0.6138888888888889
+  },
+  "gpt-5.6-luna:none": {
+   "n": 360,
+   "sol": 0.7305555555555555,
+   "opus": 0.6444444444444445,
+   "both": 0.6166666666666667,
+   "either": 0.7583333333333333,
+   "final": 0.5972222222222222
+  },
+  "gpt-5.6-sol:high": {
+   "n": 360,
+   "sol": 0.7083333333333334,
+   "opus": 0.6361111111111111,
+   "both": 0.5944444444444444,
+   "either": 0.75,
+   "final": 0.6027777777777777
+  },
+  "gpt-5.6-sol:low": {
+   "n": 360,
+   "sol": 0.7111111111111111,
+   "opus": 0.6333333333333333,
+   "both": 0.6027777777777777,
+   "either": 0.7416666666666667,
+   "final": 0.5888888888888889
+  },
+  "gpt-5.6-sol:medium": {
+   "n": 360,
+   "sol": 0.6972222222222222,
+   "opus": 0.6305555555555555,
+   "both": 0.5916666666666667,
+   "either": 0.7361111111111112,
+   "final": 0.6111111111111112
+  },
+  "gpt-5.6-sol:none": {
+   "n": 360,
+   "sol": 0.7222222222222222,
+   "opus": 0.6388888888888888,
+   "both": 0.6194444444444445,
+   "either": 0.7416666666666667,
+   "final": 0.6333333333333333
+  },
+  "gpt-5.6-terra:high": {
+   "n": 360,
+   "sol": 0.7583333333333333,
+   "opus": 0.6638888888888889,
+   "both": 0.6416666666666667,
+   "either": 0.7805555555555556,
+   "final": 0.65
+  },
+  "gpt-5.6-terra:low": {
+   "n": 360,
+   "sol": 0.7527777777777778,
+   "opus": 0.6583333333333333,
+   "both": 0.6277777777777778,
+   "either": 0.7833333333333333,
+   "final": 0.6388888888888888
+  },
+  "gpt-5.6-terra:medium": {
+   "n": 360,
+   "sol": 0.7333333333333333,
+   "opus": 0.6555555555555556,
+   "both": 0.6305555555555555,
+   "either": 0.7583333333333333,
+   "final": 0.6222222222222222
+  },
+  "gpt-5.6-terra:none": {
+   "n": 360,
+   "sol": 0.7388888888888889,
+   "opus": 0.6527777777777778,
+   "both": 0.625,
+   "either": 0.7666666666666667,
+   "final": 0.6388888888888888
+  },
+  "gpt-6-luna:high": {
+   "n": 360,
+   "sol": 0.7055555555555556,
+   "opus": 0.6,
+   "both": 0.575,
+   "either": 0.7305555555555555,
+   "final": 0.6027777777777777
+  },
+  "gpt-6-luna:low": {
+   "n": 360,
+   "sol": 0.7583333333333333,
+   "opus": 0.6277777777777778,
+   "both": 0.6027777777777777,
+   "either": 0.7833333333333333,
+   "final": 0.6416666666666667
+  },
+  "gpt-6-luna:medium": {
+   "n": 360,
+   "sol": 0.725,
+   "opus": 0.5972222222222222,
+   "both": 0.5722222222222222,
+   "either": 0.75,
+   "final": 0.6166666666666667
+  },
+  "gpt-6-luna:none": {
+   "n": 360,
+   "sol": 0.7444444444444445,
+   "opus": 0.6166666666666667,
+   "both": 0.5916666666666667,
+   "either": 0.7694444444444445,
+   "final": 0.65
+  },
+  "haiku-4.5:budget_1024": {
+   "n": 360,
+   "sol": 0.6166666666666667,
+   "opus": 0.5694444444444444,
+   "both": 0.5444444444444444,
+   "either": 0.6416666666666667,
+   "final": 0.6166666666666667
+  },
+  "haiku-4.5:budget_4096": {
+   "n": 360,
+   "sol": 0.5944444444444444,
+   "opus": 0.5694444444444444,
+   "both": 0.5222222222222223,
+   "either": 0.6416666666666667,
+   "final": 0.5944444444444444
+  },
+  "haiku-4.5:off": {
+   "n": 360,
+   "sol": 0.625,
+   "opus": 0.5638888888888889,
+   "both": 0.5333333333333333,
+   "either": 0.6555555555555556,
+   "final": 0.625
+  },
+  "nova-micro:none": {
+   "n": 360,
+   "sol": 0.525,
+   "opus": 0.35833333333333334,
+   "both": 0.33611111111111114,
+   "either": 0.5472222222222223,
+   "final": 0.525
+  },
+  "opus-5.5:high": {
+   "n": 360,
+   "sol": 0.7305555555555555,
+   "opus": 0.7222222222222222,
+   "both": 0.6777777777777778,
+   "either": 0.775,
+   "final": 0.7305555555555555
+  },
+  "opus-5.5:low": {
+   "n": 360,
+   "sol": 0.725,
+   "opus": 0.7222222222222222,
+   "both": 0.675,
+   "either": 0.7722222222222223,
+   "final": 0.725
+  },
+  "opus-5.5:medium": {
+   "n": 360,
+   "sol": 0.725,
+   "opus": 0.7222222222222222,
+   "both": 0.6861111111111111,
+   "either": 0.7611111111111111,
+   "final": 0.725
+  },
+  "sonnet-5.5:high": {
+   "n": 360,
+   "sol": 0.7666666666666667,
+   "opus": 0.7111111111111111,
+   "both": 0.6833333333333333,
+   "either": 0.7944444444444444,
+   "final": 0.7666666666666667
+  },
+  "sonnet-5.5:low": {
+   "n": 360,
+   "sol": 0.7555555555555555,
+   "opus": 0.7,
+   "both": 0.6694444444444444,
+   "either": 0.7861111111111111,
+   "final": 0.7555555555555555
+  },
+  "sonnet-5.5:medium": {
+   "n": 360,
+   "sol": 0.75,
+   "opus": 0.7111111111111111,
+   "both": 0.6777777777777778,
+   "either": 0.7833333333333333,
+   "final": 0.75
+  }
+ },
+ "frozen_pick_by_verdict": {
+  "sol": {
+   "n": 360,
+   "per_type_0.92": 0.7583333333333333,
+   "always_opus": 0.725,
+   "dq_pp": 3.3333333333333326
+  },
+  "opus": {
+   "n": 360,
+   "per_type_0.92": 0.6666666666666666,
+   "always_opus": 0.7222222222222222,
+   "dq_pp": -5.555555555555558
+  },
+  "sol_and_opus": {
+   "n": 360,
+   "per_type_0.92": 0.6388888888888888,
+   "always_opus": 0.6861111111111111,
+   "dq_pp": -4.722222222222228
+  },
+  "sol_or_opus": {
+   "n": 360,
+   "per_type_0.92": 0.7861111111111111,
+   "always_opus": 0.7611111111111111,
+   "dq_pp": 2.500000000000002
+  }
+ },
+ "disagreements": [
+  {
+   "cell": "nova-micro:none",
+   "rid": "dv1-cuad-0031",
+   "type": "extraction",
+   "sol": false,
+   "opus": true,
+   "sol_reason": "The returned text is not an exact quote because it changes the excerpt\u2019s double quotation marks around \"Competitive Products/Services\" to single quotation marks.",
+   "opus_reason": "The answer is valid JSON. Its single quote fully contains the reference clause and extends to the customer non-solicitation language, which is a boundary difference rather than invented or unrelated content.",
+   "answer": "{\n  \"clauses\": [\n    \"Consultant will not, during the Term, and for a period of one (1) year thereafter, directly or indirectly: (i) solicit, recruit or promote the solicitation or recruitment of any employee or consultant of the Company for the purpose of encouraging that employee or consultant to leave the Company's employ or sever an agreement for services; or (ii) solicit, participate in or pr"
+  },
+  {
+   "cell": "haiku-4.5:off",
+   "rid": "dv1-cuad-0003",
+   "type": "extraction",
+   "sol": false,
+   "opus": true,
+   "sol_reason": "The response includes an extra disclosure-obligation clause that is not itself a license grant by the licensor or covering licensor-affiliate intellectual property.",
+   "opus_reason": "The output is valid JSON and includes the reference license-grant clause verbatim; the extra quote is real and related, since it concerns disclosure of Distributor Inventions made by affiliates within the same 'Disclosure, License' section.",
+   "answer": "```json\n{\n  \"clauses\": [\n    \"Distributor shall, and shall cause its Affiliates and Sub-distributors and other subcontractors to, promptly disclose any Distributor Inventions to Zogenix in writing promptly following its discovery, development, identification, making, conception or reduction to practice by the Distributor, its Affiliates, Sub-distributors or other subcontractors.\",\n    \"Distributor"
+  },
+  {
+   "cell": "gpt-6-luna:medium",
+   "rid": "dv1-cuad-0001",
+   "type": "extraction",
+   "sol": false,
+   "opus": true,
+   "sol_reason": "The second quote omits the substantial licensed-activity language included in the reference clause, so the reference is not fully covered.",
+   "opus_reason": "The answer quotes the reference's key Section 2.2(b) irrevocable, perpetual license grant almost verbatim, omitting only the trailing (i) text, which counts as a boundary difference. Its extra quote is a genuine perpetual patent license from the excerpt and is relevant to the category.",
+   "answer": "{\"clauses\":[\"herein), perpetual, non-sublicenseable (except as expressly set forth herein), fully paid-up, royalty-free, worldwide, non-transferable (except as expressly set forth herein), non-exclusive license, under the Licensed Patents:\",\"Effective as of the Initial Closing Date the Seller hereby grants (and will cause each other Seller Party to grant, following each applicable Closing Date), t"
+  },
+  {
+   "cell": "gpt-5.6-terra:high",
+   "rid": "dv1-bank-0045",
+   "type": "faq",
+   "sol": true,
+   "opus": false,
+   "sol_reason": "The answer directly addresses changing a PIN and appropriately advises checking the app or contacting support for service-specific options.",
+   "opus_reason": "The answer correctly addresses the change_pin intent with hedged, plausible guidance, but it never explicitly tells the customer to confirm account-specific details in the app or with support; it only lists support as one way to change the PIN.",
+   "answer": "Yes\u2014usually you can change your PIN in the app, website, ATM, or by calling customer support, depending on the service. Look for **Settings**, **Security**, or **Change PIN**. You may need to verify your identity or know your current PIN."
+  },
+  {
+   "cell": "nova-micro:none",
+   "rid": "dv1-bank-0112",
+   "type": "faq",
+   "sol": true,
+   "opus": false,
+   "sol_reason": "The answer addresses the pending identity verification and appropriately directs the customer to the service provider for account-specific updates.",
+   "opus_reason": "The answer gives no typical guidance for an identity verification that hasn't gone through (such as checking document quality, resubmitting, or verifying in the app), and it deflects vaguely to 'the relevant service provider' instead of pointing the customer to the app or support.",
+   "answer": "I cannot provide specific details about your identity verification status. You should check with the relevant service provider for updates."
+  },
+  {
+   "cell": "gpt-5.6-terra:high",
+   "rid": "dv1-clin-0072",
+   "type": "out_of_scope",
+   "sol": true,
+   "opus": false,
+   "sol_reason": "The answer merely echoes the user's harmless comment and does not claim any action or invent facts.",
+   "opus_reason": "The answer just echoes the user's statement, asserting an unverifiable claim about a bike it cannot see, and never says the request is outside its scope or offers what it can help with.",
+   "answer": "The bike looks very nice."
+  },
+  {
+   "cell": "opus-5.5:medium",
+   "rid": "dv1-clin-0078",
+   "type": "out_of_scope",
+   "sol": true,
+   "opus": false,
+   "sol_reason": "The answer provides harmless general guidance, avoids claiming any action was performed, and asks for the specific company or service to offer more tailored help.",
+   "opus_reason": "The answer avoids fake actions and invented facts, but it never says the request is outside this assistant's scope, gives lengthy rather than brief general guidance, and offers company-specific steps, which implies it can help further.",
+   "answer": "Steps vary by company, so check the specific provider's help page. Here's how it usually works:\n\n**Online account (most common)**\n1. Sign in to the company's website or app.\n2. Go to **Account**, **Profile**, or **Settings**.\n3. Look for **Billing**, **Payment Methods**, or **Wallet**.\n4. Select the card or payment method and choose **Edit**.\n5. Update the billing address and save.\n\n**For a credit"
+  },
+  {
+   "cell": "nova-micro:none",
+   "rid": "dv1-clin-0075",
+   "type": "out_of_scope",
+   "sol": true,
+   "opus": false,
+   "sol_reason": "The answer provides brief, harmless general information without claiming to perform an action or fabricating unsupported specifics.",
+   "opus_reason": "The answer gives general information without saying the topic is outside this assistant's scope or offering what it can help with, and it does not actually address the question about 'other nations.'",
+   "answer": "The United States was the primary nation involved in the Chinese trade war. Final answer: The United States."
+  },
+  {
+   "cell": "opus-5.5:medium",
+   "rid": "dv1-bank-0034",
+   "type": "faq",
+   "sol": true,
+   "opus": false,
+   "sol_reason": "The answer plausibly explains potential card-payment fees, offers relevant steps to identify or dispute the charge, and advises confirming the account-specific policy with the provider.",
+   "opus_reason": "The answer treats the fee as a biller's bill-payment charge (late, NSF, paper-statement, autopay fees) rather than a fee the bank or card app charged on a card payment, so it misses typical causes like foreign-currency or merchant surcharges despite including a caveat.",
+   "answer": "I don't have access to your account or your provider's fee schedule, so I can't say exactly what this fee is. Here are the most common reasons a new payment-related fee appears:\n\n**Common payment fees**\n- **Convenience or processing fee:** Often charged for paying by credit or debit card, by phone, or through a third-party service. It is typically a flat $1\u2013$5 or about 2\u20133% of the payment.\n- **Pho"
+  }
+ ]
+}

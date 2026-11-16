@@ -1,0 +1,4005 @@
+{
+ "cells": [
+  {
+   "cell": "nova-micro:none",
+   "model": "nova-micro",
+   "class": "small",
+   "level": "none",
+   "n": 360,
+   "quality_final": 0.525,
+   "quality_sol": 0.525,
+   "cost_answers_per_360": 0.005540955,
+   "out_tokens_median": 26.0,
+   "p50_ms": 447.05,
+   "p95_ms": 661.6849999999998,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.48333333333333334,
+     "p50_ms": 460.3,
+     "p95_ms": 556.095,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.55,
+     "p50_ms": 445.9,
+     "p95_ms": 853.6450000000001,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.4625,
+     "p50_ms": 394.70000000000005,
+     "p95_ms": 522.4350000000001,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.625,
+     "p50_ms": 492.6,
+     "p95_ms": 720.7950000000001,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "gpt-5.6-luna:none",
+   "model": "gpt-5.6-luna",
+   "class": "small",
+   "level": "none",
+   "n": 360,
+   "quality_final": 0.5972222222222222,
+   "quality_sol": 0.7305555555555555,
+   "cost_answers_per_360": 0.06091039999999999,
+   "out_tokens_median": 70.0,
+   "p50_ms": 613.05,
+   "p95_ms": 1261.95,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.5416666666666666,
+     "p50_ms": 838.45,
+     "p95_ms": 1304.0300000000002,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.525,
+     "p50_ms": 503.40000000000003,
+     "p95_ms": 1208.8250000000003,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.9625,
+     "p50_ms": 553.95,
+     "p95_ms": 706.67,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.3875,
+     "p50_ms": 751.95,
+     "p95_ms": 1267.9050000000002,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.6944444444444444,
+   "sol_vs_deepseek_agreement": 0.7694444444444445
+  },
+  {
+   "cell": "gpt-5.6-luna:low",
+   "model": "gpt-5.6-luna",
+   "class": "small",
+   "level": "low",
+   "n": 360,
+   "quality_final": 0.6333333333333333,
+   "quality_sol": 0.7388888888888889,
+   "cost_answers_per_360": 0.0740528,
+   "out_tokens_median": 99.5,
+   "p50_ms": 744.25,
+   "p95_ms": 1674.695,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.55,
+     "p50_ms": 1023.4,
+     "p95_ms": 1784.6750000000002,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.6125,
+     "p50_ms": 577.75,
+     "p95_ms": 1632.7650000000003,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.95,
+     "p50_ms": 694.7,
+     "p95_ms": 1241.43,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4625,
+     "p50_ms": 732.95,
+     "p95_ms": 1539.52,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7055555555555556,
+   "sol_vs_deepseek_agreement": 0.8222222222222222
+  },
+  {
+   "cell": "gpt-5.6-luna:medium",
+   "model": "gpt-5.6-luna",
+   "class": "small",
+   "level": "medium",
+   "n": 360,
+   "quality_final": 0.6138888888888889,
+   "quality_sol": 0.725,
+   "cost_answers_per_360": 0.0870728,
+   "out_tokens_median": 116.0,
+   "p50_ms": 950.5999999999999,
+   "p95_ms": 2284.2999999999997,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.5,
+     "p50_ms": 1059.15,
+     "p95_ms": 1952.2750000000005,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.55,
+     "p50_ms": 877.6,
+     "p95_ms": 2417.705,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 786.55,
+     "p95_ms": 1270.0000000000005,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4625,
+     "p50_ms": 1187.65,
+     "p95_ms": 1945.8550000000002,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7083333333333334,
+   "sol_vs_deepseek_agreement": 0.7944444444444444
+  },
+  {
+   "cell": "gpt-5.6-luna:high",
+   "model": "gpt-5.6-luna",
+   "class": "small",
+   "level": "high",
+   "n": 360,
+   "quality_final": 0.6527777777777778,
+   "quality_sol": 0.7611111111111111,
+   "cost_answers_per_360": 0.10850720000000001,
+   "out_tokens_median": 151.0,
+   "p50_ms": 1081.5500000000002,
+   "p95_ms": 3135.725,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.6083333333333333,
+     "p50_ms": 1313.5,
+     "p95_ms": 2320.060000000001,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.55,
+     "p50_ms": 1122.1,
+     "p95_ms": 3456.6450000000004,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 788.2,
+     "p95_ms": 1346.595,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.475,
+     "p50_ms": 1315.1999999999998,
+     "p95_ms": 2473.1950000000006,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7416666666666667,
+   "sol_vs_deepseek_agreement": 0.8027777777777778
+  },
+  {
+   "cell": "gpt-6-luna:none",
+   "model": "gpt-6-luna",
+   "class": "small",
+   "level": "none",
+   "n": 360,
+   "quality_final": 0.65,
+   "quality_sol": 0.7444444444444445,
+   "cost_answers_per_360": 0.023806900000000002,
+   "out_tokens_median": 54.5,
+   "p50_ms": 767.65,
+   "p95_ms": 1952.9049999999997,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.525,
+     "p50_ms": 906.75,
+     "p95_ms": 1969.7400000000007,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.5875,
+     "p50_ms": 679.0,
+     "p95_ms": 2036.8750000000002,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.95,
+     "p50_ms": 658.3,
+     "p95_ms": 902.315,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.6,
+     "p50_ms": 769.3,
+     "p95_ms": 1897.33,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7333333333333333,
+   "sol_vs_deepseek_agreement": 0.8222222222222222
+  },
+  {
+   "cell": "gpt-6-luna:low",
+   "model": "gpt-6-luna",
+   "class": "small",
+   "level": "low",
+   "n": 360,
+   "quality_final": 0.6416666666666667,
+   "quality_sol": 0.7583333333333333,
+   "cost_answers_per_360": 0.0290644,
+   "out_tokens_median": 78.5,
+   "p50_ms": 927.9000000000001,
+   "p95_ms": 2553.7449999999994,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.44166666666666665,
+     "p50_ms": 1042.35,
+     "p95_ms": 2355.025,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.65,
+     "p50_ms": 814.35,
+     "p95_ms": 2778.045,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.9875,
+     "p50_ms": 888.25,
+     "p95_ms": 1831.015,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.5875,
+     "p50_ms": 919.25,
+     "p95_ms": 1874.2450000000008,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7027777777777777,
+   "sol_vs_deepseek_agreement": 0.8222222222222222
+  },
+  {
+   "cell": "gpt-6-luna:medium",
+   "model": "gpt-6-luna",
+   "class": "small",
+   "level": "medium",
+   "n": 360,
+   "quality_final": 0.6166666666666667,
+   "quality_sol": 0.725,
+   "cost_answers_per_360": 0.0395519,
+   "out_tokens_median": 123.0,
+   "p50_ms": 1128.8000000000002,
+   "p95_ms": 3399.1699999999996,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.4166666666666667,
+     "p50_ms": 1541.15,
+     "p95_ms": 3176.235,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.55,
+     "p50_ms": 1051.1,
+     "p95_ms": 3607.850000000001,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.9875,
+     "p50_ms": 888.7,
+     "p95_ms": 1520.8750000000005,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.6125,
+     "p50_ms": 1473.65,
+     "p95_ms": 3971.325000000002,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7,
+   "sol_vs_deepseek_agreement": 0.8083333333333333
+  },
+  {
+   "cell": "gpt-6-luna:high",
+   "model": "gpt-6-luna",
+   "class": "small",
+   "level": "high",
+   "n": 360,
+   "quality_final": 0.6027777777777777,
+   "quality_sol": 0.7055555555555556,
+   "cost_answers_per_360": 0.0442209,
+   "out_tokens_median": 141.0,
+   "p50_ms": 1277.5,
+   "p95_ms": 3513.64,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.4083333333333333,
+     "p50_ms": 1359.7,
+     "p95_ms": 3347.995,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.6125,
+     "p50_ms": 1380.0,
+     "p95_ms": 4823.9400000000005,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.975,
+     "p50_ms": 862.8,
+     "p95_ms": 1565.2300000000007,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.5125,
+     "p50_ms": 1721.85,
+     "p95_ms": 3393.2300000000005,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.6861111111111111,
+   "sol_vs_deepseek_agreement": 0.8138888888888889
+  },
+  {
+   "cell": "haiku-4.5:off",
+   "model": "haiku-4.5",
+   "class": "small",
+   "level": "off",
+   "n": 360,
+   "quality_final": 0.625,
+   "quality_sol": 0.625,
+   "cost_answers_per_360": 0.388545,
+   "out_tokens_median": 133.0,
+   "p50_ms": 1306.1999999999998,
+   "p95_ms": 2510.67,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 1,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.525,
+     "p50_ms": 1633.6,
+     "p95_ms": 2559.42,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.65,
+     "p50_ms": 1306.1999999999998,
+     "p95_ms": 1998.6650000000002,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.9625,
+     "p50_ms": 1025.65,
+     "p95_ms": 1321.98,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4125,
+     "p50_ms": 1715.95,
+     "p95_ms": 2921.9700000000003,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "haiku-4.5:budget_1024",
+   "model": "haiku-4.5",
+   "class": "small",
+   "level": "budget_1024",
+   "n": 360,
+   "quality_final": 0.6166666666666667,
+   "quality_sol": 0.6166666666666667,
+   "cost_answers_per_360": 0.7684850000000001,
+   "out_tokens_median": 325.5,
+   "p50_ms": 2505.85,
+   "p95_ms": 6539.84,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.4666666666666667,
+     "p50_ms": 2436.5,
+     "p95_ms": 3576.1100000000006,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.6875,
+     "p50_ms": 3184.8500000000004,
+     "p95_ms": 6595.2350000000015,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 1619.5500000000002,
+     "p95_ms": 4545.600000000001,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.3875,
+     "p50_ms": 2625.15,
+     "p95_ms": 7380.970000000002,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "haiku-4.5:budget_4096",
+   "model": "haiku-4.5",
+   "class": "small",
+   "level": "budget_4096",
+   "n": 360,
+   "quality_final": 0.5944444444444444,
+   "quality_sol": 0.5944444444444444,
+   "cost_answers_per_360": 0.873585,
+   "out_tokens_median": 338.0,
+   "p50_ms": 2458.8,
+   "p95_ms": 6811.839999999997,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.5,
+     "p50_ms": 2333.1000000000004,
+     "p95_ms": 3573.2950000000005,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.6,
+     "p50_ms": 3781.7,
+     "p95_ms": 9545.23,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.975,
+     "p50_ms": 1493.75,
+     "p95_ms": 2110.835,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.35,
+     "p50_ms": 2490.3,
+     "p95_ms": 3954.045,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "sonnet-5.5:low",
+   "model": "sonnet-5.5",
+   "class": "medium",
+   "level": "low",
+   "n": 360,
+   "quality_final": 0.7555555555555555,
+   "quality_sol": 0.7555555555555555,
+   "cost_answers_per_360": 1.309858,
+   "out_tokens_median": 263.5,
+   "p50_ms": 1955.35,
+   "p95_ms": 5564.744999999998,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.8166666666666667,
+     "p50_ms": 4265.299999999999,
+     "p95_ms": 5440.43,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.7375,
+     "p50_ms": 1371.1,
+     "p95_ms": 2521.19,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.9875,
+     "p50_ms": 1224.85,
+     "p95_ms": 1477.63,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.45,
+     "p50_ms": 3691.9,
+     "p95_ms": 7864.525000000003,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "sonnet-5.5:medium",
+   "model": "sonnet-5.5",
+   "class": "medium",
+   "level": "medium",
+   "n": 360,
+   "quality_final": 0.75,
+   "quality_sol": 0.75,
+   "cost_answers_per_360": 1.322268,
+   "out_tokens_median": 277.5,
+   "p50_ms": 1795.65,
+   "p95_ms": 6167.179999999999,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.8083333333333333,
+     "p50_ms": 4577.85,
+     "p95_ms": 7177.075,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.7375,
+     "p50_ms": 1219.4499999999998,
+     "p95_ms": 2583.4750000000004,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.9875,
+     "p50_ms": 1244.65,
+     "p95_ms": 1456.565,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4375,
+     "p50_ms": 3806.2,
+     "p95_ms": 6500.620000000003,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "sonnet-5.5:high",
+   "model": "sonnet-5.5",
+   "class": "medium",
+   "level": "high",
+   "n": 360,
+   "quality_final": 0.7666666666666667,
+   "quality_sol": 0.7666666666666667,
+   "cost_answers_per_360": 1.562578,
+   "out_tokens_median": 363.5,
+   "p50_ms": 2614.5,
+   "p95_ms": 7004.629999999999,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.825,
+     "p50_ms": 4761.799999999999,
+     "p95_ms": 7242.715000000001,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.7875,
+     "p50_ms": 1567.6,
+     "p95_ms": 2961.5500000000034,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.9875,
+     "p50_ms": 1195.65,
+     "p95_ms": 1667.3900000000006,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4375,
+     "p50_ms": 3784.9,
+     "p95_ms": 7158.790000000002,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "gpt-5.6-terra:none",
+   "model": "gpt-5.6-terra",
+   "class": "medium",
+   "level": "none",
+   "n": 360,
+   "quality_final": 0.6388888888888888,
+   "quality_sol": 0.7388888888888889,
+   "cost_answers_per_360": 0.587852,
+   "out_tokens_median": 65.0,
+   "p50_ms": 819.7,
+   "p95_ms": 2154.1749999999993,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.6166666666666667,
+     "p50_ms": 1457.3000000000002,
+     "p95_ms": 2348.25,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.525,
+     "p50_ms": 703.25,
+     "p95_ms": 1634.615,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.975,
+     "p50_ms": 696.8,
+     "p95_ms": 983.1950000000002,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.45,
+     "p50_ms": 899.9,
+     "p95_ms": 2631.475,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7194444444444444,
+   "sol_vs_deepseek_agreement": 0.8194444444444444
+  },
+  {
+   "cell": "gpt-5.6-terra:low",
+   "model": "gpt-5.6-terra",
+   "class": "medium",
+   "level": "low",
+   "n": 360,
+   "quality_final": 0.6388888888888888,
+   "quality_sol": 0.7527777777777778,
+   "cost_answers_per_360": 0.72644,
+   "out_tokens_median": 94.0,
+   "p50_ms": 1109.2,
+   "p95_ms": 3040.855,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.575,
+     "p50_ms": 1551.65,
+     "p95_ms": 3338.3900000000003,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.55,
+     "p50_ms": 624.25,
+     "p95_ms": 1564.5,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 955.8499999999999,
+     "p95_ms": 1585.0450000000028,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4625,
+     "p50_ms": 1416.5,
+     "p95_ms": 2862.8250000000003,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7111111111111111,
+   "sol_vs_deepseek_agreement": 0.8138888888888889
+  },
+  {
+   "cell": "gpt-5.6-terra:medium",
+   "model": "gpt-5.6-terra",
+   "class": "medium",
+   "level": "medium",
+   "n": 360,
+   "quality_final": 0.6222222222222222,
+   "quality_sol": 0.7333333333333333,
+   "cost_answers_per_360": 0.7544120000000001,
+   "out_tokens_median": 101.0,
+   "p50_ms": 1181.5,
+   "p95_ms": 2997.7299999999996,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.55,
+     "p50_ms": 1878.95,
+     "p95_ms": 3127.85,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.55,
+     "p50_ms": 702.0999999999999,
+     "p95_ms": 1966.2450000000006,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.9875,
+     "p50_ms": 940.95,
+     "p95_ms": 1462.2300000000002,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4375,
+     "p50_ms": 1465.45,
+     "p95_ms": 3412.930000000001,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7138888888888889,
+   "sol_vs_deepseek_agreement": 0.7972222222222223
+  },
+  {
+   "cell": "gpt-5.6-terra:high",
+   "model": "gpt-5.6-terra",
+   "class": "medium",
+   "level": "high",
+   "n": 360,
+   "quality_final": 0.65,
+   "quality_sol": 0.7583333333333333,
+   "cost_answers_per_360": 0.8372839999999999,
+   "out_tokens_median": 112.0,
+   "p50_ms": 1178.9,
+   "p95_ms": 3399.8899999999985,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.575,
+     "p50_ms": 2103.2,
+     "p95_ms": 5135.980000000002,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.6,
+     "p50_ms": 836.75,
+     "p95_ms": 2414.140000000001,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 873.2,
+     "p95_ms": 2062.1950000000015,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4625,
+     "p50_ms": 1350.35,
+     "p95_ms": 2871.1350000000016,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7472222222222222,
+   "sol_vs_deepseek_agreement": 0.7944444444444444
+  },
+  {
+   "cell": "opus-5.5:low",
+   "model": "opus-5.5",
+   "class": "large",
+   "level": "low",
+   "n": 360,
+   "quality_final": 0.725,
+   "quality_sol": 0.725,
+   "cost_answers_per_360": 3.3719576,
+   "out_tokens_median": 369.5,
+   "p50_ms": 2901.85,
+   "p95_ms": 7913.17,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.775,
+     "p50_ms": 6685.0,
+     "p95_ms": 7937.3150000000005,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.8125,
+     "p50_ms": 1730.15,
+     "p95_ms": 3681.655,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 1576.9,
+     "p95_ms": 2687.73,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.2875,
+     "p50_ms": 5444.549999999999,
+     "p95_ms": 8928.385,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "opus-5.5:medium",
+   "model": "opus-5.5",
+   "class": "large",
+   "level": "medium",
+   "n": 360,
+   "quality_final": 0.725,
+   "quality_sol": 0.725,
+   "cost_answers_per_360": 3.8114956,
+   "out_tokens_median": 404.0,
+   "p50_ms": 4209.75,
+   "p95_ms": 9288.424999999997,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.775,
+     "p50_ms": 6824.85,
+     "p95_ms": 9317.865,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.825,
+     "p50_ms": 2570.75,
+     "p95_ms": 5710.62,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 1706.05,
+     "p95_ms": 2763.180000000003,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.275,
+     "p50_ms": 5910.9,
+     "p95_ms": 12381.975000000004,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "opus-5.5:high",
+   "model": "opus-5.5",
+   "class": "large",
+   "level": "high",
+   "n": 360,
+   "quality_final": 0.7305555555555555,
+   "quality_sol": 0.7305555555555555,
+   "cost_answers_per_360": 4.0845376,
+   "out_tokens_median": 453.0,
+   "p50_ms": 3995.4500000000003,
+   "p95_ms": 9684.095,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.775,
+     "p50_ms": 7028.55,
+     "p95_ms": 9907.125000000002,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.8125,
+     "p50_ms": 3043.6499999999996,
+     "p95_ms": 6251.650000000002,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 1747.5,
+     "p95_ms": 2411.41,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.3125,
+     "p50_ms": 6894.15,
+     "p95_ms": 10157.225000000006,
+     "n_latency": 20
+    }
+   }
+  },
+  {
+   "cell": "gpt-5.6-sol:none",
+   "model": "gpt-5.6-sol",
+   "class": "large",
+   "level": "none",
+   "n": 360,
+   "quality_final": 0.6333333333333333,
+   "quality_sol": 0.7222222222222222,
+   "cost_answers_per_360": 1.155816,
+   "out_tokens_median": 65.0,
+   "p50_ms": 993.2,
+   "p95_ms": 2366.4249999999997,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.5666666666666667,
+     "p50_ms": 1313.9499999999998,
+     "p95_ms": 2366.425,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.575,
+     "p50_ms": 633.95,
+     "p95_ms": 2061.9350000000004,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 0.9875,
+     "p50_ms": 766.8499999999999,
+     "p95_ms": 1124.6150000000002,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4375,
+     "p50_ms": 1260.4,
+     "p95_ms": 3280.7000000000003,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7333333333333333,
+   "sol_vs_deepseek_agreement": 0.8111111111111111
+  },
+  {
+   "cell": "gpt-5.6-sol:low",
+   "model": "gpt-5.6-sol",
+   "class": "large",
+   "level": "low",
+   "n": 360,
+   "quality_final": 0.5888888888888889,
+   "quality_sol": 0.7111111111111111,
+   "cost_answers_per_360": 1.399816,
+   "out_tokens_median": 107.5,
+   "p50_ms": 1294.6,
+   "p95_ms": 3003.6,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.5,
+     "p50_ms": 1778.85,
+     "p95_ms": 3016.0000000000005,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.525,
+     "p50_ms": 740.2,
+     "p95_ms": 2299.0450000000005,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 847.75,
+     "p95_ms": 1469.015,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.375,
+     "p50_ms": 2125.6000000000004,
+     "p95_ms": 3211.675,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.6972222222222222,
+   "sol_vs_deepseek_agreement": 0.7694444444444445
+  },
+  {
+   "cell": "gpt-5.6-sol:medium",
+   "model": "gpt-5.6-sol",
+   "class": "large",
+   "level": "medium",
+   "n": 360,
+   "quality_final": 0.6111111111111112,
+   "quality_sol": 0.6972222222222222,
+   "cost_answers_per_360": 1.522316,
+   "out_tokens_median": 117.0,
+   "p50_ms": 1375.8000000000002,
+   "p95_ms": 3511.6299999999997,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.5333333333333333,
+     "p50_ms": 1825.0,
+     "p95_ms": 3513.040000000001,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.55,
+     "p50_ms": 821.2,
+     "p95_ms": 3349.565,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 910.2,
+     "p95_ms": 1754.8850000000002,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4,
+     "p50_ms": 2040.25,
+     "p95_ms": 3717.0650000000005,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.725,
+   "sol_vs_deepseek_agreement": 0.8
+  },
+  {
+   "cell": "gpt-5.6-sol:high",
+   "model": "gpt-5.6-sol",
+   "class": "large",
+   "level": "high",
+   "n": 360,
+   "quality_final": 0.6027777777777777,
+   "quality_sol": 0.7083333333333334,
+   "cost_answers_per_360": 1.6252759999999997,
+   "out_tokens_median": 125.5,
+   "p50_ms": 1431.5,
+   "p95_ms": 4882.359999999997,
+   "n_latency": 80,
+   "warmup_excluded": 280,
+   "retried": 0,
+   "max_tokens_stops": 0,
+   "by_slice": {
+    "faq": {
+     "quality_final": 0.48333333333333334,
+     "p50_ms": 2266.05,
+     "p95_ms": 3265.680000000001,
+     "n_latency": 20
+    },
+    "extraction": {
+     "quality_final": 0.55,
+     "p50_ms": 1022.9,
+     "p95_ms": 2888.0550000000003,
+     "n_latency": 20
+    },
+    "reasoning": {
+     "quality_final": 1.0,
+     "p50_ms": 1060.3000000000002,
+     "p95_ms": 1666.6000000000006,
+     "n_latency": 20
+    },
+    "out_of_scope": {
+     "quality_final": 0.4375,
+     "p50_ms": 2295.8,
+     "p95_ms": 6706.010000000002,
+     "n_latency": 20
+    }
+   },
+   "quality_deepseek": 0.7305555555555555,
+   "sol_vs_deepseek_agreement": 0.7666666666666667
+  }
+ ],
+ "missing": [],
+ "ministral_gate_pooled": {
+  "extraction": {
+   "n": 2080,
+   "agree_sol": 1475,
+   "n_cross": 1280,
+   "agree_cross": 827,
+   "agreement_vs_sol": 0.7091346153846154,
+   "agreement_vs_cross": 0.64609375,
+   "gate_value": 0.64609375,
+   "gate": false
+  },
+  "faq": {
+   "n": 2002,
+   "agree_sol": 1483,
+   "n_cross": 1232,
+   "agree_cross": 852,
+   "agreement_vs_sol": 0.7407592407592407,
+   "agreement_vs_cross": 0.6915584415584416,
+   "gate_value": 0.6915584415584416,
+   "gate": false
+  },
+  "out_of_scope": {
+   "n": 3120,
+   "agree_sol": 1711,
+   "n_cross": 1920,
+   "agree_cross": 1295,
+   "agreement_vs_sol": 0.548397435897436,
+   "agreement_vs_cross": 0.6744791666666666,
+   "gate_value": 0.548397435897436,
+   "gate": false
+  },
+  "reasoning": {
+   "n": 2158,
+   "agree_sol": 1722,
+   "n_cross": 1328,
+   "agree_cross": 1021,
+   "agreement_vs_sol": 0.7979610750695088,
+   "agreement_vs_cross": 0.7688253012048193,
+   "gate_value": 0.7688253012048193,
+   "gate": false
+  }
+ },
+ "reasoning_replay": {
+  "nova-micro:none+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.4578313253012048,
+     "cost": 0.0008251600000000001
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.4578313253012048,
+     "cost": 0.023450804999999998
+    },
+    "static:0.35": {
+     "quality": 0.4578313253012048,
+     "cost": 0.023450804999999998
+    },
+    "static:0.4": {
+     "quality": 0.4578313253012048,
+     "cost": 0.03920401
+    },
+    "static:0.45": {
+     "quality": 0.4578313253012048,
+     "cost": 0.03920401
+    },
+    "static:0.5": {
+     "quality": 0.46987951807228917,
+     "cost": 0.05147378
+    },
+    "static:0.55": {
+     "quality": 0.46987951807228917,
+     "cost": 0.05147378
+    },
+    "static:0.6": {
+     "quality": 0.4939759036144578,
+     "cost": 0.0579986
+    },
+    "static:0.65": {
+     "quality": 0.5301204819277109,
+     "cost": 0.07441945999999999
+    },
+    "static:0.7": {
+     "quality": 0.5662650602409639,
+     "cost": 0.09115037499999999
+    },
+    "static:0.75": {
+     "quality": 0.6746987951807228,
+     "cost": 0.151963705
+    },
+    "static:0.8": {
+     "quality": 0.8554216867469879,
+     "cost": 0.26499479
+    },
+    "static:0.85": {
+     "quality": 0.963855421686747,
+     "cost": 0.33740929000000003
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.4819277108433735,
+     "cost": 0.06261023
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.4819277108433735,
+     "cost": 0.06261023
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.8674698795180723,
+     "cost": 0.26150929
+    },
+    "cascade": {
+     "quality": 0.7710843373493976,
+     "cost": 0.20085116
+    }
+   }
+  },
+  "gpt-5.6-luna:high+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 1.0,
+     "cost": 0.0139808
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9879518072289156,
+     "cost": 0.036511
+    },
+    "static:0.35": {
+     "quality": 0.9879518072289156,
+     "cost": 0.036511
+    },
+    "static:0.4": {
+     "quality": 0.9879518072289156,
+     "cost": 0.051913999999999995
+    },
+    "static:0.45": {
+     "quality": 0.9879518072289156,
+     "cost": 0.051913999999999995
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.063938
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.063938
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.070058
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0857628
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.10175239999999999
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1601042
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2685658
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3380836
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0745612
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0745612
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2655196
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.120819
+    }
+   }
+  },
+  "gpt-5.6-luna:low+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9397590361445783,
+     "cost": 0.0120128
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.927710843373494,
+     "cost": 0.034551399999999996
+    },
+    "static:0.35": {
+     "quality": 0.927710843373494,
+     "cost": 0.034551399999999996
+    },
+    "static:0.4": {
+     "quality": 0.927710843373494,
+     "cost": 0.050049199999999995
+    },
+    "static:0.45": {
+     "quality": 0.927710843373494,
+     "cost": 0.050049199999999995
+    },
+    "static:0.5": {
+     "quality": 0.9397590361445783,
+     "cost": 0.062197999999999996
+    },
+    "static:0.55": {
+     "quality": 0.9397590361445783,
+     "cost": 0.062197999999999996
+    },
+    "static:0.6": {
+     "quality": 0.9518072289156626,
+     "cost": 0.0685088
+    },
+    "static:0.65": {
+     "quality": 0.963855421686747,
+     "cost": 0.0844128
+    },
+    "static:0.7": {
+     "quality": 0.963855421686747,
+     "cost": 0.1005428
+    },
+    "static:0.75": {
+     "quality": 0.963855421686747,
+     "cost": 0.1591526
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.268135
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3379792
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9397590361445783,
+     "cost": 0.0729996
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9397590361445783,
+     "cost": 0.0729996
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2647632
+    },
+    "cascade": {
+     "quality": 0.9397590361445783,
+     "cost": 0.1025622
+    }
+   }
+  },
+  "gpt-5.6-luna:medium+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0126572
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0352126
+    },
+    "static:0.35": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0352126
+    },
+    "static:0.4": {
+     "quality": 0.9879518072289156,
+     "cost": 0.050676799999999994
+    },
+    "static:0.45": {
+     "quality": 0.9879518072289156,
+     "cost": 0.050676799999999994
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0627296
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0627296
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0689588
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0848172
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.100892
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1593698
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2682826
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3380428
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0734794
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0734794
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.265047
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1066814
+    }
+   }
+  },
+  "gpt-5.6-luna:none+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9518072289156626,
+     "cost": 0.0084224
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9397590361445783,
+     "cost": 0.030996999999999997
+    },
+    "static:0.35": {
+     "quality": 0.9397590361445783,
+     "cost": 0.030996999999999997
+    },
+    "static:0.4": {
+     "quality": 0.9397590361445783,
+     "cost": 0.0465608
+    },
+    "static:0.45": {
+     "quality": 0.9397590361445783,
+     "cost": 0.0465608
+    },
+    "static:0.5": {
+     "quality": 0.9518072289156626,
+     "cost": 0.058724
+    },
+    "static:0.55": {
+     "quality": 0.9518072289156626,
+     "cost": 0.058724
+    },
+    "static:0.6": {
+     "quality": 0.963855421686747,
+     "cost": 0.0651236
+    },
+    "static:0.65": {
+     "quality": 0.963855421686747,
+     "cost": 0.08116079999999999
+    },
+    "static:0.7": {
+     "quality": 0.963855421686747,
+     "cost": 0.097454
+    },
+    "static:0.75": {
+     "quality": 0.963855421686747,
+     "cost": 0.1568762
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2671666
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.33779560000000003
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9518072289156626,
+     "cost": 0.0696202
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9518072289156626,
+     "cost": 0.0696202
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2637
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1306706
+    }
+   }
+  },
+  "gpt-5.6-sol:high+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9759036144578314,
+     "cost": 0.220452
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9759036144578314,
+     "cost": 0.23424999999999999
+    },
+    "static:0.35": {
+     "quality": 0.9759036144578314,
+     "cost": 0.23424999999999999
+    },
+    "static:0.4": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2438908
+    },
+    "static:0.45": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2438908
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2523188
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2523188
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2549092
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2611132
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2652816
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.285742
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3248264
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3484452
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2566528
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2566528
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.321184
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2908052
+    }
+   }
+  },
+  "gpt-5.6-sol:low+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9759036144578314,
+     "cost": 0.202292
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9759036144578314,
+     "cost": 0.22023
+    },
+    "static:0.35": {
+     "quality": 0.9759036144578314,
+     "cost": 0.22023
+    },
+    "static:0.4": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2304508
+    },
+    "static:0.45": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2304508
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2401588
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2401588
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2425092
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2497132
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2556616
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.277642
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3228864
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3479452
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2446736
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2446736
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3194656
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.287947
+    }
+   }
+  },
+  "gpt-5.6-sol:medium+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9759036144578314,
+     "cost": 0.213132
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9759036144578314,
+     "cost": 0.22907
+    },
+    "static:0.35": {
+     "quality": 0.9759036144578314,
+     "cost": 0.22907
+    },
+    "static:0.4": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2395108
+    },
+    "static:0.45": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2395108
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2484588
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2484588
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2509892
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2574332
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2630616
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.284122
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3244664
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3479052
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2532008
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2532008
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3213266
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.301247
+    }
+   }
+  },
+  "gpt-5.6-sol:none+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.963855421686747,
+     "cost": 0.155472
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.963855421686747,
+     "cost": 0.17345
+    },
+    "static:0.35": {
+     "quality": 0.963855421686747,
+     "cost": 0.17345
+    },
+    "static:0.4": {
+     "quality": 0.963855421686747,
+     "cost": 0.1850508
+    },
+    "static:0.45": {
+     "quality": 0.963855421686747,
+     "cost": 0.1850508
+    },
+    "static:0.5": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1929388
+    },
+    "static:0.55": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1929388
+    },
+    "static:0.6": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1966292
+    },
+    "static:0.65": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2053932
+    },
+    "static:0.7": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2145016
+    },
+    "static:0.75": {
+     "quality": 0.9759036144578314,
+     "cost": 0.247822
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3080464
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3448652
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.198499
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.198499
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3036556
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2435108
+    }
+   }
+  },
+  "gpt-5.6-terra:high+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 1.0,
+     "cost": 0.120848
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9879518072289156,
+     "cost": 0.14227599999999999
+    },
+    "static:0.35": {
+     "quality": 0.9879518072289156,
+     "cost": 0.14227599999999999
+    },
+    "static:0.4": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1551788
+    },
+    "static:0.45": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1551788
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1656188
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1656188
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1695572
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1796772
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1899056
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.228824
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2992924
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3442492
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1725738
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1725738
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2992682
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.22573100000000001
+    }
+   }
+  },
+  "gpt-5.6-terra:low+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9879518072289156,
+     "cost": 0.11634800000000001
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9759036144578314,
+     "cost": 0.138004
+    },
+    "static:0.35": {
+     "quality": 0.9759036144578314,
+     "cost": 0.138004
+    },
+    "static:0.4": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1508468
+    },
+    "static:0.45": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1508468
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1616828
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1616828
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1659092
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1764492
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1869536
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.225968
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2962204
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3433492
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1689232
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1689232
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2945228
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2454134
+    }
+   }
+  },
+  "gpt-5.6-terra:medium+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9879518072289156,
+     "cost": 0.115916
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9759036144578314,
+     "cost": 0.13730799999999999
+    },
+    "static:0.35": {
+     "quality": 0.9759036144578314,
+     "cost": 0.13730799999999999
+    },
+    "static:0.4": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1508588
+    },
+    "static:0.45": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1508588
+    },
+    "static:0.5": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1612508
+    },
+    "static:0.55": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1612508
+    },
+    "static:0.6": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1651892
+    },
+    "static:0.65": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1757892
+    },
+    "static:0.7": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1865096
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.22586
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2982484
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3432772
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1684958
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1684958
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2952378
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2168066
+    }
+   }
+  },
+  "gpt-5.6-terra:none+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.963855421686747,
+     "cost": 0.080864
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9518072289156626,
+     "cost": 0.102772
+    },
+    "static:0.35": {
+     "quality": 0.9518072289156626,
+     "cost": 0.102772
+    },
+    "static:0.4": {
+     "quality": 0.9518072289156626,
+     "cost": 0.1174868
+    },
+    "static:0.45": {
+     "quality": 0.9518072289156626,
+     "cost": 0.1174868
+    },
+    "static:0.5": {
+     "quality": 0.963855421686747,
+     "cost": 0.1280588
+    },
+    "static:0.55": {
+     "quality": 0.963855421686747,
+     "cost": 0.1280588
+    },
+    "static:0.6": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1332212
+    },
+    "static:0.65": {
+     "quality": 0.9759036144578314,
+     "cost": 0.14532119999999998
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1575536
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.203252
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2879164
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.34152520000000003
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.963855421686747,
+     "cost": 0.1364794
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.963855421686747,
+     "cost": 0.1364794
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.284174
+    },
+    "cascade": {
+     "quality": 0.963855421686747,
+     "cost": 0.1791234
+    }
+   }
+  },
+  "gpt-6-luna:high+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9518072289156626,
+     "cost": 0.0059083
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9518072289156626,
+     "cost": 0.028300299999999997
+    },
+    "static:0.35": {
+     "quality": 0.9518072289156626,
+     "cost": 0.028300299999999997
+    },
+    "static:0.4": {
+     "quality": 0.9518072289156626,
+     "cost": 0.0439361
+    },
+    "static:0.45": {
+     "quality": 0.9518072289156626,
+     "cost": 0.0439361
+    },
+    "static:0.5": {
+     "quality": 0.963855421686747,
+     "cost": 0.0561469
+    },
+    "static:0.55": {
+     "quality": 0.963855421686747,
+     "cost": 0.0561469
+    },
+    "static:0.6": {
+     "quality": 0.963855421686747,
+     "cost": 0.0625401
+    },
+    "static:0.65": {
+     "quality": 0.963855421686747,
+     "cost": 0.0787243
+    },
+    "static:0.7": {
+     "quality": 0.963855421686747,
+     "cost": 0.0951832
+    },
+    "static:0.75": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1550349
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2662538
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3376358
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.963855421686747,
+     "cost": 0.0671285
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.963855421686747,
+     "cost": 0.0671285
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2630214
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1182303
+    }
+   }
+  },
+  "gpt-6-luna:low+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.963855421686747,
+     "cost": 0.0051843
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.963855421686747,
+     "cost": 0.0277273
+    },
+    "static:0.35": {
+     "quality": 0.963855421686747,
+     "cost": 0.0277273
+    },
+    "static:0.4": {
+     "quality": 0.963855421686747,
+     "cost": 0.043434099999999996
+    },
+    "static:0.45": {
+     "quality": 0.963855421686747,
+     "cost": 0.043434099999999996
+    },
+    "static:0.5": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0556594
+    },
+    "static:0.55": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0556594
+    },
+    "static:0.6": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0620851
+    },
+    "static:0.65": {
+     "quality": 0.9759036144578314,
+     "cost": 0.07828979999999999
+    },
+    "static:0.7": {
+     "quality": 0.9759036144578314,
+     "cost": 0.09477719999999999
+    },
+    "static:0.75": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1547334
+    },
+    "static:0.8": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2661718
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3376178
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0666618
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0666618
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2628233
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1049795
+    }
+   }
+  },
+  "gpt-6-luna:medium+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.963855421686747,
+     "cost": 0.0056243
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.963855421686747,
+     "cost": 0.0280768
+    },
+    "static:0.35": {
+     "quality": 0.963855421686747,
+     "cost": 0.0280768
+    },
+    "static:0.4": {
+     "quality": 0.963855421686747,
+     "cost": 0.043724599999999995
+    },
+    "static:0.45": {
+     "quality": 0.963855421686747,
+     "cost": 0.043724599999999995
+    },
+    "static:0.5": {
+     "quality": 0.9759036144578314,
+     "cost": 0.055941399999999995
+    },
+    "static:0.55": {
+     "quality": 0.9759036144578314,
+     "cost": 0.055941399999999995
+    },
+    "static:0.6": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0623651
+    },
+    "static:0.65": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0785418
+    },
+    "static:0.7": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0950167
+    },
+    "static:0.75": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1548909
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2662218
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3376293
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0669319
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.0669319
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.262931
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1115233
+    }
+   }
+  },
+  "gpt-6-luna:none+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.927710843373494,
+     "cost": 0.0035713
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.927710843373494,
+     "cost": 0.026125299999999997
+    },
+    "static:0.35": {
+     "quality": 0.927710843373494,
+     "cost": 0.026125299999999997
+    },
+    "static:0.4": {
+     "quality": 0.927710843373494,
+     "cost": 0.041824099999999996
+    },
+    "static:0.45": {
+     "quality": 0.927710843373494,
+     "cost": 0.041824099999999996
+    },
+    "static:0.5": {
+     "quality": 0.9397590361445783,
+     "cost": 0.054053399999999995
+    },
+    "static:0.55": {
+     "quality": 0.9397590361445783,
+     "cost": 0.054053399999999995
+    },
+    "static:0.6": {
+     "quality": 0.9397590361445783,
+     "cost": 0.0605136
+    },
+    "static:0.65": {
+     "quality": 0.9397590361445783,
+     "cost": 0.0767938
+    },
+    "static:0.7": {
+     "quality": 0.9518072289156626,
+     "cost": 0.0933632
+    },
+    "static:0.75": {
+     "quality": 0.963855421686747,
+     "cost": 0.1536734
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2657343
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.33752530000000003
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9397590361445783,
+     "cost": 0.0651099
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9397590361445783,
+     "cost": 0.0651099
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2623055
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.0886509
+    }
+   }
+  },
+  "haiku-4.5:budget_1024+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": true,
+   "policies": {
+    "always_small": {
+     "quality": 0.9879518072289156,
+     "cost": 0.141686
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9879518072289156,
+     "cost": 0.162019
+    },
+    "static:0.35": {
+     "quality": 0.9879518072289156,
+     "cost": 0.162019
+    },
+    "static:0.4": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1758188
+    },
+    "static:0.45": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1758188
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1861508
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1861508
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.1901592
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.19918919999999998
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2079606
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.241267
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3068454
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3465332
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.19289499999999998
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.19289499999999998
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3051932
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.213081
+    }
+   }
+  },
+  "haiku-4.5:budget_4096+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": true,
+   "policies": {
+    "always_small": {
+     "quality": 0.9518072289156626,
+     "cost": 0.148581
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9518072289156626,
+     "cost": 0.168929
+    },
+    "static:0.35": {
+     "quality": 0.9518072289156626,
+     "cost": 0.168929
+    },
+    "static:0.4": {
+     "quality": 0.9518072289156626,
+     "cost": 0.1825188
+    },
+    "static:0.45": {
+     "quality": 0.9518072289156626,
+     "cost": 0.1825188
+    },
+    "static:0.5": {
+     "quality": 0.963855421686747,
+     "cost": 0.1932158
+    },
+    "static:0.55": {
+     "quality": 0.963855421686747,
+     "cost": 0.1932158
+    },
+    "static:0.6": {
+     "quality": 0.963855421686747,
+     "cost": 0.1970442
+    },
+    "static:0.65": {
+     "quality": 0.963855421686747,
+     "cost": 0.2058192
+    },
+    "static:0.7": {
+     "quality": 0.963855421686747,
+     "cost": 0.2152256
+    },
+    "static:0.75": {
+     "quality": 0.963855421686747,
+     "cost": 0.246782
+    },
+    "static:0.8": {
+     "quality": 0.9759036144578314,
+     "cost": 0.3101254
+    },
+    "static:0.85": {
+     "quality": 0.9759036144578314,
+     "cost": 0.3485232
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.963855421686747,
+     "cost": 0.1999884
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.963855421686747,
+     "cost": 0.1999884
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.3087902
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2128476
+    }
+   }
+  },
+  "haiku-4.5:off+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": true,
+   "policies": {
+    "always_small": {
+     "quality": 0.9397590361445783,
+     "cost": 0.067781
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9397590361445783,
+     "cost": 0.088739
+    },
+    "static:0.35": {
+     "quality": 0.9397590361445783,
+     "cost": 0.088739
+    },
+    "static:0.4": {
+     "quality": 0.9397590361445783,
+     "cost": 0.1031988
+    },
+    "static:0.45": {
+     "quality": 0.9397590361445783,
+     "cost": 0.1031988
+    },
+    "static:0.5": {
+     "quality": 0.9518072289156626,
+     "cost": 0.1145858
+    },
+    "static:0.55": {
+     "quality": 0.9518072289156626,
+     "cost": 0.1145858
+    },
+    "static:0.6": {
+     "quality": 0.963855421686747,
+     "cost": 0.1199142
+    },
+    "static:0.65": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1328742
+    },
+    "static:0.7": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1464006
+    },
+    "static:0.75": {
+     "quality": 0.9759036144578314,
+     "cost": 0.194487
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2847704
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3411882
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9518072289156626,
+     "cost": 0.1235898
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9518072289156626,
+     "cost": 0.1235898
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2821614
+    },
+    "cascade": {
+     "quality": 0.963855421686747,
+     "cost": 0.14468
+    }
+   }
+  },
+  "opus-5.5:high+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": true,
+   "policies": {
+    "always_small": {
+     "quality": 0.9879518072289156,
+     "cost": 0.359854
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35596
+    },
+    "static:0.35": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35596
+    },
+    "static:0.4": {
+     "quality": 0.9879518072289156,
+     "cost": 0.356422
+    },
+    "static:0.45": {
+     "quality": 0.9879518072289156,
+     "cost": 0.356422
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.355762
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.355762
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.355608
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35585
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35585
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.355432
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.355806
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.353958
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3563146
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3563146
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3515478
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.41039000000000003
+    }
+   }
+  },
+  "opus-5.5:low+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": true,
+   "policies": {
+    "always_small": {
+     "quality": 0.9879518072289156,
+     "cost": 0.323928
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9879518072289156,
+     "cost": 0.330418
+    },
+    "static:0.35": {
+     "quality": 0.9879518072289156,
+     "cost": 0.330418
+    },
+    "static:0.4": {
+     "quality": 0.9879518072289156,
+     "cost": 0.331694
+    },
+    "static:0.45": {
+     "quality": 0.9879518072289156,
+     "cost": 0.331694
+    },
+    "static:0.5": {
+     "quality": 0.9879518072289156,
+     "cost": 0.331892
+    },
+    "static:0.55": {
+     "quality": 0.9879518072289156,
+     "cost": 0.331892
+    },
+    "static:0.6": {
+     "quality": 0.9879518072289156,
+     "cost": 0.33253
+    },
+    "static:0.65": {
+     "quality": 0.9879518072289156,
+     "cost": 0.333278
+    },
+    "static:0.7": {
+     "quality": 0.9879518072289156,
+     "cost": 0.333586
+    },
+    "static:0.75": {
+     "quality": 0.9879518072289156,
+     "cost": 0.33924
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.350306
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.352352
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3326128
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3326128
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3465258
+    },
+    "cascade": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3868338
+    }
+   }
+  },
+  "sonnet-5.5:high+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": true,
+   "policies": {
+    "always_small": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1355
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9759036144578314,
+     "cost": 0.149718
+    },
+    "static:0.35": {
+     "quality": 0.9759036144578314,
+     "cost": 0.149718
+    },
+    "static:0.4": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1595948
+    },
+    "static:0.45": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1595948
+    },
+    "static:0.5": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1656108
+    },
+    "static:0.55": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1656108
+    },
+    "static:0.6": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1699072
+    },
+    "static:0.65": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1806432
+    },
+    "static:0.7": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1912796
+    },
+    "static:0.75": {
+     "quality": 0.9759036144578314,
+     "cost": 0.228336
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2990984
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3442852
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1729646
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1729646
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2976232
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1759262
+    }
+   }
+  },
+  "sonnet-5.5:low+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": false,
+   "policies": {
+    "always_small": {
+     "quality": 0.9759036144578314,
+     "cost": 0.12411
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9759036144578314,
+     "cost": 0.141858
+    },
+    "static:0.35": {
+     "quality": 0.9759036144578314,
+     "cost": 0.141858
+    },
+    "static:0.4": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1528048
+    },
+    "static:0.45": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1528048
+    },
+    "static:0.5": {
+     "quality": 0.9759036144578314,
+     "cost": 0.15946079999999999
+    },
+    "static:0.55": {
+     "quality": 0.9759036144578314,
+     "cost": 0.15946079999999999
+    },
+    "static:0.6": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1637272
+    },
+    "static:0.65": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1744132
+    },
+    "static:0.7": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1854396
+    },
+    "static:0.75": {
+     "quality": 0.9759036144578314,
+     "cost": 0.224226
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2965284
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3431152
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.166763
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.166763
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2945088
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.2185236
+    }
+   }
+  },
+  "sonnet-5.5:medium+ministral-3-14b:none": {
+   "n": 83,
+   "gate_open": true,
+   "policies": {
+    "always_small": {
+     "quality": 0.9759036144578314,
+     "cost": 0.12809
+    },
+    "always_large": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "static:0.3": {
+     "quality": 0.9759036144578314,
+     "cost": 0.142208
+    },
+    "static:0.35": {
+     "quality": 0.9759036144578314,
+     "cost": 0.142208
+    },
+    "static:0.4": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1531848
+    },
+    "static:0.45": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1531848
+    },
+    "static:0.5": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1596708
+    },
+    "static:0.55": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1596708
+    },
+    "static:0.6": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1639072
+    },
+    "static:0.65": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1744132
+    },
+    "static:0.7": {
+     "quality": 0.9759036144578314,
+     "cost": 0.18507959999999998
+    },
+    "static:0.75": {
+     "quality": 0.9759036144578314,
+     "cost": 0.22364599999999998
+    },
+    "static:0.8": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2963584
+    },
+    "static:0.85": {
+     "quality": 0.9879518072289156,
+     "cost": 0.3433152
+    },
+    "static:0.9": {
+     "quality": 0.9879518072289156,
+     "cost": 0.35365
+    },
+    "dynamic(cap .70)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1669826
+    },
+    "dynamic(cap .95)": {
+     "quality": 0.9759036144578314,
+     "cost": 0.1669826
+    },
+    "dynamic(cap .95, fast)": {
+     "quality": 0.9879518072289156,
+     "cost": 0.2948314
+    },
+    "cascade": {
+     "quality": 0.9759036144578314,
+     "cost": 0.175439
+    }
+   }
+  }
+ },
+ "cv": {
+  "procedure": "select_policy.cv_joint",
+  "rel": 1.0,
+  "k": 5,
+  "repeats": 5,
+  "seed": 20261031,
+  "scope": "global",
+  "arms": [
+   {
+    "name": "nova-micro:none+ministral-3-14b:none",
+    "cheap": "nova-micro:none",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/nova-micro.none.dev.json"
+   },
+   {
+    "name": "gpt-5.6-luna:high+ministral-3-14b:none",
+    "cheap": "gpt-5.6-luna:high",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-luna.high.dev.json"
+   },
+   {
+    "name": "gpt-5.6-luna:low+ministral-3-14b:none",
+    "cheap": "gpt-5.6-luna:low",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-luna.low.dev.json"
+   },
+   {
+    "name": "gpt-5.6-luna:medium+ministral-3-14b:none",
+    "cheap": "gpt-5.6-luna:medium",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-luna.medium.dev.json"
+   },
+   {
+    "name": "gpt-5.6-luna:none+ministral-3-14b:none",
+    "cheap": "gpt-5.6-luna:none",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-luna.none.dev.json"
+   },
+   {
+    "name": "gpt-5.6-sol:high+ministral-3-14b:none",
+    "cheap": "gpt-5.6-sol:high",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-sol.high.dev.json"
+   },
+   {
+    "name": "gpt-5.6-sol:low+ministral-3-14b:none",
+    "cheap": "gpt-5.6-sol:low",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-sol.low.dev.json"
+   },
+   {
+    "name": "gpt-5.6-sol:medium+ministral-3-14b:none",
+    "cheap": "gpt-5.6-sol:medium",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-sol.medium.dev.json"
+   },
+   {
+    "name": "gpt-5.6-sol:none+ministral-3-14b:none",
+    "cheap": "gpt-5.6-sol:none",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-sol.none.dev.json"
+   },
+   {
+    "name": "gpt-5.6-terra:high+ministral-3-14b:none",
+    "cheap": "gpt-5.6-terra:high",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-terra.high.dev.json"
+   },
+   {
+    "name": "gpt-5.6-terra:low+ministral-3-14b:none",
+    "cheap": "gpt-5.6-terra:low",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-terra.low.dev.json"
+   },
+   {
+    "name": "gpt-5.6-terra:medium+ministral-3-14b:none",
+    "cheap": "gpt-5.6-terra:medium",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-terra.medium.dev.json"
+   },
+   {
+    "name": "gpt-5.6-terra:none+ministral-3-14b:none",
+    "cheap": "gpt-5.6-terra:none",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-5.6-terra.none.dev.json"
+   },
+   {
+    "name": "gpt-6-luna:high+ministral-3-14b:none",
+    "cheap": "gpt-6-luna:high",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-6-luna.high.dev.json"
+   },
+   {
+    "name": "gpt-6-luna:low+ministral-3-14b:none",
+    "cheap": "gpt-6-luna:low",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-6-luna.low.dev.json"
+   },
+   {
+    "name": "gpt-6-luna:medium+ministral-3-14b:none",
+    "cheap": "gpt-6-luna:medium",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-6-luna.medium.dev.json"
+   },
+   {
+    "name": "gpt-6-luna:none+ministral-3-14b:none",
+    "cheap": "gpt-6-luna:none",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/gpt-6-luna.none.dev.json"
+   },
+   {
+    "name": "haiku-4.5:budget_1024+ministral-3-14b:none",
+    "cheap": "haiku-4.5:budget_1024",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": true,
+     "out_of_scope": false
+    },
+    "source": "generic/haiku-4.5.budget_1024.dev.json"
+   },
+   {
+    "name": "haiku-4.5:budget_4096+ministral-3-14b:none",
+    "cheap": "haiku-4.5:budget_4096",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": true,
+     "out_of_scope": false
+    },
+    "source": "generic/haiku-4.5.budget_4096.dev.json"
+   },
+   {
+    "name": "haiku-4.5:off+ministral-3-14b:none",
+    "cheap": "haiku-4.5:off",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": true,
+     "out_of_scope": false
+    },
+    "source": "generic/haiku-4.5.off.dev.json"
+   },
+   {
+    "name": "opus-5.5:high+ministral-3-14b:none",
+    "cheap": "opus-5.5:high",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": true,
+     "out_of_scope": false
+    },
+    "source": "generic/opus-5.5.high.dev.json"
+   },
+   {
+    "name": "opus-5.5:low+ministral-3-14b:none",
+    "cheap": "opus-5.5:low",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": true,
+     "out_of_scope": false
+    },
+    "source": "generic/opus-5.5.low.dev.json"
+   },
+   {
+    "name": "sonnet-5.5:high+ministral-3-14b:none",
+    "cheap": "sonnet-5.5:high",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": true,
+     "out_of_scope": false
+    },
+    "source": "generic/sonnet-5.5.high.dev.json"
+   },
+   {
+    "name": "sonnet-5.5:low+ministral-3-14b:none",
+    "cheap": "sonnet-5.5:low",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": false,
+     "out_of_scope": false
+    },
+    "source": "generic/sonnet-5.5.low.dev.json"
+   },
+   {
+    "name": "sonnet-5.5:medium+ministral-3-14b:none",
+    "cheap": "sonnet-5.5:medium",
+    "judge": "ministral-3-14b:none",
+    "gate": {
+     "faq": false,
+     "extraction": false,
+     "reasoning": true,
+     "out_of_scope": false
+    },
+    "source": "generic/sonnet-5.5.medium.dev.json"
+   }
+  ],
+  "gate": {
+   "faq": false,
+   "extraction": false,
+   "reasoning": false,
+   "out_of_scope": false
+  },
+  "full_dev_pick": {
+   "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+   "by_type": {
+    "faq": {
+     "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+     "policy": "always_large"
+    },
+    "extraction": {
+     "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+     "policy": "static:0.9"
+    },
+    "reasoning": {
+     "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+     "policy": "always_small"
+    },
+    "out_of_scope": {
+     "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+     "policy": "always_small"
+    }
+   }
+  },
+  "policy_by_type": {
+   "faq": "always_large",
+   "extraction": "static:0.9",
+   "reasoning": "always_small",
+   "out_of_scope": "always_small"
+  },
+  "in_sample": {
+   "quality": 0.7305555555555555,
+   "cost": 1.8902744,
+   "vs_static": {
+    "quality": {
+     "diff": 0.002777777777777778,
+     "lo95": -0.03333333333333333,
+     "hi95": 0.03888888888888889,
+     "p_le_0": 0.4726
+    },
+    "cost": {
+     "diff": -1.8451029250000002,
+     "lo95": -2.0730752150000002,
+     "hi95": -1.619648815,
+     "p_le_0": 1.0
+    }
+   },
+   "vs_always_opus": {
+    "quality": {
+     "diff": 0.005555555555555556,
+     "lo95": -0.030555555555555555,
+     "hi95": 0.041666666666666664,
+     "p_le_0": 0.4124
+    },
+    "cost": {
+     "diff": -1.9212212,
+     "lo95": -2.1600294,
+     "hi95": -1.689087,
+     "p_le_0": 1.0
+    }
+   },
+   "vs_static_quality": {
+    "diff": 0.002777777777777778,
+    "lo95": -0.03333333333333333,
+    "hi95": 0.03888888888888889,
+    "p_le_0": 0.4726
+   },
+   "vs_static_cost": {
+    "diff": -1.8451029250000002,
+    "lo95": -2.0730752150000002,
+    "hi95": -1.619648815,
+    "p_le_0": 1.0
+   }
+  },
+  "folds": {
+   "composite": {
+    "quality": {
+     "mean": 0.7244444444444444,
+     "sd": 0.028240588949197416,
+     "min": 0.6666666666666666,
+     "max": 0.7777777777777778
+    },
+    "cost_per_360": {
+     "mean": 1.88478992,
+     "sd": 0.16055876902490748,
+     "min": 1.5127870000000003,
+     "max": 2.202133
+    }
+   },
+   "static": {
+    "quality": {
+     "mean": 0.7277777777777777,
+     "sd": 0.03513641844631533,
+     "min": 0.6388888888888888,
+     "max": 0.8194444444444444
+    },
+    "cost_per_360": {
+     "mean": 3.735377325,
+     "sd": 0.18585144121357092,
+     "min": 3.3858158,
+     "max": 4.088848850000001
+    }
+   },
+   "always_opus": {
+    "quality": {
+     "mean": 0.725,
+     "sd": 0.03600411499115478,
+     "min": 0.6388888888888888,
+     "max": 0.8194444444444444
+    },
+    "cost_per_360": {
+     "mean": 3.8114955999999998,
+     "sd": 0.18762981646124371,
+     "min": 3.422892,
+     "max": 4.154062
+    }
+   }
+  },
+  "fold_diff_vs_static": {
+   "quality": {
+    "mean": -0.0033333333333333214,
+    "sd": 0.042542643820170326,
+    "min": -0.11111111111111105,
+    "max": 0.08333333333333337
+   },
+   "cost_per_360": {
+    "mean": -1.850587405,
+    "sd": 0.1805469290881265,
+    "min": -2.174384625,
+    "max": -1.443071825
+   },
+   "folds_composite_cheaper": 25,
+   "n_folds": 25
+  },
+  "fold_diff_vs_always_opus": {
+   "quality": {
+    "mean": -0.0005555555555555447,
+    "sd": 0.04257890279191049,
+    "min": -0.11111111111111105,
+    "max": 0.08333333333333337
+   },
+   "cost_per_360": {
+    "mean": -1.92670568,
+    "sd": 0.19929515352134775,
+    "min": -2.4155420000000003,
+    "max": -1.5843740000000004
+   },
+   "folds_composite_cheaper": 25,
+   "n_folds": 25
+  },
+  "pick_stability": {
+   "faq": {
+    "gpt-5.6-luna:medium+ministral-3-14b:none | always_large": 0.48,
+    "gpt-5.6-luna:high+ministral-3-14b:none | always_large": 0.2,
+    "gpt-5.6-luna:medium+ministral-3-14b:none | static:0.85": 0.12,
+    "sonnet-5.5:high+ministral-3-14b:none | static:0.4": 0.08,
+    "gpt-5.6-luna:high+ministral-3-14b:none | static:0.65": 0.04,
+    "sonnet-5.5:low+ministral-3-14b:none | always_small": 0.04,
+    "sonnet-5.5:high+ministral-3-14b:none | always_small": 0.04
+   },
+   "extraction": {
+    "gpt-5.6-luna:medium+ministral-3-14b:none | static:0.9": 0.52,
+    "gpt-5.6-luna:high+ministral-3-14b:none | static:0.9": 0.16,
+    "gpt-5.6-luna:high+ministral-3-14b:none | always_large": 0.08,
+    "gpt-5.6-luna:medium+ministral-3-14b:none | always_large": 0.08,
+    "sonnet-5.5:high+ministral-3-14b:none | static:0.75": 0.08,
+    "sonnet-5.5:low+ministral-3-14b:none | static:0.75": 0.04,
+    "sonnet-5.5:high+ministral-3-14b:none | always_small": 0.04
+   },
+   "reasoning": {
+    "gpt-5.6-luna:medium+ministral-3-14b:none | always_small": 0.6,
+    "gpt-5.6-luna:high+ministral-3-14b:none | always_small": 0.24,
+    "sonnet-5.5:high+ministral-3-14b:none | dynamic(cap .95, fast)": 0.08,
+    "sonnet-5.5:low+ministral-3-14b:none | static:0.8": 0.04,
+    "sonnet-5.5:high+ministral-3-14b:none | always_small": 0.04
+   },
+   "out_of_scope": {
+    "gpt-5.6-luna:medium+ministral-3-14b:none | always_small": 0.6,
+    "gpt-5.6-luna:high+ministral-3-14b:none | always_small": 0.24,
+    "sonnet-5.5:high+ministral-3-14b:none | always_small": 0.12,
+    "sonnet-5.5:low+ministral-3-14b:none | always_small": 0.04
+   }
+  },
+  "wins": {
+   "arm": {
+    "gpt-5.6-luna:medium+ministral-3-14b:none": 0.6,
+    "gpt-5.6-luna:high+ministral-3-14b:none": 0.24,
+    "sonnet-5.5:high+ministral-3-14b:none": 0.12,
+    "sonnet-5.5:low+ministral-3-14b:none": 0.04
+   },
+   "cheap_model": {
+    "gpt-5.6-luna": 0.84,
+    "sonnet-5.5": 0.16
+   },
+   "cheap_level": {
+    "gpt-5.6-luna:medium": 0.6,
+    "gpt-5.6-luna:high": 0.24,
+    "sonnet-5.5:high": 0.12,
+    "sonnet-5.5:low": 0.04
+   },
+   "judge": {
+    "ministral-3-14b:none": 1.0
+   },
+   "combo": {
+    "faq=gpt-5.6-luna:medium+ministral-3-14b:none|always_large; extraction=gpt-5.6-luna:medium+ministral-3-14b:none|static:0.9; reasoning=gpt-5.6-luna:medium+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:medium+ministral-3-14b:none|always_small": 0.4,
+    "faq=gpt-5.6-luna:high+ministral-3-14b:none|always_large; extraction=gpt-5.6-luna:high+ministral-3-14b:none|static:0.9; reasoning=gpt-5.6-luna:high+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:high+ministral-3-14b:none|always_small": 0.16,
+    "faq=gpt-5.6-luna:medium+ministral-3-14b:none|static:0.85; extraction=gpt-5.6-luna:medium+ministral-3-14b:none|static:0.9; reasoning=gpt-5.6-luna:medium+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:medium+ministral-3-14b:none|always_small": 0.12,
+    "faq=gpt-5.6-luna:medium+ministral-3-14b:none|always_large; extraction=gpt-5.6-luna:medium+ministral-3-14b:none|always_large; reasoning=gpt-5.6-luna:medium+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:medium+ministral-3-14b:none|always_small": 0.08,
+    "faq=gpt-5.6-luna:high+ministral-3-14b:none|static:0.65; extraction=gpt-5.6-luna:high+ministral-3-14b:none|always_large; reasoning=gpt-5.6-luna:high+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:high+ministral-3-14b:none|always_small": 0.04,
+    "faq=sonnet-5.5:low+ministral-3-14b:none|always_small; extraction=sonnet-5.5:low+ministral-3-14b:none|static:0.75; reasoning=sonnet-5.5:low+ministral-3-14b:none|static:0.8; out_of_scope=sonnet-5.5:low+ministral-3-14b:none|always_small": 0.04,
+    "faq=sonnet-5.5:high+ministral-3-14b:none|static:0.4; extraction=sonnet-5.5:high+ministral-3-14b:none|always_small; reasoning=sonnet-5.5:high+ministral-3-14b:none|dynamic(cap .95, fast); out_of_scope=sonnet-5.5:high+ministral-3-14b:none|always_small": 0.04,
+    "faq=gpt-5.6-luna:high+ministral-3-14b:none|always_large; extraction=gpt-5.6-luna:high+ministral-3-14b:none|always_large; reasoning=gpt-5.6-luna:high+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:high+ministral-3-14b:none|always_small": 0.04,
+    "faq=sonnet-5.5:high+ministral-3-14b:none|always_small; extraction=sonnet-5.5:high+ministral-3-14b:none|static:0.75; reasoning=sonnet-5.5:high+ministral-3-14b:none|dynamic(cap .95, fast); out_of_scope=sonnet-5.5:high+ministral-3-14b:none|always_small": 0.04,
+    "faq=sonnet-5.5:high+ministral-3-14b:none|static:0.4; extraction=sonnet-5.5:high+ministral-3-14b:none|static:0.75; reasoning=sonnet-5.5:high+ministral-3-14b:none|always_small; out_of_scope=sonnet-5.5:high+ministral-3-14b:none|always_small": 0.04
+   }
+  },
+  "oof": {
+   "quality": 0.7083333333333334,
+   "cost": 1.8766636,
+   "static_quality": 0.7277777777777777,
+   "static_cost": 3.735377325,
+   "opus_quality": 0.725,
+   "opus_cost": 3.8114956,
+   "vs_static": {
+    "quality": {
+     "diff": -0.019444444444444445,
+     "lo95": -0.058333333333333334,
+     "hi95": 0.019444444444444445,
+     "p_le_0": 0.86
+    },
+    "cost": {
+     "diff": -1.8587137249999999,
+     "lo95": -2.0868698,
+     "hi95": -1.6408721550000003,
+     "p_le_0": 1.0
+    }
+   },
+   "vs_always_opus": {
+    "quality": {
+     "diff": -0.016666666666666666,
+     "lo95": -0.05555555555555555,
+     "hi95": 0.022222222222222223,
+     "p_le_0": 0.8256
+    },
+    "cost": {
+     "diff": -1.934832,
+     "lo95": -2.172781,
+     "hi95": -1.7106578000000001,
+     "p_le_0": 1.0
+    }
+   },
+   "vs_static_quality": {
+    "diff": -0.019444444444444445,
+    "lo95": -0.058333333333333334,
+    "hi95": 0.019444444444444445,
+    "p_le_0": 0.86
+   },
+   "vs_static_cost": {
+    "diff": -1.8587137249999999,
+    "lo95": -2.0868698,
+    "hi95": -1.6408721550000003,
+    "p_le_0": 1.0
+   }
+  },
+  "caveats": [
+   "DEV only. Held-out has not been opened; the frozen pick goes there once.",
+   "Dynamic policies' per-item outcomes come from one full-stream replay (controller state learned on all dev items): a small leakage. Static, always and cascade outcomes are per item and leak-free.",
+   "The 85% agreement gate is measured on all dev items (not re-measured per fold); for a judge in Sol's family it is min(agreement vs Sol, agreement vs DeepSeek V3.2).",
+   "Cost is the running cost (candidate answers + learning judge), scaled to 360 requests; the Sol final vote is harness-only and not counted.",
+   "Quality is Sol's verdict; for an OpenAI-family cheap answerer Sol grades its own family (DeepSeek verdicts are stored with the pass for a cross-check, not used in the score).",
+   "Generic prompt for every model. Strong tier = Opus 5.5 medium (default effort); always Opus = that cell. Judge-dependent policies only on the reasoning type. OpenAI-family answers pass only if Sol AND DeepSeek pass them (lower-value rule)."
+  ]
+ },
+ "frontier": {
+  "front_4d": [
+   "always:gpt-5.6-luna:high",
+   "always:gpt-5.6-luna:low",
+   "always:gpt-5.6-luna:none",
+   "always:gpt-6-luna:none",
+   "always:nova-micro:none",
+   "routed:nova-micro:none@0.80",
+   "routed:nova-micro:none@0.82",
+   "routed:per_type@0.80",
+   "routed:per_type@0.82",
+   "routed:per_type@0.84",
+   "routed:per_type@0.86",
+   "routed:per_type@0.88",
+   "routed:per_type@0.90",
+   "routed:per_type@0.92",
+   "routed:per_type@0.94",
+   "routed:per_type@0.96",
+   "routed:per_type@0.98",
+   "routed:per_type@1.00"
+  ],
+  "frozen_curve": [
+   "always:gpt-5.6-luna:high",
+   "always:gpt-5.6-luna:low",
+   "always:gpt-5.6-luna:none",
+   "always:gpt-6-luna:none",
+   "always:nova-micro:none",
+   "always:opus-5.5:medium",
+   "routed:gpt-5.6-luna:high@0.80",
+   "routed:gpt-5.6-luna:none@0.88",
+   "routed:gpt-6-luna:medium@1.00",
+   "routed:gpt-6-luna:none@1.00",
+   "routed:nova-micro:none@0.80",
+   "routed:nova-micro:none@0.82",
+   "routed:per_type@0.80",
+   "routed:per_type@0.82",
+   "routed:per_type@0.84",
+   "routed:per_type@0.86",
+   "routed:per_type@0.88",
+   "routed:per_type@0.90",
+   "routed:per_type@0.92",
+   "routed:per_type@0.94",
+   "routed:per_type@0.96",
+   "routed:per_type@0.98",
+   "routed:per_type@1.00",
+   "routed:sonnet-5.5:low@0.98"
+  ],
+  "recommended": {
+   "config": "routed:per_type@0.92",
+   "rule": "cheapest frozen-curve point whose out-of-fold quality matches or beats always-Opus (point estimate)",
+   "pick": {
+    "faq": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "extraction": [
+     "sonnet-5.5:high+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   }
+  },
+  "frozen": "/workspace/reinvent-repo/demo/data/generic/frontier.frozen.json"
+ }
+}

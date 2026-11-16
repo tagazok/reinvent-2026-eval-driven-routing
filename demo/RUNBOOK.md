@@ -9,10 +9,15 @@ All commands run from `/Users/oleplus/.kiro/crew/workspace/reinvent-chalk-talk/d
 | Act | Shows | Live? |
 |---|---|---|
 | 1 — the router decides | Strands Decider (local, 2B) classifies 3 requests; the ambiguous one falls back UP to the large model | Live, local (no Wi-Fi needed) |
-| 2 — all-Large vs routed | Same 50 held-out requests, two lanes side by side: cost, p50/p95 latency (router time included), routing mix | Cost + latency live on Bedrock; pass rate **cached** |
+| 2 — all-Large vs routed | Same 50 demo requests (synthetic; also used for the benchmark and calibration, so NOT held out), two lanes side by side: cost, p50/p95 latency (router time included), routing mix | Cost + latency live on Bedrock; pass rate **cached** |
 
 Models (config.json): Small = Nova Micro (with its own tuned prompt) · Medium = Claude Haiku 4.5 · Large = Claude Sonnet 4.5 · Judge = GPT-5.6 sol (different family).
 Policy (from our benchmark): FAQ → Micro, Extraction → Haiku, Reasoning → Sonnet (pinned), low confidence → Sonnet.
+
+> Branch `feat/dynamic-router` note (2026-10-31): Luca decided Opus 5.5 = strong tier and Nova Micro = cheap tier for the
+> held-out evaluation (see `PRICING.md`, `../DECISIONS.md`, `../DISCUSSION.md`). `config.json` `models.large` is now Opus 5.5, so a
+> live run of this stage demo would call Opus; the recorded numbers and lines below are from the Sonnet/Haiku setup and are
+> unchanged. Whether the stage demo moves to Opus is an open question for Luca.
 
 ## 0. The short version: three scripts
 
@@ -51,7 +56,7 @@ Both scripts stop at the first failing step with a red message saying what to fi
 
 Keep `data/recorded_run.json` from the last good rehearsal: it is the offline backup (a failed run does NOT overwrite it). Regenerate the backup image with `uv run python snapshot.py` → `data/act2-final.png`.
 
-**Decider gotchas (measured on M1 Pro):** the first call after starting the server takes ~6.5 s (warm-up!), then ~270 ms median / ~420 ms p95. The local server crashes if it gets concurrent requests, so `demo.py` sends router calls one at a time; don't run two demo commands at once.
+**Decider gotchas (measured on M1 Pro):** the first call after starting the server takes ~6.5 s (warm-up!), then ~290 ms median (291 ms in the recorded Act 2 run, `recorded_run.json`; p95 ≈ 413 ms). The local server crashes if it gets concurrent requests, so `demo.py` sends router calls one at a time; don't run two demo commands at once.
 
 ## 3. On stage — step by step with the talk track
 
@@ -70,14 +75,14 @@ Keep `data/recorded_run.json` from the last good rehearsal: it is the offline ba
 
 ### Act 2 (~3 min) — `uv run python demo.py act2`
 
-🎤 A, before Enter (the room guess, 30 s): "Same 50 held-out requests, twice. Left: everything to Sonnet. Right: the policy on the board. Guess: how much cheaper? How much faster?"
+🎤 A, before Enter (the room guess, 30 s): "Same 50 synthetic requests, twice. Left: everything to Sonnet. Right: the policy on the board. Guess: how much cheaper? How much faster?"
 
 While it runs (~1–2 min), A narrates:
 - "Cost first." (point at the Δ column)
 - "Median latency: most requests are easy, and Nova Micro answers in well under a second."
 - "But look at p95: it barely moves, or even goes up. Hard requests still go to Sonnet — and the router adds its own time. That's by design: we only cut cost where it's safe."
 - "Routing mix: 29 to Micro, 12 to Haiku, 9 to Sonnet, of which 3 were fallbacks. One was an FAQ the router wasn't sure about. Falling back cost us a little money, not quality."
-- If asked about the router: "It classified all 48 clear requests correctly on this set, at about 270 ms each on this laptop. We picked the threshold, 0.45, from labelled data so neither ambiguous request got through, with a margin."
+- If asked about the router: "It classified all 48 clear requests correctly on this set, at about 290 ms each on this laptop. We picked the threshold, 0.45, from labelled data so neither ambiguous request got through, with a margin."
 
 🎤 B, honesty (say all three):
 1. "Cost and latency are live. The pass-rate line is *cached*: judged before the talk on these same requests."

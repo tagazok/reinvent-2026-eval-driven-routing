@@ -1,0 +1,49 @@
+{
+ "steps": [
+  {
+   "step": "0 smoke: 1 Opus 5.5 call + 1 learning-judge call",
+   "calls": 2,
+   "typical_usd": 0.01438,
+   "worst_usd": 0.045880000000000004
+  },
+  {
+   "step": "1 GPT-5.6 Sol vs CUAD annotations (judge_agreement.py, 50 items x 2)",
+   "calls": 100,
+   "typical_usd": 1.288762,
+   "worst_usd": 2.888762
+  },
+  {
+   "step": "2 dev benchmark: 720 answers (Nova Micro + Opus 5.5) + 720 Sol final votes",
+   "calls": 1440,
+   "typical_usd": 11.250933063749997,
+   "worst_usd": 35.201229063750034
+  },
+  {
+   "step": "3 learning judge (mistral.ministral-3-14b-instruct) on all 720 dev answers",
+   "calls": 720,
+   "typical_usd": 0.06988529999999991,
+   "worst_usd": 0.23660530000000013
+  },
+  {
+   "step": "4 held-out benchmark: 2700 answers + 2700 Sol final votes",
+   "calls": 5400,
+   "typical_usd": 42.25859582625003,
+   "worst_usd": 132.07220582624973
+  },
+  {
+   "step": "5 learning judge on all 2700 held-out answers",
+   "calls": 2700,
+   "typical_usd": 0.2616203000000003,
+   "worst_usd": 0.8868202999999987
+  },
+  {
+   "step": "6 sequential runs: stream/shift/stress x dev/held-out, filter on/off, tune grid, static T (replay of 2-5)",
+   "calls": 0,
+   "typical_usd": 0.0,
+   "worst_usd": 0.0
+  }
+ ],
+ "typical_usd": 55.14417649000003,
+ "worst_usd": 171.33150248999976,
+ "budget_usd": 65.0
+}

@@ -1,0 +1,124 @@
+{
+  "builder": "demo/data/build_heldout.py",
+  "args": {
+    "seed": 20261202,
+    "banking77": 450,
+    "clinc_oos": 300,
+    "gsm8k": 300,
+    "extraction_source": "cuad",
+    "extraction": 300,
+    "cuad_neg_frac": 0.2,
+    "cuad_window": 3000,
+    "dev_size": 360
+  },
+  "sources": {
+    "banking77": {
+      "repo": "PolyAI/banking77",
+      "revision": "1846984189f2bc0ac51c6fc3a600fa9e1714e0c6",
+      "license": "CC-BY-4.0",
+      "files": {
+        "test": [
+          "data/test-00000-of-00001.parquet",
+          "1f40f777c33f0edfa6c530ff84fe2878db6490838c12d22d036f626948905341"
+        ],
+        "train": [
+          "data/train-00000-of-00001.parquet",
+          "8dc89b87a188509c42cce5a086e8f7c1ff4a225bdd9ae3f23e6cdfa5806e363a"
+        ]
+      }
+    },
+    "clinc150": {
+      "repo": "clinc/clinc_oos",
+      "revision": "155b9c710419136e17307b80d0a13e68cd46b4ec",
+      "config": "plus",
+      "license": "CC-BY-3.0",
+      "files": {
+        "test": [
+          "plus/test-00000-of-00001.parquet",
+          "3e60e45b25bf86543aa5df8ba4fcc674114164e6184f0197690648c2908d0102"
+        ],
+        "train": [
+          "plus/train-00000-of-00001.parquet",
+          "30188119cf9f86fc9db27e1c22442d091cb5cb0913c9496f945fe11e7a02a28f"
+        ]
+      }
+    },
+    "gsm8k": {
+      "repo": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "config": "main",
+      "license": "MIT",
+      "files": {
+        "test": [
+          "main/test-00000-of-00001.parquet",
+          "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+        ],
+        "train": [
+          "main/train-00000-of-00001.parquet",
+          "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d"
+        ]
+      }
+    },
+    "cuad": {
+      "repo": "theatticusproject/cuad-qa",
+      "revision": "d9c4ee0250ae2eb97bdb5b50773ab14ea62d0631",
+      "revision_note": "refs/convert/parquet of main@6d9a118fb629814c4384a1e63cfc84f5c01894b3",
+      "license": "CC-BY-4.0",
+      "files": {
+        "test": [
+          "default/test/0000.parquet",
+          "f5ab125d0b96fa942d6e86b782e01feb5155f28a37684cbf7d1e260656c91130"
+        ],
+        "train": [
+          [
+            "default/train/0000.parquet",
+            "0f0b3c241a3efbf7882465ab456d7bab0eae62d8526b3a52d9f36a4a56f42fa7"
+          ],
+          [
+            "default/train/0001.parquet",
+            "ec9b141749ae186ff10149530b77afe856264ab6c93db0f44c8e6048249e1305"
+          ],
+          [
+            "default/train/0002.parquet",
+            "dd06329e07dcb6202379d624430955ebc9d54ae3fb50af06dcda98d33c42d2be"
+          ]
+        ]
+      }
+    }
+  },
+  "counts": {
+    "heldout": {
+      "banking77/faq": 450,
+      "clinc150/out_of_scope": 300,
+      "gsm8k/reasoning": 300,
+      "cuad/extraction": 300
+    },
+    "dev": {
+      "banking77/faq": 120,
+      "clinc150/out_of_scope": 80,
+      "gsm8k/reasoning": 80,
+      "cuad/extraction": 80
+    },
+    "heldout_total": 1350,
+    "dev_total": 360,
+    "heldout_clusters": 774,
+    "cuad_heldout_contracts": 97,
+    "cuad_dev_contracts": 71,
+    "cuad_heldout_positive": 240
+  },
+  "overlap_check": {
+    "dev_x_heldout_source_ids": 0,
+    "dev_x_heldout_text": 0,
+    "dev_x_heldout_cuad_contracts": 0,
+    "live50_x_heldout_text": 0,
+    "live50_x_dev_text": 0,
+    "heldout_internal_text_dupes": 0,
+    "dev_internal_text_dupes": 0,
+    "heldout_non_test_rows": 0,
+    "dev_test_rows": 0
+  },
+  "sha256": {
+    "heldout_v1.jsonl": "f23aa861de5604596b01ea104f61ac03fe9d4d2f2929e107d21d1cab4c268454",
+    "dev_calib_v1.jsonl": "a51e38be22a6e07307505ab8e0a92e8c7455a165b4d9fa4d012f47878f8efb28"
+  }
+}

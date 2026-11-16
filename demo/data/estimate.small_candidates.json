@@ -1,0 +1,2767 @@
+{
+ "_label": "ESTIMATE, no model called. Token lengths: measured dev means (answerer: Nova Micro's visible answer as a length proxy; judge: Ministral learning-judge prompt lengths). Reasoning tokens: ASSUMPTION from config small_candidates.reasoning_tokens_assumption. Held-out: dev per-slice means x DECISIONS #3 counts (held-out files not opened).",
+ "sets": {
+  "dev": {
+   "faq": 120,
+   "extraction": 80,
+   "reasoning": 80,
+   "out_of_scope": 80
+  },
+  "heldout": {
+   "faq": 450,
+   "out_of_scope": 300,
+   "reasoning": 300,
+   "extraction": 300
+  }
+ },
+ "measured": {
+  "faq": {
+   "small": {
+    "n": 120,
+    "in": 130.9,
+    "out": 32.05833333333333,
+    "j_in": 182.19166666666666,
+    "j_out": 71.03333333333333,
+    "lj_in": 154.6,
+    "lj_out": 10.05
+   },
+   "large": {
+    "n": 120,
+    "in": 114.63333333333334,
+    "out": 531.525,
+    "j_in": 452.05,
+    "j_out": 65.65,
+    "lj_in": 430.25,
+    "lj_out": 10.05
+   }
+  },
+  "out_of_scope": {
+   "small": {
+    "n": 80,
+    "in": 137.1125,
+    "out": 27.7875,
+    "j_in": 192.2125,
+    "j_out": 94.1375,
+    "lj_in": 137.6625,
+    "lj_out": 10.0375
+   },
+   "large": {
+    "n": 80,
+    "in": 112.8,
+    "out": 385.725,
+    "j_in": 348.175,
+    "j_out": 103.85,
+    "lj_in": 301.4875,
+    "lj_out": 10.0
+   }
+  },
+  "reasoning": {
+   "small": {
+    "n": 80,
+    "in": 183.9,
+    "out": 36.175,
+    "j_in": 221.4,
+    "j_out": 29.2,
+    "lj_in": 178.4125,
+    "lj_out": 10.5625
+   },
+   "large": {
+    "n": 80,
+    "in": 179.9125,
+    "out": 135.975,
+    "j_in": 257.65,
+    "j_out": 26.025,
+    "lj_in": 222.3875,
+    "lj_out": 10.15
+   }
+  },
+  "extraction": {
+   "small": {
+    "n": 80,
+    "in": 830.45,
+    "out": 77.9875,
+    "j_in": 642.3875,
+    "j_out": 96.7375,
+    "lj_in": 917.6125,
+    "lj_out": 10.0
+   },
+   "large": {
+    "n": 80,
+    "in": 1223.7,
+    "out": 378.7625,
+    "j_in": 539.4625,
+    "j_out": 80.85,
+    "lj_in": 973.1,
+    "lj_out": 10.0
+   }
+  }
+ },
+ "rows": [
+  {
+   "key": "nova-lite",
+   "id": "us.amazon.nova-lite-v1:0",
+   "family": "Amazon",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.01011822,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 0.9822704200000001,
+    "per_1k_reasoning": 0.0864,
+    "worst": 1.0131817,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.037943325,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.6835140749999997,
+    "per_1k_reasoning": 0.324,
+    "worst": 3.7994313749999997,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "nova-lite",
+   "id": "us.amazon.nova-lite-v1:0",
+   "family": "Amazon",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "judges Nova Micro answers (Amazon): DeepSeek V3.2 cross-check on the 360 small-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.019063379999999998,
+    "eval_overhead": 0.10988866,
+    "typical": 0.12895204,
+    "per_1k_reasoning": 0.1728,
+    "worst": 0.14794276,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.071487675,
+    "eval_overhead": 0.412082475,
+    "typical": 0.48357015000000003,
+    "per_1k_reasoning": 0.648,
+    "worst": 0.55478535,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "nova-2-lite",
+   "id": "us.amazon.nova-2-lite-v1:0",
+   "family": "Amazon",
+   "level": "off",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.0773905,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.0495427000000002,
+    "per_1k_reasoning": 0.99,
+    "worst": 1.4037344500000002,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.290214375,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.9357851249999998,
+    "per_1k_reasoning": 3.7125,
+    "worst": 5.264004187499999,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "nova-2-lite",
+   "id": "us.amazon.nova-2-lite-v1:0",
+   "family": "Amazon",
+   "level": "off",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "judges Nova Micro answers (Amazon): DeepSeek V3.2 cross-check on the 360 small-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.11524755,
+    "eval_overhead": 0.10988866,
+    "typical": 0.22513621,
+    "per_1k_reasoning": 1.98,
+    "worst": 0.44273821,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.43217831250000005,
+    "eval_overhead": 0.412082475,
+    "typical": 0.8442607875000001,
+    "per_1k_reasoning": 7.425,
+    "worst": 1.6602682875,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "nova-2-lite",
+   "id": "us.amazon.nova-2-lite-v1:0",
+   "family": "Amazon",
+   "level": "low",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.3743905,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.3465427,
+    "per_1k_reasoning": 0.99,
+    "worst": 2.98773445,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 1.4039643750000002,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 5.049535125,
+    "per_1k_reasoning": 3.7125,
+    "worst": 11.204004187499999,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "nova-2-lite",
+   "id": "us.amazon.nova-2-lite-v1:0",
+   "family": "Amazon",
+   "level": "low",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "judges Nova Micro answers (Amazon): DeepSeek V3.2 cross-check on the 360 small-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.41224755,
+    "eval_overhead": 0.10988866,
+    "typical": 0.52213621,
+    "per_1k_reasoning": 1.98,
+    "worst": 2.1851382100000003,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 1.5459283125,
+    "eval_overhead": 0.412082475,
+    "typical": 1.9580107875000001,
+    "per_1k_reasoning": 7.425,
+    "worst": 8.1942682875,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "nova-2-lite",
+   "id": "us.amazon.nova-2-lite-v1:0",
+   "family": "Amazon",
+   "level": "medium",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 1.0673905000000001,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 2.0395427,
+    "per_1k_reasoning": 0.99,
+    "worst": 4.96773445,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 4.002714375,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 7.648285124999999,
+    "per_1k_reasoning": 3.7125,
+    "worst": 18.6290041875,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "nova-2-lite",
+   "id": "us.amazon.nova-2-lite-v1:0",
+   "family": "Amazon",
+   "level": "medium",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "judges Nova Micro answers (Amazon): DeepSeek V3.2 cross-check on the 360 small-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 1.10524755,
+    "eval_overhead": 0.10988866,
+    "typical": 1.21513621,
+    "per_1k_reasoning": 1.98,
+    "worst": 4.16513821,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 4.1446783125,
+    "eval_overhead": 0.412082475,
+    "typical": 4.5567607875,
+    "per_1k_reasoning": 7.425,
+    "worst": 15.6192682875,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "nova-2-lite",
+   "id": "us.amazon.nova-2-lite-v1:0",
+   "family": "Amazon",
+   "level": "high",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 64000,
+    "candidate": 3.0473905000000006,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 4.019542700000001,
+    "per_1k_reasoning": 0.99,
+    "worst": 64.36773445,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 64000,
+    "candidate": 11.427714375,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 15.073285125,
+    "per_1k_reasoning": 3.7125,
+    "worst": 241.3790041875,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "nova-2-lite",
+   "id": "us.amazon.nova-2-lite-v1:0",
+   "family": "Amazon",
+   "level": "high",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "judges Nova Micro answers (Amazon): DeepSeek V3.2 cross-check on the 360 small-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 64000,
+    "candidate": 3.08524755,
+    "eval_overhead": 0.10988866,
+    "typical": 3.1951362100000003,
+    "per_1k_reasoning": 1.98,
+    "worst": 126.92513821,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 64000,
+    "candidate": 11.569678312499999,
+    "eval_overhead": 0.412082475,
+    "typical": 11.981760787499999,
+    "per_1k_reasoning": 7.425,
+    "worst": 475.9692682875,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "ministral-3-3b",
+   "id": "mistral.ministral-3-3b-instruct",
+   "family": "Mistral",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "same family as the learning judge (Ministral): LJ verdicts on its answers may self-prefer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.0123028,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 0.9844550000000001,
+    "per_1k_reasoning": 0.036,
+    "worst": 0.9973347000000001,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.0461355,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.6917062499999997,
+    "per_1k_reasoning": 0.135,
+    "worst": 3.7400051249999997,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "ministral-3-3b",
+   "id": "mistral.ministral-3-3b-instruct",
+   "family": "Mistral",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.029590699999999998,
+    "eval_overhead": 0.0,
+    "typical": 0.029590699999999998,
+    "per_1k_reasoning": 0.072,
+    "worst": 0.037503499999999995,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.110965125,
+    "eval_overhead": 0.0,
+    "typical": 0.110965125,
+    "per_1k_reasoning": 0.27,
+    "worst": 0.140638125,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "ministral-3-8b",
+   "id": "mistral.ministral-3-8b-instruct",
+   "family": "Mistral",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "same family as the learning judge (Ministral): LJ verdicts on its answers may self-prefer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.0184542,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 0.9906064000000001,
+    "per_1k_reasoning": 0.054,
+    "worst": 1.0099259500000002,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.06920325,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.714774,
+    "per_1k_reasoning": 0.2025,
+    "worst": 3.7872223124999995,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "ministral-3-8b",
+   "id": "mistral.ministral-3-8b-instruct",
+   "family": "Mistral",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.044386049999999996,
+    "eval_overhead": 0.0,
+    "typical": 0.044386049999999996,
+    "per_1k_reasoning": 0.108,
+    "worst": 0.05625525000000001,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.1664476875,
+    "eval_overhead": 0.0,
+    "typical": 0.1664476875,
+    "per_1k_reasoning": 0.405,
+    "worst": 0.2109571875,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "ministral-3-14b",
+   "id": "mistral.ministral-3-14b-instruct",
+   "family": "Mistral",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "same family as the learning judge (Ministral): LJ verdicts on its answers may self-prefer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.0246056,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 0.9967578000000001,
+    "per_1k_reasoning": 0.072,
+    "worst": 1.0225172000000002,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.092271,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.73784175,
+    "per_1k_reasoning": 0.27,
+    "worst": 3.8344395,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "ministral-3-14b",
+   "id": "mistral.ministral-3-14b-instruct",
+   "family": "Mistral",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.059181399999999995,
+    "eval_overhead": 0.0,
+    "typical": 0.059181399999999995,
+    "per_1k_reasoning": 0.144,
+    "worst": 0.07500699999999999,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.22193025,
+    "eval_overhead": 0.0,
+    "typical": 0.22193025,
+    "per_1k_reasoning": 0.54,
+    "worst": 0.28127625,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "magistral-small",
+   "id": "mistral.magistral-small-2509",
+   "family": "Mistral",
+   "level": "default",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "same family as the learning judge (Ministral): LJ verdicts on its answers may self-prefer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.616717,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.5888692,
+    "per_1k_reasoning": 0.54,
+    "worst": 3.1860647,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 2.31268875,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 5.9582595,
+    "per_1k_reasoning": 2.025,
+    "worst": 11.947742624999998,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "magistral-small",
+   "id": "mistral.magistral-small-2509",
+   "family": "Mistral",
+   "level": "default",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.6952255,
+    "eval_overhead": 0.0,
+    "typical": 0.6952255,
+    "per_1k_reasoning": 1.08,
+    "worst": 2.3043175,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 2.6070956250000004,
+    "eval_overhead": 0.0,
+    "typical": 2.6070956250000004,
+    "per_1k_reasoning": 4.05,
+    "worst": 8.641190625,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "llama3.1-8b",
+   "id": "us.meta.llama3-1-8b-instruct-v1:0",
+   "family": "Meta",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.027066160000000002,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 0.9992183600000001,
+    "per_1k_reasoning": 0.0792,
+    "worst": 1.0275537000000001,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.10149810000000001,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.74706885,
+    "per_1k_reasoning": 0.297,
+    "worst": 3.8533263749999995,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "llama3.1-8b",
+   "id": "us.meta.llama3-1-8b-instruct-v1:0",
+   "family": "Meta",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.06509954,
+    "eval_overhead": 0.0,
+    "typical": 0.06509954,
+    "per_1k_reasoning": 0.1584,
+    "worst": 0.08250769999999999,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.24412327499999997,
+    "eval_overhead": 0.0,
+    "typical": 0.24412327499999997,
+    "per_1k_reasoning": 0.594,
+    "worst": 0.309403875,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "llama4-scout",
+   "id": "us.meta.llama4-scout-17b-instruct-v1:0",
+   "family": "Meta",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.028364230000000004,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.0005164300000002,
+    "per_1k_reasoning": 0.2376,
+    "worst": 1.08552245,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.10636586250000002,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.7519366124999998,
+    "per_1k_reasoning": 0.891,
+    "worst": 4.070709187499999,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "llama4-scout",
+   "id": "us.meta.llama4-scout-17b-instruct-v1:0",
+   "family": "Meta",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.05386746999999999,
+    "eval_overhead": 0.0,
+    "typical": 0.05386746999999999,
+    "per_1k_reasoning": 0.4752,
+    "worst": 0.10609195,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.20200301249999997,
+    "eval_overhead": 0.0,
+    "typical": 0.20200301249999997,
+    "per_1k_reasoning": 1.782,
+    "worst": 0.3978448125,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "gemma-3-4b",
+   "id": "google.gemma-3-4b-it",
+   "family": "Google",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.0055292399999999995,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 0.9776814400000001,
+    "per_1k_reasoning": 0.0288,
+    "worst": 0.9879852000000001,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.02073465,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.6663053999999997,
+    "per_1k_reasoning": 0.108,
+    "worst": 3.7049445,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "gemma-3-4b",
+   "id": "google.gemma-3-4b-it",
+   "family": "Google",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.01212716,
+    "eval_overhead": 0.0,
+    "typical": 0.01212716,
+    "per_1k_reasoning": 0.0576,
+    "worst": 0.018457400000000002,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.04547685,
+    "eval_overhead": 0.0,
+    "typical": 0.04547685,
+    "per_1k_reasoning": 0.216,
+    "worst": 0.06921525,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "gemma-3-12b",
+   "id": "google.gemma-3-12b-it",
+   "family": "Google",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.01411312,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 0.9862653200000001,
+    "per_1k_reasoning": 0.1044,
+    "worst": 1.0236164500000002,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.0529242,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.6984949499999997,
+    "per_1k_reasoning": 0.3915,
+    "worst": 3.8385616874999995,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "gemma-3-12b",
+   "id": "google.gemma-3-12b-it",
+   "family": "Google",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.028086029999999994,
+    "eval_overhead": 0.0,
+    "typical": 0.028086029999999994,
+    "per_1k_reasoning": 0.2088,
+    "worst": 0.051033150000000006,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.1053226125,
+    "eval_overhead": 0.0,
+    "typical": 0.1053226125,
+    "per_1k_reasoning": 0.783,
+    "worst": 0.19137431249999998,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "gemma-3-27b",
+   "id": "google.gemma-3-27b-it",
+   "family": "Google",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.030576890000000006,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.00272909,
+    "per_1k_reasoning": 0.1368,
+    "worst": 1.0516719500000002,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.1146633375,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.7602340874999998,
+    "per_1k_reasoning": 0.513,
+    "worst": 3.9437698125,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "gemma-3-27b",
+   "id": "google.gemma-3-27b-it",
+   "family": "Google",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.06914941,
+    "eval_overhead": 0.0,
+    "typical": 0.06914941,
+    "per_1k_reasoning": 0.2736,
+    "worst": 0.09921805,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.25931028749999996,
+    "eval_overhead": 0.0,
+    "typical": 0.25931028749999996,
+    "per_1k_reasoning": 1.026,
+    "worst": 0.3720676875,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "qwen3-32b",
+   "id": "qwen.qwen3-32b-v1:0",
+   "family": "Qwen",
+   "level": "default",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": false,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.24129554999999997,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.21344775,
+    "per_1k_reasoning": 0.216,
+    "worst": 1.85232595,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.9048583124999999,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 4.550429062499999,
+    "per_1k_reasoning": 0.81,
+    "worst": 6.9462223125,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "qwen3-32b",
+   "id": "qwen.qwen3-32b-v1:0",
+   "family": "Qwen",
+   "level": "default",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": false,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.26365845,
+    "eval_overhead": 0.0,
+    "typical": 0.26365845,
+    "per_1k_reasoning": 0.432,
+    "worst": 0.9072952500000001,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.9887191875000001,
+    "eval_overhead": 0.0,
+    "typical": 0.9887191875000001,
+    "per_1k_reasoning": 1.62,
+    "worst": 3.4023571875,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "qwen3-next-80b",
+   "id": "qwen.qwen3-next-80b-a3b",
+   "family": "Qwen",
+   "level": "default",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": true,
+   "reasoning_official": false,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.4653391,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.4374913,
+    "per_1k_reasoning": 0.432,
+    "worst": 2.7152477,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 1.745021625,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 5.390592375,
+    "per_1k_reasoning": 1.62,
+    "worst": 10.182178875,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "qwen3-next-80b",
+   "id": "qwen.qwen3-next-80b-a3b",
+   "family": "Qwen",
+   "level": "default",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": true,
+   "reasoning_official": false,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.4811353,
+    "eval_overhead": 0.0,
+    "typical": 0.4811353,
+    "per_1k_reasoning": 0.864,
+    "worst": 1.7684089,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 1.8042573750000002,
+    "eval_overhead": 0.0,
+    "typical": 1.8042573750000002,
+    "per_1k_reasoning": 3.24,
+    "worst": 6.631533375000001,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "gpt-oss-20b",
+   "id": "openai.gpt-oss-20b-1:0",
+   "family": "OpenAI",
+   "level": "low",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.04450865,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.1265495100000003,
+    "per_1k_reasoning": 0.108,
+    "worst": 1.3055886100000003,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.1669074375,
+    "eval_overhead": 4.057653224999999,
+    "typical": 4.224560662499999,
+    "per_1k_reasoning": 0.405,
+    "worst": 4.895957287499999,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-oss-20b",
+   "id": "openai.gpt-oss-20b-1:0",
+   "family": "OpenAI",
+   "level": "low",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.05478605,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.29906949000000005,
+    "per_1k_reasoning": 0.216,
+    "worst": 0.48048789000000003,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.2054476875,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 1.1215105875000002,
+    "per_1k_reasoning": 0.81,
+    "worst": 1.8018295875,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-oss-20b",
+   "id": "openai.gpt-oss-20b-1:0",
+   "family": "OpenAI",
+   "level": "medium",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.12010864999999998,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.2021495100000001,
+    "per_1k_reasoning": 0.108,
+    "worst": 1.5215886100000002,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.4504074375,
+    "eval_overhead": 4.057653224999999,
+    "typical": 4.508060662499999,
+    "per_1k_reasoning": 0.405,
+    "worst": 5.7059572874999995,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-oss-20b",
+   "id": "openai.gpt-oss-20b-1:0",
+   "family": "OpenAI",
+   "level": "medium",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.13038605,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.37466949000000005,
+    "per_1k_reasoning": 0.216,
+    "worst": 0.69648789,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.48894768750000006,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 1.4050105875,
+    "per_1k_reasoning": 0.81,
+    "worst": 2.6118295875,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-oss-20b",
+   "id": "openai.gpt-oss-20b-1:0",
+   "family": "OpenAI",
+   "level": "high",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 0.33610865,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.4181495100000001,
+    "per_1k_reasoning": 0.108,
+    "worst": 1.9535886100000002,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 1.2604074375,
+    "eval_overhead": 4.057653224999999,
+    "typical": 5.318060662499999,
+    "per_1k_reasoning": 0.405,
+    "worst": 7.3259572875,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-oss-20b",
+   "id": "openai.gpt-oss-20b-1:0",
+   "family": "OpenAI",
+   "level": "high",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 0.34638605,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.59066949,
+    "per_1k_reasoning": 0.216,
+    "worst": 1.1284878900000002,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 1.2989476875,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 2.2150105875,
+    "per_1k_reasoning": 0.81,
+    "worst": 4.231829587500001,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-oss-120b",
+   "id": "openai.gpt-oss-120b-1:0",
+   "family": "OpenAI",
+   "level": "low",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.09009555,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.1721364100000002,
+    "per_1k_reasoning": 0.216,
+    "worst": 1.5302146100000003,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.3378583125,
+    "eval_overhead": 4.057653224999999,
+    "typical": 4.395511537499999,
+    "per_1k_reasoning": 0.81,
+    "worst": 5.738304787499999,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-oss-120b",
+   "id": "openai.gpt-oss-120b-1:0",
+   "family": "OpenAI",
+   "level": "low",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.11245845,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.35674189,
+    "per_1k_reasoning": 0.432,
+    "worst": 0.7195786900000001,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.42171918750000004,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 1.3377820875000002,
+    "per_1k_reasoning": 1.62,
+    "worst": 2.6984200875,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-oss-120b",
+   "id": "openai.gpt-oss-120b-1:0",
+   "family": "OpenAI",
+   "level": "medium",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.24129554999999997,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.3233364100000002,
+    "per_1k_reasoning": 0.216,
+    "worst": 1.9622146100000002,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.9048583124999999,
+    "eval_overhead": 4.057653224999999,
+    "typical": 4.962511537499999,
+    "per_1k_reasoning": 0.81,
+    "worst": 7.3583047875,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-oss-120b",
+   "id": "openai.gpt-oss-120b-1:0",
+   "family": "OpenAI",
+   "level": "medium",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.26365845,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.50794189,
+    "per_1k_reasoning": 0.432,
+    "worst": 1.15157869,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.9887191875000001,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 1.9047820875,
+    "per_1k_reasoning": 1.62,
+    "worst": 4.3184200875,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-oss-120b",
+   "id": "openai.gpt-oss-120b-1:0",
+   "family": "OpenAI",
+   "level": "high",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 0.67329555,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.7553364100000002,
+    "per_1k_reasoning": 0.216,
+    "worst": 2.82621461,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 2.5248583125,
+    "eval_overhead": 4.057653224999999,
+    "typical": 6.582511537499999,
+    "per_1k_reasoning": 0.81,
+    "worst": 10.598304787499998,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-oss-120b",
+   "id": "openai.gpt-oss-120b-1:0",
+   "family": "OpenAI",
+   "level": "high",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 0.69565845,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.9399418900000001,
+    "per_1k_reasoning": 0.432,
+    "worst": 2.01557869,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 2.6087191875,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 3.5247820875,
+    "per_1k_reasoning": 1.62,
+    "worst": 7.558420087499999,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "deepseek-v3.2",
+   "id": "deepseek.v3.2",
+   "family": "DeepSeek",
+   "level": "none",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [
+    "same family as the cross-family checker (DeepSeek): a cross-check would need a 4th family"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.09497705000000001,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.0671292500000003,
+    "per_1k_reasoning": 0.666,
+    "worst": 1.3054037,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.35616393749999997,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 4.0017346875,
+    "per_1k_reasoning": 2.4975,
+    "worst": 4.8952638749999995,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "deepseek-v3.2",
+   "id": "deepseek.v3.2",
+   "family": "DeepSeek",
+   "level": "none",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [
+    "is the cross-family checker's family: pick another checker before using it as a judge"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.19240690000000002,
+    "eval_overhead": 0.0,
+    "typical": 0.19240690000000002,
+    "per_1k_reasoning": 1.332,
+    "worst": 0.33879370000000003,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.721525875,
+    "eval_overhead": 0.0,
+    "typical": 0.721525875,
+    "per_1k_reasoning": 4.995,
+    "worst": 1.270476375,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "glm-4.7-flash",
+   "id": "zai.glm-4.7-flash",
+   "family": "Zhipu",
+   "level": "default",
+   "role": "answerer",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": false,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.15762895,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.1297811500000001,
+    "per_1k_reasoning": 0.144,
+    "worst": 1.5556999500000002,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.5911085625000001,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 4.2366793125,
+    "per_1k_reasoning": 0.54,
+    "worst": 5.8338748124999995,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "glm-4.7-flash",
+   "id": "zai.glm-4.7-flash",
+   "family": "Zhipu",
+   "level": "default",
+   "role": "judge",
+   "availability": "invocable",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": false,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.16711325,
+    "eval_overhead": 0.0,
+    "typical": 0.16711325,
+    "per_1k_reasoning": 0.288,
+    "worst": 0.59620445,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.6266746875,
+    "eval_overhead": 0.0,
+    "typical": 0.6266746875,
+    "per_1k_reasoning": 1.08,
+    "worst": 2.2357666875,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "haiku-4.5",
+   "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+   "family": "Anthropic",
+   "level": "off",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.18384,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.1559922,
+    "per_1k_reasoning": 1.8,
+    "worst": 1.7999772000000003,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.6894,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 4.33497075,
+    "per_1k_reasoning": 6.75,
+    "worst": 6.749914499999999,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "haiku-4.5",
+   "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+   "family": "Anthropic",
+   "level": "off",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "judges Opus 5.5 answers (Anthropic): DeepSeek V3.2 cross-check on the 360 large-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.32499500000000003,
+    "eval_overhead": 0.13439478000000002,
+    "typical": 0.4593897800000001,
+    "per_1k_reasoning": 3.6,
+    "worst": 0.8550297800000001,
+    "cross_check": 0.13439478000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 1.2187312499999998,
+    "eval_overhead": 0.5039804250000001,
+    "typical": 1.7227116749999998,
+    "per_1k_reasoning": 13.5,
+    "worst": 3.2063616749999997,
+    "cross_check": 0.5039804250000001
+   }
+  },
+  {
+   "key": "haiku-4.5",
+   "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+   "family": "Anthropic",
+   "level": "budget_1024",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1024,
+    "max_tokens": 1424,
+    "candidate": 2.02704,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 2.9991922,
+    "per_1k_reasoning": 1.8,
+    "worst": 3.6431772000000002,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1024,
+    "max_tokens": 1424,
+    "candidate": 7.6014,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 11.24697075,
+    "per_1k_reasoning": 6.75,
+    "worst": 13.661914499999998,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "haiku-4.5",
+   "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+   "family": "Anthropic",
+   "level": "budget_1024",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "judges Opus 5.5 answers (Anthropic): DeepSeek V3.2 cross-check on the 360 large-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 1024,
+    "max_tokens": 1144,
+    "candidate": 4.011395,
+    "eval_overhead": 0.13439478000000002,
+    "typical": 4.14578978,
+    "per_1k_reasoning": 3.6,
+    "worst": 4.5414297800000005,
+    "cross_check": 0.13439478000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 1024,
+    "max_tokens": 1144,
+    "candidate": 15.04273125,
+    "eval_overhead": 0.5039804250000001,
+    "typical": 15.546711675,
+    "per_1k_reasoning": 13.5,
+    "worst": 17.030361675,
+    "cross_check": 0.5039804250000001
+   }
+  },
+  {
+   "key": "haiku-4.5",
+   "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+   "family": "Anthropic",
+   "level": "budget_4096",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 4496,
+    "candidate": 5.5838399999999995,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 6.5559921999999995,
+    "per_1k_reasoning": 1.8,
+    "worst": 9.1727772,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 4496,
+    "candidate": 20.939400000000003,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 24.584970750000004,
+    "per_1k_reasoning": 6.75,
+    "worst": 34.3979145,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "haiku-4.5",
+   "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+   "family": "Anthropic",
+   "level": "budget_4096",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "judges Opus 5.5 answers (Anthropic): DeepSeek V3.2 cross-check on the 360 large-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 2000,
+    "max_tokens": 4216,
+    "candidate": 7.524995,
+    "eval_overhead": 0.13439478000000002,
+    "typical": 7.65938978,
+    "per_1k_reasoning": 3.6,
+    "worst": 15.600629779999998,
+    "cross_check": 0.13439478000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 2000,
+    "max_tokens": 4216,
+    "candidate": 28.21873125,
+    "eval_overhead": 0.5039804250000001,
+    "typical": 28.722711675000003,
+    "per_1k_reasoning": 13.5,
+    "worst": 58.502361674999996,
+    "cross_check": 0.5039804250000001
+   }
+  },
+  {
+   "key": "haiku-5.5",
+   "id": "global.anthropic.claude-haiku-5-5",
+   "family": "Anthropic",
+   "level": "off",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.018384,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 0.9905362000000001,
+    "per_1k_reasoning": 0.18,
+    "worst": 1.0549347000000002,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.06894000000000002,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.7145107499999996,
+    "per_1k_reasoning": 0.675,
+    "worst": 3.956005125,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "haiku-5.5",
+   "id": "global.anthropic.claude-haiku-5-5",
+   "family": "Anthropic",
+   "level": "off",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "judges Opus 5.5 answers (Anthropic): DeepSeek V3.2 cross-check on the 360 large-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.0324995,
+    "eval_overhead": 0.13439478000000002,
+    "typical": 0.16689428,
+    "per_1k_reasoning": 0.36,
+    "worst": 0.20645828000000002,
+    "cross_check": 0.13439478000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.121873125,
+    "eval_overhead": 0.5039804250000001,
+    "typical": 0.6258535500000001,
+    "per_1k_reasoning": 1.35,
+    "worst": 0.7742185500000001,
+    "cross_check": 0.5039804250000001
+   }
+  },
+  {
+   "key": "haiku-5.5",
+   "id": "global.anthropic.claude-haiku-5-5",
+   "family": "Anthropic",
+   "level": "low",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.072384,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.0445362,
+    "per_1k_reasoning": 0.18,
+    "worst": 1.3429347000000003,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.27144,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 3.9170107499999998,
+    "per_1k_reasoning": 0.675,
+    "worst": 5.036005125,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "haiku-5.5",
+   "id": "global.anthropic.claude-haiku-5-5",
+   "family": "Anthropic",
+   "level": "low",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "judges Opus 5.5 answers (Anthropic): DeepSeek V3.2 cross-check on the 360 large-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.0864995,
+    "eval_overhead": 0.13439478000000002,
+    "typical": 0.22089428000000003,
+    "per_1k_reasoning": 0.36,
+    "worst": 0.52325828,
+    "cross_check": 0.13439478000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.324373125,
+    "eval_overhead": 0.5039804250000001,
+    "typical": 0.8283535500000001,
+    "per_1k_reasoning": 1.35,
+    "worst": 1.9622185500000002,
+    "cross_check": 0.5039804250000001
+   }
+  },
+  {
+   "key": "haiku-5.5",
+   "id": "global.anthropic.claude-haiku-5-5",
+   "family": "Anthropic",
+   "level": "medium",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.198384,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.1705362000000001,
+    "per_1k_reasoning": 0.18,
+    "worst": 1.7029347000000001,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.7439399999999999,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 4.3895107499999995,
+    "per_1k_reasoning": 0.675,
+    "worst": 6.386005125,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "haiku-5.5",
+   "id": "global.anthropic.claude-haiku-5-5",
+   "family": "Anthropic",
+   "level": "medium",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "judges Opus 5.5 answers (Anthropic): DeepSeek V3.2 cross-check on the 360 large-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.21249949999999995,
+    "eval_overhead": 0.13439478000000002,
+    "typical": 0.34689428,
+    "per_1k_reasoning": 0.36,
+    "worst": 0.8832582800000001,
+    "cross_check": 0.13439478000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.7968731250000001,
+    "eval_overhead": 0.5039804250000001,
+    "typical": 1.3008535500000002,
+    "per_1k_reasoning": 1.35,
+    "worst": 3.3122185500000003,
+    "cross_check": 0.5039804250000001
+   }
+  },
+  {
+   "key": "haiku-5.5",
+   "id": "global.anthropic.claude-haiku-5-5",
+   "family": "Anthropic",
+   "level": "high",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 0.558384,
+    "eval_overhead": 0.9721522000000001,
+    "typical": 1.5305362000000002,
+    "per_1k_reasoning": 0.18,
+    "worst": 2.4229347,
+    "cross_check": 0.0
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 2.0939400000000004,
+    "eval_overhead": 3.6455707499999996,
+    "typical": 5.73951075,
+    "per_1k_reasoning": 0.675,
+    "worst": 9.086005124999998,
+    "cross_check": 0.0
+   }
+  },
+  {
+   "key": "haiku-5.5",
+   "id": "global.anthropic.claude-haiku-5-5",
+   "family": "Anthropic",
+   "level": "high",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "judges Opus 5.5 answers (Anthropic): DeepSeek V3.2 cross-check on the 360 large-tier answers"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 0.5724995,
+    "eval_overhead": 0.13439478000000002,
+    "typical": 0.7068942800000001,
+    "per_1k_reasoning": 0.36,
+    "worst": 1.6032582799999997,
+    "cross_check": 0.13439478000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 2.146873125,
+    "eval_overhead": 0.5039804250000001,
+    "typical": 2.65085355,
+    "per_1k_reasoning": 1.35,
+    "worst": 6.012218549999999,
+    "cross_check": 0.5039804250000001
+   }
+  },
+  {
+   "key": "gpt-5.6-luna",
+   "id": "global.openai.gpt-5.6-luna",
+   "family": "OpenAI",
+   "level": "none",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.039808600000000006,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.1218494600000002,
+    "per_1k_reasoning": 0.432,
+    "worst": 1.2764058600000001,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.14928225,
+    "eval_overhead": 4.057653224999999,
+    "typical": 4.206935474999999,
+    "per_1k_reasoning": 1.62,
+    "worst": 4.786521974999999,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-5.6-luna",
+   "id": "global.openai.gpt-5.6-luna",
+   "family": "OpenAI",
+   "level": "none",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.06645340000000001,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.31073684,
+    "per_1k_reasoning": 0.864,
+    "worst": 0.40569044,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.24920025,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 1.1652631500000001,
+    "per_1k_reasoning": 3.24,
+    "worst": 1.5213391500000002,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-5.6-luna",
+   "id": "global.openai.gpt-5.6-luna",
+   "family": "OpenAI",
+   "level": "low",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.16940860000000002,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.2514494600000003,
+    "per_1k_reasoning": 0.432,
+    "worst": 1.9676058600000004,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.63528225,
+    "eval_overhead": 4.057653224999999,
+    "typical": 4.692935475,
+    "per_1k_reasoning": 1.62,
+    "worst": 7.378521974999999,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-5.6-luna",
+   "id": "global.openai.gpt-5.6-luna",
+   "family": "OpenAI",
+   "level": "low",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.19605340000000002,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.44033684000000006,
+    "per_1k_reasoning": 0.864,
+    "worst": 1.16601044,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.73520025,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 1.6512631500000001,
+    "per_1k_reasoning": 3.24,
+    "worst": 4.37253915,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-5.6-luna",
+   "id": "global.openai.gpt-5.6-luna",
+   "family": "OpenAI",
+   "level": "medium",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.47180859999999997,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.5538494600000001,
+    "per_1k_reasoning": 0.432,
+    "worst": 2.8316058600000003,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 1.7692822499999996,
+    "eval_overhead": 4.057653224999999,
+    "typical": 5.826935474999999,
+    "per_1k_reasoning": 1.62,
+    "worst": 10.618521975,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-5.6-luna",
+   "id": "global.openai.gpt-5.6-luna",
+   "family": "OpenAI",
+   "level": "medium",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.49845339999999994,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.74273684,
+    "per_1k_reasoning": 0.864,
+    "worst": 2.03001044,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 1.86920025,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 2.78526315,
+    "per_1k_reasoning": 3.24,
+    "worst": 7.612539150000001,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-5.6-luna",
+   "id": "global.openai.gpt-5.6-luna",
+   "family": "OpenAI",
+   "level": "high",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 1.3358086,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 2.4178494600000002,
+    "per_1k_reasoning": 0.432,
+    "worst": 4.55960586,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 5.00928225,
+    "eval_overhead": 4.057653224999999,
+    "typical": 9.066935475,
+    "per_1k_reasoning": 1.62,
+    "worst": 17.098521974999997,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-5.6-luna",
+   "id": "global.openai.gpt-5.6-luna",
+   "family": "OpenAI",
+   "level": "high",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 1.3624534,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 1.60673684,
+    "per_1k_reasoning": 0.864,
+    "worst": 3.7580104400000005,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 5.10920025,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 6.02526315,
+    "per_1k_reasoning": 3.24,
+    "worst": 14.09253915,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-6-luna",
+   "id": "global.openai.gpt-6-luna",
+   "family": "OpenAI",
+   "level": "none",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.018384,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.1004248600000002,
+    "per_1k_reasoning": 0.18,
+    "worst": 1.1648233600000002,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 400,
+    "candidate": 0.06894000000000002,
+    "eval_overhead": 4.057653224999999,
+    "typical": 4.126593225,
+    "per_1k_reasoning": 0.675,
+    "worst": 4.368087599999999,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-6-luna",
+   "id": "global.openai.gpt-6-luna",
+   "family": "OpenAI",
+   "level": "none",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.0324995,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.27678294000000003,
+    "per_1k_reasoning": 0.36,
+    "worst": 0.31634694,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 0,
+    "max_tokens": 120,
+    "candidate": 0.121873125,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 1.037936025,
+    "per_1k_reasoning": 1.35,
+    "worst": 1.1863010250000001,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-6-luna",
+   "id": "global.openai.gpt-6-luna",
+   "family": "OpenAI",
+   "level": "low",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.072384,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.1544248600000002,
+    "per_1k_reasoning": 0.18,
+    "worst": 1.4528233600000002,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 300,
+    "max_tokens": 2000,
+    "candidate": 0.27144,
+    "eval_overhead": 4.057653224999999,
+    "typical": 4.329093224999999,
+    "per_1k_reasoning": 0.675,
+    "worst": 5.448087599999999,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-6-luna",
+   "id": "global.openai.gpt-6-luna",
+   "family": "OpenAI",
+   "level": "low",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.0864995,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.33078294,
+    "per_1k_reasoning": 0.36,
+    "worst": 0.63314694,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 150,
+    "max_tokens": 1000,
+    "candidate": 0.324373125,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 1.2404360250000002,
+    "per_1k_reasoning": 1.35,
+    "worst": 2.3743010250000003,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-6-luna",
+   "id": "global.openai.gpt-6-luna",
+   "family": "OpenAI",
+   "level": "medium",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.198384,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.28042486,
+    "per_1k_reasoning": 0.18,
+    "worst": 1.8128233600000003,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 1000,
+    "max_tokens": 4000,
+    "candidate": 0.7439399999999999,
+    "eval_overhead": 4.057653224999999,
+    "typical": 4.8015932249999995,
+    "per_1k_reasoning": 0.675,
+    "worst": 6.798087599999999,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-6-luna",
+   "id": "global.openai.gpt-6-luna",
+   "family": "OpenAI",
+   "level": "medium",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.21249949999999995,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.45678293999999997,
+    "per_1k_reasoning": 0.36,
+    "worst": 0.99314694,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 500,
+    "max_tokens": 2000,
+    "candidate": 0.7968731250000001,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 1.7129360250000003,
+    "per_1k_reasoning": 1.35,
+    "worst": 3.7243010250000004,
+    "cross_check": 0.9160629000000001
+   }
+  },
+  {
+   "key": "gpt-6-luna",
+   "id": "global.openai.gpt-6-luna",
+   "family": "OpenAI",
+   "level": "high",
+   "role": "answerer",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 cross-family verdict on every answer"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 360,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 0.558384,
+    "eval_overhead": 1.0820408600000002,
+    "typical": 1.6404248600000002,
+    "per_1k_reasoning": 0.18,
+    "worst": 2.53282336,
+    "cross_check": 0.10988866
+   },
+   "heldout": {
+    "calls": 1350,
+    "reasoning_tokens_assumed": 3000,
+    "max_tokens": 8000,
+    "candidate": 2.0939400000000004,
+    "eval_overhead": 4.057653224999999,
+    "typical": 6.151593224999999,
+    "per_1k_reasoning": 0.675,
+    "worst": 9.498087599999998,
+    "cross_check": 0.412082475
+   }
+  },
+  {
+   "key": "gpt-6-luna",
+   "id": "global.openai.gpt-6-luna",
+   "family": "OpenAI",
+   "level": "high",
+   "role": "judge",
+   "availability": "needs_access",
+   "flags": [
+    "SAME FAMILY AS FINAL JUDGE (Sol, OpenAI): DeepSeek V3.2 verdict on ALL answers; the 85% gate uses min(agreement vs Sol, agreement vs DeepSeek)"
+   ],
+   "price_is_proxy": false,
+   "reasoning_official": true,
+   "dev": {
+    "calls": 720,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 0.5724995,
+    "eval_overhead": 0.24428344000000002,
+    "typical": 0.8167829400000001,
+    "per_1k_reasoning": 0.36,
+    "worst": 1.7131469399999997,
+    "cross_check": 0.24428344000000002
+   },
+   "heldout": {
+    "calls": 2700,
+    "reasoning_tokens_assumed": 1500,
+    "max_tokens": 4000,
+    "candidate": 2.146873125,
+    "eval_overhead": 0.9160629000000001,
+    "typical": 3.062936025,
+    "per_1k_reasoning": 1.35,
+    "worst": 6.424301024999999,
+    "cross_check": 0.9160629000000001
+   }
+  }
+ ]
+}

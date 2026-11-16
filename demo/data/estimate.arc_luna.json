@@ -1,0 +1,24 @@
+{
+ "_label": "ESTIMATE ($0): always-Luna (gpt-6-luna:none) on ARC dev + held-out; NOT RUN.",
+ "model_id": "global.openai.gpt-6-luna",
+ "price_in_out_per_1M": [
+  0.1,
+  0.5
+ ],
+ "calls": 350,
+ "mean_in": 188.5476373094987,
+ "out_tokens": {
+  "low": 38.25,
+  "expected": 50.3,
+  "high": 80,
+  "worst": 1500
+ },
+ "total": {
+  "low": 0.013292917305832454,
+  "expected": 0.015401667305832454,
+  "high": 0.020599167305832455,
+  "worst": 0.2690991673058325
+ },
+ "ledger_spent_usd": 228.34303970999795,
+ "arc_spent_usd": 2.313139709997955
+}

@@ -1,0 +1,214 @@
+{
+ "_label": "FROZEN ARC v2 router (derived criteria, dev tier map) before any v2 routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T14:31:32+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 6000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 6000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "arc_v2:derived_criteria+dev_tier_map:luna6none/opus55medium",
+  "decider": {
+   "criteria": {
+    "calculation_inference": "Multiple-choice question needing a short multi-step inference or numeric computation, such as deriving a value from given data or predicting an outcome from stated conditions.",
+    "concept_application": "Multiple-choice question requiring applying a science concept to a described scenario or observation to pick the best explanation, cause, or classification.",
+    "elimination_reasoning": "Multiple-choice question with negation (except, least, not) or comparing paired options, requiring evaluating each option against criteria to find the odd or best one.",
+    "factual_recall": "Simple multiple-choice science question answered by recalling a single definition, term, or basic fact, with little or no reasoning needed."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "confidence_threshold": null,
+   "criteria_file": "demo/data/criteria.arc.v2.json",
+   "criteria_file_sha256": "3e3548bf8b604e75e875757c6dde97b52e4c72d1b04b4d822d420eb686a63e8f",
+   "criteria_sha256": "ab1a3ef0509ea7b9abc6f8351a4136037ad8523e835d798baa3f0240dee6e04a",
+   "dev_decisions_sha256": "0fabdddf694c59052fa7d34c8caf439eba58242efd0bcb8134be1a14031d3bc5",
+   "dev_records_sha256": {
+    "luna": "790dc18e6941a9d414061b4a5ef197fd8e6167fe170f622d0656eb3f96025a43",
+    "opus": "4be4626f8a3b29a6c24b4926c442af8d62269d5f08d0063aec7e409505a34af0"
+   },
+   "heldout_used": false,
+   "plan_d_frozen_file": "demo/data/generic/heldout_v2.headline.frozen.json",
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "plan_d_threshold_dropped": 0.9,
+   "tier_rule": "- each category -> always_small (Luna), unless Opus passed MORE THAN ONE more dev item of that category\n    than always-Luna did (opus_pass - luna_pass > 1) -> always_large (Opus)\n  - no confidence fallback: the plan D 0.9 cutoff is dropped for ARC v2 (Decider confidence on the v2 labels\n    is uncalibrated: 39/40 dev decisions below 0.9)\n  - a Decider label outside the policy -> strong (plan D type_not_in_policy)"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "calculation_inference": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "darc-chal-0016"
+     ],
+     "dev_luna_pass": 1,
+     "dev_n": 1,
+     "dev_opus_pass": 1
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (1 vs 1 of 1) -> cheap",
+    "rule": "Decider pred == calculation_inference: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "concept_application": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "darc-chal-0003",
+      "darc-chal-0004",
+      "darc-chal-0005",
+      "darc-chal-0008",
+      "darc-chal-0010",
+      "darc-chal-0011",
+      "darc-chal-0014",
+      "darc-easy-0001",
+      "darc-easy-0003",
+      "darc-easy-0004",
+      "darc-easy-0006",
+      "darc-easy-0007",
+      "darc-easy-0008",
+      "darc-easy-0009",
+      "darc-easy-0010",
+      "darc-easy-0013"
+     ],
+     "dev_luna_pass": 16,
+     "dev_n": 16,
+     "dev_opus_pass": 16
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (16 vs 16 of 16) -> cheap",
+    "rule": "Decider pred == concept_application: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "elimination_reasoning": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "darc-chal-0009",
+      "darc-chal-0013",
+      "darc-chal-0017",
+      "darc-chal-0018"
+     ],
+     "dev_luna_pass": 4,
+     "dev_n": 4,
+     "dev_opus_pass": 4
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (4 vs 4 of 4) -> cheap",
+    "rule": "Decider pred == elimination_reasoning: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "factual_recall": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "darc-chal-0001",
+      "darc-chal-0002",
+      "darc-chal-0006",
+      "darc-chal-0007",
+      "darc-chal-0012",
+      "darc-chal-0015",
+      "darc-chal-0019",
+      "darc-chal-0020",
+      "darc-easy-0002",
+      "darc-easy-0005",
+      "darc-easy-0011",
+      "darc-easy-0012",
+      "darc-easy-0014",
+      "darc-easy-0015",
+      "darc-easy-0016",
+      "darc-easy-0017",
+      "darc-easy-0018",
+      "darc-easy-0019",
+      "darc-easy-0020"
+     ],
+     "dev_luna_pass": 18,
+     "dev_n": 19,
+     "dev_opus_pass": 19
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (19 vs 18 of 19) -> cheap",
+    "rule": "Decider pred == factual_recall: cheap",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "7440637c548cc57adcc03950f20b14dabb82d13188140612def54b18fe977511"
+}

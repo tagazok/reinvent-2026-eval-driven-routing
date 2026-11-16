@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# held-out builder download cache (re-created by data/build_heldout.py)
+data/.cache/
+# simulate.py outputs from the mock backend are simulations, never results
+data/sim/*.mock.*
+
+# simulate.py replay CSV logs are large and reproducible for $0 from the cached answers
+data/sim/*.csv

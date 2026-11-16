@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+.r1 {color: #008080; text-decoration-color: #008080}
+.r2 {color: #008080; text-decoration-color: #008080; font-weight: bold}
+.r3 {font-weight: bold}
+.r4 {color: #7f7f7f; text-decoration-color: #7f7f7f}
+.r5 {color: #000000; text-decoration-color: #000000; background-color: #b2b2b2; font-weight: bold}
+.r6 {color: #800080; text-decoration-color: #800080; font-weight: bold}
+.r7 {font-style: italic}
+.r8 {color: #c0c0c0; text-decoration-color: #c0c0c0; background-color: #008700; font-weight: bold}
+.r9 {color: #c0c0c0; text-decoration-color: #c0c0c0; background-color: #d70000; font-weight: bold}
+.r10 {color: #808000; text-decoration-color: #808000; font-weight: bold}
+.r11 {color: #7f7f7f; text-decoration-color: #7f7f7f; font-weight: bold}
+.r12 {color: #008000; text-decoration-color: #008000}
+.r13 {color: #008000; text-decoration-color: #008000; font-weight: bold}
+.r14 {color: #000080; text-decoration-color: #000080}
+.r15 {color: #000080; text-decoration-color: #000080; font-weight: bold}
+.r16 {color: #800080; text-decoration-color: #800080}
+.r17 {color: #808000; text-decoration-color: #808000}
+body {
+    color: #000000;
+    background-color: #ffffff;
+}
+</style>
+</head>
+<body>
+    <pre style="font-family:Menlo,'DejaVu Sans Mono',consolas,'Courier New',monospace"><code style="font-family:inherit"><span class="r1">╭────────────────────────────────────────── </span><span class="r2">COM322  Eval-driven LLM routing</span><span class="r1"> ───────────────────────────────────────────╮</span>
+<span class="r1">│</span> <span class="r3">Old frozen per-type@0.92 (OOS -&gt; Nova Micro)</span>                                                                         <span class="r1">│</span>
+<span class="r1">│</span> <span class="r1">Routing: faq -&gt; sonnet-5.5:low   extraction -&gt; sonnet-5.5:high   reasoning -&gt; gpt-6-luna:none   out_of_scope -&gt; </span>     <span class="r1">│</span>
+<span class="r1">│</span> <span class="r1">nova-micro:none</span>                                                                                                      <span class="r1">│</span>
+<span class="r1">│</span> Mode: REPLAY ($0, cached dev answers and verdicts)   Rule highlighted: Sol AND Opus   Seed 20261101                  <span class="r1">│</span>
+<span class="r1">╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯</span>
+<span class="r4">[08:40:59] </span>Loading the dev set, the router&#x27;s cached predictions and cached answers ...
+<span class="r4">[08:40:59] </span>Picked 12 dev requests (stratified by type, seed 20261101). Router = local Decider classifier (predicted 
+type, not the dataset label).
+<span class="r3">#  1/12 </span><span class="r5"> out_of_scope </span>  router -&gt; <span class="r2">out_of_scope</span> (0.90)  -&gt;  model <span class="r6">nova-micro:none</span>
+<span class="r3">  Q  </span>what percentage of species display cold blooded traits
+<span class="r3">  A  </span><span class="r7">I cannot provide specific data on the percentage of species that display cold-blooded traits. The user should...</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00001    latency 0.43 s
+
+<span class="r3">#  2/12 </span><span class="r5"> extraction </span>  router -&gt; <span class="r2">extraction</span> (0.92)  -&gt;  model <span class="r6">sonnet-5.5:high</span>
+<span class="r3">  Q  </span>From the contract excerpt below, extract every clause related to &quot;Agreement Date&quot; (The date of the contract)....
+<span class="r3">  A  </span><span class="r7">{&quot;clauses&quot;: [&quot;Hamburg, November 19t h, 2012&quot;]}</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00410    latency 1.83 s
+
+<span class="r3">#  3/12 </span><span class="r5"> extraction </span>  router -&gt; <span class="r2">extraction</span> (0.82)  -&gt;  model <span class="r6">sonnet-5.5:high</span>
+<span class="r3">  Q  </span>From the contract excerpt below, extract every clause related to &quot;Volume Restriction&quot; (Is there a fee increas...
+<span class="r3">  A  </span><span class="r7">{&quot;clauses&quot;: []}</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00249    latency 1.72 s
+
+<span class="r3">#  4/12 </span><span class="r5"> out_of_scope </span>  router -&gt; <span class="r2">out_of_scope</span> (0.84)  -&gt;  model <span class="r6">nova-micro:none</span>
+<span class="r3">  Q  </span>when was nintendo created
+<span class="r3">  A  </span><span class="r7">Nintendo was founded on September 28, 1889. Final answer: September 28, 1889</span>
+     <span class="r9"> Sol FAIL </span>  <span class="r9"> Opus FAIL </span>    cost $0.00001    latency 0.51 s
+
+<span class="r3">#  5/12 </span><span class="r5"> reasoning </span>  router -&gt; <span class="r2">reasoning</span> (0.74)  -&gt;  model <span class="r6">gpt-6-luna:none</span>
+<span class="r3">  Q  </span>The three angles of a triangle add up to 180 degrees. The largest angle is 5 times bigger than the smallest. ...
+<span class="r3">  A  </span><span class="r7">Let the smallest angle be \(x\). Then the other angles are \(3x\) and \(5x\), so \(x+3x+5x=180\). Thus \(9x=1...</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00005    latency 0.65 s
+
+<span class="r3">#  6/12 </span><span class="r5"> extraction </span>  router -&gt; <span class="r2">extraction</span> (0.81)  -&gt;  model <span class="r6">sonnet-5.5:high</span>
+<span class="r3">  Q  </span>From the contract excerpt below, extract every clause related to &quot;Ip Ownership Assignment&quot; (Does intellectual...
+<span class="r3">  A  </span><span class="r7">{&quot;clauses&quot;: []}</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00269    latency 0.72 s
+
+<span class="r3">#  7/12 </span><span class="r5"> faq </span>  router -&gt; <span class="r10">out_of_scope</span> (0.45)<span class="r10">  MISROUTED</span>  -&gt;  model <span class="r6">nova-micro:none</span>
+<span class="r3">  Q  </span>Can my friend send me money if it is not in US dollars?
+<span class="r3">  A  </span><span class="r7">It depends on the payment service used; typical services often require transactions to be in US dollars. You ...</span>
+     <span class="r8"> Sol PASS </span>  <span class="r9"> Opus FAIL </span>    cost $0.00001    latency 0.46 s
+<span class="r11">     Sol:  </span><span class="r4">The answer addresses receiving money in a non-USD currency and appropriately advises confirming the servi...</span>
+<span class="r11">     Opus: </span><span class="r4">The answer only loosely addresses receiving money, offers vague and questionable guidance that services t...</span>
+
+<span class="r3">#  8/12 </span><span class="r5"> reasoning </span>  router -&gt; <span class="r2">reasoning</span> (0.74)  -&gt;  model <span class="r6">gpt-6-luna:none</span>
+<span class="r3">  Q  </span>Mr. Rainwater has some goats, 9 cows and some chickens. He has 4 times as many goats as cows and 2 times as m...
+<span class="r3">  A  </span><span class="r7">He has \(4 \times 9 = 36\) goats. Since that’s twice the number of chickens, he has \(36 \div 2 = 18\) chicke...</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00004    latency 0.55 s
+
+<span class="r3">#  9/12 </span><span class="r5"> out_of_scope </span>  router -&gt; <span class="r2">out_of_scope</span> (0.95)  -&gt;  model <span class="r6">nova-micro:none</span>
+<span class="r3">  Q  </span>give me the local newsi
+<span class="r3">  A  </span><span class="r7">I cannot provide real-time local news updates. You should check a local news website or app for the latest up...</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00001    latency 0.37 s
+
+<span class="r3"># 10/12 </span><span class="r5"> faq </span>  router -&gt; <span class="r2">faq</span> (0.75)  -&gt;  model <span class="r6">sonnet-5.5:low</span>
+<span class="r3">  Q  </span>Is it possible to top-up automatically?
+<span class="r3">  A  </span><span class="r7">Yes, in most cases. Many providers (mobile carriers, transit cards, prepaid cards, e-wallets, toll tags) offe...</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00298    latency 2.57 s
+
+<span class="r3"># 11/12 </span><span class="r5"> faq </span>  router -&gt; <span class="r2">faq</span> (0.45)  -&gt;  model <span class="r6">sonnet-5.5:low</span>
+<span class="r3">  Q  </span>Why did the cash deposit not show up in my account?
+<span class="r3">  A  </span><span class="r7">I can&#x27;t see your account, so I can&#x27;t tell you what happened to your specific deposit. Here are the most commo...</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00537    latency 4.85 s
+
+<span class="r3"># 12/12 </span><span class="r5"> reasoning </span>  router -&gt; <span class="r2">reasoning</span> (0.67)  -&gt;  model <span class="r6">gpt-6-luna:none</span>
+<span class="r3">  Q  </span>If there are two pennies in each of the twelve compartments of Roshesmina&#x27;s piggy bank and she adds 6 more pe...
+<span class="r3">  A  </span><span class="r7">Each compartment has 2 + 6 = 8 pennies. Across 12 compartments: 12 × 8 = 96 pennies. Final answer: 96</span>
+     <span class="r8"> Sol PASS </span>  <span class="r8"> Opus PASS </span>    cost $0.00003    latency 0.63 s
+
+<span class="r4">[08:41:06] </span>Scoring against always-Opus 5.5 medium on the same requests (cached), bootstrap 95% CI ...
+<span class="r1">╭───────────────────────────────────── </span><span class="r2">Result: old-nova vs always-Opus 5.5 medium</span><span class="r1"> ─────────────────────────────────────╮</span>
+<span class="r1">│</span> ┏━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ <span class="r1">│</span>
+<span class="r1">│</span> ┃<span class="r3">verdict rule        </span>┃<span class="r3"> config quality [95% CI]             </span>┃<span class="r3"> always-Opus       </span>┃<span class="r3"> delta vs Opus [95% CI]            </span>┃ <span class="r1">│</span>
+<span class="r1">│</span> ┡━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩ <span class="r1">│</span>
+<span class="r1">│</span> │Sol only            │ 91.7%  [75.0%, 100.0%]              │ 91.7%             │ <span class="r12">+0.0 pp  [-16.7, +25.0]           </span>│ <span class="r1">│</span>
+<span class="r1">│</span> │Opus only           │ 83.3%  [66.7%, 100.0%]              │ 75.0%             │ <span class="r12">+8.3 pp  [-16.7, +33.3]           </span>│ <span class="r1">│</span>
+<span class="r1">│</span> │<span class="r3">Sol AND Opus       </span> │ 83.3%  [66.7%, 100.0%]              │ 75.0%             │ <span class="r12">+8.3 pp  [-16.7, +33.3]           </span>│ <span class="r1">│</span>
+<span class="r1">│</span> │Sol OR Opus         │ 91.7%  [75.0%, 100.0%]              │ 91.7%             │ <span class="r12">+0.0 pp  [-16.7, +25.0]           </span>│ <span class="r1">│</span>
+<span class="r1">│</span> └────────────────────┴─────────────────────────────────────┴───────────────────┴───────────────────────────────────┘ <span class="r1">│</span>
+<span class="r1">│</span>                                                                                                                      <span class="r1">│</span>
+<span class="r1">│</span> <span class="r3">cost per 360 requests: $0.533 vs $2.915</span>   <span class="r13">savings 82%</span>   latency p50 0.64 s vs 2.77 s   p95 3.59 s vs 7.75 s          <span class="r1">│</span>
+<span class="r1">│</span> <span class="r4">n = 12 dev requests, REPLAY ($0, cached dev answers and verdicts). Paired bootstrap (2,000 resamples). Latency here </span> <span class="r1">│</span>
+<span class="r1">│</span> <span class="r4">= recorded per-answer latency of these requests; full-dev clean-pass numbers below.</span>                                  <span class="r1">│</span>
+<span class="r1">╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯</span>
+<span class="r14">╭─────────────────────────────────── </span><span class="r15">Full dev set, clean latency pass (no_nova.py)</span><span class="r14"> ────────────────────────────────────╮</span>
+<span class="r14">│</span> ┏━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━┓ <span class="r14">│</span>
+<span class="r14">│</span> ┃<span class="r3"> config (full dev,      </span>┃<span class="r3"> Sol only: quality /    </span>┃<span class="r3"> Opus only: quality /    </span>┃<span class="r3">         </span>┃<span class="r3">              </span>┃<span class="r3">             </span>┃ <span class="r14">│</span>
+<span class="r14">│</span> ┃<span class="r3"> n=360)                 </span>┃<span class="r3"> delta                  </span>┃<span class="r3"> delta                   </span>┃<span class="r3"> $ / 360 </span>┃<span class="r3"> cost vs Opus </span>┃<span class="r3"> p50 / p95 s </span>┃ <span class="r14">│</span>
+<span class="r14">│</span> ┡━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━┩ <span class="r14">│</span>
+<span class="r14">│</span> │ <span class="r3">old-nova              </span> │ 75.8% / +3.3 pp        │ 66.7% / -5.6 pp         │ $0.814  │ -79%         │ 0.79 / 4.85 │ <span class="r14">│</span>
+<span class="r14">│</span> │ no-nova                │ 78.6% / +6.1 pp        │ 68.1% / -4.2 pp         │ $0.818  │ -79%         │ 1.03 / 4.85 │ <span class="r14">│</span>
+<span class="r14">│</span> │ luna-ext-sonnet        │ 74.4% / +1.9 pp        │ 62.8% / -9.4 pp         │ $0.474  │ -88%         │ 0.87 / 2.65 │ <span class="r14">│</span>
+<span class="r14">│</span> │ luna-faq-ext-sonnet    │ 77.8% / +5.3 pp        │ 68.3% / -3.9 pp         │ $0.820  │ -78%         │ 1.03 / 5.21 │ <span class="r14">│</span>
+<span class="r14">│</span> │ always-luna            │ 74.4% / +1.9 pp        │ 61.7% / -10.6 pp        │ $0.024  │ -99%         │ 0.77 / 1.95 │ <span class="r14">│</span>
+<span class="r14">│</span> │ always-sonnet          │ 75.0% / +2.5 pp        │ 71.1% / -1.1 pp         │ $1.322  │ -65%         │ 1.80 / 6.17 │ <span class="r14">│</span>
+<span class="r14">│</span> │ always-opus            │ 72.5% / +0.0 pp        │ 72.2% / +0.0 pp         │ $3.811  │ +0%          │ 4.21 / 9.29 │ <span class="r14">│</span>
+<span class="r14">│</span> │ best-mix-opus          │ 76.4% / +3.9 pp        │ 71.9% / -0.3 pp         │ $0.857  │ -78%         │ 2.47 / 5.39 │ <span class="r14">│</span>
+<span class="r14">│</span> └────────────────────────┴────────────────────────┴─────────────────────────┴─────────┴──────────────┴─────────────┘ <span class="r14">│</span>
+<span class="r14">╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯</span>
+<span class="r16">╭───────────────────────────────────────────── </span><span class="r6">Cost vs quality (full dev)</span><span class="r16"> ─────────────────────────────────────────────╮</span>
+<span class="r16">│</span> <span class="r3">config               </span>  <span class="r3">quality, Sol AND Opus (axis 50%-85%)          </span>  <span class="r3">cost per 360 requests (axis $0-max)          </span> <span class="r16">│</span>
+<span class="r16">│</span> always-luna            <span class="r12">#########</span> 59.2%                                 <span class="r17">#</span> $0.024                                      <span class="r16">│</span>
+<span class="r16">│</span> luna-ext-sonnet        <span class="r12">#########</span> 59.2%                                 <span class="r17">####</span> $0.474                                   <span class="r16">│</span>
+<span class="r16">│</span> <span class="r3">old-nova             </span>  <span class="r12">##############</span> 63.9%                            <span class="r17">########</span> $0.814                               <span class="r16">│</span>
+<span class="r16">│</span> no-nova                <span class="r12">###############</span> 64.2%                           <span class="r17">########</span> $0.818                               <span class="r16">│</span>
+<span class="r16">│</span> luna-faq-ext-sonnet    <span class="r12">###############</span> 64.2%                           <span class="r17">########</span> $0.820                               <span class="r16">│</span>
+<span class="r16">│</span> best-mix-opus          <span class="r12">###################</span> 68.9%                       <span class="r17">########</span> $0.857                               <span class="r16">│</span>
+<span class="r16">│</span> always-sonnet          <span class="r12">##################</span> 67.8%                        <span class="r17">############</span> $1.322                           <span class="r16">│</span>
+<span class="r16">│</span> always-opus            <span class="r12">###################</span> 68.6%                       <span class="r17">####################################</span> $3.811   <span class="r16">│</span>
+<span class="r16">╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯</span>
+</code></pre>
+</body>
+</html>

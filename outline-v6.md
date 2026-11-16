@@ -2,6 +2,7 @@
 
 AWS re:Invent 2026 · Chalk talk · 60 min · 2 speakers · Level 300–400
 **v6** (2026-10-29) — v5.1 + the demo is built and rehearsed: Part 7 now uses the measured numbers from `demo/RUNBOOK.md` instead of placeholders; two real stories from our benchmark (Nova Micro prompt, judge rubric) back up Parts 3 and 5; new prepared answers for the questions the demo invites (routed 88% vs a 90 floor; "50 requests prove nothing"); prep checklist shows status.
+**v6, 2026-10-31 addition** — Part 9 gets a discussion segment "Who judges the judge? What does judging cost?" with Drawing 7b (`board/d7b-judge.png`) and prepared answers 15–20, from the evaluation reasoning in `DISCUSSION.md` / `DECISIONS.md` 15–21.
 v5.1 — board drawings as images (`board/*.png`, source `make_drawings.py`) · v4 (reviewed 3 rounds by gpt-5.6-sol: READY) + speaker decisions of 2026-10-15: no unsourced "~80%" claim; accurate title on the intro slide.
 
 Conventions
@@ -42,7 +43,7 @@ Conventions
 | 6 | 0:34–0:40 | Runtime: route or cascade | B | Drawing 6 | "p95 budget 1 s: route or cascade?" |
 | 7 | 0:40–0:47 | **LIVE DEMO** | B drives, A narrates | Laptop | "Guess the saving" before the run |
 | 8 | 0:47–0:50 | AWS reference architecture | B | Labels on Drawing 6 | "Where would this break in your account?" |
-| 9 | 0:50–0:55 | Day 90: stay inside the floor | A | Drawing 7 | "Name a production failure mode" |
+| 9 | 0:50–0:55 | Day 90: stay inside the floor + who judges the judge | A (B draws D7b) | Drawings 7, 7b | "Name a production failure mode" or "Answering or checking: which costs more?" |
 | 10 | 0:55–1:00 | Close + questions | A | Circle the floor | Open questions |
 
 ~40 min scripted, ~20 min of audience time spread across all parts.
@@ -52,7 +53,7 @@ Conventions
 
 ![Board plan](board/board-plan.png)
 
-Pre-draw before the session: the title, the four column dividers, the EMPTY 3×3 grid for D5 (row and column labels only). Everything else is drawn live. Max 5–6 boxes per drawing.
+Pre-draw before the session: the title, the five column dividers, the EMPTY 3×3 grid for D5 (row and column labels only). Everything else is drawn live. Max 5–6 boxes per drawing. Columns follow the talk: D1 + D2 · D3 + D4 · D5 (whole column) · D6 + D8 underneath · D7 + D7b.
 
 ---
 
@@ -333,7 +334,7 @@ Rehearsal result (2026-10-15, Decider 2B on an M1 Pro, Bedrock us-east-1, 50 syn
 
 **What we're solving:** the policy is right on day 1 and quietly wrong on day 90 — traffic changes, models change.
 
-**Drawing 7 — the loop** (under Drawing 6)
+**Drawing 7 — the loop** (column 5, top half)
 
 ![Drawing 7](board/d7-day90.png)
 
@@ -346,7 +347,36 @@ _Grey numbered circles = stroke order. Grey text = notes for you, not drawn._
 - "**Rollout**: new candidates run in shadow on live traffic first. A new policy goes out gradually with AppConfig deployment strategies and rolls back automatically on alarm. Policy changes are reviewed — the floor owner signs."
 - "**Versions**: every routing decision can be traced back to the data, rubric, judge, model+prompt and policy that approved it. That's your audit answer."
 
-❓ "Name a production failure mode we haven't covered." (Write good ones on the parking lot.)
+❓ "Name a production failure mode we haven't covered." (Write good ones on the parking lot.) If short on time, skip this question: the D7b discussion below replaces it.
+
+### Discussion: Who judges the judge? What does judging cost? (inside Part 9, ≈ 3 min, B draws D7b, A asks)
+
+**What we're solving:** Drawing 7 says "sample live traffic, judge it". The dynamic router (work in progress, DECISIONS.md 8–9 and 17–21) goes one step further: it learns a confidence threshold *per request type* from a judge that scores a sample of live answers. An L300 room will ask two questions right away: **what does all that judging cost**, and **who checks the judge**? We raise them ourselves. Reasoning: `DISCUSSION.md`.
+
+**Drawing 7b — who judges the judge** (column 5, under Drawing 7)
+
+![Drawing 7b](board/d7b-judge.png)
+
+_Grey numbered circles = stroke order. Grey text = notes for you, not drawn. No numbers on this drawing except the ~5% random share, which is a design choice, not a result._
+
+✏️ B draws, A plays the skeptic in the room's place:
+
+1. "Decider → Nova Micro $ / Opus 5.5 $$$ → answer" — 🎤 "Same router as Drawing 6. The difference: the threshold per request type isn't fixed after calibration. It moves with what a judge says about live answers."
+2. "judge which?" — 🎤 "We can't judge everything, so we pick. The Decider can choose *which* answers to send to the judge, the least confident ones. But that has a blind spot: a request the Decider is confidently wrong about never gets judged. Picture a burst of hard math questions classified as easy and sent to Nova Micro: nobody looks, the threshold never moves. So on top of the filter, about 5% of answers are judged at random, and each judgement is weighted by the inverse of its chance of being drawn when we compute quality." If our burst test shows the threshold still doesn't move, the filter goes.
+3. "cheap judge — other family — sees Q + A → learning signal → threshold per type" — 🎤 "The learning signal comes from a *second*, cheap model, not from the Decider. Why not the Decider? It decides *before* any answer exists. If it also judged, it would learn from its own predictions: when it wrongly calls a request easy, it would also wrongly accept the cheap answer, and the error never shows up. So the learning judge must see question *and* answer, and come from a different base, ideally a different model family, so its mistakes are independent of the Decider's."
+4. "GPT-5.6 Sol — reference grader — dashed line: agreement per type, on a sample" + blue "below a bar fixed in advance → no dynamic routing for that type" — 🎤 "Who judges the cheap judge? GPT-5.6 Sol, from a different family than both Nova Micro and Opus 5.5, so it doesn't favour its own family. It gives the final score, and on a sample we measure how often the cheap judge agrees with it, per request type. We fix the bar before the run, say 85%. Below it, that request type isn't routed dynamically, and we tell you which types those are." (Blue: the bar is a human decision, like the floor. The reference grader itself is checked against human annotations before the full run.)
+5. Red box "judge cost counts in total cost" — 🎤 "And the uncomfortable one: judging costs money. In our first simulation, with a fake judge, judging cost more than answering. That's a simulation, not a result, but it changed the design. So every strategy pays for its own judgements, the static router pays for its calibration once, and our charts split answer cost from judge cost. If the judge eats the saving, the saving isn't real."
+
+❓ "Which costs more per day in your system: answering, or checking the answers?" (Take 2–3 answers, then stroke 5.)
+
+**Which story we tell on stage — decided by the real run, not by us** (from `DISCUSSION.md` §7):
+1. **Cheap judge for learning**, the expensive judge (GPT-5.6 Sol) for grading and for validating the cheap one. Closest to production. *Current plan.*
+2. **Fewer judgements** (5–10%), accepting a slower reaction to traffic shifts, and saying so.
+3. **Change the message**: the dynamic router isn't about saving money but about holding up when traffic shifts; its evaluation cost is the price of that safety. Weaker story, but true.
+
+Rules for this segment: SIMULATED numbers are never quoted as results and never written on the board or a slide; the quality floor is a target the router is held to and measured against, never "guaranteed"; agreement per request type and the answer-vs-judge cost split come from the real run **[YOUR DATA]**.
+
+Timing: this takes the ≈ 3 min of Part 9's room question. If late, skip the drawing and keep prepared answers 15–20 for Q&A.
 
 ---
 
@@ -363,7 +393,7 @@ Then clear the parking lot and take open questions until time.
 
 ## Final board (what the photo should look like at 1:00)
 
-The board at 1:00 = the board plan (top of this file) with Drawings 1–7 in their zones. Photograph it at rehearsal.
+The board at 1:00 = the board plan (top of this file) with Drawings 1–7 and 7b in their zones. Photograph it at rehearsal.
 
 ---
 
@@ -383,6 +413,12 @@ The board at 1:00 = the board plan (top of this file) with Drawings 1–7 in the
 12. **"What does the eval pipeline cost?"** — "Human labeling plus judge runs on a few thousand examples — a one-off cost per benchmark cycle, small next to a monthly saving on production traffic. **[YOUR DATA: your actual eval cost]**"
 13. **"Your routed demo scored 88%. Isn't that below your 90% floor?"** — "Floors are per slice, not on the blended average. The gap is mostly the reasoning slice, which is pinned to Sonnet anyway — Sonnet itself only passed 3 of 6 there. And all-Sonnet scored 90% on the same set: the routed run lost one request out of 50."
 14. **"By your own rule, 50 requests prove nothing."** — "Correct, and we said so on stage. The demo shows the mechanism and measures cost and latency, which don't need a confidence bound. Approving a policy needs a few hundred held-out examples per slice."
+15. **"How much of the saving does the judge eat?"** — "We count it in, so you can see it: every strategy pays for its own judgements, the static router pays for calibration once, and the charts split answer cost from judge cost. **[YOUR DATA: answer vs judge cost from the real run]**. In our first simulation, with a fake judge, judging cost more than answering. That's why the learning signal comes from a cheap judge, and the expensive judge only grades and checks it on a sample. If the judge still eats the saving, we'll say so."
+16. **"Why not let the router judge itself?"** — "Because it's circular. The Decider decides before any answer exists, so it can't tell whether an answer is right. If it learned from itself, every time it wrongly called a request easy it would also accept the cheap model's wrong answer, and the threshold would never move. The learning judge has to see the answer and make mistakes independent of the Decider's: different base, ideally a different model family."
+17. **"How do you know the cheap judge is right?"** — "We don't assume it. On a sample, per request type, we measure how often it agrees with the reference grader, GPT-5.6 Sol, and with the labels. The bar is fixed before the run, for example 85%. Below it, that request type isn't routed dynamically, and the agreement rates go on the slide. The reference grader is itself checked against human annotations first."
+18. **"If the Decider picks which answers get judged, doesn't it hide its own mistakes?"** — "Yes, that's the blind spot: confidently wrong requests are never judged. So about 5% of answers are judged at random on top of the filter, weighted by the inverse of their chance of being drawn. We test it with a burst of hard requests confidently classified as easy; if the threshold doesn't move, the filter goes."
+19. **"Why GPT-5.6 Sol as the reference? Isn't that just another bias?"** — "Every judge has biases; the one we can control is family bias. GPT-5.6 Sol is unrelated to both Nova Micro and Opus 5.5, so it has no own-family answers to favour. It's validated against human annotations before the full run, and its price is a promotional one we re-check."
+20. **"So the dynamic router guarantees the floor?"** — "No. The floor is a target the router is held to and measured against, per request type, with a lower bound. In our first simulated tuning it didn't reach the floor with the current threshold cap, so we're changing the cap. The real run decides whether the claim is 'cheaper at the floor', 'cheaper with slower reaction', or 'safer under traffic shifts, at a price'."
 
 ---
 

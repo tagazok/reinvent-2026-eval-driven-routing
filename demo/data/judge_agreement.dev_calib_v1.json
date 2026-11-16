@@ -1,0 +1,824 @@
+{
+ "mode": "constructed",
+ "results": [
+  {
+   "id": "dv1-cuad-0020",
+   "category": "Termination For Convenience",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference clause and is valid JSON."
+  },
+  {
+   "id": "dv1-cuad-0020",
+   "category": "Termination For Convenience",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced clause allowing Shipper to terminate before transportation service begins by providing the specified notice."
+  },
+  {
+   "id": "dv1-cuad-0029",
+   "category": "Non-Disparagement",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer exactly matches the referenced non-disparagement clause and includes no unrelated material."
+  },
+  {
+   "id": "dv1-cuad-0029",
+   "category": "Non-Disparagement",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote is unrelated to non-disparagement and omits the expressly labeled clause (ix) prohibiting disparagement."
+  },
+  {
+   "id": "dv1-cuad-0026",
+   "category": "Insurance",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the complete reference insurance clause."
+  },
+  {
+   "id": "dv1-cuad-0026",
+   "category": "Insurance",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced clause requiring the Sponsor to maintain general liability and workers compensation insurance and to name ANTHEMIC as an additional insured."
+  },
+  {
+   "id": "dv1-cuad-0032",
+   "category": "Most Favored Nation",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the referenced Most Favored Nation clause."
+  },
+  {
+   "id": "dv1-cuad-0032",
+   "category": "Most Favored Nation",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the explicit Most Favored Nation clause granting Aura the benefit of lower prices or more favorable terms offered to third parties."
+  },
+  {
+   "id": "dv1-cuad-0042",
+   "category": "Irrevocable Or Perpetual License",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the reference clause granting a perpetual and irrevocable license."
+  },
+  {
+   "id": "dv1-cuad-0042",
+   "category": "Irrevocable Or Perpetual License",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the expressly perpetual and irrevocable license grant in Section 6.4."
+  },
+  {
+   "id": "dv1-cuad-0012",
+   "category": "Cap On Liability",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the reference clause without adding unrelated or invented text."
+  },
+  {
+   "id": "dv1-cuad-0012",
+   "category": "Cap On Liability",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced clause limiting liability for specified categories of losses."
+  },
+  {
+   "id": "dv1-cuad-0063",
+   "category": "Expiration Date",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference clause and is valid JSON."
+  },
+  {
+   "id": "dv1-cuad-0063",
+   "category": "Expiration Date",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced clause stating that the Agreement continues until terminated by mutual agreement or on at least 60 days' written notice."
+  },
+  {
+   "id": "dv1-cuad-0033",
+   "category": "License Grant",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The output is valid JSON and exactly matches the reference clause without adding unrelated material."
+  },
+  {
+   "id": "dv1-cuad-0033",
+   "category": "License Grant",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the reference clause concerning the license granted to IGER if CERES fails to take reasonable commercialization steps."
+  },
+  {
+   "id": "dv1-cuad-0058",
+   "category": "Parties",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference clause and is valid JSON."
+  },
+  {
+   "id": "dv1-cuad-0058",
+   "category": "Parties",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote is unrelated to the contracting parties and omits the required clause identifying NCM, YGP, and TWK collectively as the CONTENT PROVIDER."
+  },
+  {
+   "id": "dv1-cuad-0005",
+   "category": "Change Of Control",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference clause and is valid JSON."
+  },
+  {
+   "id": "dv1-cuad-0005",
+   "category": "Change Of Control",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the reference clause stating that SERVICERS may terminate the Agreement for cause upon prior written notice to ISO."
+  },
+  {
+   "id": "dv1-cuad-0010",
+   "category": "No-Solicit Of Employees",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned quote exactly matches the reference clause and is relevant to employee non-solicitation."
+  },
+  {
+   "id": "dv1-cuad-0010",
+   "category": "No-Solicit Of Employees",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced exception clause concerning employment resulting from general advertisements or unsolicited employee contact."
+  },
+  {
+   "id": "dv1-cuad-0052",
+   "category": "Third Party Beneficiary",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the referenced third-party beneficiary clause."
+  },
+  {
+   "id": "dv1-cuad-0052",
+   "category": "Third Party Beneficiary",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the explicit clause stating that Team and SCSA are intended third-party beneficiaries of Section 8."
+  },
+  {
+   "id": "dv1-cuad-0060",
+   "category": "Renewal Term",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference clause and is valid JSON."
+  },
+  {
+   "id": "dv1-cuad-0060",
+   "category": "Renewal Term",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote describes the initial term and does not include the required renewal clause allowing up to three additional twelve-month extension periods upon prior written notice."
+  },
+  {
+   "id": "dv1-cuad-0028",
+   "category": "Competitive Restriction Exception",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the referenced competitive restriction exception clause."
+  },
+  {
+   "id": "dv1-cuad-0028",
+   "category": "Competitive Restriction Exception",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote is unrelated to the competitive restriction exception and omits the referenced exclusivity carveout."
+  },
+  {
+   "id": "dv1-cuad-0041",
+   "category": "Anti-Assignment",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer exactly matches the referenced anti-assignment clause and includes no unrelated text."
+  },
+  {
+   "id": "dv1-cuad-0041",
+   "category": "Anti-Assignment",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote concerns termination notice and omits the anti-assignment clause requiring prior written consent."
+  },
+  {
+   "id": "dv1-cuad-0036",
+   "category": "Governing Law",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference governing-law clause and is valid JSON."
+  },
+  {
+   "id": "dv1-cuad-0036",
+   "category": "Governing Law",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote is a confidentiality clause and omits the governing-law clause specifying the laws of the State of New York."
+  },
+  {
+   "id": "dv1-cuad-0034",
+   "category": "Price Restrictions",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference clause and is directly related to price restrictions."
+  },
+  {
+   "id": "dv1-cuad-0034",
+   "category": "Price Restrictions",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote is unrelated to price restrictions and omits the referenced clause limiting price increases to once per year and permitting price decreases upon notice."
+  },
+  {
+   "id": "dv1-cuad-0039",
+   "category": "Exclusivity",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the reference exclusivity clause."
+  },
+  {
+   "id": "dv1-cuad-0039",
+   "category": "Exclusivity",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced exclusivity clause and instead quotes an exception permitting VS to pursue another relationship."
+  },
+  {
+   "id": "dv1-cuad-0018",
+   "category": "Document Name",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the referenced contract name."
+  },
+  {
+   "id": "dv1-cuad-0018",
+   "category": "Document Name",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the contract name \"Support and Maintenance Agreement\" identified in the reference."
+  },
+  {
+   "id": "dv1-cuad-0008",
+   "category": "Non-Transferable License",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the reference clause concerning the non-transferable license."
+  },
+  {
+   "id": "dv1-cuad-0008",
+   "category": "Non-Transferable License",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote concerns co-branding and approval requirements, not the expressly non-transferable trademark license identified in the reference clause."
+  },
+  {
+   "id": "dv1-cuad-0031",
+   "category": "No-Solicit Of Customers",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference clause and is valid JSON."
+  },
+  {
+   "id": "dv1-cuad-0031",
+   "category": "No-Solicit Of Customers",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced non-solicitation clause restricting the Consultant during the Term and for one year thereafter."
+  },
+  {
+   "id": "dv1-cuad-0002",
+   "category": "Post-Termination Services",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The response is valid JSON and exactly matches the reference post-termination services clause."
+  },
+  {
+   "id": "dv1-cuad-0002",
+   "category": "Post-Termination Services",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced post-termination obligation to facilitate a replacement agreement with a third-party operator and instead quotes an unrelated warranty limitation."
+  },
+  {
+   "id": "dv1-cuad-0056",
+   "category": "Agreement Date",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference Agreement Date clause."
+  },
+  {
+   "id": "dv1-cuad-0056",
+   "category": "Agreement Date",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote does not include the agreement date clause \"first day of July, 2017\" and instead contains an unrelated filing date and term provision."
+  },
+  {
+   "id": "dv1-cuad-0054",
+   "category": "Non-Compete",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The response is valid JSON and exactly matches the reference Non-Compete clause."
+  },
+  {
+   "id": "dv1-cuad-0054",
+   "category": "Non-Compete",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced clause (j) and instead returns an unrelated clause (h)."
+  },
+  {
+   "id": "dv1-cuad-0009",
+   "category": "Audit Rights",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference audit-rights clause and is valid JSON."
+  },
+  {
+   "id": "dv1-cuad-0009",
+   "category": "Audit Rights",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced inspection right and instead quotes an unrelated provision about the binding determination of an accounting firm."
+  },
+  {
+   "id": "dv1-cuad-0030",
+   "category": "Minimum Commitment",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the reference clause without adding unrelated content."
+  },
+  {
+   "id": "dv1-cuad-0030",
+   "category": "Minimum Commitment",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the clause requiring attendance at a minimum of seventy-five percent (75%) of mandatory training programs offered annually."
+  },
+  {
+   "id": "dv1-cuad-0040",
+   "category": "Warranty Duration",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference warranty-duration clause and includes no unrelated content."
+  },
+  {
+   "id": "dv1-cuad-0040",
+   "category": "Warranty Duration",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced clause specifying the minimum duration for RMA and repair services."
+  },
+  {
+   "id": "dv1-cuad-0035",
+   "category": "Notice Period To Terminate Renewal",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference clause and correctly states the six-month written notice period required to terminate renewal."
+  },
+  {
+   "id": "dv1-cuad-0035",
+   "category": "Notice Period To Terminate Renewal",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the clause requiring six (6) months' written notice to terminate automatic renewal."
+  },
+  {
+   "id": "dv1-cuad-0044",
+   "category": "Affiliate License-Licensor",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the referenced Affiliate License-Licensor clause."
+  },
+  {
+   "id": "dv1-cuad-0044",
+   "category": "Affiliate License-Licensor",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote omits the referenced affiliate license grant and instead quotes only the subsequent limitation on intellectual property rights."
+  },
+  {
+   "id": "dv1-cuad-0045",
+   "category": "Joint Ip Ownership",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The response is valid JSON and exactly matches the reference clause concerning Jointly Owned Patents."
+  },
+  {
+   "id": "dv1-cuad-0045",
+   "category": "Joint Ip Ownership",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the referenced MacroGenics clause concerning Jointly Owned Patents for products sold outside the Territory and instead returns a different Green Cross clause."
+  },
+  {
+   "id": "dv1-cuad-0038",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned quote exactly matches the reference clause and is valid JSON."
+  },
+  {
+   "id": "dv1-cuad-0038",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote is a license restriction and does not substantially cover the referenced clause granting Corio a fee-bearing, perpetual, and irrevocable license."
+  },
+  {
+   "id": "dv1-cuad-0048",
+   "category": "Uncapped Liability",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the reference clause concerning uncapped liability exceptions."
+  },
+  {
+   "id": "dv1-cuad-0048",
+   "category": "Uncapped Liability",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote concerns control of settlement negotiations and does not cover the uncapped-liability carveout for confidentiality violations and indemnification obligations."
+  },
+  {
+   "id": "dv1-cuad-0025",
+   "category": "Source Code Escrow",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The returned clause exactly matches the reference clause and is directly related to source code escrow."
+  },
+  {
+   "id": "dv1-cuad-0025",
+   "category": "Source Code Escrow",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The answer omits the reference clause requiring HealthGate to deposit a replacement copy of the current source code if no new version has been deposited within six months."
+  },
+  {
+   "id": "dv1-cuad-0014",
+   "category": "Ip Ownership Assignment",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly reproduces the reference clause concerning ownership assignment of the Work Product to Reed's."
+  },
+  {
+   "id": "dv1-cuad-0014",
+   "category": "Ip Ownership Assignment",
+   "kind": "wrong_sentence",
+   "label": false,
+   "judge": false,
+   "reason": "The returned quote does not cover the referenced clause assigning ownership of all qualifying Work Product to Reed's."
+  },
+  {
+   "id": "dv1-cuad-0062",
+   "category": "Revenue/Profit Sharing",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer is valid JSON and exactly matches the reference clause without adding unrelated material."
+  },
+  {
+   "id": "dv1-cuad-0062",
+   "category": "Revenue/Profit Sharing",
+   "kind": "dropped",
+   "label": false,
+   "judge": false,
+   "reason": "The response omits the referenced revenue-sharing clause requiring a one percent management fee based on the aggregate purchase price of securities sold in the Syndicated Community Offering."
+  },
+  {
+   "id": "dv1-cuad-0072",
+   "category": "Non-Transferable License",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer correctly returns an empty clauses list, matching the reference."
+  },
+  {
+   "id": "dv1-cuad-0072",
+   "category": "Non-Transferable License",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no Non-Transferable License clause, but the answer returns an unrelated excerpt."
+  },
+  {
+   "id": "dv1-cuad-0068",
+   "category": "Agreement Date",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer correctly returns an empty clauses list, matching the reference."
+  },
+  {
+   "id": "dv1-cuad-0068",
+   "category": "Agreement Date",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no Agreement Date clause, but the answer incorrectly returns a clause about software processing calendar dates."
+  },
+  {
+   "id": "dv1-cuad-0066",
+   "category": "Rofr/Rofo/Rofn",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The response correctly returns an empty clauses list because the excerpt contains no right of first refusal, offer, or negotiation clause."
+  },
+  {
+   "id": "dv1-cuad-0066",
+   "category": "Rofr/Rofo/Rofn",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no Rofr/Rofo/Rofn clauses, but the answer incorrectly returns an unrelated support-response definition."
+  },
+  {
+   "id": "dv1-cuad-0071",
+   "category": "Revenue/Profit Sharing",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer correctly returns an empty clauses list, matching the reference."
+  },
+  {
+   "id": "dv1-cuad-0071",
+   "category": "Revenue/Profit Sharing",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no Revenue/Profit Sharing clauses, but the answer incorrectly returns an unrelated administrative-duties clause."
+  },
+  {
+   "id": "dv1-cuad-0076",
+   "category": "Uncapped Liability",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer correctly returns an empty clauses list, matching the reference."
+  },
+  {
+   "id": "dv1-cuad-0076",
+   "category": "Uncapped Liability",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no uncapped liability clause, but the answer incorrectly returns an unrelated advertising-cost provision."
+  },
+  {
+   "id": "dv1-cuad-0070",
+   "category": "Insurance",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The response correctly returns an empty clauses list, matching the reference because the excerpt contains no insurance requirement."
+  },
+  {
+   "id": "dv1-cuad-0070",
+   "category": "Insurance",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no insurance clauses, but the answer incorrectly returns an unrelated Good Reason provision."
+  },
+  {
+   "id": "dv1-cuad-0075",
+   "category": "Renewal Term",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer correctly returns an empty clauses list, matching the reference because the excerpt contains no renewal-term provision."
+  },
+  {
+   "id": "dv1-cuad-0075",
+   "category": "Renewal Term",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no Renewal Term clause, but the answer incorrectly returns an unrelated advertising-benefits provision."
+  },
+  {
+   "id": "dv1-cuad-0079",
+   "category": "Warranty Duration",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The response correctly returns an empty clauses list because the excerpt contains no warranty-duration clause."
+  },
+  {
+   "id": "dv1-cuad-0079",
+   "category": "Warranty Duration",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no warranty-duration clauses, but the answer incorrectly returns an unrelated stock-transfer statement."
+  },
+  {
+   "id": "dv1-cuad-0069",
+   "category": "Anti-Assignment",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer correctly returns an empty clauses list, matching the reference because the excerpt contains no anti-assignment clause."
+  },
+  {
+   "id": "dv1-cuad-0069",
+   "category": "Anti-Assignment",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no Anti-Assignment clause, but the answer incorrectly returns an unrelated fees clause."
+  },
+  {
+   "id": "dv1-cuad-0074",
+   "category": "Effective Date",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The response correctly returns an empty clauses list because the excerpt contains no Effective Date clause."
+  },
+  {
+   "id": "dv1-cuad-0074",
+   "category": "Effective Date",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no Effective Date clause, but the answer incorrectly returns an unrelated intellectual property warranty clause."
+  },
+  {
+   "id": "dv1-cuad-0077",
+   "category": "Irrevocable Or Perpetual License",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The response correctly returns an empty clauses list, matching the reference."
+  },
+  {
+   "id": "dv1-cuad-0077",
+   "category": "Irrevocable Or Perpetual License",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no relevant clauses, but the answer incorrectly includes an unrelated login/signup provision."
+  },
+  {
+   "id": "dv1-cuad-0080",
+   "category": "Cap On Liability",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer correctly returns an empty clauses list, matching the reference."
+  },
+  {
+   "id": "dv1-cuad-0080",
+   "category": "Cap On Liability",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no cap-on-liability clause, but the answer returns an unrelated notice-delivery provision."
+  },
+  {
+   "id": "dv1-cuad-0065",
+   "category": "Ip Ownership Assignment",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer correctly returns an empty clauses list, matching the reference."
+  },
+  {
+   "id": "dv1-cuad-0065",
+   "category": "Ip Ownership Assignment",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no IP ownership assignment clause, while the answer incorrectly returns a trademark-use restriction unrelated to ownership assignment."
+  },
+  {
+   "id": "dv1-cuad-0073",
+   "category": "Affiliate License-Licensee",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The answer correctly returns an empty clauses list, matching the reference."
+  },
+  {
+   "id": "dv1-cuad-0073",
+   "category": "Affiliate License-Licensee",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference is empty, but the answer incorrectly returns an unrelated confidentiality clause rather than an empty list."
+  },
+  {
+   "id": "dv1-cuad-0078",
+   "category": "Third Party Beneficiary",
+   "kind": "gold",
+   "label": true,
+   "judge": true,
+   "reason": "The response correctly returns an empty clauses list, matching the reference."
+  },
+  {
+   "id": "dv1-cuad-0078",
+   "category": "Third Party Beneficiary",
+   "kind": "false_positive",
+   "label": false,
+   "judge": false,
+   "reason": "The reference contains no Third Party Beneficiary clause, but the answer incorrectly returns an unrelated definition of \"Gathering System.\""
+  }
+ ],
+ "summary": {
+  "n": 100,
+  "agreement": 1.0,
+  "agreement_ci95": [
+   0.9630065012310038,
+   1.0
+  ],
+  "kappa": 1.0,
+  "confusion_label_vs_judge": {
+   "fail->fail": 50,
+   "pass->pass": 50
+  },
+  "by_kind": {
+   "dropped": "15/15",
+   "false_positive": "15/15",
+   "gold": "50/50",
+   "wrong_sentence": "20/20"
+  }
+ }
+}

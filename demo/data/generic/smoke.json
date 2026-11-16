@@ -1,0 +1,600 @@
+{
+ "item": "dv1-gsm8-0001",
+ "at": "2026-10-31T23:06:59+0100",
+ "cells": {
+  "nova-micro:none": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 1500,
+     "temperature": 0
+    },
+    {}
+   ],
+   "in": 154,
+   "out": 9,
+   "cost_usd": 6.650000000000001e-06,
+   "latency_ms": 2445.3,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": false,
+   "text": "Final answer: 1200"
+  },
+  "gpt-5.6-luna:none": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 1500
+    },
+    {
+     "reasoning": {
+      "effort": "none"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 52,
+   "cost_usd": 9.4e-05,
+   "latency_ms": 684.1,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Increase over 9 years: \\(150 \\times 9 = 1{,}350\\)\n\nTotal: \\(550 + 1{,}350 = 1{,}900\\)\n\nFinal answer: 1900 chickens"
+  },
+  "gpt-5.6-luna:low": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 3000
+    },
+    {
+     "reasoning": {
+      "effort": "low"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 51,
+   "cost_usd": 9.279999999999999e-05,
+   "latency_ms": 666.0,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 1,900 chickens.\n\nFinal answer: 1900"
+  },
+  "gpt-5.6-luna:medium": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 6000
+    },
+    {
+     "reasoning": {
+      "effort": "medium"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 52,
+   "cost_usd": 9.4e-05,
+   "latency_ms": 641.5,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 1,900\n\nFinal answer: 1900"
+  },
+  "gpt-5.6-luna:high": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 12000
+    },
+    {
+     "reasoning": {
+      "effort": "high"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 59,
+   "cost_usd": 0.00010240000000000001,
+   "latency_ms": 745.5,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 1,900 chickens.\n\nFinal answer: 1900"
+  },
+  "gpt-6-luna:none": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 1500
+    },
+    {
+     "reasoning": {
+      "effort": "none"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 48,
+   "cost_usd": 3.98e-05,
+   "latency_ms": 787.2,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "In 9 years, the number will increase by \\(150 \\times 9 = 1{,}350\\). Adding that to 550 gives **1,900 chickens**.\n\nFinal answer: 1900"
+  },
+  "gpt-6-luna:low": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 3000
+    },
+    {
+     "reasoning": {
+      "effort": "low"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 62,
+   "cost_usd": 4.68e-05,
+   "latency_ms": 890.1,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "After 9 years, Michael will have 550 + (150 \u00d7 9) = 1,900 chickens.\n\nFinal answer: 1,900 chickens"
+  },
+  "gpt-6-luna:medium": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 6000
+    },
+    {
+     "reasoning": {
+      "effort": "medium"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 63,
+   "cost_usd": 4.73e-05,
+   "latency_ms": 847.3,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "After 9 years: 550 + (150 \u00d7 9) = 1,900 chickens.\n\nFinal answer: 1900"
+  },
+  "gpt-6-luna:high": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 12000
+    },
+    {
+     "reasoning": {
+      "effort": "high"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 63,
+   "cost_usd": 4.73e-05,
+   "latency_ms": 1030.2,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "After 9 years, Michael will have 550 + (150 \u00d7 9) = 1,900 chickens.\n\nFinal answer: 1900"
+  },
+  "haiku-4.5:off": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 1500,
+     "temperature": 0
+    },
+    {}
+   ],
+   "in": 163,
+   "out": 95,
+   "cost_usd": 0.000638,
+   "latency_ms": 1210.8,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "To find the number of chickens after 9 years:\n\nStarting number: 550 chickens\nAnnual increase: 150 chickens\nTime period: 9 years\n\nTotal increase over 9 years = 150 \u00d7 9 = 1,350 chickens\n\nFinal number = 550 + 1,350 = 1,900 chickens\n\nFinal answer: 1,900"
+  },
+  "haiku-4.5:budget_1024": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 2524
+    },
+    {
+     "thinking": {
+      "type": "enabled",
+      "budget_tokens": 1024
+     }
+    }
+   ],
+   "in": 193,
+   "out": 193,
+   "cost_usd": 0.001158,
+   "latency_ms": 1279.7,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "To find the total number of chickens after 9 years:\n\nCurrent chickens: 550\nAnnual increase: 150 chickens\nTime period: 9 years\n\nTotal increase over 9 years = 150 \u00d7 9 = 1,350 chickens\n\nTotal chickens after 9 years = 550 + 1,350 = 1,900 chickens\n\nFinal answer: 1,900"
+  },
+  "haiku-4.5:budget_4096": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 5596
+    },
+    {
+     "thinking": {
+      "type": "enabled",
+      "budget_tokens": 4096
+     }
+    }
+   ],
+   "in": 193,
+   "out": 384,
+   "cost_usd": 0.002113,
+   "latency_ms": 2253.1,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "# Chicken Farm Calculation\n\n**Starting chickens:** 550\n**Annual increase:** 150 chickens/year\n**Time period:** 9 years\n\n**Total increase over 9 years:**\n150 \u00d7 9 = 1,350 chickens\n\n**Total chickens after 9 years:**\n550 + 1,350 = 1,900\n\nFinal answer: 1,900"
+  },
+  "sonnet-5.5:low": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 3000
+    },
+    {
+     "output_config": {
+      "effort": "low"
+     }
+    }
+   ],
+   "in": 216,
+   "out": 64,
+   "cost_usd": 0.001072,
+   "latency_ms": 1200.4,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Each year adds 150 chickens, so after 9 years the increase is 9 \u00d7 150 = 1,350.\n\nTotal: 550 + 1,350 = 1,900\n\nFinal answer: 1900"
+  },
+  "sonnet-5.5:medium": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 6000
+    },
+    {
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   ],
+   "in": 216,
+   "out": 64,
+   "cost_usd": 0.001072,
+   "latency_ms": 1122.4,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Each year adds 150 chickens, so after 9 years the increase is 9 \u00d7 150 = 1,350.\n\nTotal = 550 + 1,350 = 1,900\n\nFinal answer: 1900"
+  },
+  "sonnet-5.5:high": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 12000
+    },
+    {
+     "output_config": {
+      "effort": "high"
+     }
+    }
+   ],
+   "in": 216,
+   "out": 74,
+   "cost_usd": 0.001172,
+   "latency_ms": 1227.2,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Each year adds 150 chickens, so over 9 years the farm gains 150 \u00d7 9 = 1,350 chickens.\n\nTotal after 9 years: 550 + 1,350 = 1,900\n\nFinal answer: 1900"
+  },
+  "gpt-5.6-terra:none": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 1500
+    },
+    {
+     "reasoning": {
+      "effort": "none"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 24,
+   "cost_usd": 0.000604,
+   "latency_ms": 629.8,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 1,900\n\nFinal answer: 1900"
+  },
+  "gpt-5.6-terra:low": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 3000
+    },
+    {
+     "reasoning": {
+      "effort": "low"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 51,
+   "cost_usd": 0.000928,
+   "latency_ms": 761.0,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 1,900\n\nFinal answer: 1900"
+  },
+  "gpt-5.6-terra:medium": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 6000
+    },
+    {
+     "reasoning": {
+      "effort": "medium"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 48,
+   "cost_usd": 0.000892,
+   "latency_ms": 820.6,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 1,900\n\nFinal answer: 1900"
+  },
+  "gpt-5.6-terra:high": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 12000
+    },
+    {
+     "reasoning": {
+      "effort": "high"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 50,
+   "cost_usd": 0.000916,
+   "latency_ms": 977.6,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 1,900\n\nFinal answer: 1900"
+  },
+  "opus-5.5:low": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 3000
+    },
+    {
+     "output_config": {
+      "effort": "low"
+     }
+    }
+   ],
+   "in": 216,
+   "out": 82,
+   "cost_usd": 0.0027544,
+   "latency_ms": 1658.4,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Michael gains 150 chickens a year, so over 9 years he gains 150 \u00d7 9 = 1,350 chickens.\n\nAdding these to his current flock gives 550 + 1,350 = 1,900 chickens.\n\nFinal answer: 1900"
+  },
+  "opus-5.5:medium": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 6000
+    },
+    {
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   ],
+   "in": 216,
+   "out": 85,
+   "cost_usd": 0.0028204000000000003,
+   "latency_ms": 1473.0,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Increase over 9 years: 150 \u00d7 9 = 1,350 chickens\n\nTotal after 9 years: 550 + 1,350 = 1,900 chickens\n\nFinal answer: 1900"
+  },
+  "opus-5.5:high": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 12000
+    },
+    {
+     "output_config": {
+      "effort": "high"
+     }
+    }
+   ],
+   "in": 216,
+   "out": 108,
+   "cost_usd": 0.0033264,
+   "latency_ms": 1741.9,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Michael gains 150 chickens per year, so over 9 years he gains 150 \u00d7 9 = 1,350 chickens.\n\nAdding these to his current 550 chickens gives 550 + 1,350 = 1,900 chickens.\n\nFinal answer: 1900"
+  },
+  "gpt-5.6-sol:none": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 1500
+    },
+    {
+     "reasoning": {
+      "effort": "none"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 52,
+   "cost_usd": 0.001672,
+   "latency_ms": 800.8,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Increase over 9 years: \\(150 \\times 9 = 1{,}350\\)\n\nTotal: \\(550 + 1{,}350 = 1{,}900\\)\n\nFinal answer: 1,900"
+  },
+  "gpt-5.6-sol:low": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 3000
+    },
+    {
+     "reasoning": {
+      "effort": "low"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 52,
+   "cost_usd": 0.001672,
+   "latency_ms": 837.9,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 1,900\n\nFinal answer: 1,900"
+  },
+  "gpt-5.6-sol:medium": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 6000
+    },
+    {
+     "reasoning": {
+      "effort": "medium"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 56,
+   "cost_usd": 0.001752,
+   "latency_ms": 870.4,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 550 + 1,350 = 1,900\n\nFinal answer: 1,900"
+  },
+  "gpt-5.6-sol:high": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 12000
+    },
+    {
+     "reasoning": {
+      "effort": "high"
+     }
+    }
+   ],
+   "in": 158,
+   "out": 51,
+   "cost_usd": 0.001652,
+   "latency_ms": 865.4,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "550 + (150 \u00d7 9) = 1,900 chickens.\n\nFinal answer: 1900"
+  }
+ }
+}

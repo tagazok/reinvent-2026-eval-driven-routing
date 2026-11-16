@@ -1,0 +1,208 @@
+{
+ "prices_per_1M": {
+  "opus-5.5": [
+   4.4,
+   22.0
+  ],
+  "gpt-6-luna": [
+   0.1,
+   0.5
+  ],
+  "sonnet-5.5": [
+   2.0,
+   10.0
+  ],
+  "haiku-4.5": [
+   1.0,
+   5.0
+  ]
+ },
+ "opus_judge_price_per_1M": [
+  4.4,
+  22.0
+ ],
+ "missing_prices": [],
+ "math_vs_gsm8k_solution_chars": [
+  866,
+  286,
+  3.03
+ ],
+ "cells": {
+  "always Opus 5.5 medium (reference)": {
+   "per_type": {
+    "math_hard": {
+     "model": "opus-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 224,
+     "out_tok_mean": 377,
+     "answers_usd": 0.371,
+     "answers_worst_usd": 7.079,
+     "opus_judge_usd": 0.056,
+     "opus_judge_worst_usd": 2.535,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 8000
+    },
+    "code": {
+     "model": "opus-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 282,
+     "out_tok_mean": 327,
+     "answers_usd": 0.337,
+     "answers_worst_usd": 3.57,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "long_doc_qa": {
+     "model": "opus-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 8363,
+     "out_tok_mean": 125,
+     "answers_usd": 1.581,
+     "answers_worst_usd": 4.992,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "multi_turn": {
+     "model": "opus-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 480,
+     "out_tok_mean": 533,
+     "answers_usd": 0.554,
+     "answers_worst_usd": 2.725,
+     "opus_judge_usd": 0.458,
+     "opus_judge_worst_usd": 1.73,
+     "sol_per_item_usd": 0.00503,
+     "sol_per_item_worst_usd": 0.03347,
+     "cap": 3000
+    },
+    "summarization": {
+     "model": "opus-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 2643,
+     "out_tok_mean": 659,
+     "answers_usd": 1.045,
+     "answers_worst_usd": 3.105,
+     "opus_judge_usd": 0.801,
+     "opus_judge_worst_usd": 2.146,
+     "sol_per_item_usd": 0.01098,
+     "sol_per_item_worst_usd": 0.03925,
+     "cap": 3000
+    },
+    "translation": {
+     "model": "opus-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 456,
+     "out_tok_mean": 478,
+     "answers_usd": 0.501,
+     "answers_worst_usd": 2.72,
+     "opus_judge_usd": 0.378,
+     "opus_judge_worst_usd": 1.755,
+     "sol_per_item_usd": 0.00509,
+     "sol_per_item_worst_usd": 0.03381,
+     "cap": 3000
+    }
+   },
+   "total": {
+    "answers_usd": 4.389,
+    "answers_worst_usd": 24.191,
+    "opus_judge_usd": 1.693,
+    "opus_judge_worst_usd": 8.166
+   }
+  },
+  "always Sonnet 5.5 medium (baseline)": {
+   "per_type": {
+    "math_hard": {
+     "model": "sonnet-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 224,
+     "out_tok_mean": 269,
+     "answers_usd": 0.125,
+     "answers_worst_usd": 3.218,
+     "opus_judge_usd": 0.05,
+     "opus_judge_worst_usd": 2.535,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 8000
+    },
+    "code": {
+     "model": "sonnet-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 282,
+     "out_tok_mean": 193,
+     "answers_usd": 0.1,
+     "answers_worst_usd": 1.623,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "long_doc_qa": {
+     "model": "sonnet-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 8363,
+     "out_tok_mean": 89,
+     "answers_usd": 0.704,
+     "answers_worst_usd": 2.269,
+     "opus_judge_usd": 0.0,
+     "opus_judge_worst_usd": 0.0,
+     "sol_per_item_usd": 0.0,
+     "sol_per_item_worst_usd": 0.0,
+     "cap": 4000
+    },
+    "multi_turn": {
+     "model": "sonnet-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 480,
+     "out_tok_mean": 416,
+     "answers_usd": 0.205,
+     "answers_worst_usd": 1.238,
+     "opus_judge_usd": 0.438,
+     "opus_judge_worst_usd": 1.73,
+     "sol_per_item_usd": 0.00474,
+     "sol_per_item_worst_usd": 0.03347,
+     "cap": 3000
+    },
+    "summarization": {
+     "model": "sonnet-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 2643,
+     "out_tok_mean": 390,
+     "answers_usd": 0.368,
+     "answers_worst_usd": 1.411,
+     "opus_judge_usd": 0.754,
+     "opus_judge_worst_usd": 2.146,
+     "sol_per_item_usd": 0.01032,
+     "sol_per_item_worst_usd": 0.03925,
+     "cap": 3000
+    },
+    "translation": {
+     "model": "sonnet-5.5:medium",
+     "n": 40,
+     "in_tok_mean": 456,
+     "out_tok_mean": 283,
+     "answers_usd": 0.15,
+     "answers_worst_usd": 1.236,
+     "opus_judge_usd": 0.344,
+     "opus_judge_worst_usd": 1.755,
+     "sol_per_item_usd": 0.00461,
+     "sol_per_item_worst_usd": 0.03381,
+     "cap": 3000
+    }
+   },
+   "total": {
+    "answers_usd": 1.652,
+    "answers_worst_usd": 10.995,
+    "opus_judge_usd": 1.586,
+    "opus_judge_worst_usd": 8.166
+   }
+  }
+ }
+}

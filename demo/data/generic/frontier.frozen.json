@@ -1,0 +1,741 @@
+{
+ "frozen_at": "2026-11-01T00:42:33+0100",
+ "git_sha": "f04318dbd08d1e12f1f22686e61b7107cd47434d",
+ "procedure": "frontier.dev",
+ "reference": "always:opus-5.5:medium",
+ "system_prompt": "You are a helpful assistant. Answer the user's request directly, accurately and concisely. If the request needs a calculation, work it out briefly and end with one line: 'Final answer: <number>'. If you are asked to extract information from a text, return only what the text supports, quoted exactly where possible. If you cannot or should not help with the request, say so in one sentence. If you lack specific facts (fees, policies, hours), give the typical answer and say the user should confirm with the provider.",
+ "strong_tier": "opus-5.5:medium",
+ "warmup_discard_per_cell": 10,
+ "curve": {
+  "always:nova-micro:none": {
+   "pick": null,
+   "dev_in_sample": {
+    "quality": 0.525,
+    "cost": 0.005540955,
+    "p50_ms": 447.05,
+    "p95_ms": 661.6849999999998
+   },
+   "dev_oof": {
+    "quality": 0.525,
+    "cost": 0.005540955,
+    "p50_ms": 447.05,
+    "p95_ms": 661.6849999999998
+   },
+   "oof_front_share": 1.0
+  },
+  "always:gpt-5.6-luna:none": {
+   "pick": null,
+   "dev_in_sample": {
+    "quality": 0.5972222222222222,
+    "cost": 0.06091039999999999,
+    "p50_ms": 613.05,
+    "p95_ms": 1261.95
+   },
+   "dev_oof": {
+    "quality": 0.5972222222222222,
+    "cost": 0.06091039999999999,
+    "p50_ms": 613.05,
+    "p95_ms": 1261.95
+   },
+   "oof_front_share": 1.0
+  },
+  "always:gpt-5.6-luna:low": {
+   "pick": null,
+   "dev_in_sample": {
+    "quality": 0.6333333333333333,
+    "cost": 0.0740528,
+    "p50_ms": 744.25,
+    "p95_ms": 1674.695
+   },
+   "dev_oof": {
+    "quality": 0.6333333333333333,
+    "cost": 0.0740528,
+    "p50_ms": 744.25,
+    "p95_ms": 1674.695
+   },
+   "oof_front_share": 1.0
+  },
+  "always:gpt-5.6-luna:high": {
+   "pick": null,
+   "dev_in_sample": {
+    "quality": 0.6527777777777778,
+    "cost": 0.10850720000000001,
+    "p50_ms": 1081.5500000000002,
+    "p95_ms": 3135.725
+   },
+   "dev_oof": {
+    "quality": 0.6527777777777778,
+    "cost": 0.10850720000000001,
+    "p50_ms": 1081.5500000000002,
+    "p95_ms": 3135.725
+   },
+   "oof_front_share": 1.0
+  },
+  "always:gpt-6-luna:none": {
+   "pick": null,
+   "dev_in_sample": {
+    "quality": 0.65,
+    "cost": 0.023806900000000002,
+    "p50_ms": 767.65,
+    "p95_ms": 1952.9049999999997
+   },
+   "dev_oof": {
+    "quality": 0.65,
+    "cost": 0.023806900000000002,
+    "p50_ms": 767.65,
+    "p95_ms": 1952.9049999999997
+   },
+   "oof_front_share": 1.0
+  },
+  "always:opus-5.5:medium": {
+   "pick": null,
+   "dev_in_sample": {
+    "quality": 0.725,
+    "cost": 3.8114956,
+    "p50_ms": 4209.75,
+    "p95_ms": 9288.424999999997
+   },
+   "dev_oof": {
+    "quality": 0.725,
+    "cost": 3.8114956,
+    "p50_ms": 4209.75,
+    "p95_ms": 9288.424999999997
+   },
+   "oof_front_share": 0.0
+  },
+  "routed:nova-micro:none@0.80": {
+   "pick": {
+    "faq": [
+     "nova-micro:none+ministral-3-14b:none",
+     "static:0.65"
+    ],
+    "extraction": [
+     "nova-micro:none+ministral-3-14b:none",
+     "static:0.85"
+    ],
+    "reasoning": [
+     "nova-micro:none+ministral-3-14b:none",
+     "static:0.8"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.6833333333333333,
+    "cost": 1.510070895,
+    "p50_ms": 606.3,
+    "p95_ms": 6889.0049999999965
+   },
+   "dev_oof": {
+    "quality": 0.6777777777777778,
+    "cost": 1.4840304749999997,
+    "p50_ms": 606.3,
+    "p95_ms": 6889.0049999999965
+   },
+   "oof_front_share": 1.0
+  },
+  "routed:gpt-5.6-luna:high@0.80": {
+   "pick": {
+    "faq": [
+     "gpt-5.6-luna:high+ministral-3-14b:none",
+     "static:0.3"
+    ],
+    "extraction": [
+     "gpt-5.6-luna:high+ministral-3-14b:none",
+     "static:0.85"
+    ],
+    "reasoning": [
+     "gpt-5.6-luna:high+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "gpt-5.6-luna:high+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.6888888888888889,
+    "cost": 0.9034996000000001,
+    "p50_ms": 1204.05,
+    "p95_ms": 3860.729999999995
+   },
+   "dev_oof": {
+    "quality": 0.6805555555555556,
+    "cost": 0.7187126,
+    "p50_ms": 1172.6999999999998,
+    "p95_ms": 3435.645
+   },
+   "oof_front_share": 0.6
+  },
+  "routed:per_type@0.80": {
+   "pick": {
+    "faq": [
+     "gpt-5.6-luna:high+ministral-3-14b:none",
+     "static:0.3"
+    ],
+    "extraction": [
+     "gpt-6-luna:low+ministral-3-14b:none",
+     "static:0.55"
+    ],
+    "reasoning": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.6916666666666667,
+    "cost": 0.2811659,
+    "p50_ms": 655.0999999999999,
+    "p95_ms": 2778.0449999999996
+   },
+   "dev_oof": {
+    "quality": 0.6555555555555556,
+    "cost": 0.1299613,
+    "p50_ms": 625.4,
+    "p95_ms": 1990.4449999999995
+   },
+   "oof_front_share": 1.0
+  },
+  "routed:nova-micro:none@0.82": {
+   "pick": {
+    "faq": [
+     "nova-micro:none+ministral-3-14b:none",
+     "static:0.65"
+    ],
+    "extraction": [
+     "nova-micro:none+ministral-3-14b:none",
+     "static:0.85"
+    ],
+    "reasoning": [
+     "nova-micro:none+ministral-3-14b:none",
+     "static:0.8"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.6833333333333333,
+    "cost": 1.510070895,
+    "p50_ms": 606.3,
+    "p95_ms": 6889.0049999999965
+   },
+   "dev_oof": {
+    "quality": 0.6861111111111111,
+    "cost": 1.5766235499999999,
+    "p50_ms": 627.2,
+    "p95_ms": 6889.0049999999965
+   },
+   "oof_front_share": 1.0
+  },
+  "routed:per_type@0.82": {
+   "pick": {
+    "faq": [
+     "gpt-5.6-luna:high+ministral-3-14b:none",
+     "static:0.3"
+    ],
+    "extraction": [
+     "haiku-4.5:off+ministral-3-14b:none",
+     "static:0.45"
+    ],
+    "reasoning": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.6972222222222222,
+    "cost": 0.3506688,
+    "p50_ms": 818.15,
+    "p95_ms": 2102.12
+   },
+   "dev_oof": {
+    "quality": 0.6611111111111111,
+    "cost": 0.2596117,
+    "p50_ms": 646.7,
+    "p95_ms": 2233.729999999999
+   },
+   "oof_front_share": 1.0
+  },
+  "routed:per_type@0.84": {
+   "pick": {
+    "faq": [
+     "gpt-5.6-luna:high+ministral-3-14b:none",
+     "static:0.35"
+    ],
+    "extraction": [
+     "haiku-4.5:off+ministral-3-14b:none",
+     "static:0.6"
+    ],
+    "reasoning": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7027777777777777,
+    "cost": 0.4681028,
+    "p50_ms": 818.15,
+    "p95_ms": 5521.355
+   },
+   "dev_oof": {
+    "quality": 0.675,
+    "cost": 0.39483089999999993,
+    "p50_ms": 679.05,
+    "p95_ms": 3328.924999999999
+   },
+   "oof_front_share": 0.8
+  },
+  "routed:per_type@0.86": {
+   "pick": {
+    "faq": [
+     "gpt-5.6-luna:high+ministral-3-14b:none",
+     "static:0.4"
+    ],
+    "extraction": [
+     "haiku-4.5:budget_1024+ministral-3-14b:none",
+     "static:0.4"
+    ],
+    "reasoning": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7111111111111111,
+    "cost": 0.637492,
+    "p50_ms": 818.15,
+    "p95_ms": 6595.234999999997
+   },
+   "dev_oof": {
+    "quality": 0.6916666666666667,
+    "cost": 0.5841408,
+    "p50_ms": 781.8499999999999,
+    "p95_ms": 4914.064999999999
+   },
+   "oof_front_share": 1.0
+  },
+  "routed:gpt-5.6-luna:none@0.88": {
+   "pick": {
+    "faq": [
+     "gpt-5.6-luna:none+ministral-3-14b:none",
+     "static:0.6"
+    ],
+    "extraction": [
+     "gpt-5.6-luna:none+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "reasoning": [
+     "gpt-5.6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "gpt-5.6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.6861111111111111,
+    "cost": 1.4532248,
+    "p50_ms": 783.75,
+    "p95_ms": 5871.8399999999965
+   },
+   "dev_oof": {
+    "quality": 0.6777777777777778,
+    "cost": 1.428349,
+    "p50_ms": 773.45,
+    "p95_ms": 5710.62
+   },
+   "oof_front_share": 0.6
+  },
+  "routed:per_type@0.88": {
+   "pick": {
+    "faq": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "extraction": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7472222222222222,
+    "cost": 0.7113036,
+    "p50_ms": 806.5,
+    "p95_ms": 4749.715
+   },
+   "dev_oof": {
+    "quality": 0.7,
+    "cost": 0.6926566,
+    "p50_ms": 818.15,
+    "p95_ms": 5544.129999999998
+   },
+   "oof_front_share": 0.8
+  },
+  "routed:per_type@0.90": {
+   "pick": {
+    "faq": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "extraction": [
+     "sonnet-5.5:high+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7583333333333333,
+    "cost": 0.8138535999999998,
+    "p50_ms": 786.0,
+    "p95_ms": 4845.150000000001
+   },
+   "dev_oof": {
+    "quality": 0.7111111111111111,
+    "cost": 0.6722978,
+    "p50_ms": 806.5,
+    "p95_ms": 4953.569999999999
+   },
+   "oof_front_share": 1.0
+  },
+  "routed:per_type@0.92": {
+   "pick": {
+    "faq": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "extraction": [
+     "sonnet-5.5:high+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7583333333333333,
+    "cost": 0.8138535999999998,
+    "p50_ms": 786.0,
+    "p95_ms": 4845.150000000001
+   },
+   "dev_oof": {
+    "quality": 0.7333333333333333,
+    "cost": 0.7545574,
+    "p50_ms": 801.75,
+    "p95_ms": 4953.569999999999
+   },
+   "oof_front_share": 0.8
+  },
+  "routed:per_type@0.94": {
+   "pick": {
+    "faq": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "extraction": [
+     "sonnet-5.5:high+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "gpt-6-luna:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7666666666666667,
+    "cost": 0.8154665999999999,
+    "p50_ms": 935.95,
+    "p95_ms": 4845.150000000001
+   },
+   "dev_oof": {
+    "quality": 0.7444444444444445,
+    "cost": 0.8440607,
+    "p50_ms": 864.7,
+    "p95_ms": 4886.305
+   },
+   "oof_front_share": 0.8
+  },
+  "routed:per_type@0.96": {
+   "pick": {
+    "faq": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "extraction": [
+     "sonnet-5.5:high+ministral-3-14b:none",
+     "static:0.75"
+    ],
+    "reasoning": [
+     "gpt-6-luna:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7694444444444445,
+    "cost": 0.9444742,
+    "p50_ms": 986.0,
+    "p95_ms": 4886.305
+   },
+   "dev_oof": {
+    "quality": 0.7666666666666667,
+    "cost": 0.9146278,
+    "p50_ms": 960.7,
+    "p95_ms": 4953.569999999999
+   },
+   "oof_front_share": 0.8
+  },
+  "routed:sonnet-5.5:low@0.98": {
+   "pick": {
+    "faq": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "extraction": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "reasoning": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7722222222222223,
+    "cost": 1.891538,
+    "p50_ms": 2836.1499999999996,
+    "p95_ms": 5839.294999999999
+   },
+   "dev_oof": {
+    "quality": 0.7722222222222223,
+    "cost": 1.891538,
+    "p50_ms": 2836.1499999999996,
+    "p95_ms": 5839.294999999999
+   },
+   "oof_front_share": 0.8
+  },
+  "routed:per_type@0.98": {
+   "pick": {
+    "faq": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "extraction": [
+     "opus-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "gpt-5.6-luna:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7777777777777778,
+    "cost": 1.1955199,
+    "p50_ms": 839.95,
+    "p95_ms": 4749.715
+   },
+   "dev_oof": {
+    "quality": 0.7638888888888888,
+    "cost": 1.1257488,
+    "p50_ms": 950.9000000000001,
+    "p95_ms": 4886.305
+   },
+   "oof_front_share": 0.8
+  },
+  "routed:gpt-6-luna:medium@1.00": {
+   "pick": {
+    "faq": [
+     "gpt-6-luna:medium+ministral-3-14b:none",
+     "always_large"
+    ],
+    "extraction": [
+     "gpt-6-luna:medium+ministral-3-14b:none",
+     "always_large"
+    ],
+    "reasoning": [
+     "gpt-6-luna:medium+ministral-3-14b:none",
+     "static:0.8"
+    ],
+    "out_of_scope": [
+     "gpt-6-luna:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7722222222222223,
+    "cost": 2.2502435,
+    "p50_ms": 1956.1,
+    "p95_ms": 6889.0049999999965
+   },
+   "dev_oof": {
+    "quality": 0.7694444444444445,
+    "cost": 2.1935587,
+    "p50_ms": 1798.45,
+    "p95_ms": 6889.0049999999965
+   },
+   "oof_front_share": 0.6
+  },
+  "routed:gpt-6-luna:none@1.00": {
+   "pick": {
+    "faq": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_large"
+    ],
+    "extraction": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_large"
+    ],
+    "reasoning": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "static:0.8"
+    ],
+    "out_of_scope": [
+     "gpt-6-luna:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7722222222222223,
+    "cost": 2.244564,
+    "p50_ms": 1732.9499999999998,
+    "p95_ms": 6889.0049999999965
+   },
+   "dev_oof": {
+    "quality": 0.7638888888888888,
+    "cost": 2.2058685000000002,
+    "p50_ms": 1677.6,
+    "p95_ms": 6889.0049999999965
+   },
+   "oof_front_share": 0.6
+  },
+  "routed:per_type@1.00": {
+   "pick": {
+    "faq": [
+     "sonnet-5.5:low+ministral-3-14b:none",
+     "always_small"
+    ],
+    "extraction": [
+     "gpt-6-luna:high+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "reasoning": [
+     "gpt-5.6-luna:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "nova-micro:none+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "dev_in_sample": {
+    "quality": 0.7833333333333333,
+    "cost": 1.2635228,
+    "p50_ms": 818.75,
+    "p95_ms": 4953.569999999999
+   },
+   "dev_oof": {
+    "quality": 0.7694444444444445,
+    "cost": 1.233294995,
+    "p50_ms": 798.7,
+    "p95_ms": 5424.865
+   },
+   "oof_front_share": 1.0
+  }
+ },
+ "recommended": {
+  "config": "routed:per_type@0.92",
+  "rule": "cheapest frozen-curve point whose out-of-fold quality matches or beats always-Opus (point estimate)",
+  "pick": {
+   "faq": [
+    "sonnet-5.5:low+ministral-3-14b:none",
+    "always_small"
+   ],
+   "extraction": [
+    "sonnet-5.5:high+ministral-3-14b:none",
+    "always_small"
+   ],
+   "reasoning": [
+    "gpt-6-luna:none+ministral-3-14b:none",
+    "always_small"
+   ],
+   "out_of_scope": [
+    "nova-micro:none+ministral-3-14b:none",
+    "always_small"
+   ]
+  }
+ },
+ "cells_needed_on_heldout": [
+  "gpt-5.6-luna:high",
+  "gpt-5.6-luna:low",
+  "gpt-5.6-luna:medium",
+  "gpt-5.6-luna:none",
+  "gpt-6-luna:high",
+  "gpt-6-luna:low",
+  "gpt-6-luna:medium",
+  "gpt-6-luna:none",
+  "haiku-4.5:budget_1024",
+  "haiku-4.5:off",
+  "nova-micro:none",
+  "opus-5.5:low",
+  "opus-5.5:medium",
+  "sonnet-5.5:high",
+  "sonnet-5.5:low"
+ ],
+ "_rule": "Selected on dev only and frozen before held-out. Held-out measures every point of this curve once (frontier.heldout), with a 95% CI per point; nothing is re-selected."
+}

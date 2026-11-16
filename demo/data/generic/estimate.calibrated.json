@@ -1,0 +1,167 @@
+{
+ "_label": "ESTIMATE from 1 smoke call per cell: output tokens per answer = max(smoke output on a reasoning item, recorded visible output for the slice); judges from recorded dev means.",
+ "rows": [
+  {
+   "cell": "nova-micro:none",
+   "ok": true,
+   "smoke_out": 9,
+   "est_usd": 0.97811508
+  },
+  {
+   "cell": "gpt-5.6-luna:none",
+   "ok": true,
+   "smoke_out": 52,
+   "est_usd": 1.15498838
+  },
+  {
+   "cell": "gpt-5.6-luna:low",
+   "ok": true,
+   "smoke_out": 51,
+   "est_usd": 1.15335878
+  },
+  {
+   "cell": "gpt-5.6-luna:medium",
+   "ok": true,
+   "smoke_out": 52,
+   "est_usd": 1.15498838
+  },
+  {
+   "cell": "gpt-5.6-luna:high",
+   "ok": true,
+   "smoke_out": 59,
+   "est_usd": 1.16639558
+  },
+  {
+   "cell": "gpt-6-luna:none",
+   "ok": true,
+   "smoke_out": 48,
+   "est_usd": 1.1236270800000001
+  },
+  {
+   "cell": "gpt-6-luna:low",
+   "ok": true,
+   "smoke_out": 62,
+   "est_usd": 1.14369748
+  },
+  {
+   "cell": "gpt-6-luna:medium",
+   "ok": true,
+   "smoke_out": 63,
+   "est_usd": 1.14513108
+  },
+  {
+   "cell": "gpt-6-luna:high",
+   "ok": true,
+   "smoke_out": 63,
+   "est_usd": 1.14513108
+  },
+  {
+   "cell": "haiku-4.5:off",
+   "ok": true,
+   "smoke_out": 95,
+   "est_usd": 1.3312161999999998
+  },
+  {
+   "cell": "haiku-4.5:budget_1024",
+   "ok": true,
+   "smoke_out": 193,
+   "est_usd": 1.6571362
+  },
+  {
+   "cell": "haiku-4.5:budget_4096",
+   "ok": true,
+   "smoke_out": 384,
+   "est_usd": 2.2759762
+  },
+  {
+   "cell": "sonnet-5.5:low",
+   "ok": true,
+   "smoke_out": 64,
+   "est_usd": 2.7881492
+  },
+  {
+   "cell": "sonnet-5.5:medium",
+   "ok": true,
+   "smoke_out": 64,
+   "est_usd": 2.7881492
+  },
+  {
+   "cell": "sonnet-5.5:high",
+   "ok": true,
+   "smoke_out": 74,
+   "est_usd": 2.7881492
+  },
+  {
+   "cell": "gpt-5.6-terra:none",
+   "ok": true,
+   "smoke_out": 24,
+   "est_usd": 3.16170398
+  },
+  {
+   "cell": "gpt-5.6-terra:low",
+   "ok": true,
+   "smoke_out": 51,
+   "est_usd": 3.16170398
+  },
+  {
+   "cell": "gpt-5.6-terra:medium",
+   "ok": true,
+   "smoke_out": 48,
+   "est_usd": 3.16170398
+  },
+  {
+   "cell": "gpt-5.6-terra:high",
+   "ok": true,
+   "smoke_out": 50,
+   "est_usd": 3.16170398
+  },
+  {
+   "cell": "opus-5.5:low",
+   "ok": true,
+   "smoke_out": 82,
+   "est_usd": 4.798091599999999
+  },
+  {
+   "cell": "opus-5.5:medium",
+   "ok": true,
+   "smoke_out": 85,
+   "est_usd": 4.798091599999999
+  },
+  {
+   "cell": "opus-5.5:high",
+   "ok": true,
+   "smoke_out": 108,
+   "est_usd": 4.798091599999999
+  },
+  {
+   "cell": "gpt-5.6-sol:none",
+   "ok": true,
+   "smoke_out": 52,
+   "est_usd": 4.532535979999999
+  },
+  {
+   "cell": "gpt-5.6-sol:low",
+   "ok": true,
+   "smoke_out": 52,
+   "est_usd": 4.532535979999999
+  },
+  {
+   "cell": "gpt-5.6-sol:medium",
+   "ok": true,
+   "smoke_out": 56,
+   "est_usd": 4.532535979999999
+  },
+  {
+   "cell": "gpt-5.6-sol:high",
+   "ok": true,
+   "smoke_out": 51,
+   "est_usd": 4.532535979999999
+  }
+ ],
+ "total": 68.96544376,
+ "total_with_margin_25pct": 86.20680469999999,
+ "spent": 27.48298639,
+ "cap": 200.0,
+ "remaining": 172.51701361,
+ "fits": true
+}

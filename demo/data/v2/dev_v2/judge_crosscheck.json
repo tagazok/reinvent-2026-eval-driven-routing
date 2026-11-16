@@ -1,0 +1,65 @@
+{
+ "gpt-6-luna:none|multi_turn": {
+  "auc_metric_vs_opus": 0.559,
+  "kappa_opus_sol": null,
+  "metric": "rouge_l",
+  "n": 40,
+  "n_second": 0
+ },
+ "gpt-6-luna:none|summarization": {
+  "auc_metric_vs_opus": 0.472,
+  "kappa_opus_sol": null,
+  "metric": "rouge_l",
+  "n": 40,
+  "n_second": 0
+ },
+ "gpt-6-luna:none|translation": {
+  "auc_metric_vs_opus": 0.316,
+  "kappa_opus_sol": null,
+  "metric": "chrf",
+  "n": 40,
+  "n_second": 0
+ },
+ "opus-5.5:medium|multi_turn": {
+  "auc_metric_vs_opus": null,
+  "kappa_opus_sol": null,
+  "metric": "rouge_l",
+  "n": 40,
+  "n_second": 0
+ },
+ "opus-5.5:medium|summarization": {
+  "auc_metric_vs_opus": 0.816,
+  "kappa_opus_sol": null,
+  "metric": "rouge_l",
+  "n": 40,
+  "n_second": 0
+ },
+ "opus-5.5:medium|translation": {
+  "auc_metric_vs_opus": null,
+  "kappa_opus_sol": null,
+  "metric": "chrf",
+  "n": 40,
+  "n_second": 0
+ },
+ "sonnet-5.5:medium|multi_turn": {
+  "auc_metric_vs_opus": 0.306,
+  "kappa_opus_sol": null,
+  "metric": "rouge_l",
+  "n": 40,
+  "n_second": 0
+ },
+ "sonnet-5.5:medium|summarization": {
+  "auc_metric_vs_opus": 0.618,
+  "kappa_opus_sol": null,
+  "metric": "rouge_l",
+  "n": 40,
+  "n_second": 0
+ },
+ "sonnet-5.5:medium|translation": {
+  "auc_metric_vs_opus": 0.382,
+  "kappa_opus_sol": null,
+  "metric": "chrf",
+  "n": 40,
+  "n_second": 0
+ }
+}

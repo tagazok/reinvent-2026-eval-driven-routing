@@ -1,0 +1,243 @@
+{
+ "static_T": 0.95,
+ "gate": {},
+ "stress": {
+  "gsm8k": 300,
+  "confident": 96,
+  "confident_and_wrong_on_cheap": 78,
+  "burst": 78,
+  "burst_pred_types": {
+   "faq": 0,
+   "extraction": 0,
+   "reasoning": 78,
+   "out_of_scope": 0
+  },
+  "conf_min": 0.8
+ },
+ "params": {
+  "types": [
+   "faq",
+   "extraction",
+   "reasoning",
+   "out_of_scope"
+  ],
+  "cheap_tier": {
+   "faq": "small",
+   "extraction": "small",
+   "reasoning": "small",
+   "out_of_scope": "small"
+  },
+  "strong_tier": "large",
+  "t_init": {
+   "faq": 0.55,
+   "extraction": 0.55,
+   "reasoning": 0.55,
+   "out_of_scope": 0.55
+  },
+  "t_min": 0.3,
+  "t_max": 0.7,
+  "step": 0.05,
+  "floor": 0.9,
+  "margin": 0.03,
+  "window": 10,
+  "min_samples": 5,
+  "cooldown": 5,
+  "judge_rate": 0.1,
+  "judge_explored": true,
+  "explore_rate": 0.05,
+  "feedback_delay": 0,
+  "seed": 20261202,
+  "latency_fallback": {
+   "enabled": false,
+   "_note": "stub only: if enabled, a strong-tier call slower than p95_budget_ms or throttled would be retried on the cheap tier. Not implemented.",
+   "p95_budget_ms": 8000
+  },
+  "filter_enabled": true,
+  "uncertain_below": 0.8,
+  "random_rate": 0.05,
+  "static_types": {}
+ },
+ "summary": {
+  "always_small": {
+   "n": 528,
+   "quality": 0.6553030303030303,
+   "cost_candidate": 0.004920895000000002,
+   "cost_judge": 0.0,
+   "cost_running": 0.004920895000000002,
+   "setup": {
+    "total": 0.0
+   },
+   "cost_total_with_setup": 0.004920895000000002,
+   "cost_per_request_amortised": 9.319876893939399e-06,
+   "tiers": {
+    "small": 528
+   },
+   "p50_ms": 463.8,
+   "judged": 0,
+   "explored": 0,
+   "judged_quality": null,
+   "first_move_step": null,
+   "first_move_by_type": null,
+   "final_T": null,
+   "T_moves": null
+  },
+  "always_large": {
+   "n": 528,
+   "quality": 0.9223484848484849,
+   "cost_candidate": 5.972225600000004,
+   "cost_judge": 0.0,
+   "cost_running": 5.972225600000004,
+   "setup": {
+    "total": 0.0
+   },
+   "cost_total_with_setup": 5.972225600000004,
+   "cost_per_request_amortised": 0.011311033333333342,
+   "tiers": {
+    "large": 528
+   },
+   "p50_ms": 6366.8,
+   "judged": 0,
+   "explored": 0,
+   "judged_quality": null,
+   "first_move_step": null,
+   "first_move_by_type": null,
+   "final_T": null,
+   "T_moves": null
+  },
+  "static": {
+   "n": 528,
+   "quality": 0.9223484848484849,
+   "cost_candidate": 5.972225600000004,
+   "cost_judge": 0.0,
+   "cost_running": 5.972225600000004,
+   "setup": {
+    "dev_benchmark_candidate": 3.588245895000003,
+    "dev_benchmark_judge": 2.026168000000001,
+    "dev_benchmark_calls": 720,
+    "dev_benchmark_recorded_share": 1.0,
+    "threshold_calibration": 0.0,
+    "total": 5.614413895000004
+   },
+   "cost_total_with_setup": 11.586639495000007,
+   "cost_per_request_amortised": 0.021944392982954558,
+   "tiers": {
+    "large": 528
+   },
+   "p50_ms": 6587.35,
+   "judged": 0,
+   "explored": 0,
+   "judged_quality": null,
+   "first_move_step": null,
+   "first_move_by_type": null,
+   "final_T": null,
+   "T_moves": null
+  },
+  "dynamic": {
+   "n": 528,
+   "quality": 0.7064393939393939,
+   "cost_candidate": 2.777488849999997,
+   "cost_judge": 0.004172400000000001,
+   "cost_running": 2.781661249999997,
+   "setup": {
+    "dev_benchmark_candidate": 3.588245895000003,
+    "dev_benchmark_judge": 2.026168000000001,
+    "dev_benchmark_calls": 720,
+    "dev_benchmark_recorded_share": 1.0,
+    "tuning_label_free_judge": 0.0591814,
+    "tuning_source": "learning_judge.dev.json: learning-judge pass over all dev answers (agreement + tuning)",
+    "total": 5.673595295000004
+   },
+   "cost_total_with_setup": 8.455256545000001,
+   "cost_per_request_amortised": 0.016013743456439397,
+   "tiers": {
+    "large": 214,
+    "small": 314
+   },
+   "p50_ms": 735.85,
+   "judged": 68,
+   "explored": 23,
+   "judged_quality": {
+    "faq": 0.8901098901098901,
+    "extraction": null,
+    "reasoning": 0.0,
+    "out_of_scope": 0.9863013698630136
+   },
+   "first_move_step": 96,
+   "first_move_by_type": {
+    "faq": 96,
+    "reasoning": 294,
+    "out_of_scope": 355
+   },
+   "final_T": {
+    "faq": 0.4,
+    "extraction": 0.55,
+    "reasoning": 0.6,
+    "out_of_scope": 0.45
+   },
+   "T_moves": 6,
+   "burst": {
+    "type": "reasoning",
+    "T_start": 0.55,
+    "T_max_in_burst": 0.6,
+    "steps_to_first_rise": 68,
+    "judged_in_burst": 9,
+    "cheap_share_in_burst": 0.9615384615384616,
+    "burst_quality": 0.038461538461538464,
+    "T_end": 0.6
+   }
+  },
+  "dynamic_filter": {
+   "n": 528,
+   "quality": 0.7064393939393939,
+   "cost_candidate": 2.1650959949999993,
+   "cost_judge": 0.02278199999999999,
+   "cost_running": 2.187877994999999,
+   "setup": {
+    "dev_benchmark_candidate": 3.588245895000003,
+    "dev_benchmark_judge": 2.026168000000001,
+    "dev_benchmark_calls": 720,
+    "dev_benchmark_recorded_share": 1.0,
+    "tuning_label_free_judge": 0.0591814,
+    "tuning_source": "learning_judge.dev.json: learning-judge pass over all dev answers (agreement + tuning)",
+    "total": 5.673595295000004
+   },
+   "cost_total_with_setup": 7.861473290000004,
+   "cost_per_request_amortised": 0.01488915395833334,
+   "tiers": {
+    "large": 166,
+    "small": 362
+   },
+   "p50_ms": 700.55,
+   "judged": 391,
+   "explored": 23,
+   "judged_quality": {
+    "faq": 1.0,
+    "extraction": null,
+    "reasoning": 0.0,
+    "out_of_scope": 0.9
+   },
+   "first_move_step": 25,
+   "first_move_by_type": {
+    "faq": 25,
+    "out_of_scope": 53
+   },
+   "final_T": {
+    "faq": 0.45,
+    "extraction": 0.55,
+    "reasoning": 0.55,
+    "out_of_scope": 0.35
+   },
+   "T_moves": 30,
+   "burst": {
+    "type": "reasoning",
+    "T_start": 0.55,
+    "T_max_in_burst": 0.55,
+    "steps_to_first_rise": null,
+    "judged_in_burst": 5,
+    "cheap_share_in_burst": 0.9615384615384616,
+    "burst_quality": 0.038461538461538464,
+    "T_end": 0.55
+   }
+  }
+ }
+}

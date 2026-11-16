@@ -1,0 +1,214 @@
+{
+ "static_T": 0.95,
+ "gate": {},
+ "stress": null,
+ "params": {
+  "types": [
+   "faq",
+   "extraction",
+   "reasoning",
+   "out_of_scope"
+  ],
+  "cheap_tier": {
+   "faq": "small",
+   "extraction": "small",
+   "reasoning": "small",
+   "out_of_scope": "small"
+  },
+  "strong_tier": "large",
+  "t_init": {
+   "faq": 0.55,
+   "extraction": 0.55,
+   "reasoning": 0.55,
+   "out_of_scope": 0.55
+  },
+  "t_min": 0.3,
+  "t_max": 0.7,
+  "step": 0.05,
+  "floor": 0.9,
+  "margin": 0.03,
+  "window": 10,
+  "min_samples": 5,
+  "cooldown": 5,
+  "judge_rate": 0.1,
+  "judge_explored": true,
+  "explore_rate": 0.05,
+  "feedback_delay": 0,
+  "seed": 20261202,
+  "latency_fallback": {
+   "enabled": false,
+   "_note": "stub only: if enabled, a strong-tier call slower than p95_budget_ms or throttled would be retried on the cheap tier. Not implemented.",
+   "p95_budget_ms": 8000
+  },
+  "filter_enabled": true,
+  "uncertain_below": 0.8,
+  "random_rate": 0.05,
+  "static_types": {}
+ },
+ "summary": {
+  "always_small": {
+   "n": 360,
+   "quality": 0.5416666666666666,
+   "cost_candidate": 0.005902295000000004,
+   "cost_judge": 0.0,
+   "cost_running": 0.005902295000000004,
+   "setup": {
+    "total": 0.0
+   },
+   "cost_total_with_setup": 0.005902295000000004,
+   "cost_per_request_amortised": 1.6395263888888898e-05,
+   "tiers": {
+    "small": 360
+   },
+   "p50_ms": 482.05,
+   "judged": 0,
+   "explored": 0,
+   "judged_quality": null,
+   "first_move_step": null,
+   "first_move_by_type": null,
+   "final_T": null,
+   "T_moves": null
+  },
+  "always_large": {
+   "n": 360,
+   "quality": 0.8333333333333334,
+   "cost_candidate": 3.582343599999997,
+   "cost_judge": 0.0,
+   "cost_running": 3.582343599999997,
+   "setup": {
+    "total": 0.0
+   },
+   "cost_total_with_setup": 3.582343599999997,
+   "cost_per_request_amortised": 0.009950954444444436,
+   "tiers": {
+    "large": 360
+   },
+   "p50_ms": 4725.75,
+   "judged": 0,
+   "explored": 0,
+   "judged_quality": null,
+   "first_move_step": null,
+   "first_move_by_type": null,
+   "final_T": null,
+   "T_moves": null
+  },
+  "static": {
+   "n": 360,
+   "quality": 0.8333333333333334,
+   "cost_candidate": 3.5438073099999974,
+   "cost_judge": 0.0,
+   "cost_running": 3.5438073099999974,
+   "setup": {
+    "dev_benchmark_candidate": 3.588245895000003,
+    "dev_benchmark_judge": 2.026168000000001,
+    "dev_benchmark_calls": 720,
+    "dev_benchmark_recorded_share": 1.0,
+    "threshold_calibration": 0.0,
+    "total": 5.614413895000004
+   },
+   "cost_total_with_setup": 9.158221205,
+   "cost_per_request_amortised": 0.025439503347222222,
+   "tiers": {
+    "large": 355,
+    "small": 5
+   },
+   "p50_ms": 4852.450000000001,
+   "judged": 0,
+   "explored": 0,
+   "judged_quality": null,
+   "first_move_step": null,
+   "first_move_by_type": null,
+   "final_T": null,
+   "T_moves": null
+  },
+  "dynamic": {
+   "n": 360,
+   "quality": 0.5805555555555556,
+   "cost_candidate": 0.9824098249999994,
+   "cost_judge": 0.0036122000000000016,
+   "cost_running": 0.9860220249999994,
+   "setup": {
+    "dev_benchmark_candidate": 3.588245895000003,
+    "dev_benchmark_judge": 2.026168000000001,
+    "dev_benchmark_calls": 720,
+    "dev_benchmark_recorded_share": 1.0,
+    "tuning_label_free_judge": 0.0591814,
+    "tuning_source": "learning_judge.dev.json: learning-judge pass over all dev answers (agreement + tuning)",
+    "total": 5.673595295000004
+   },
+   "cost_total_with_setup": 6.659617320000003,
+   "cost_per_request_amortised": 0.01849893700000001,
+   "tiers": {
+    "small": 275,
+    "large": 85
+   },
+   "p50_ms": 729.1500000000001,
+   "judged": 43,
+   "explored": 14,
+   "judged_quality": {
+    "faq": 1.0,
+    "extraction": 0.8571428571428571,
+    "reasoning": 0.3333333333333333,
+    "out_of_scope": 1.0
+   },
+   "first_move_step": 153,
+   "first_move_by_type": {
+    "out_of_scope": 153,
+    "extraction": 201,
+    "reasoning": 321
+   },
+   "final_T": {
+    "faq": 0.55,
+    "extraction": 0.6,
+    "reasoning": 0.6,
+    "out_of_scope": 0.5
+   },
+   "T_moves": 3
+  },
+  "dynamic_filter": {
+   "n": 360,
+   "quality": 0.6,
+   "cost_candidate": 1.0925086449999997,
+   "cost_judge": 0.0167746,
+   "cost_running": 1.1092832449999996,
+   "setup": {
+    "dev_benchmark_candidate": 3.588245895000003,
+    "dev_benchmark_judge": 2.026168000000001,
+    "dev_benchmark_calls": 720,
+    "dev_benchmark_recorded_share": 1.0,
+    "tuning_label_free_judge": 0.0591814,
+    "tuning_source": "learning_judge.dev.json: learning-judge pass over all dev answers (agreement + tuning)",
+    "total": 5.673595295000004
+   },
+   "cost_total_with_setup": 6.782878540000003,
+   "cost_per_request_amortised": 0.018841329277777787,
+   "tiers": {
+    "small": 262,
+    "large": 98
+   },
+   "p50_ms": 768.55,
+   "judged": 221,
+   "explored": 14,
+   "judged_quality": {
+    "faq": 0.9,
+    "extraction": 0.9655172413793104,
+    "reasoning": 0.2,
+    "out_of_scope": 0.9
+   },
+   "first_move_step": 35,
+   "first_move_by_type": {
+    "extraction": 35,
+    "reasoning": 44,
+    "faq": 49,
+    "out_of_scope": 54
+   },
+   "final_T": {
+    "faq": 0.6,
+    "extraction": 0.65,
+    "reasoning": 0.7,
+    "out_of_scope": 0.4
+   },
+   "T_moves": 15
+  }
+ }
+}

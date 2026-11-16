@@ -1,0 +1,127 @@
+{
+ "_label": "FROZEN before any heldout_v2 headline call (plan D, Luca 2026-11-03). Do not edit.",
+ "frozen_at": "2026-11-03T23:38:48+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 6000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 6000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   },
+   "sonnet-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 6000,
+    "model_id": "global.anthropic.claude-sonnet-5-5",
+    "price_in_out_per_1M": [
+     2.0,
+     10.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 6000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "routed:sonnet-5.5:medium@0.98",
+  "decider": {
+   "criteria": {
+    "extraction": "the customer asks to pull specific fields or data out of a text they pasted",
+    "faq": "a simple question about store information, hours, shipping, returns, payments or account basics",
+    "out_of_scope": "not something a customer-support assistant for this business should handle (general knowledge, personal assistant tasks, chit-chat, other services)",
+    "reasoning": "needs multi-step analysis, a calculation, a comparison, policy interpretation or a judgement"
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of customer-support request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "extraction": {
+    "cheap": "sonnet-5.5:medium",
+    "policy": "static:0.9",
+    "rule": "Decider pred == extraction: cheap if Decider conf >= 0.9 else strong (no cheap call first)",
+    "strong": "opus-5.5:medium",
+    "threshold": 0.9
+   },
+   "faq": {
+    "cheap": "sonnet-5.5:medium",
+    "policy": "always_small",
+    "rule": "Decider pred == faq: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "out_of_scope": {
+    "cheap": "sonnet-5.5:medium",
+    "policy": "always_small",
+    "rule": "Decider pred == out_of_scope: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "reasoning": {
+    "cheap": "sonnet-5.5:medium",
+    "policy": "always_small",
+    "rule": "Decider pred == reasoning: cheap",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong (event_router.EventRouter.effective -> always_large)",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27"
+}

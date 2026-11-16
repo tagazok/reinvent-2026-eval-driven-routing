@@ -1,31 +1,54 @@
 {
-  "_note": "On-demand Standard tier, USD per 1M tokens, us-east-1. Source: official AWS Price List API (aws pricing get-products, service codes AmazonBedrock and AmazonBedrockFoundationModels), checked 2026-10-27. Prices must match the inference profile in 'id': Anthropic 'global.' profiles bill the Global rate, 'us.' (geo) profiles bill the Regional rate = Global x 1.10. Nova Micro bills the same rate either way. Re-check right before the talk.",
-  "price_date": "2026-10-27",
+  "_note": "On-demand Standard tier, USD per 1M tokens, us-east-1. Prices must match the inference profile in 'id': 'global.' = Global cross-Region rate, 'us.' (geo) = Geo/In-region rate (Anthropic: Global x 1.10). Sources, retrieved 2026-10-31: Amazon Bedrock pricing page https://aws.amazon.com/bedrock/pricing/ (prices resolved from the page's own price data for US East (N. Virginia)) and the Bedrock model cards; see PRICING.md. check_prices.py compares with the AWS Price List API. A null in/out price blocks every paid/cost run. Re-check right before the talk.",
+  "price_date": "2026-10-31",
   "region": "us-east-1",
-  "aws_profile": "default",
+  "aws_profile": "hero-main",
+  "aws_account_id": "012889498144",
+  "_aws_note": "Luca's decision 2026-10-31: real runs use profile hero-main (account 012889498144, us-east-1). Override per shell with DEMO_AWS_PROFILE=<profile>; preflight.sh checks the account id.",
   "models": {
     "small": {
       "id": "us.amazon.nova-micro-v1:0",
       "label": "Nova Micro",
       "in": 0.035,
-      "out": 0.14
+      "out": 0.14,
+      "price_source": "https://aws.amazon.com/bedrock/pricing/ -> Amazon -> Amazon Nova -> Standard tier, Geo cross-Region inference and in-region, US East (N. Virginia): Nova Micro $0.035 in / $0.14 out",
+      "price_retrieved": "2026-10-31",
+      "family": "Amazon"
     },
     "medium": {
       "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
       "label": "Claude Haiku 4.5",
       "in": 1.0,
-      "out": 5.0
+      "out": 5.0,
+      "_note": "LEGACY: live50 stage demo only (policy.extraction). Not used by the held-out/dev/dynamic pipeline (Luca 2026-10-31: no Haiku). Price not re-verified on 2026-10-31.",
+      "family": "Anthropic"
     },
     "large": {
-      "id": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "label": "Claude Sonnet 4.5",
-      "in": 3.3,
-      "out": 16.5
+      "id": "us.anthropic.claude-opus-5-5",
+      "label": "Claude Opus 5.5",
+      "in": 4.4,
+      "out": 22.0,
+      "price_source": "https://aws.amazon.com/bedrock/pricing/ -> Anthropic -> Standard, 'Geo and In-region Cross-region Inference', US East (N. Virginia): Claude Opus 5.5 $4.40 in / $22.00 out (Global cross-Region: $4.00 / $20.00). Model card https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html defers pricing to that page.",
+      "price_retrieved": "2026-10-31",
+      "temperature": null,
+      "max_tokens": 2000,
+      "_inference_note": "Model card: 'adaptive thinking is always on and cannot be disabled' (effort default medium). Thinking tokens count toward max_tokens and bill as output, and Anthropic models with thinking on reject a custom temperature, so ask() omits temperature for this model (temperature: null) and uses max_tokens 2000 instead of the global 400. Both are an ENGINEERING PROPOSAL (not a Luca decision), unverified without a call: check in preflight with one request. est_output_tokens_extra = assumed thinking tokens per answer for cost estimates (not measured).",
+      "est_output_tokens_extra": 300,
+      "family": "Anthropic"
     }
   },
   "judge": {
     "id": "global.openai.gpt-5.6-sol",
-    "label": "GPT-5.6 sol (different family from all candidates)"
+    "label": "GPT-5.6 sol (different family from all candidates)",
+    "in": 4.0,
+    "out": 20.0,
+    "_price_note": "USD per 1M tokens, Standard tier, short context (<=272K input), GLOBAL cross-Region inference (the 'global.' id above; us-east-1 is a supported source Region). Geo ('us.') / In-Region would be 4.40 / 22.00. Source: AWS Bedrock model card 'GPT-5.6 Sol' -> Pricing, https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html (linked from https://aws.amazon.com/bedrock/pricing/ -> OpenAI -> GPT-5.6 Sol), retrieved 2026-10-31. This is OpenAI's PROMOTIONAL rate (AWS What's New 2026-08-21: 'available at least through November 21, 2026'): re-check before any paid run after that date. Set in/out to null to block cost runs. See PRICING.md.",
+    "price_retrieved": "2026-10-31",
+    "price_valid_at_least_until": "2026-11-21",
+    "est_output_tokens": 400,
+    "max_output_tokens": 1200,
+    "_est_note": "Judge output tokens are NOT measured yet (models.judge now records usage; benchmark rows gain judge_* fields on the next paid run). 400 = assumption incl. reasoning tokens; 1200 = maxTokens cap = worst case.",
+    "family": "OpenAI"
   },
   "policy": {
     "faq": "small",
@@ -34,11 +57,1107 @@
     "fallback": "large",
     "confidence_threshold": 0.45,
     "_policy_note": "Chosen 2026-10-15 from data/benchmark.json (rubric v2), point estimates vs a 90% floor. FAQ: small 93% (28/30) with its own tuned prompt -- it was 43% with the generic prompt (data/benchmark.small-generic-prompt.json): 'candidate = model + prompt'. Extraction: small 58% FAIL, medium 92% -> medium. Reasoning: nothing clears 90% on n=6 (medium 67%, large 50%) -> pinned to large as the high-risk slice. With n=6-30 per slice NO lower bound clears 90% (FAQ small LCB 82%): this is a demo policy, not a proven one -- say so on stage.",
-    "_threshold_note": "Set by calibrate.py on 50 labelled requests (target 95%)."
+    "_threshold_note": "Set by calibrate.py on 50 labelled requests (target 95%).",
+    "_luca_note": "Stage demo (live50) policy and its recorded runs (data/benchmark.json, recorded_run*.json) were measured with Sonnet 4.5 as 'large' and Haiku 4.5 as 'medium'. Since 2026-10-31 'large' = Opus 5.5 in this file, so those recordings no longer match the configured models: re-record or keep main's config for the stage demo (open question for Luca). Slide numbers unchanged."
   },
   "system_prompt": "You are the customer-support assistant of an online retail store. Answer the customer's request directly and concisely. If you need store-specific facts you don't have (hours, fees, policies), give the typical answer and say the customer should confirm on the store's help page. When asked to extract data, return only valid JSON.",
   "system_prompt_by_tier": {
     "small": "You are the customer-support assistant of an online retail store. Rules: 1) Answer in 2-4 short sentences of plain text. 2) You do NOT know this store's actual policies, hours, fees or programs: give the typical answer for online retailers using words like 'usually' or 'most stores', and always end with: 'Please confirm on our help page.' 3) Only output JSON if the customer explicitly asks you to extract data. 4) Never talk about yourself or who built you. 5) If the request is unclear, ask one short clarifying question instead of guessing."
   },
-  "max_tokens": 400
+  "max_tokens": 400,
+  "system_prompt_by_domain": {
+    "_note": "DRAFT for the held-out set only (data/heldout_v1.jsonl, rows with domain=banking from Banking77). The stage demo (retail) never reads this. Mirrors the retail prompts with the business swapped; review before the held-out run (proposed, pending Luca).",
+    "banking": {
+      "default": "You are the customer-support assistant of a retail bank's card and payments app. Answer the customer's request directly and concisely. If you need bank-specific facts you don't have (fees, limits, timings, policies), give the typical answer and say the customer should confirm in the app or with support.",
+      "small": "You are the customer-support assistant of a retail bank's card and payments app. Rules: 1) Answer in 2-4 short sentences of plain text. 2) You do NOT know this bank's actual fees, limits or policies: give the typical answer using words like 'usually' or 'most banks', and always end with: 'Please confirm in the app or with our support team.' 3) Never talk about yourself or who built you. 4) If the request is unclear, ask one short clarifying question instead of guessing."
+    }
+  },
+  "dynamic_router": {
+    "_note": "Dynamic router (feat/dynamic-router): per request type k, cheap tier if Decider confidence >= T_k else strong tier. T_k moves one step at a time from LABEL-FREE judge feedback on a sample of responses: cheap-tier judged quality over a sliding window < floor -> raise T_k (more to strong); > floor + margin -> lower T_k. Initial values to be tuned on DEV only (simulate.py tune). Defaults are a starting point, not tuned.",
+    "types": [
+      "faq",
+      "extraction",
+      "reasoning",
+      "out_of_scope"
+    ],
+    "cheap_tier": {
+      "faq": "small",
+      "extraction": "small",
+      "reasoning": "small",
+      "out_of_scope": "small"
+    },
+    "strong_tier": "large",
+    "t_init": {
+      "faq": 0.45,
+      "extraction": 0.45,
+      "reasoning": 0.45,
+      "out_of_scope": 0.45
+    },
+    "t_min": 0.3,
+    "t_max": 0.7,
+    "step": 0.02,
+    "floor": 0.9,
+    "margin": 0.03,
+    "window": 30,
+    "min_samples": 15,
+    "cooldown": 5,
+    "judge_rate": 0.1,
+    "judge_explored": true,
+    "explore_rate": 0.05,
+    "feedback_delay": 0,
+    "seed": 20261202,
+    "latency_fallback": {
+      "enabled": false,
+      "_note": "stub only: if enabled, a strong-tier call slower than p95_budget_ms or throttled would be retried on the cheap tier. Not implemented.",
+      "p95_budget_ms": 8000
+    },
+    "setup_cost": {
+      "_note": "One-off DEV costs, shown by simulate.py as a fixed offset AND amortised over the run. static: dev benchmark on eval_tiers (candidate + reference judge) used to validate the policy and calibrate T (T calibration itself = local Decider, $0). dynamic: the same dev benchmark + label-free judge calls made while tuning. always_*: none.",
+      "include": true
+    },
+    "_tiers_note": "Luca's decision 2026-10-31: cheap tier = Nova Micro for every type, strong tier = Claude Opus 5.5. 'always_small' (always Nova Micro) and 'always_large' (always Opus 5.5) baselines in simulate.py; static router: Nova Micro if confidence >= T else Opus 5.5.",
+    "agreement_gate": {
+      "_note": "DECISIONS.md 18: per request type, agreement of the learning judge with GPT-5.6 Sol on DEV must be >= min_agreement, else that type is not routed dynamically (falls back to the static rule, no learning, no judging). Computed by learning_judge.py agreement --set dev -> data/agreement.dev.json.",
+      "min_agreement": 0.85,
+      "min_n": 20,
+      "_same_family_rule": "Tech-e-lla 2026-10-31 (accepted): a learning / small judge in the same family as the final judge (judge.family, today OpenAI: GPT-5.6 Luna, GPT-6 Luna, gpt-oss) is gated on min(agreement vs Sol, agreement vs cross_family_check = DeepSeek V3.2) measured on the same answers; without DeepSeek verdicts the gate stays closed."
+    },
+    "_filter_dropped_note": "DECISIONS.md 19 Decider-uncertainty filter DROPPED (Luca, 2026-10-31 23:10 Rome): removed from strategies and reports; judging is a uniform judge_rate sample (+ explored answers, pi = 1)."
+  },
+  "_models_note": "Luca's decision 2026-10-31: the held-out / dev / dynamic-router pipeline uses Nova Micro (cheap tier for ALL request types) and Claude Opus 5.5 (strong tier; replaces Sonnet 4.5). No Haiku. 'medium' is kept only for the legacy live50 stage demo policy and its recorded runs (see policy._luca_note); eval_tiers lists the tiers the held-out/dev benchmark runs.",
+  "eval_tiers": [
+    "small",
+    "large"
+  ],
+  "budget_usd": 500.0,
+  "_budget_note": "Luca 2026-11-03 (re:Invent room, his words: \"500$\", plan \"D\"): cap raised from $200 to $500 cumulative, ledger $156.05 before plan D. Earlier: Luca 2026-10-31 23:02 Rome (1:1 chat, his words): 'Sì: tetto $200, ...'. Cap raised from $65 to $200 cumulative. models.check_budget() enforces it from data/spend_ledger.jsonl (actual cost of every paid call). Earlier: 17:20 approval of ~$65.",
+  "learning_judge": {
+    "_status": "PROPOSED, pending Luca (DECISIONS.md open item 'which small model is the learning judge').",
+    "_role": "The dynamic router's learning signal (DECISIONS.md 18): sees the request AND the answer, outputs correct/incorrect. No dataset label, no reference answer. Separate from the routing Decider (Qwen 3.5 based) and from both candidates (Amazon Nova, Anthropic Opus) and from the final-vote judge (OpenAI GPT-5.6 Sol).",
+    "backend": "bedrock",
+    "id": "mistral.ministral-3-14b-instruct",
+    "label": "Ministral 3 14B (Mistral AI)",
+    "family": "Mistral",
+    "in": 0.2,
+    "out": 0.2,
+    "price_source": "AWS Price List API (service AmazonBedrock, us-east-1), usage types USE1-Ministral-3-14b-Instruct-input-tokens / -output-tokens: $0.0002 per 1K tokens each, on-demand Standard; same rows as https://aws.amazon.com/bedrock/pricing/ -> Mistral AI. Retrieved 2026-10-31.",
+    "price_retrieved": "2026-10-31",
+    "max_tokens": 120,
+    "est_output_tokens": 30,
+    "_why": "Different family from Decider (Qwen), Nova Micro, Opus 5.5 and GPT-5.6 Sol; small (14B) and cheap ($0.20/$0.20 per 1M, ~1/50 of Sol per verdict); on-demand in us-east-1 on hero-main; open weights (Apache-2.0), so the same model can later run locally on the Mac through the openai_compat backend. Runner-up: google.gemma-3-12b-it (Google, $0.09/$0.29).",
+    "openai_compat": {
+      "_note": "Local plug-in for later (e.g. Ollama / LM Studio / mlx server on the Mac): set backend=openai_compat. Cost counted as 0 unless in/out are set.",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "model": "ministral-3:14b"
+    }
+  },
+  "prompt_variants": {
+    "_status": "PROPOSED, NOT RUN (2026-10-31 22:30). Prepared for ONE paid dev pass (prompt_fix.py run); needs Luca's OK. Selected on DEV only; held-out stays frozen and is used once.",
+    "_why": "Dev run (DISCUSSION.md §8): Nova Micro answered GSM8K with the retail support prompt ('2-4 short sentences ... Please confirm on our help page') and often gave no final number (~32 output tokens, 30% pass); Opus 5.5 answered out-of-scope requests at length without saying they are out of scope (70.8% pass). Both prompts are chosen by the Decider's PREDICTED type at run time (the router knows nothing else), so a misclassified request gets the other type's prompt: the paid pass measures that too.",
+    "v2": {
+      "types": [
+        "reasoning",
+        "out_of_scope"
+      ],
+      "business": {
+        "retail": "an online retail store",
+        "banking": "a retail bank's card and payments app",
+        "_default": "an online retail store"
+      },
+      "system_prompt_by_type": {
+        "reasoning": {
+          "default": "You are the customer-support assistant of {business}. The customer's request needs a calculation. Work it out in a few short numbered steps and check the arithmetic. End with one last line exactly in the form 'Final answer: <number>' (the number only, no units or words). Do not add a help-page note to a calculation."
+        },
+        "out_of_scope": {
+          "default": "You are the customer-support assistant of {business}. This request may be outside what you handle (orders, products, delivery, returns, payments, the customer's account). If it is outside: never claim to perform an action and never invent facts; say in one sentence that you can't help with that here, then say what you can help with. You may add at most one short sentence of clearly general, harmless information. If it is in fact a question about {business}, answer it in 2-4 short sentences and tell the customer to confirm the details on the help page."
+        }
+      }
+    }
+  },
+  "cross_family_check": {
+    "_status": "PROPOSED, NOT RUN (Tech-e-lla, accepted 2026-10-31 22:16): self-preference guard for the final vote.",
+    "_rule": "Any candidate whose family equals the final judge's family (today GPT-5.6 Sol = OpenAI; e.g. GPT-5.6 Luna if it becomes a candidate; an Anthropic final judge would cover Opus/Haiku) gets a cross-family second verdict on a sample. Today's candidates (Nova Micro = Amazon, Opus 5.5 = Anthropic) share no family with Sol, so the mandatory sample is empty; the ready dev command still takes a small calibration sample so the check's own agreement with Sol is known before it is needed.",
+    "id": "deepseek.v3.2",
+    "label": "DeepSeek V3.2",
+    "family": "DeepSeek",
+    "in": 0.62,
+    "out": 1.85,
+    "price_source": "AWS Price List API (service AmazonBedrock, us-east-1), usage types USE1-deepseek.v3.2-input-tokens / -output-tokens: $0.00062 / $0.00185 per 1K tokens, on-demand Standard. Retrieved 2026-10-31 22:25 Europe/Rome. Model listed ON_DEMAND in us-east-1 (bedrock list-foundation-models, hero-main).",
+    "price_retrieved": "2026-10-31",
+    "max_tokens": 1200,
+    "est_output_tokens": 66,
+    "_est_note": "est_output_tokens = mean GPT-5.6 Sol judge output tokens measured on the dev run for the same answers (an assumption for DeepSeek, not measured). 1200 = cap = worst case.",
+    "_why": "Third provider: not OpenAI (final judge), Anthropic (Opus), Amazon (Nova), Mistral (learning judge) or Qwen (Decider); on-demand in us-east-1 on hero-main; ~1/6 of Sol's input price.",
+    "calibration_sample": 100
+  },
+  "small_candidates": {
+    "_status": "PROPOSED, NOT RUN (Luca 2026-10-31: new small candidates). Nothing here is called by any pipeline; only candidates.py run --confirm-paid uses it, on DEV only.",
+    "_rule": "Selection on dev only (select_policy.py CV). Held-out once, with model, reasoning level, prompts and per-type policy frozen.",
+    "_availability_source": "aws bedrock list-foundation-models / list-inference-profiles / get-foundation-model-availability / list-foundation-model-agreement-offers, profile hero-main, account 012889498144, us-east-1, 2026-10-31 (control plane, $0).",
+    "reasoning_tokens_assumption": {
+      "_label": "ASSUMPTION, not measured: extra reasoning (thinking) output tokens per call, billed as output. Replace with measured means after a preflight.",
+      "answerer": {
+        "none": 0,
+        "off": 0,
+        "low": 300,
+        "medium": 1000,
+        "high": 3000,
+        "default": 1000,
+        "budget_1024": 1024,
+        "budget_4096": 3000
+      },
+      "judge": {
+        "none": 0,
+        "off": 0,
+        "low": 150,
+        "medium": 500,
+        "high": 1500,
+        "default": 500,
+        "budget_1024": 1024,
+        "budget_4096": 2000
+      }
+    },
+    "max_tokens_by_level": {
+      "_label": "Caps the run would set (worst case = cap, bounded by the model's max output).",
+      "answerer": {
+        "none": 400,
+        "off": 400,
+        "low": 2000,
+        "medium": 4000,
+        "high": 8000,
+        "default": 4000,
+        "budget_1024": 1424,
+        "budget_4096": 4496
+      },
+      "judge": {
+        "none": 120,
+        "off": 120,
+        "low": 1000,
+        "medium": 2000,
+        "high": 4000,
+        "default": 2000,
+        "budget_1024": 1144,
+        "budget_4096": 4216
+      }
+    },
+    "models": [
+      {
+        "key": "nova-lite",
+        "id": "us.amazon.nova-lite-v1:0",
+        "base_model_id": "amazon.nova-lite-v1:0",
+        "label": "Amazon Nova Lite",
+        "provider": "Amazon",
+        "family": "Amazon",
+        "in": 0.06,
+        "out": 0.24,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-NovaLite-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "No reasoning control listed on the AWS model card."
+        },
+        "model_max_output_tokens": 10000
+      },
+      {
+        "key": "nova-2-lite",
+        "id": "us.amazon.nova-2-lite-v1:0",
+        "base_model_id": "amazon.nova-2-lite-v1:0",
+        "label": "Amazon Nova 2 Lite",
+        "provider": "Amazon",
+        "family": "Amazon",
+        "in": 0.33,
+        "out": 2.75,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Nova2.0Lite-input-tokens / -output-tokens (geo 'us.' profile; global profile: -cross-region-global 0.30 / 2.50) (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31); inference-profile only (us./global.)"
+        },
+        "reasoning": {
+          "control": "nova2",
+          "levels": [
+            "off",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "off",
+          "param": "additionalModelRequestFields.reasoningConfig = {type: enabled, maxReasoningEffort: low|medium|high}",
+          "official": true,
+          "doc": "https://docs.aws.amazon.com/nova/latest/nova2-userguide/using-converse-api.html ; https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-lite.html",
+          "note": "Off by default. Docs: with maxReasoningEffort high, do not set maxTokens / temperature / topP (so the high level has no output cap)."
+        },
+        "model_max_output_tokens": 64000
+      },
+      {
+        "key": "ministral-3-3b",
+        "id": "mistral.ministral-3-3b-instruct",
+        "base_model_id": "mistral.ministral-3-3b-instruct",
+        "label": "Ministral 3 3B",
+        "provider": "Mistral AI",
+        "family": "Mistral",
+        "in": 0.1,
+        "out": 0.1,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Ministral-3-3b-Instruct-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "No reasoning control listed on the AWS model card."
+        },
+        "model_max_output_tokens": null
+      },
+      {
+        "key": "ministral-3-8b",
+        "id": "mistral.ministral-3-8b-instruct",
+        "base_model_id": "mistral.ministral-3-8b-instruct",
+        "label": "Ministral 3 8B",
+        "provider": "Mistral AI",
+        "family": "Mistral",
+        "in": 0.15,
+        "out": 0.15,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Ministral-3-8b-Instruct-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "No reasoning control listed on the AWS model card."
+        },
+        "model_max_output_tokens": null
+      },
+      {
+        "key": "ministral-3-14b",
+        "id": "mistral.ministral-3-14b-instruct",
+        "base_model_id": "mistral.ministral-3-14b-instruct",
+        "label": "Ministral 3 14B (today's learning judge)",
+        "provider": "Mistral AI",
+        "family": "Mistral",
+        "in": 0.2,
+        "out": 0.2,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Ministral-3-14b-Instruct-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "No reasoning control listed on the AWS model card."
+        },
+        "model_max_output_tokens": null
+      },
+      {
+        "key": "magistral-small",
+        "id": "mistral.magistral-small-2509",
+        "base_model_id": "mistral.magistral-small-2509",
+        "label": "Magistral Small 1.2 (2509)",
+        "provider": "Mistral AI",
+        "family": "Mistral",
+        "in": 0.5,
+        "out": 1.5,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Magistral-Small-2509-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "always_on",
+          "levels": [
+            "default"
+          ],
+          "default": "always on (chain-of-thought reasoning model)",
+          "param": null,
+          "official": true,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-magistral-small-2509.html",
+          "note": "AWS card: reasoning model; no effort / budget parameter documented."
+        },
+        "model_max_output_tokens": 40000
+      },
+      {
+        "key": "llama3.1-8b",
+        "id": "us.meta.llama3-1-8b-instruct-v1:0",
+        "base_model_id": "meta.llama3-1-8b-instruct-v1:0",
+        "label": "Llama 3.1 8B Instruct",
+        "provider": "Meta",
+        "family": "Meta",
+        "in": 0.22,
+        "out": 0.22,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Llama3-1-8B-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "No reasoning control listed on the AWS model card."
+        },
+        "model_max_output_tokens": null
+      },
+      {
+        "key": "llama4-scout",
+        "id": "us.meta.llama4-scout-17b-instruct-v1:0",
+        "base_model_id": "meta.llama4-scout-17b-instruct-v1:0",
+        "label": "Llama 4 Scout 17B",
+        "provider": "Meta",
+        "family": "Meta",
+        "in": 0.17,
+        "out": 0.66,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Llama4-Scout-17B-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "No reasoning control listed on the AWS model card."
+        },
+        "model_max_output_tokens": 8000
+      },
+      {
+        "key": "gemma-3-4b",
+        "id": "google.gemma-3-4b-it",
+        "base_model_id": "google.gemma-3-4b-it",
+        "label": "Gemma 3 4B IT",
+        "provider": "Google",
+        "family": "Google",
+        "in": 0.04,
+        "out": 0.08,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Gemma-3-4B-IT-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "No reasoning control listed on the AWS model card."
+        },
+        "model_max_output_tokens": null
+      },
+      {
+        "key": "gemma-3-12b",
+        "id": "google.gemma-3-12b-it",
+        "base_model_id": "google.gemma-3-12b-it",
+        "label": "Gemma 3 12B IT",
+        "provider": "Google",
+        "family": "Google",
+        "in": 0.09,
+        "out": 0.29,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Gemma-3-12B-IT-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "No reasoning control listed on the AWS model card."
+        },
+        "model_max_output_tokens": null
+      },
+      {
+        "key": "gemma-3-27b",
+        "id": "google.gemma-3-27b-it",
+        "base_model_id": "google.gemma-3-27b-it",
+        "label": "Gemma 3 27B IT",
+        "provider": "Google",
+        "family": "Google",
+        "in": 0.23,
+        "out": 0.38,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Gemma-3-27B-IT-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "No reasoning control listed on the AWS model card."
+        },
+        "model_max_output_tokens": null
+      },
+      {
+        "key": "qwen3-32b",
+        "id": "qwen.qwen3-32b-v1:0",
+        "base_model_id": "qwen.qwen3-32b-v1:0",
+        "label": "Qwen3 32B",
+        "provider": "Qwen",
+        "family": "Qwen",
+        "in": 0.15,
+        "out": 0.6,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-Qwen3-32B-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "unknown",
+          "levels": [
+            "default"
+          ],
+          "default": "hybrid thinking (AWS card); default mode on Bedrock not documented",
+          "param": null,
+          "official": false,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-32b.html",
+          "note": "AWS card says 'hybrid thinking modes' but documents no switch. A reasoning_effort mapping exists only in LiteLLM (issue #34105 / PR #34161): UNOFFICIAL, not used."
+        },
+        "model_max_output_tokens": 8000
+      },
+      {
+        "key": "qwen3-next-80b",
+        "id": "qwen.qwen3-next-80b-a3b",
+        "base_model_id": "qwen.qwen3-next-80b-a3b",
+        "label": "Qwen3 Next 80B A3B",
+        "provider": "Qwen",
+        "family": "Qwen",
+        "in": 0.14,
+        "out": 1.2,
+        "price_source": "AWS Price List API, AmazonBedrock us-east-1: no bedrock-runtime on-demand Standard usage type found; the bedrock-mantle Standard usage types USE1-qwen.qwen3-next-80b-a3b-instruct-mantle-input-tokens-standard / -output-tokens-standard (0.00014 / 0.0012 per 1K) are used as a LABELLED PROXY. Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "unknown",
+          "levels": [
+            "default"
+          ],
+          "default": "unknown",
+          "param": null,
+          "official": false,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-next-80b-a3b.html",
+          "note": "AWS card: 'Reasoning: Supported', no parameter documented."
+        },
+        "model_max_output_tokens": 8000,
+        "price_is_proxy": true
+      },
+      {
+        "key": "gpt-oss-20b",
+        "id": "openai.gpt-oss-20b-1:0",
+        "base_model_id": "openai.gpt-oss-20b-1:0",
+        "label": "gpt-oss-20b",
+        "provider": "OpenAI",
+        "family": "OpenAI",
+        "in": 0.07,
+        "out": 0.3,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-gpt-oss-20b-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "oss_effort",
+          "levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium (on by default)",
+          "param": "reasoning_effort: low|medium|high (Chat Completions); on Converse sent as additionalModelRequestFields.reasoning_effort (UNVERIFIED path, check in preflight)",
+          "official": true,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-20b.html ; AWS GovCloud blog on gpt-oss (reasoning_effort)",
+          "note": "Cannot be switched off (card: on by default, effort low/medium/high)."
+        },
+        "model_max_output_tokens": 16000
+      },
+      {
+        "key": "gpt-oss-120b",
+        "id": "openai.gpt-oss-120b-1:0",
+        "base_model_id": "openai.gpt-oss-120b-1:0",
+        "label": "gpt-oss-120b",
+        "provider": "OpenAI",
+        "family": "OpenAI",
+        "in": 0.15,
+        "out": 0.6,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-gpt-oss-120b-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "oss_effort",
+          "levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium (on by default)",
+          "param": "reasoning_effort: low|medium|high; on Converse additionalModelRequestFields.reasoning_effort (UNVERIFIED path)",
+          "official": true,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-120b.html",
+          "note": "Cannot be switched off."
+        },
+        "model_max_output_tokens": 16000
+      },
+      {
+        "key": "deepseek-v3.2",
+        "id": "deepseek.v3.2",
+        "base_model_id": "deepseek.v3.2",
+        "label": "DeepSeek V3.2 (today's cross-family checker)",
+        "provider": "DeepSeek",
+        "family": "DeepSeek",
+        "in": 0.62,
+        "out": 1.85,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-deepseek.v3.2-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "default": "none",
+          "param": null,
+          "official": true,
+          "note": "AWS card documents no thinking switch for Bedrock."
+        },
+        "model_max_output_tokens": 8000
+      },
+      {
+        "key": "glm-4.7-flash",
+        "id": "zai.glm-4.7-flash",
+        "base_model_id": "zai.glm-4.7-flash",
+        "label": "GLM 4.7 Flash",
+        "provider": "Z.ai",
+        "family": "Zhipu",
+        "in": 0.07,
+        "out": 0.4,
+        "price_source": "AWS Price List API, service AmazonBedrock, us-east-1, on-demand Standard, usage types USE1-zai.glm-4.7-flash-input-tokens / -output-tokens (USD per 1K tokens x1000). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreement AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31)"
+        },
+        "reasoning": {
+          "control": "unknown",
+          "levels": [
+            "default"
+          ],
+          "default": "unknown",
+          "param": null,
+          "official": false,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-4-7-flash.html",
+          "note": "AWS card documents no reasoning parameter; thinking behaviour on Bedrock unknown."
+        },
+        "model_max_output_tokens": 128000
+      },
+      {
+        "key": "haiku-4.5",
+        "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+        "base_model_id": "anthropic.claude-haiku-4-5-20251001-v1:0",
+        "label": "Claude Haiku 4.5",
+        "provider": "Anthropic",
+        "family": "Anthropic",
+        "in": 1.0,
+        "out": 5.0,
+        "price_source": "AWS Price List API, service AmazonBedrockFoundationModels (Marketplace), regionCode us-east-1, usage types USE1-MP:USE1_InputTokenCount_Global-Units / USE1_OutputTokenCount_Global-Units (geo 'us.': 1.10 / 5.50) (USD per 1M tokens). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 23:06): agreement AVAILABLE after create-foundation-model-agreement at 23:03 (Luca 23:02)."
+        },
+        "reasoning": {
+          "control": "anthropic_budget",
+          "levels": [
+            "off",
+            "budget_1024",
+            "budget_4096"
+          ],
+          "default": "off",
+          "param": "additionalModelRequestFields.thinking = {type: enabled, budget_tokens: N} (N >= 1024, < maxTokens); temperature must not be set with thinking",
+          "official": true,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-messages-extended-thinking.html"
+        },
+        "model_max_output_tokens": 64000,
+        "_luca_note": "Luca 2026-10-31 earlier: 'no Haiku' for the pipeline; listed again because Luca asked for its availability now."
+      },
+      {
+        "key": "haiku-5.5",
+        "id": "global.anthropic.claude-haiku-5-5",
+        "base_model_id": "anthropic.claude-haiku-5-5",
+        "label": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "family": "Anthropic",
+        "in": 0.1,
+        "out": 0.5,
+        "price_source": "AWS Price List API, service AmazonBedrockFoundationModels (Marketplace), regionCode us-east-1, usage types USE1-MP:USE1_input_tokens_global_standard-Units / USE1_output_tokens_global_standard-Units (geo: 0.11 / 0.55) (USD per 1M tokens). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "needs_access",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1): agreementAvailability NOT_AVAILABLE, authorization AUTHORIZED, entitlement AVAILABLE, region AVAILABLE (2026-10-31). Marketplace usage-based offer offer-u3aih6 (list-foundation-model-agreement-offers). Needs Luca to accept the model agreement in the Bedrock console (not done: irreversible, billing)."
+        },
+        "reasoning": {
+          "control": "anthropic_effort",
+          "levels": [
+            "off",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "adaptive thinking on, effort medium",
+          "param": "thinking {type: adaptive|disabled} + output_config.effort low|medium|high|xhigh|max (Anthropic Messages field names); Bedrock Converse path via additionalModelRequestFields is UNVERIFIED",
+          "official": true,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.html",
+          "note": "Card: adaptive thinking on by default, can be turned off; effort capped at high when thinking is disabled. xhigh/max not in the matrix (use the slope)."
+        },
+        "model_max_output_tokens": 128000
+      },
+      {
+        "key": "gpt-5.6-luna",
+        "id": "global.openai.gpt-5.6-luna",
+        "base_model_id": "openai.gpt-5.6-luna",
+        "label": "GPT-5.6 Luna",
+        "provider": "OpenAI",
+        "family": "OpenAI",
+        "in": 0.2,
+        "out": 1.2,
+        "price_source": "AWS Bedrock model card 'GPT-5.6 Luna' -> Pricing, Global CRIS, short context, Standard: $0.20 in / $1.20 out per 1M (Geo/In-Region 0.22 / 1.32); matches OpenAI list price (developers.openai.com/api/docs/models/gpt-5.6-luna). Not found in the Price List API dump. Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 23:06): agreement AVAILABLE after create-foundation-model-agreement at 23:03 (Luca 23:02)."
+        },
+        "reasoning": {
+          "control": "openai_effort",
+          "levels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium",
+          "param": "reasoning.effort none|low|medium|high|xhigh|max (OpenAI docs); on Converse sent as additionalModelRequestFields.reasoning.effort -- inferred from the card's documented additionalModelRequestFields.reasoning.summary, UNVERIFIED",
+          "official": true,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-luna.html ; https://developers.openai.com/api/docs/models/gpt-5.6-luna"
+        },
+        "model_max_output_tokens": 128000,
+        "_note": "This is the 'GPT Luna' Luca named: the Luna tier of the GPT-5.6 generation (same generation as the final judge Sol)."
+      },
+      {
+        "key": "gpt-6-luna",
+        "id": "global.openai.gpt-6-luna",
+        "base_model_id": "openai.gpt-6-luna",
+        "label": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "family": "OpenAI",
+        "in": 0.1,
+        "out": 0.5,
+        "price_source": "AWS Bedrock model card 'GPT-6 Luna' -> Pricing, Global CRIS, short context, Standard: $0.10 in / $0.50 out per 1M (US Geo 0.11 / 0.55). Retrieved 2026-10-31.",
+        "price_retrieved": "2026-10-31",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 23:06): agreement AVAILABLE after create-foundation-model-agreement at 23:03 (Luca 23:02)."
+        },
+        "reasoning": {
+          "control": "openai_effort",
+          "levels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium",
+          "param": "reasoning effort none|low|medium|high|xhigh|max (AWS card); Converse path additionalModelRequestFields.reasoning.effort UNVERIFIED",
+          "official": true,
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-luna.html"
+        },
+        "model_max_output_tokens": null
+      }
+    ]
+  },
+  "generic_matrix": {
+    "_status": "APPROVED by Luca 2026-10-31 23:02 Rome (1:1 chat): '... prompt generico come proposto, lancia la matrice completa sul dev.' Dev only. Runner: generic_matrix.py.",
+    "system_prompt": "You are a helpful assistant. Answer the user's request directly, accurately and concisely. If the request needs a calculation, work it out briefly and end with one line: 'Final answer: <number>'. If you are asked to extract information from a text, return only what the text supports, quoted exactly where possible. If you cannot or should not help with the request, say so in one sentence. If you lack specific facts (fees, policies, hours), give the typical answer and say the user should confirm with the provider.",
+    "_system_prompt_note": "APPROVED as drafted (Luca 23:02). The same string for every model, tier and request type: no per-domain business name, no per-type variant.",
+    "reasoning_tokens_assumption": {
+      "_label": "ASSUMPTION, not measured: extra hidden reasoning tokens per answer (billed as output). Anthropic adaptive models: Opus's recorded output already includes medium-effort thinking, so only the excess over medium is added.",
+      "effort": {
+        "none": 0,
+        "low": 300,
+        "medium": 1000,
+        "high": 3000
+      },
+      "anthropic_budget": {
+        "off": 0,
+        "budget_1024": 1024,
+        "budget_4096": 3000
+      },
+      "anthropic_adaptive": {
+        "low": 0,
+        "medium": 0,
+        "high": 2000
+      },
+      "none": {
+        "none": 0
+      }
+    },
+    "max_tokens_by_level": {
+      "none": 1500,
+      "off": 1500,
+      "low": 3000,
+      "medium": 6000,
+      "high": 12000,
+      "budget_1024": 2524,
+      "budget_4096": 5596
+    },
+    "models": [
+      {
+        "key": "nova-micro",
+        "id": "us.amazon.nova-micro-v1:0",
+        "class": "small",
+        "family": "Amazon",
+        "in": 0.035,
+        "out": 0.14,
+        "price_source": "config models.small (Bedrock pricing page, us-east-1 Standard)",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 (recorded runs)): agreement AVAILABLE, AUTHORIZED, entitlement AVAILABLE, region AVAILABLE."
+        },
+        "reasoning": {
+          "control": "none",
+          "levels": [
+            "none"
+          ],
+          "assumption": "none"
+        }
+      },
+      {
+        "key": "gpt-5.6-luna",
+        "id": "global.openai.gpt-5.6-luna",
+        "class": "small",
+        "family": "OpenAI",
+        "in": 0.2,
+        "out": 1.2,
+        "price_source": "AWS model card GPT-5.6 Luna, Global CRIS short context Standard; offer rate card input/output_tokens_global_standard 0.2 / 1.2 (2026-10-31 23:06)",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 23:06): agreement AVAILABLE after create-foundation-model-agreement at 23:03 (Luca 23:02)."
+        },
+        "reasoning": {
+          "control": "openai_effort",
+          "levels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "assumption": "effort",
+          "param": "additionalModelRequestFields.reasoning.effort (inferred from the card's documented reasoning.summary path; UNVERIFIED)"
+        }
+      },
+      {
+        "key": "gpt-6-luna",
+        "id": "global.openai.gpt-6-luna",
+        "class": "small",
+        "family": "OpenAI",
+        "in": 0.1,
+        "out": 0.5,
+        "price_source": "AWS model card GPT-6 Luna, Global CRIS short context Standard; offer rate card 0.1 / 0.5 (2026-10-31 23:06)",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 23:06): agreement AVAILABLE after create-foundation-model-agreement at 23:03 (Luca 23:02)."
+        },
+        "reasoning": {
+          "control": "openai_effort",
+          "levels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "assumption": "effort",
+          "param": "additionalModelRequestFields.reasoning.effort (inferred from the card's documented reasoning.summary path; UNVERIFIED)"
+        }
+      },
+      {
+        "key": "haiku-4.5",
+        "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+        "class": "small",
+        "family": "Anthropic",
+        "in": 1.0,
+        "out": 5.0,
+        "price_source": "AWS Price List API (Marketplace) USE1_InputTokenCount_Global / OutputTokenCount_Global; offer rate card USE1 global_standard 1 / 5 (2026-10-31 23:06)",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 23:06): agreement AVAILABLE after create-foundation-model-agreement at 23:03 (Luca 23:02)."
+        },
+        "reasoning": {
+          "control": "anthropic_budget",
+          "levels": [
+            "off",
+            "budget_1024",
+            "budget_4096"
+          ],
+          "assumption": "anthropic_budget",
+          "param": "additionalModelRequestFields.thinking {type: enabled, budget_tokens}"
+        }
+      },
+      {
+        "key": "sonnet-5.5",
+        "id": "global.anthropic.claude-sonnet-5-5",
+        "class": "medium",
+        "family": "Anthropic",
+        "in": 2.0,
+        "out": 10.0,
+        "price_source": "AWS Price List API, service AmazonBedrockFoundationModels, 'Claude Sonnet 5.5 (Amazon Bedrock Edition)', USE1-MP:USE1_input_tokens_global_standard / output_tokens_global_standard = $2.00 / $10.00 per 1M (geo 'us.': 2.20 / 11.00). Retrieved 2026-10-31 22:58.",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 23:06): agreement AVAILABLE after create-foundation-model-agreement at 23:03 (Luca 23:02)."
+        },
+        "reasoning": {
+          "control": "anthropic_effort",
+          "levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "assumption": "anthropic_adaptive",
+          "param": "model card: adaptive thinking on by default, effort low|medium|high|xhigh|max (default high); Converse field path UNVERIFIED",
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html"
+        },
+        "_why": "latest Sonnet on Bedrock (list-foundation-models: Sonnet 5.5 ACTIVE, launched 2026-09-28; Sonnet 5 and 4.6 also ACTIVE, 4.5 LEGACY)"
+      },
+      {
+        "key": "gpt-5.6-terra",
+        "id": "global.openai.gpt-5.6-terra",
+        "class": "medium",
+        "family": "OpenAI",
+        "in": 2.0,
+        "out": 12.0,
+        "price_source": "AWS model card GPT-5.6 Terra, Global CRIS short context Standard $2.00 / $12.00 per 1M (Geo/In-Region 2.20 / 13.20). Retrieved 2026-10-31 22:57.; offer rate card 2 / 12 (2026-10-31 23:06)",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 23:06): agreement AVAILABLE after create-foundation-model-agreement at 23:03 (Luca 23:02)."
+        },
+        "reasoning": {
+          "control": "openai_effort",
+          "levels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "assumption": "effort",
+          "param": "additionalModelRequestFields.reasoning.effort (inferred from the card's documented reasoning.summary path; UNVERIFIED)"
+        },
+        "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-terra.html",
+        "_why": "Bedrock id openai.gpt-5.6-terra (profiles us./global.); same generation as Sol and Luna. GPT-6.1 Terra (openai.gpt-6.1-terra, offer-34pzbdgg26ley) also exists; not priced here."
+      },
+      {
+        "key": "opus-5.5",
+        "id": "us.anthropic.claude-opus-5-5",
+        "class": "large",
+        "family": "Anthropic",
+        "in": 4.4,
+        "out": 22.0,
+        "price_source": "config models.large (geo 'us.' 4.40 / 22.00; global 4.00 / 20.00 in the Price List)",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 22:55): agreement AVAILABLE, AUTHORIZED, entitlement AVAILABLE, region AVAILABLE."
+        },
+        "reasoning": {
+          "control": "anthropic_effort",
+          "levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "assumption": "anthropic_adaptive",
+          "param": "adaptive thinking always on; effort low|medium|high|xhigh|max (default medium); Converse field path UNVERIFIED"
+        }
+      },
+      {
+        "key": "gpt-5.6-sol",
+        "id": "global.openai.gpt-5.6-sol",
+        "class": "large",
+        "family": "OpenAI",
+        "in": 4.0,
+        "out": 20.0,
+        "price_source": "config judge (model card, Global CRIS, promotional rate at least through 2026-11-21)",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-10-31 22:55): agreement AVAILABLE, AUTHORIZED, entitlement AVAILABLE, region AVAILABLE."
+        },
+        "reasoning": {
+          "control": "openai_effort",
+          "levels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "assumption": "effort",
+          "param": "additionalModelRequestFields.reasoning.effort (inferred from the card's documented reasoning.summary path; UNVERIFIED)"
+        },
+        "_note": "Sol as answerer is graded by Sol (self-judging): DeepSeek min rule applies."
+      }
+    ],
+    "_cap_note": "maxTokens per call (visible + reasoning). Same cap for every model at a level, so no model gets more room than another at the same level. Haiku budgets: budget + 1500.",
+    "latency": {
+      "_note": "Tech-e-lla latency rules (adopted 2026-10-31 23:10 Rome): one region (bedrock-runtime us-east-1 endpoint for every call; global./us. inference profiles may serve from other regions, which Bedrock does not expose per call), the same client concurrency for every cell (6 worker threads per cell; 5 runner processes in parallel, one model group each), the first warmup_discard_per_cell answer calls of each cell (by start time) excluded as warm-up, p50 and p95 only, never the mean.",
+      "region": "us-east-1",
+      "workers_per_cell": 6,
+      "warmup_discard_per_cell": 10
+    },
+    "frontier": {
+      "_note": "Luca 2026-10-31 23:10 Rome: no fixed margin under Opus. frontier.py reports every configuration relative to always-Opus (opus-5.5:medium, generic prompt): dquality %, dcost %, dlatency p50 %, dlatency p95 %, Pareto front highlighted; nested CV reports the out-of-fold frontier and how stable it is. One recommended config is still frozen with the whole frontier.",
+      "rel_grid": [
+        0.8,
+        0.82,
+        0.84,
+        0.86,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.96,
+        0.98,
+        1.0
+      ],
+      "front_stability_min": 0.5
+    }
+  },
+  "datasets_v2": {
+    "_status": "PROPOSED 2026-11-03, NOT RUN, pending Luca. Runner: datasets_v2_run.py (refuses paid calls without --confirm-paid and heldout_v3 without --heldout-authorised). Method: DATASETS-v2.md.",
+    "max_tokens_by_type": {
+      "math_hard": 8000,
+      "long_doc_qa": 4000,
+      "code": 4000,
+      "multi_turn": 3000,
+      "summarization": 3000,
+      "translation": 3000
+    },
+    "_max_tokens_note": "ONE identical cap per request type for EVERY model and reasoning level (Tech-e-lla 2026-11-03); replaces generic_matrix.max_tokens_by_level for v2 runs. Thinking/reasoning tokens count toward the cap. Every answer stores stopReason; `datasets_v2_run.py report` counts stop == 'max_tokens' per model x type. A truncated answer is scored as it is (no retry).",
+    "cells": [
+      "opus-5.5:medium",
+      "sonnet-5.5:medium",
+      "gpt-6-luna:none"
+    ],
+    "_cells_note": "Priority set: always-Opus medium (reference), always-Sonnet medium (baseline), GPT-6 Luna none (cheap). The router for the new types is chosen on DEV only, among these cells, and replayed from their cached held-out answers (0 extra answer calls).",
+    "judge": "large",
+    "_judge_note": "Primary judge = Opus 5.5 (models.large), PASS/FAIL, generic per-type rubric build_datasets_v2.RUBRICS_V2; only for metric judge* and math exact-match misses.",
+    "second_judge": {
+      "model": "judge",
+      "types": [
+        "multi_turn",
+        "summarization",
+        "translation"
+      ],
+      "cells": [
+        "opus-5.5:medium",
+        "sonnet-5.5:medium"
+      ],
+      "sample_per_type": 40,
+      "seed": "20261103:second-judge",
+      "_note": "Cross-check of Opus judging Opus: GPT-5.6 Sol (config judge; promotional price documented until 2026-11-21, re-check after) re-judges a fixed-seed sample with the same prompt; same items in both cells (paired)."
+    },
+    "multi_turn_mode": "messages"
+  },
+  "arc": {
+    "_status": "PREPARED, NOT RUN. Public AI2 ARC (allenai/ai2_arc, CC BY-SA 4.0). Exact-match letter, no judge. Frozen headline router, generic system prompt, cells and maxTokens are UNCHANGED.",
+    "seed": 20261116,
+    "dev_n": {
+      "ARC-Easy": 20,
+      "ARC-Challenge": 20
+    },
+    "heldout_n": {
+      "ARC-Easy": 150,
+      "ARC-Challenge": 150
+    },
+    "dev_source_splits": [
+      "train",
+      "validation"
+    ],
+    "heldout_source_splits": [
+      "test"
+    ],
+    "metric": "exact_match_letter",
+    "judge": false,
+    "arms": [
+      "routed",
+      "opus",
+      "sonnet"
+    ],
+    "cells": [
+      "opus-5.5:medium",
+      "sonnet-5.5:medium"
+    ],
+    "router_file": "data/generic/heldout_v2.headline.frozen.json",
+    "system_prompt": "generic_matrix.system_prompt (unchanged)",
+    "max_tokens": "frozen cell max_tokens (6000, unchanged)"
+  }
 }

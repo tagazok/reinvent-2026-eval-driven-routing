@@ -1,7 +1,7 @@
 """Live demo for the chalk talk.
 
   uv run python demo.py act1                      # the router decides, 3 examples (needs the Decider server)
-  uv run python demo.py act2                      # all-Large vs routed on the 50 held-out requests, live
+  uv run python demo.py act2                      # all-Large vs routed on the 50 live-demo requests (synthetic, NOT held-out), live
   uv run python demo.py act2 --router labels      # same, but route on the known labels (testing without Decider)
   uv run python demo.py act2 --offline            # replay the last recorded act2 run (no network needed)
 
@@ -24,10 +24,13 @@ from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 
+import evalsets
 from models import CONFIG, ask
 
 ROOT = pathlib.Path(__file__).parent
-DATA = ROOT / "data" / "final_test_50.jsonl"
+# The stage demo ALWAYS runs on the 50 hand-written requests. They were also used to pick the policy and T,
+# so they are NOT held out (storyboard C-1). Held-out evaluation lives in benchmark.py/bootstrap.py --set heldout.
+DATA = evalsets.SETS["live50"]
 BENCH = ROOT / "data" / "benchmark.json"
 RECORD = ROOT / "data" / "recorded_run.json"
 POLICY = CONFIG["policy"]
@@ -103,7 +106,7 @@ def pct(xs: list[float], q: float) -> float:
 
 
 def render(base: Lane, routed: Lane, n: int, mode_note: str) -> Group:
-    tb = Table(title=f"{n} held-out requests · {mode_note}", title_style="bold", expand=True, show_lines=True)
+    tb = Table(title=f"{n} demo requests (same set as benchmark + calibration, not held-out) · {mode_note}", title_style="bold", expand=True, show_lines=True)
     tb.add_column("", style="bold")
     tb.add_column(f"ALL → {LABEL['large']}", justify="right")
     tb.add_column("ROUTED", justify="right")

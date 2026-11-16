@@ -1,0 +1,84 @@
+{
+ "dataset": "allenai/ai2_arc",
+ "dev": {
+  "by_source_split": {
+   "train": 35,
+   "validation": 5
+  },
+  "by_subset": {
+   "ARC-Challenge": 20,
+   "ARC-Easy": 20
+  },
+  "ids_sha256": "8b07ca20f626f5fb090428b9cff7407a5ab103783f07f9f321a4f7e5d8477b48",
+  "n": 40,
+  "sha256": "8a63bf527478aefc51b7958db7ef6b66c54200c4da69deb01820e7d630d063ba"
+ },
+ "dev_source_splits": [
+  "train",
+  "validation"
+ ],
+ "heldout": {
+  "by_source_split": {
+   "test": 300
+  },
+  "by_subset": {
+   "ARC-Challenge": 150,
+   "ARC-Easy": 150
+  },
+  "ids_sha256": "40821c02cd9011196b3463da753319e0dfd9975839f99969d14e4545482f2503",
+  "n": 300,
+  "sha256": "b0417e10478c0a4b94ee52cd3eaf26227afe95baecd463ddff6ee7816002dda3"
+ },
+ "heldout_source_splits": [
+  "test"
+ ],
+ "judge": false,
+ "license": "CC BY-SA 4.0",
+ "metric": "exact_match_letter",
+ "overlap": {
+  "dev_internal_id_dupes": 0,
+  "dev_source_id_dupes": 0,
+  "heldout_internal_id_dupes": 0,
+  "heldout_source_id_dupes": 0,
+  "prompt_norm": 0,
+  "source_id": 0
+ },
+ "revision": "210d026faf9955653af8916fad021475a3f00453",
+ "seed": 20261116,
+ "sizes": {
+  "ARC-Challenge": {
+   "dev": 20,
+   "heldout": 150
+  },
+  "ARC-Easy": {
+   "dev": 20,
+   "heldout": 150
+  }
+ },
+ "sources": {
+  "ARC-Challenge_test-00000-of-00001.parquet": {
+   "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+   "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/test-00000-of-00001.parquet"
+  },
+  "ARC-Challenge_train-00000-of-00001.parquet": {
+   "sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+   "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/train-00000-of-00001.parquet"
+  },
+  "ARC-Challenge_validation-00000-of-00001.parquet": {
+   "sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05",
+   "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/validation-00000-of-00001.parquet"
+  },
+  "ARC-Easy_test-00000-of-00001.parquet": {
+   "sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+   "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/test-00000-of-00001.parquet"
+  },
+  "ARC-Easy_train-00000-of-00001.parquet": {
+   "sha256": "b315db8a4be597dc7daa50a4e70d48dd7c990c32085629e6ccd8c926beaa80b5",
+   "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/train-00000-of-00001.parquet"
+  },
+  "ARC-Easy_validation-00000-of-00001.parquet": {
+   "sha256": "ed890ff1e4cef7a7140d3a30dcea3ed2c9d467c6458f447ad9ef0176d8dcbb74",
+   "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/validation-00000-of-00001.parquet"
+  }
+ }
+}

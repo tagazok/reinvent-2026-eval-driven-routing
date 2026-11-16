@@ -1,0 +1,24 @@
+{
+ "offline": true,
+ "bedrock_calls": 0,
+ "frozen_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+ "n_dev": 40,
+ "n_heldout": 300,
+ "gold_self_score_failures": [],
+ "sample_request_model_ids": {
+  "routed": "global.anthropic.claude-sonnet-5-5",
+  "opus": "us.anthropic.claude-opus-5-5",
+  "sonnet": "global.anthropic.claude-sonnet-5-5"
+ },
+ "sample_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+ "estimate_total": {
+  "low": 2.111627623482649,
+  "expected": 2.633780956815982,
+  "high": 4.53228965269744,
+  "high_all_sonnet_routed": 4.190802623482648,
+  "worst_at_cap": 88.99650262348266
+ },
+ "flag_expected_exceeds_50": false,
+ "ledger_spent_usd": 226.02992560999792,
+ "cap_usd": 500.0
+}

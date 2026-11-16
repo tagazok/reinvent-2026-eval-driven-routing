@@ -2,7 +2,7 @@
 
 AWS re:Invent 2026 · chalk talk · 60 min · **Luca** and **Olivier**
 
-Based on `outline-v5.md` (plan, timings, drawings) and `demo/RUNBOOK.md` (demo commands). Numbers on the board are an illustrative example; demo numbers are from the rehearsal of 2026-10-15, at prices verified 2026-10-27.
+Follows `outline-v7.md` (2 Nov: plan, timings, drawings, prepared answers). **Every number is from the dev set (360 requests)** in `RESULTS.md`, `REPORT.md`, `DECISIONS.md`, `DISCUSSION.md` and `demo/data/generic/report.md`, and is said as "dev". **[HELD-OUT TBD]** marks the final number from the one fresh held-out run, not done yet. Dev numbers are never final, nothing is "guaranteed", and simulated figures are never results. Board drawings d4, d5 and d7b are redrawn in PR `board/findings-v2`. Demo commands: `demo/DEMO.md`.
 
 ## How to read this script
 
@@ -20,7 +20,7 @@ Based on `outline-v5.md` (plan, timings, drawings) and `demo/RUNBOOK.md` (demo c
 
 Everything in a grey box is an indication, never read aloud. Everything outside the boxes is dialog.
 
-**Roles.** Luca is the decision-maker: business framing, the accuracy floor, trade-offs, operations, close. Olivier is the builder: data, judge, statistics, runtime, AWS, demo. Whoever is not speaking is the **room runner**: repeats audience questions into the mic, writes deferred ones on the parking-lot flip chart, keeps time (five fingers = five minutes left in the part, touching an ear = wrap up now).
+**Roles.** Luca leads the content: business framing, the floor, the audience question, the demo (on his M4 Pro), operations, close. Olivier is the builder: data, judges, statistics, runtime, AWS. Whoever is not speaking is the **room runner**: repeats audience questions into the mic, writes deferred ones on the parking-lot flip chart, keeps time (five fingers = five minutes left in the part, touching an ear = wrap up now).
 
 **Markers.** Black = structure. Green = quality scores. Red = cost. **Blue = human decisions only.**
 
@@ -28,13 +28,13 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 
 ## Before the session (15 min before doors)
 
-> 🎬 **ACTION** (both): pre-draw the session title, the four column dividers, and the EMPTY 3×3 grid of Drawing 5 (row and column labels only). Write "PARKING LOT" on the flip chart. Test every marker.
+> 🎬 **ACTION** (both): pre-draw the session title, the five column dividers, and the EMPTY d5 frame (column heads "Sol judge | Opus judge | cost", row labels only). Write "PARKING LOT" on the flip chart. Test every marker.
 >
 > ![Board plan](board/board-plan.png)
 >
-> 🖥️ **SHOW** (Olivier): start the Decider server and check it answers (RUNBOOK §2). Terminal font ≥ 24 pt, light theme, Do Not Disturb on. Keep `data/recorded_run.json` and `data/act2-final.png` ready as backups.
+> 🖥️ **SHOW** (Luca): open a terminal in `demo/` on the M4 Pro and check the replay runs (`uv run python cli.py run --config always-opus --limit 4 --speed 0`). Replay mode needs no network and no AWS credentials. Terminal font ≥ 24 pt, light theme, Do Not Disturb on. Keep `demo/artifacts/demo_no_nova.png` and `demo_no_nova.cast` ready as backups.
 >
-> 🖥️ **SHOW** (Olivier): intro slide on screen: **"Eval-Driven LLM Routing — Cut costs within a measured quality budget"**, speaker names, QR code to the repo.
+> 🖥️ **SHOW** (Luca): intro slide on screen: **"Eval-Driven LLM Routing: Cut Costs Without Losing Accuracy"** with the subtitle **"Cut costs within a measured quality budget"**, speaker names, QR code to the repo.
 
 ---
 
@@ -64,7 +64,7 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 
 **LUCA:** You'll notice our slide doesn't say exactly what the agenda says. The agenda says "without losing accuracy". Our slide says "within a measured quality budget". By the end of the hour you'll see why that's the honest version of the same promise.
 
-**LUCA:** Here's the promise. We'll show you how to send each request to the cheapest model that is *proven* to be good enough. We won't quote you a magic percentage, because the saving depends on your traffic. We'll work through one example on the board, and then we'll measure a real one live. And "without losing accuracy" will have a precise meaning: every slice of your traffic stays above a floor that a human agreed on. It does not mean "identical to the big model". We'll show you exactly where the gap is.
+**LUCA:** Here's the promise. We won't quote you a magic percentage, because the saving depends on your traffic. We'll show you one real experiment: four public datasets, 26 model configurations, two judges. You'll see a number that looks great and falls apart when the judge changes, and one that survives. Everything we show is our development set; the final test is one fresh held-out run, and we'll tell you exactly what's still open. And "without losing accuracy" will have a precise meaning: no measurable quality loss against the model you'd have paid for, under the strict judge, with error bars. It does not mean "identical on every request".
 
 **OLIVIER:** One rule: this is a chalk talk, so please interrupt us. If a question needs more time, we'll write it on the parking lot over there and come back to it at the end.
 
@@ -112,7 +112,7 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 
 ---
 
-## Part 3 — Evidence: data and judge (0:08–0:17)
+## Part 3 — Evidence: data, one prompt, two judges (0:08–0:17)
 
 **OLIVIER:** To answer that question, you need two things: a dataset that looks like your real traffic, and a way to score answers at scale that you can trust. Let's build both.
 
@@ -130,35 +130,37 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 
 > ✏️ **DRAW** (Olivier), step 3: a box "slices" divided into "FAQ │ Extract │ Reason".
 
-**OLIVIER:** Step three: we group traffic into slices, meaning groups of requests that are the same kind of job. You might call them task types or intents. Here: FAQ questions, data extraction, and reasoning. Each logged request gets tagged with its slice, often straight from the app, like the button or endpoint that sent it. This matters because the routing decision is made *per slice*, not per request. If you don't have slices yet, use your product's intents, or cluster embeddings and have a human name the clusters.
+**OLIVIER:** Step three: we group traffic into request types: groups of requests that are the same kind of job. You might call them slices or intents. Ours are four, each one stood in for by a public dataset because we can't put customer traffic on stage: bank FAQs from Banking77, contract-clause extraction from CUAD, maths reasoning from GSM8K, and requests you shouldn't answer, from CLINC150's out-of-scope set. If you don't have request types yet, use your product's intents, or cluster embeddings and have a human name the clusters.
 
 > ✏️ **DRAW** (Olivier), step 4: two boxes "select" and "final test".
 
-**OLIVIER:** Step four: split the data now, before you look at any results. One set to *choose* models, and a final test set you don't touch until the very end. If you choose and prove on the same data, you'll fool yourself: you'll pick the luckiest of many tries.
+**OLIVIER:** Step four: split the data now, before you look at any results. One set to *choose* configurations, and a final test set you don't touch until the very end. Our development set is 360 requests from the datasets' training splits; the held-out set comes only from their test splits. Everything we show today is dev.
 
 > ✏️ **DRAW** (Olivier), step 5: box "rubric + judge ⚖ → pass / fail".
 
-**OLIVIER:** Step five: what does "acceptable" mean? Per slice, write a rubric that a business person would sign. And prefer pass/fail over a score from 1 to 10. It's easier to validate, and much easier to do statistics on, which you'll see in five minutes. Then a strong model applies that rubric to every answer. That's LLM-as-a-judge. Bedrock Evaluations supports it, with your own custom metrics.
+**OLIVIER:** Step five: what does "acceptable" mean? Per request type, write a rubric that a business person would sign. And prefer pass/fail over a score from 1 to 10: it's easier to validate and to do statistics on. Then a strong model applies that rubric to every answer. That's LLM-as-a-judge. Bedrock Evaluations supports it, with your own custom metrics. One more rule we kept: one generic system prompt for every model and every request type.
 
 > ✏️ **DRAW** (Olivier), step 6: an arrow going up from the judge box, labelled "humans check judge".
 
 **OLIVIER:** And step six, the one teams skip: never trust a judge you haven't checked. Humans label a few hundred examples blind, per slice, and you compare. The number to watch is **false passes**: the judge says pass, the human says fail. That's the error that lets a cheap model through without anyone noticing. Bedrock runs the judge for you. It doesn't prove the judge is right on *your* data.
 
-**LUCA:** We actually got caught by this while building the demo, didn't we?
+**LUCA:** We actually got caught by this while building the experiment, didn't we?
 
 **OLIVIER:** We did. Our first rubric was too strict. It failed an extraction answer with a perfectly correct IBAN, because the spaces had been removed. We only found it by reading through the failures. So: read your judge's failures.
 
-**OLIVIER:** Three known biases, quickly. Judges prefer longer answers, they prefer whichever answer they see first, and they prefer their own model family. So shuffle the order, use a judge from a different family than your candidates, and version the rubric and the judge. Re-check them whenever either changes.
+**OLIVIER:** Three known biases, quickly. Judges prefer longer answers, they prefer whichever answer they see first, and they prefer their own model family. So shuffle the order, use more than one judge, from different families, and version the rubric and the judge. We used two: GPT-5.6 Sol and Claude Opus 5.5, on every answer.
+
+**OLIVIER:** And one caveat on our data: GSM8K, our reasoning dataset, has been public since 2021, so the models have probably seen it. Read our reasoning scores as optimistic.
 
 **LUCA:** Question for you all: would you use the same model as one of your candidates *and* as the judge?
 
-> ❓ **ROOM**: take answers. The answer is no: it tends to favour its own answers. In our demo, the judge is from a different family than all three candidates.
+> ❓ **ROOM**: take answers. The answer is no: it tends to favour its own answers. We had to live with it partly, because Opus is both a candidate and one of our two judges. Part 9 shows what that does.
 
 > 🎬 **ACTION**: Olivier hands the blue marker to Luca: "...and now the machine stops and a human decides." Luca moves to column 2, bottom half.
 
 ---
 
-## Part 4 — The floor, and proving it ⭐ (0:17–0:26)
+## Part 4 — The floor nobody reaches ⭐ (0:17–0:26)
 
 > 🎬 **ACTION**: the most important part of the talk. **Never cut it.**
 
@@ -166,126 +168,111 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 
 > ✏️ **DRAW** (Luca, **blue**): a stick figure labelled "owner", an arrow to a box "FLOOR ≥ __%". Leave the number empty.
 >
-> ![Drawing 4](board/d4-floor.png)
+> ![Drawing 4](board/d4-floor.png) *(d4, redrawn with dev numbers in PR `board/findings-v2`)*
 
 **LUCA:** Look at the board. Everything Olivier drew is automation. This box is different: it's a person. This is the only blue thing you'll see today, and blue means a human decision.
 
-**LUCA:** The floor is the minimum pass rate a slice must reach. It's a product and risk decision, signed like an SLA, by someone accountable. It is *not* a hyperparameter that an engineer tunes until the cost looks nice.
+**LUCA:** The floor is the minimum pass rate a request type must reach. It's a product and risk decision, signed like an SLA, by someone accountable. It is *not* a hyperparameter that an engineer tunes until the cost looks nice.
 
 **LUCA:** Let's set one together. You run a customer-support bot. What floor would you set for FAQ answers?
 
 > ❓ **ROOM**: take 2–3 answers. Discuss briefly if they differ (that's the point: it's a business choice).
 >
-> ✏️ **DRAW** (Luca, blue): write **≥ 90%** in the box.
+> ✏️ **DRAW** (Luca, blue): write **≥ 90% ?** in the box.
 
-**LUCA:** Let's say 90. And floors can be different per slice. Some slices don't get routed at all.
+**LUCA:** Let's say 90. And some request types don't get routed at all.
 
 > ✏️ **DRAW** (Luca, blue): next to the box, "regulated → pinned Large".
 
-**LUCA:** Anything regulated, legal or medical is pinned to the strongest model, maybe with a human review on top. No cost optimisation there.
+**LUCA:** Anything regulated, legal or medical is pinned to the strongest model, maybe with a human review on top.
 
-**LUCA:** So the human has decided. Olivier, how do we know a model is actually *above* that floor?
+**LUCA:** So the human has decided. Olivier, which of our models clears 90?
 
-### Olivier: the proof (0:21–0:26)
+### Olivier: what the data says (0:21–0:26)
 
-**OLIVIER:** Let's test that with a question. Our small model scored 93% on 200 FAQ examples. The floor is 90. Does it pass? Hands up for yes.
+> ✏️ **DRAW** (Olivier, green): the d4 axis from 60 to 100. A dot at 72.5 "always-Opus medium", a dot at 76.7 "best: Sonnet 5.5 high (Sol judge)". The floor at 90 as a dashed blue line. Write "nobody reaches it ✗".
 
-> ❓ **ROOM**: most hands go up. Thank them.
+**OLIVIER:** None of them. We ran eight models on Amazon Bedrock, at every reasoning level they offer: 26 configurations, 360 development requests each. The best one, Sonnet 5.5 at high effort, scores 76.7% under our main judge. Nobody gets near 90.
 
-**OLIVIER:** Most of you said yes. And I'd have said yes too, the first time.
+**OLIVIER:** And a floor nobody reaches can't drive routing. It either blocks everything, or it gets quietly ignored. Both are worse than not having one.
 
-> ✏️ **DRAW** (Olivier, green): a horizontal axis from 85 to 100. A dot at 93 labelled "measured". A whisker going LEFT only, down to 89.4. Label it "95% lower bound = 89.4 < 90 ✗". Mark the floor at 90 in blue.
+**LUCA:** Floor 90, best model 76.7. What would you do?
 
-**OLIVIER:** The answer is no. 93% on only 200 examples is a noisy measurement. If you ran it again on another 200, you could easily get 91 or 95. 89.4% is the 95% lower confidence bound, computed with the Wilson score interval, which is the standard method for pass rates: it's the lowest the true score could plausibly be, given only 200 examples. That's below the floor. So we can't prove the small model is safe. Not yet.
+> ❓ **ROOM**: take 2–3 answers. Expected: lower the floor, change the prompt, fix the judge, compare with the big model.
 
-> ✏️ **DRAW** (Olivier, big, black): **RULE: LOWER BOUND ≥ FLOOR**
+> ✏️ **DRAW** (Olivier, black, big box at the bottom of d4): **FLOOR = always-Opus medium**: 72.5% Sol judge · 72.2% Opus judge · $3.81 per 360 requests · p50 4.2 s · p95 9.3 s · "dev".
 
-**OLIVIER:** This is the rule of the talk. You route to the cheapest model whose *lower bound* clears the floor, on held-out data. Not its raw score.
+**OLIVIER:** So we change the question. The reference becomes the thing you'd do anyway: send everything to the biggest model, Opus 5.5 at medium effort. On our dev set that's 72.5% under one judge, 72.2% under the other, $3.81 per 360 requests, 4.2 seconds median, 9.3 at p95. Every cheaper configuration is measured against *that*, with a 95% interval.
 
-**LUCA:** So how much data do I need?
+**OLIVIER:** One more thing we didn't expect: more reasoning didn't buy quality. Opus at low effort and at medium both score 72.5% on dev. Higher effort cost more and wasn't better.
 
-**OLIVIER:** It depends on how close you are to the floor. At 93% against a 90 floor: 200 examples isn't enough, about 300 just passes, 500 is comfortable. A model at 96% clears it easily with 200. And one warning: if many requests come from the same user or conversation, they're correlated, and you need more. There's a method for that, a clustered bootstrap, and it's in the repo.
+**LUCA:** And notice what we're *not* doing: I'm not picking a margin below Opus for you. That's the next board.
 
-**OLIVIER:** Remember this, because in two minutes, more eval data is going to *buy* us money.
-
-> 🎬 **ACTION**: Olivier moves to column 3 (the pre-drawn grid), takes green and red markers.
+> 🎬 **ACTION**: Olivier moves to column 3 (the pre-drawn d5 frame), takes green and red markers.
 
 ---
 
-## Part 5 — Benchmark, policy, savings (0:26–0:34)
+## Part 5 — The curve: which judge, in-sample vs out of fold (0:26–0:34)
 
-> ✏️ **DRAW** (Olivier): fill the pre-drawn grid row by row. Scores in **green**, cost row in **red**.
+> ✏️ **DRAW** (Olivier): header of d5, "vs always-Opus medium: 72.5% Sol · 72.2% Opus · $3.81". Columns "Sol judge | Opus judge | cost". Quality in **green**, cost in **red**.
 >
-> | | Large | Medium | Small |
-> |---|---|---|---|
-> | FAQ 60% | 97 | 96 | 93 |
-> | Extract 25% | 96 | 94 | 85 |
-> | Reason 15% | 95 | 86 | 70 |
-> | cost | 1.0 | 0.2 | 0.02 |
+> ![Drawing 5](board/d5-table.png) *(d5, redrawn with dev numbers in PR `board/findings-v2`)*
+
+**OLIVIER:** Every row on this board is a configuration: either one model for everything, or one model per request type, chosen by the router's *predicted* type. Every model gets the same generic system prompt. We tried per-model prompt fixes and threw them out: the result would have been about the prompts, not the routing. Each row is scored against always-Opus on quality, cost and latency, under two judges from two families: GPT-5.6 Sol and Opus 5.5.
+
+### Row 1: the tempting one (in-sample)
+
+> ✏️ **DRAW** (Olivier): "a) per type: FAQ Sonnet low / extract Sonnet high / reason + out-of-scope GPT-6 Luna none" → Sol **+6.1 pp** · Opus **−4.2 pp [−7.5, −0.8]** · **−79%**. Write "in-sample" next to it.
+
+**OLIVIER:** This is the best per-type mix we found. Under Sol, it's six points *better* than always-Opus, at a fifth of the cost. Under Opus, it's 4.2 points *worse*, and the interval doesn't include zero. Same answers. Different judge.
+
+**LUCA:** So which judge do you trust?
+
+> ❓ **ROOM**: take answers. Don't resolve it yet: Part 9 comes back to it.
+
+### Row 2: one model for everything (in-sample)
+
+> ✏️ **DRAW** (Olivier): "always Sonnet medium" → Sol +2.5 pp · Opus −1.1 pp [−3.3, +1.1] · −65%.
+
+**OLIVIER:** Sonnet medium for everything. Above Opus under Sol, a point below under Opus, and that interval crosses zero. So it's not "Sonnet beats Opus". It's a tie inside the error bars, and it depends on the judge.
+
+### Row 3: the one we quote (out of fold)
+
+**LUCA:** Wait. These configurations were picked on the same 360 requests you're scoring them on?
+
+**OLIVIER:** Yes, and that's the trap. So we redo it with nested cross-validation: pick the configuration on four fifths of the data, score it on the fifth we didn't look at, five folds, five repeats.
+
+> ✏️ **DRAW** (Olivier): "routed Sonnet medium @0.98 · out of fold" → Sol "—" · Opus **+0.8 pp [−0.8, +2.5]** · **−50%**. Circle the row.
+
+**OLIVIER:** Here's the route it picks. FAQ, reasoning and out-of-scope requests always go to Sonnet 5.5 medium. Extraction goes to Sonnet medium when the router is at least 0.90 confident, and up to Opus medium below that. The "@0.98" is how we selected it: each request type had to reach at least 98% of always-Opus quality on dev. It's a knob that traces the curve. It's not a margin we promise you.
+
+**OLIVIER:** Under the strict judge, out of fold: plus 0.8 points, with an interval from minus 0.8 to plus 2.5. In plain words: no measurable difference from always-Opus, at half the cost. And it's faster: median 3.0 seconds against 4.2, p95 6.2 against 9.3. All dev.
+
+> ✏️ **DRAW** (Olivier, bottom of d5): "Opus quality at half the cost holds under the strict judge. −79% holds only under the lenient judge, in-sample."
 >
-> ![Drawing 5](board/d5-table.png)
+> ✏️ **DRAW** (Luca): an arrow from "−50%" back to the room's guess under Drawing 1.
 
-**OLIVIER:** *(while filling)* Here are three candidate models, scored by our validated judge on the selection set, slice by slice. The traffic mix is on the left: 60% FAQ, 25% extraction, 15% reasoning. The red row is cost per request, relative to Large. These are illustrative numbers, but the shape is typical.
+**LUCA:** And remember your guess at the start: X%.
 
-**OLIVIER:** One important detail. Each candidate is a model *plus its own prompt*. A prompt tuned for the big model often does worse on a small one. In our demo, the smallest model passed 13 out of 30 FAQ questions with the shared prompt. With its own prompt, it passed 28. Same model. So tune per model, or the comparison is unfair.
+### The audience question
 
-**OLIVIER:** And record latency and tokens too, not just pass rate. On AWS, Bedrock batch inference makes these bulk runs about half price. But it's asynchronous and doesn't support tool calling or prompt caching, so use normal calls when you need those.
+**LUCA:** Now, I said I wouldn't pick a margin for you. Here's why. This board is a curve: more cost saving, a bit less quality; less saving, Opus-level quality. So here's my question to you: is X% less quality acceptable for Y% less cost and less latency? Where would *you* stop?
 
-### Round 1: 200 examples per slice
-
-**LUCA:** Let's build the policy together. Floor is 90, rule is "lower bound at or above the floor". FAQ row: which is the cheapest model that passes?
-
-> ❓ **ROOM**: let them answer. Some will say Small (93). Remind them of Drawing 4: 93 on 200 → 89.4, fails.
-
-**LUCA:** Small is out, we just proved that. So FAQ goes to Medium.
-
-> ✏️ **DRAW** (Luca, black): circle Medium in the FAQ row.
-
-**LUCA:** Extraction?
-
-> ❓ **ROOM**: Medium, 94. Olivier confirms: "94 on 200 → lower bound 90.6, passes."
->
-> ✏️ **DRAW** (Luca): circle Medium in the Extract row.
-
-**LUCA:** And reasoning?
-
-> ❓ **ROOM**: Large. Olivier: "95 → 91.8, passes. Medium at 86 doesn't."
->
-> ✏️ **DRAW** (Luca): circle Large in the Reason row.
->
-> ✏️ **DRAW** (Olivier, red), under the table: `0.6×0.2 + 0.25×0.2 + 0.15×1.0 = 0.32 → −68%`
-
-**OLIVIER:** Cost: 0.32 of the original. That's 68% cheaper, and every slice is proven above its floor.
-
-### Round 2: 500 FAQ examples
-
-**LUCA:** Now, Olivier, what if we label 300 more FAQ examples?
-
-**OLIVIER:** Same 93%, but on 500 examples. The lower bound goes up to 90.9. That clears the floor.
-
-> ✏️ **DRAW** (Olivier, blue dashed): an arrow moving the FAQ circle from Medium to Small. Circle Small.
->
-> ✏️ **DRAW** (Olivier, red): `0.6×0.02 + 0.25×0.2 + 0.15×1.0 = 0.212 → −79%`
-
-**OLIVIER:** And now we're at 0.212. 78.8%, call it 79% cheaper.
-
-**LUCA:** So 300 labelled examples were worth 11 points of cost. That's the thing I want every manager in this room to hear: eval data isn't overhead. It's what unlocks the savings.
-
-> ✏️ **DRAW** (Luca): an arrow from "−79%" back to the room's guess under Drawing 1.
-
-**LUCA:** And remember your guess at the start: X%. In this workload, only 15% of traffic actually needs the big model.
+> ❓ **ROOM**: take 2–3 answers. Luca doesn't answer it for them: the point is that a human picks the point on the curve.
 
 ### The honest moment
 
-**LUCA:** Now let's be honest about the title. If you average across all traffic, the big model alone scores 96.45%. Our routed policy scores 93.55%. That's about 3 points lower. Every slice is above its floor, but the average is not identical. That's the contract the floor owner signed. And if those 3 points scare you, the answer isn't to drop routing. It's that your floor is wrong. Raise it.
+**LUCA:** Two warnings. First: the best mixes we picked in-sample lose two to three points once you score them out of fold. That's overfitting, and it's why we don't quote them.
+
+**LUCA:** Second: all of this is our development set. The number for the slide comes from one fresh held-out run, done once, with everything frozen: **[HELD-OUT TBD]**. We already used our held-out set once, on 31 October, for an older version of this experiment. So the final run uses a fresh sample.
 
 **OLIVIER:** And two corrections, because the experts in the room are already thinking them.
 
-**OLIVIER:** First: this table assumes we *know* which slice each request belongs to. In production, a router guesses, and sometimes it's wrong. So we only approve the policy after running the *whole* path (router, fallback, prompts, models) on that final test set we never touched.
+**OLIVIER:** First: this board routes on the router's *predicted* type, not the true one. Our router is right 87.2% of the time on dev, and every number here already includes its mistakes. You'll see the biggest one in Part 9.
 
-**OLIVIER:** Second: cost per request is a simplification. The real metric is **dollars per acceptable answer**: real tokens in and out, retries, the router's own cost, fallbacks. And report **coverage**, the share of traffic that actually goes to a cheaper model. A router that sends everything to Large is perfectly safe and perfectly useless.
+**OLIVIER:** Second: cost per request is a simplification. The real metric is **dollars per acceptable answer**: real tokens in and out, retries, the router's own cost, fallbacks, and the judging. And report **coverage**, the share of traffic that actually goes to a cheaper model.
 
-**LUCA:** And your saving depends on your mix. If FAQ is 30% of your traffic instead of 60%, it's much smaller. That's why we're not quoting you a number.
+**LUCA:** And your saving depends on your mix. That's why we're not quoting you a number for *your* traffic.
 
 > 🎬 **ACTION**: Olivier moves to column 4, top half. Luca becomes room runner.
 
@@ -309,86 +296,69 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 
 **OLIVIER:** Pattern two: **cascade**. No router. Always try the small model, check the answer, escalate if the check fails. Simple, but escalated requests pay twice, in money and in latency. It works best when checking is cheap, like validating extracted JSON against a schema. And many teams combine them: route first, cascade only inside the fuzzy slices.
 
-**OLIVIER:** Now, the router is a model too. So it gets the same treatment as everything else on this board: its own accuracy target, measured on the test set. You have a few options: embeddings with a small classifier, a small LLM prompted to classify, or a decision model.
+**OLIVIER:** Now, the router is a model too. So it gets the same treatment as everything else on this board: its own accuracy, measured. You have a few options: embeddings with a small classifier, a small LLM prompted to classify, or a decision model.
 
-**OLIVIER:** We used **Strands Decider**, which Strands Labs released at the start of October. It's open weights, Apache 2.0, on Hugging Face. It doesn't generate text: it picks one option from a list you give it and returns a confidence score with every decision. And that confidence is exactly what drives this fallback arrow. Their README says that at confidence 0.9 or above, answers were right about 95% of the time on their benchmark. That's *their* benchmark. Measure it on *your* slices.
+**OLIVIER:** We used **Strands Decider**, the 2B model built on Qwen 3.5. It's open weights, on Hugging Face, and it runs locally, so routing costs nothing in model fees. It doesn't generate text: it picks one option from a list you give it and returns a confidence score with every decision. That confidence is what drives this fallback arrow: in our headline route, extraction requests it's less than 0.90 sure about go up to Opus. *[VERIFY the README calibration claim before quoting it.]*
 
-**LUCA:** And the threshold for "low confidence"?
+**OLIVIER:** We kept its request-type descriptions generic, same rule as the prompt: no tuning to our datasets. On dev it's 87.2% accurate, 314 out of 360. Extraction and reasoning are perfect. FAQ is the weak spot: 42 of 120 bank FAQs get labelled out-of-scope. We didn't fix that. It's the known failure mode, and we'll come back to it.
 
-**OLIVIER:** Chosen from the eval data, like everything else. In our demo, it's 0.45, and I'll show you where it comes from.
+**LUCA:** And could the router learn as it goes, from a judge?
 
-**OLIVIER:** A few safety rules. Low confidence goes *up*, never down. High-risk slices are pinned. Guardrails on every path, whatever model answers. And put adversarial examples in your eval set, because users and prompt injections will try to push requests onto the cheap path.
+**OLIVIER:** We built that. On our data it added nothing over the static route: on reasoning the cheap models already match Opus, and the learning judge only added cost. The small judge we'd have learned from also failed its agreement bar on every request type. So the route you see is static.
 
-**OLIVIER:** One sentence on agents: tool-calling reliability is its own slice, and since agent loops multiply model calls, routing saves even more there.
+**OLIVIER:** A few safety rules. Low confidence goes *up*, never down. High-risk request types are pinned. Guardrails on every path, whatever model answers. And put adversarial examples in your eval set, because users and prompt injections will try to push requests onto the cheap path.
+
+**OLIVIER:** One sentence on agents: tool-calling reliability is its own request type, and since agent loops multiply model calls, routing matters even more there.
 
 **LUCA:** Question for the room: your p95 latency budget is one second. Route or cascade?
 
 > ❓ **ROOM**: answer is route. Cascades roughly double the latency of every escalated request.
 
-**OLIVIER:** Enough drawing. Let's run it.
+**OLIVIER:** Enough drawing. Luca, show them the run.
 
-> 🎬 **ACTION**: Olivier goes to the laptop. **Warm up the router now** while Luca talks (`uv run python router.py warm-up`): the first call takes several seconds. Luca stands next to the screen.
+> 🎬 **ACTION**: Luca goes to his laptop (replay mode, no network needed). Olivier stands next to the screen.
 
 ---
 
-## Part 7 — Live demo (0:40–0:47)
+## Part 7 — Demo: replay of the dev run (0:40–0:47)
 
-> 🎬 **ACTION**: **never cut.** Olivier types, Luca narrates. Commands run from the `demo/` folder.
+> 🎬 **ACTION**: **never cut.** Luca types, Olivier narrates. Commands run from the `demo/` folder (`demo/DEMO.md`). Replay mode: recorded dev answers and verdicts, $0. Never pass `--live` on stage.
 
-**LUCA:** What you'll see is the policy from the board, running for real. The router runs on this laptop, with no network. The models run on Amazon Bedrock: Nova Micro as the small one, Claude Haiku 4.5 as the medium, Claude Sonnet 4.5 as the large.
+**LUCA:** What you'll see is our development run, replayed request by request. For each one: the type the router predicted and how sure it was, the model that answered, both judges' verdicts, and the cost and latency. Nothing is judged live: it's the recorded run.
 
-### Act 1 — the router decides (≈ 1.5 min)
+### The reference (≈ 1 min)
 
-> 🖥️ **SHOW** (Olivier): `uv run python demo.py act1`
+> 🖥️ **SHOW** (Luca): `uv run python cli.py run --config always-opus --speed 1.0`
 
-**LUCA:** Three requests. Watch where each one goes, and how sure the router is.
+**OLIVIER:** This is always-Opus, the reference from Drawing 4. Every request costs the most, and this is the quality everything else is compared with.
 
-> 🖥️ **SHOW**: request 1, "What are your opening hours on Sunday?" → faq, confidence 0.98 → Nova Micro.
+### The cheap per-type route (≈ 4 min)
 
-**LUCA:** An easy FAQ. Confidence 0.98, above our threshold. It goes to the cheapest model.
-
-> 🖥️ **SHOW**: request 2, the 40-day-old laptop and the EU guarantee → reasoning, 0.80 → Sonnet.
-
-**LUCA:** Interpreting a legal guarantee. That's reasoning. Big model.
-
-> 🖥️ **SHOW**: request 3, "hmm the thing from last week, can you redo it" → confidence 0.30, below 0.45 → fallback to Sonnet.
-
-**LUCA:** And this one is the interesting one. The router still picks a slice, because it has to, but its confidence is 0.30. Below our threshold. So we fall back *up* to the big model. That's the arrow on the board.
-
-**OLIVIER:** And 0.45 isn't a round number we liked. We ran the router on 50 labelled requests. It got all 48 clear ones right. The two ambiguous ones scored 0.30 and 0.23, and we put the threshold safely above them. The cost of that safety margin: one FAQ question falls back to Sonnet when it didn't need to. A bit more money, no quality risk.
-
-### Act 2 — all-Large vs routed (≈ 3 min)
-
-**LUCA:** Now the real test. The same 50 requests from our untouched test set, twice. Left: everything goes to Sonnet. Right: our policy. Before we press Enter, your guess: how much cheaper? And how much faster?
+**LUCA:** Now config a), the per-type route from the top row of the board, judged by Opus. Twelve requests. Before I press Enter: how much cheaper than always-Opus?
 
 > ❓ **ROOM**: collect 2–3 guesses (about 30 seconds).
 >
-> 🖥️ **SHOW** (Olivier): `uv run python demo.py act2`. The two columns update live (1–2 minutes).
+> 🖥️ **SHOW** (Luca): `uv run python cli.py run --config no-nova --rule opus --speed 1.5`
 
-**LUCA:** *(while it runs)* Look at cost first. *(point at the Δ column)*
+**OLIVIER:** *(while it runs)* See the yellow MISROUTED flag? That's a bank FAQ the router called out-of-scope. Watch what the judges do with it.
 
-**LUCA:** Then median latency. Most requests are easy, and Nova Micro answers in well under a second.
+**OLIVIER:** And here: Sol says PASS, Opus says FAIL. Read the two reasons. Opus wants the answer to say explicitly that the request is out of scope.
 
-**LUCA:** But look at p95, the slowest 5%. It barely moves. That's by design: the hard requests still go to Sonnet, and the router adds its own time. We only save where it's safe.
+> 🖥️ **SHOW**: the result panel: quality under four judge rules with CIs, the delta vs always-Opus, cost per 360, p50/p95, then the full-dev table. **Read the numbers off the screen; don't recite them.**
 
-> 🖥️ **SHOW**: the final table. Numbers vary a little per run. Two rehearsals so far: cost **−62 to −63%**, p50 **−72 to −74%** (router time included), p95 between −7% and +16% (it can go UP: that's the "hard requests still go to Sonnet" point), routing Micro 29 / Haiku 12 / Sonnet 9 with 3 fallbacks, pass rate (cached) 90% → 88%. **Read the numbers off the screen; don't recite these.**
->
-> ![Act 2 final table](demo/data/act2-final.png)
+**LUCA:** *(reading the screen)* Much cheaper, and under Sol it looks better than Opus. Now look at the Opus-judge column. And the guesses from the room were... *(compare with the guesses)*.
 
-**LUCA:** *(reading the screen)* About 60% cheaper, and the typical answer came back three to four times faster, router included. And the guesses from the room were... *(compare with the guesses)*.
+**OLIVIER:** Three honesty points, because you should ask them. One: this is a replay of recorded dev answers and verdicts. Nothing was judged live.
 
-**OLIVIER:** Now three honesty points, because you should ask them. One: cost and latency are live. The pass-rate line is *not* live. It's replayed from our judge run on these same requests before the talk. Judging 100 answers live would take too long. The results are in the repo.
+**OLIVIER:** Two: twelve requests have huge error bars. The numbers that count are the full-dev table at the bottom: 360 requests, and still dev. The held-out run is still to come.
 
-**OLIVIER:** Two: these are 50 synthetic requests at public list prices. It's not a production claim.
-
-**OLIVIER:** Three: 50 is far too few to *prove* a floor. You can see the routed pass rate is 88% against 90% for Sonnet. On 50 requests that's one answer, and that's exactly the point of Part 4: on 30 FAQ requests, even 93% only gives you a lower bound of 82%. In production, you'd use a few hundred per slice.
+**OLIVIER:** Three: this is the −79% route, the one that doesn't survive the strict judge. The route we'd defend is the half-cost one circled on the board.
 
 **LUCA:** So to get *your* number, run this on 500 requests from your own logs. The code is in the repo.
 
-> 🎬 **ACTION**: if something breaks, don't debug on stage (RUNBOOK §4):
-> - Network or Bedrock down → `uv run python demo.py act2 --offline`. Say: "This is a replay of our rehearsal run."
-> - Decider down → skip Act 1, run `uv run python demo.py act2 --router labels`. Say: "Routing on known labels, like the table on the board."
-> - Everything down → show `demo/data/act2-final.png`.
+> 🎬 **ACTION**: if something breaks, don't debug on stage:
+> - Rendering broken → re-run with `--no-color`.
+> - Laptop down → show `demo/artifacts/demo_no_nova.png` (or play `demo_no_nova.cast`). Say: "Here's the same replay, recorded."
 >
 > 🎬 **ACTION**: Olivier goes back to the board, Drawing 6.
 
@@ -420,7 +390,7 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 
 > ❓ **ROOM**: expected answers: logging is off, quotas, data residency, nobody to label data. Write good ones on the parking lot.
 
-> 🎬 **ACTION**: Luca moves to column 4, bottom half, black marker.
+> 🎬 **ACTION**: Luca moves to column 5, top half, black marker.
 
 ---
 
@@ -430,7 +400,7 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 
 **LUCA:** Here's the uncomfortable part. The policy we just built is right on day one. On day ninety, it's quietly wrong. Traffic changes, models change, and nobody notices. So we need a loop.
 
-> ✏️ **DRAW** (Luca, black): the loop under Drawing 6: observe → drift? → re-benchmark → shadow → roll out / roll back. Then the "versions" line underneath.
+> ✏️ **DRAW** (Luca, black): the loop in column 5, top half: observe → drift? → re-benchmark → shadow → roll out / roll back. Then the "versions" line underneath.
 >
 > ![Drawing 7](board/d7-day90.png)
 
@@ -446,29 +416,67 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 
 > ❓ **ROOM**: take answers. Write the good ones on the parking lot.
 
+### Who judges the judge? What does judging cost? (≈ 3 min, inside Part 9)
+
+> 🎬 **ACTION**: if short on time, skip the failure-mode question above and go straight here. Olivier takes the black and green markers and goes to column 5, under Drawing 7. Luca stays in the room and asks the questions the audience is about to ask.
+>
+> ✏️ **DRAW** (Olivier), Drawing 7b (**d7b**, redrawn in PR `board/findings-v2`): Decider → Sonnet 5.5 medium $$ (FAQ, reasoning, out-of-scope; extraction when confidence ≥ 0.90) / Opus 5.5 medium $$$ (extraction below 0.90) → answer → two judges, GPT-5.6 Sol and Opus 5.5, on every answer → "agree 86.3% (κ 0.69) · out-of-scope 63.4% (κ 0.27)". Red box last: "judge cost counts in total cost".
+>
+> ![Drawing 7b](board/d7b-judge.png)
+
+**LUCA:** Olivier, you just showed us two judges disagreeing on the same answers. Who judges the judge? And who pays for all that judging?
+
+**OLIVIER:** We don't trust one judge, so we ran two, from two families, on all 9,360 dev answers. They agree on 86.3% of verdicts, kappa 0.69. On reasoning they agree 100%. But on out-of-scope requests, only 63.4%, kappa 0.27. Sol passes about half of those answers; Opus passes 13%, because Opus wants an explicit "this is outside what I can help with".
+
+**LUCA:** And out-of-scope is where the router makes its big mistake.
+
+**OLIVIER:** Exactly. 42 of our 120 bank FAQs get labelled out-of-scope by the router. So a real customer question gets answered as if it shouldn't be answered, and then judged against the out-of-scope rubric, by two judges who don't agree on what that rubric means. Where the judges disagree is where the routing errors are.
+
+**LUCA:** Why not just fix the router?
+
+**OLIVIER:** We could rewrite its type descriptions for this dataset and the number would go up. We didn't, for the same reason we kept one generic prompt: then we'd be measuring our tuning, not the method. So it stays on the board as the known failure mode, and it's the first thing we'd check in your traffic. It's also why the cheapest model we started with was dropped: it answered those 42 with short deflections or refusals.
+
+**LUCA:** And are the judges biased toward their own family?
+
+**OLIVIER:** Maybe a little. Opus is the stricter judge everywhere except on its own answers, and Sol rates its own family about ten points above Opus. Weak hints. We can't separate them from plain strictness without a third judge.
+
+**LUCA:** And the cost?
+
+**OLIVIER:** Every judgement is a model call. Having Opus re-judge every dev answer cost $67.93, more than generating all the answers for all 26 configurations. So rule one: judge cost counts in total cost. And the judge you pick changes the headline: minus 79% under one, minus 50% under the other.
+
+> ✏️ **DRAW** (Olivier, red): box "judge cost counts in total cost".
+
+**LUCA:** Question for you all: in your system, what costs more per day, answering or checking the answers?
+
+> ❓ **ROOM**: take 2–3 answers. Then: "If you don't know, you have the same problem we had."
+
+> 🎬 **ACTION**: dev numbers only, always said as "dev". Never quote simulated numbers or write them on the board. The reference is a target we measure against, never "guaranteed". Prepared answers in `outline-v7.md` cover the follow-ups.
+
 > 🎬 **ACTION**: Luca takes the blue marker and goes to column 2 (Drawing 4).
 
 ---
 
 ## Part 10 — Close and questions (0:55–1:00)
 
-> ✏️ **DRAW** (Luca, **blue**): circle **FLOOR** and **LOWER BOUND ≥ FLOOR** twice.
+> ✏️ **DRAW** (Luca, **blue**): circle **FLOOR = always-Opus medium** on d4 and the circled out-of-fold row on d5.
 
-**LUCA:** If you remember one board, it's this one. Three questions. What is acceptable? A human decides. What proves a cheaper model is acceptable? Evidence, with a lower bound, end to end. How do you stay there? Observe, re-benchmark, roll out carefully.
+**LUCA:** If you remember one board, it's this one. Three questions. What is acceptable? A human decides, against the model you'd have paid for, with a judge you've checked. What proves a cheaper route is acceptable? A curve, out of fold, under the strict judge, then one held-out run. How do you stay there? Observe, re-benchmark, roll out carefully.
 
 **OLIVIER:** A router is an if-statement. Knowing which branch is safe is an eval problem.
 
 **LUCA:** Measure first. A human sets the floor. Prove each cheap route clears it. Then let the data pick the model.
 
-**OLIVIER:** And on Monday morning: turn on invocation logging. Sample 500 requests from your biggest slice. Have humans label 200 of them. Validate one judge. Within a week, you'll know your first safe cheap route.
+> 🎬 **ACTION**: **[DECISION: Luca]** this takeaway still implies a pass/fail rule ("lower bound ≥ floor" on S09), which conflicts with the headline route's lower bound of −0.8 pp. Proposed replacement, for Luca to confirm: "Measure first. Put every cheaper option on a curve against the model you'd pay for, judged twice. A human picks the point. Then let the data route."
 
-> 🖥️ **SHOW** (Olivier): the intro slide with the QR code.
+**OLIVIER:** And on Monday morning: turn on invocation logging. Sample 500 requests from your biggest request type. Have humans label 200 of them. Validate one judge, then add a second from another family.
 
-**LUCA:** Everything we drew today, the pipeline, the sample-size calculator, the demo code and the runbook, is behind this QR code.
+> 🖥️ **SHOW** (Luca): the resources slide with the QR code, then the dataset credits slide (Banking77, CUAD v1, GSM8K, CLINC150 + oos).
+
+**LUCA:** Everything we drew today, the demo code and the dev results, is behind this QR code.
 
 **LUCA:** Let's go back to the parking lot first.
 
-> 🎬 **ACTION**: answer parking-lot questions, then open questions until time. Prepared answers are in `outline-v5.md` ("Prepared answers to hard questions"). Photograph the final board.
+> 🎬 **ACTION**: answer parking-lot questions, then open questions until time. Prepared answers are in `outline-v7.md` ("Prepared answers to hard questions"). Photograph the final board.
 
 ---
 
@@ -479,10 +487,10 @@ Everything in a grey box is an indication, never read aloud. Everything outside 
 | 0:00 | 1 Intro and problem | Luca (Olivier draws) | Cut to 4 min |
 | 0:06 | 2 The idea | Olivier | — |
 | 0:08 | 3 Evidence | Olivier | Cut to 7 min |
-| 0:17 | 4 Floor and proof ⭐ | Luca → Olivier | **Never cut** |
-| 0:26 | 5 Benchmark and savings | Olivier + Luca | — |
+| 0:17 | 4 The floor nobody reaches ⭐ | Luca → Olivier | **Never cut** |
+| 0:26 | 5 The curve: which judge, in-sample vs out of fold | Olivier + Luca | **Never cut** |
 | 0:34 | 6 Runtime | Olivier | — |
-| 0:40 | 7 Live demo | Olivier types, Luca narrates | **Never cut** |
+| 0:40 | 7 Demo (dev replay) | Luca types, Olivier narrates | **Never cut** |
 | 0:47 | 8 AWS architecture | Olivier | Cut to 2 min |
-| 0:50 | 9 Day 90 | Luca | Cut to 3 min |
+| 0:50 | 9 Day 90 + who judges the judge | Luca (Olivier draws d7b) | Cut to 3 min: skip the failure-mode question, keep d7b short |
 | 0:55 | 10 Close and Q&A | Luca + Olivier | **Never cut** |

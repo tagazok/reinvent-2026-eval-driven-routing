@@ -72,7 +72,7 @@ def official_price(model: dict, region: str, catalog: dict[str, list[dict]]) -> 
 def main() -> int:
     fix = "--fix" in sys.argv
     region = CFG["region"]
-    pricing = boto3.Session(profile_name=CFG["aws_profile"]).client("pricing", region_name="us-east-1")
+    pricing = boto3.Session(profile_name=__import__("os").environ.get("DEMO_AWS_PROFILE") or CFG["aws_profile"]).client("pricing", region_name="us-east-1")
     catalog = {s: products(pricing, s, region) for s in ("AmazonBedrock", "AmazonBedrockFoundationModels")}
     changed = []
     for tier, m in CFG["models"].items():

@@ -1,0 +1,268 @@
+{
+ "procedure": "select_policy.cv_joint",
+ "rel": 1.0,
+ "k": 5,
+ "repeats": 5,
+ "seed": 20261031,
+ "scope": "global",
+ "arms": [
+  {
+   "name": "nova-micro:none+ministral-3-14b:none",
+   "cheap": "nova-micro:none",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": true,
+    "out_of_scope": false
+   },
+   "source": "recorded"
+  }
+ ],
+ "gate": {
+  "faq": false,
+  "extraction": false,
+  "reasoning": true,
+  "out_of_scope": false
+ },
+ "full_dev_pick": {
+  "arm": "nova-micro:none+ministral-3-14b:none",
+  "by_type": {
+   "faq": {
+    "arm": "nova-micro:none+ministral-3-14b:none",
+    "policy": "static:0.65"
+   },
+   "extraction": {
+    "arm": "nova-micro:none+ministral-3-14b:none",
+    "policy": "always_large"
+   },
+   "reasoning": {
+    "arm": "nova-micro:none+ministral-3-14b:none",
+    "policy": "static:0.85"
+   },
+   "out_of_scope": {
+    "arm": "nova-micro:none+ministral-3-14b:none",
+    "policy": "static"
+   }
+  }
+ },
+ "policy_by_type": {
+  "faq": "static:0.65",
+  "extraction": "always_large",
+  "reasoning": "static:0.85",
+  "out_of_scope": "static"
+ },
+ "in_sample": {
+  "quality": 0.8361111111111111,
+  "cost": 3.165473265,
+  "vs_static": {
+   "quality": {
+    "diff": 0.002777777777777778,
+    "lo95": -0.005555555555555556,
+    "hi95": 0.011111111111111112,
+    "p_le_0": 0.3952
+   },
+   "cost": {
+    "diff": -0.378334045,
+    "lo95": -0.5081859350000001,
+    "hi95": -0.25772483,
+    "p_le_0": 1.0
+   }
+  },
+  "vs_always_opus": {
+   "quality": {
+    "diff": 0.002777777777777778,
+    "lo95": -0.008333333333333333,
+    "hi95": 0.013888888888888888,
+    "p_le_0": 0.4137
+   },
+   "cost": {
+    "diff": -0.416870335,
+    "lo95": -0.5504705799999999,
+    "hi95": -0.29220459,
+    "p_le_0": 1.0
+   }
+  },
+  "vs_static_quality": {
+   "diff": 0.002777777777777778,
+   "lo95": -0.005555555555555556,
+   "hi95": 0.011111111111111112,
+   "p_le_0": 0.3952
+  },
+  "vs_static_cost": {
+   "diff": -0.378334045,
+   "lo95": -0.5081859350000001,
+   "hi95": -0.25772483,
+   "p_le_0": 1.0
+  }
+ },
+ "folds": {
+  "composite": {
+   "quality": {
+    "mean": 0.8283333333333334,
+    "sd": 0.037859388972001834,
+    "min": 0.7222222222222222,
+    "max": 0.8888888888888888
+   },
+   "cost_per_360": {
+    "mean": 3.047198751,
+    "sd": 0.22750129203627711,
+    "min": 2.630174575,
+    "max": 3.39517305
+   }
+  },
+  "static": {
+   "quality": {
+    "mean": 0.8333333333333334,
+    "sd": 0.033101042466147194,
+    "min": 0.7638888888888888,
+    "max": 0.9027777777777778
+   },
+   "cost_per_360": {
+    "mean": 3.54380731,
+    "sd": 0.1882600704334727,
+    "min": 3.1827849749999997,
+    "max": 3.948605675
+   }
+  },
+  "always_opus": {
+   "quality": {
+    "mean": 0.8333333333333334,
+    "sd": 0.030681558381075728,
+    "min": 0.7777777777777778,
+    "max": 0.8888888888888888
+   },
+   "cost_per_360": {
+    "mean": 3.5823436,
+    "sd": 0.18418240701652258,
+    "min": 3.2349240000000004,
+    "max": 3.975444
+   }
+  }
+ },
+ "fold_diff_vs_static": {
+  "quality": {
+   "mean": -0.005,
+   "sd": 0.015654447559561534,
+   "min": -0.04166666666666674,
+   "max": 0.01388888888888895
+  },
+  "cost_per_360": {
+   "mean": -0.496608559,
+   "sd": 0.1833825566940886,
+   "min": -0.9667239500000004,
+   "max": -0.2079276499999998
+  },
+  "folds_composite_cheaper": 25,
+  "n_folds": 25
+ },
+ "fold_diff_vs_always_opus": {
+  "quality": {
+   "mean": -0.005,
+   "sd": 0.01751542530048273,
+   "min": -0.05555555555555558,
+   "max": 0.01388888888888895
+  },
+  "cost_per_360": {
+   "mean": -0.535144849,
+   "sd": 0.18395723114972856,
+   "min": -1.0049191750000004,
+   "max": -0.2079276499999998
+  },
+  "folds_composite_cheaper": 25,
+  "n_folds": 25
+ },
+ "pick_stability": {
+  "faq": {
+   "static:0.65": 0.64,
+   "static:0.45": 0.28,
+   "always_small": 0.08
+  },
+  "extraction": {
+   "always_large": 1.0
+  },
+  "reasoning": {
+   "static:0.85": 1.0
+  },
+  "out_of_scope": {
+   "static": 0.84,
+   "always_large": 0.16
+  }
+ },
+ "wins": {
+  "arm": {
+   "nova-micro:none+ministral-3-14b:none": 1.0
+  },
+  "cheap_model": {
+   "nova-micro": 1.0
+  },
+  "cheap_level": {
+   "nova-micro:none": 1.0
+  },
+  "judge": {
+   "ministral-3-14b:none": 1.0
+  },
+  "combo": {
+   "faq=static:0.65; extraction=always_large; reasoning=static:0.85; out_of_scope=static": 0.48,
+   "faq=static:0.45; extraction=always_large; reasoning=static:0.85; out_of_scope=static": 0.28,
+   "faq=static:0.65; extraction=always_large; reasoning=static:0.85; out_of_scope=always_large": 0.16,
+   "faq=always_small; extraction=always_large; reasoning=static:0.85; out_of_scope=static": 0.08
+  }
+ },
+ "oof": {
+  "quality": 0.8305555555555556,
+  "cost": 3.0280162,
+  "static_quality": 0.8333333333333334,
+  "static_cost": 3.54380731,
+  "opus_quality": 0.8333333333333334,
+  "opus_cost": 3.5823436,
+  "vs_static": {
+   "quality": {
+    "diff": -0.002777777777777778,
+    "lo95": -0.013888888888888888,
+    "hi95": 0.008333333333333333,
+    "p_le_0": 0.7491
+   },
+   "cost": {
+    "diff": -0.51579111,
+    "lo95": -0.667755385,
+    "hi95": -0.374978655,
+    "p_le_0": 1.0
+   }
+  },
+  "vs_always_opus": {
+   "quality": {
+    "diff": -0.002777777777777778,
+    "lo95": -0.016666666666666666,
+    "hi95": 0.011111111111111112,
+    "p_le_0": 0.7165
+   },
+   "cost": {
+    "diff": -0.5543274,
+    "lo95": -0.7077548850000001,
+    "hi95": -0.412279085,
+    "p_le_0": 1.0
+   }
+  },
+  "vs_static_quality": {
+   "diff": -0.002777777777777778,
+   "lo95": -0.013888888888888888,
+   "hi95": 0.008333333333333333,
+   "p_le_0": 0.7491
+  },
+  "vs_static_cost": {
+   "diff": -0.51579111,
+   "lo95": -0.667755385,
+   "hi95": -0.374978655,
+   "p_le_0": 1.0
+  }
+ },
+ "caveats": [
+  "DEV only. Held-out has not been opened; the frozen pick goes there once.",
+  "Dynamic policies' per-item outcomes come from one full-stream replay (controller state learned on all dev items): a small leakage. Static, always and cascade outcomes are per item and leak-free.",
+  "The 85% agreement gate is measured on all dev items (not re-measured per fold); for a judge in Sol's family it is min(agreement vs Sol, agreement vs DeepSeek V3.2).",
+  "Cost is the running cost (candidate answers + learning judge), scaled to 360 requests; the Sol final vote is harness-only and not counted.",
+  "Quality is Sol's verdict; for an OpenAI-family cheap answerer Sol grades its own family (DeepSeek verdicts are stored with the pass for a cross-check, not used in the score)."
+ ],
+ "arm_notes": []
+}

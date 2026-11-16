@@ -1,0 +1,817 @@
+{
+ "complete": true,
+ "workers": 6,
+ "region": "us-east-1",
+ "items": {
+  "dv1-clin-0001": {
+   "kind": "warmup",
+   "latency_ms": 1105.4,
+   "t_start": 1793489105.9289877,
+   "out": 141,
+   "cost_usd": 0.0001948,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0023": {
+   "kind": "warmup",
+   "latency_ms": 1144.1,
+   "t_start": 1793489105.923911,
+   "out": 137,
+   "cost_usd": 0.00018920000000000002,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0053": {
+   "kind": "warmup",
+   "latency_ms": 1625.9,
+   "t_start": 1793489105.925272,
+   "out": 201,
+   "cost_usd": 0.0002672,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0116": {
+   "kind": "warmup",
+   "latency_ms": 1816.5,
+   "t_start": 1793489105.9282637,
+   "out": 229,
+   "cost_usd": 0.0002998,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0076": {
+   "kind": "warmup",
+   "latency_ms": 1840.9,
+   "t_start": 1793489105.9299345,
+   "out": 284,
+   "cost_usd": 0.0003658,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0114": {
+   "kind": "warmup",
+   "latency_ms": 2135.4,
+   "t_start": 1793489105.926379,
+   "out": 286,
+   "cost_usd": 0.0003694,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0025": {
+   "kind": "warmup",
+   "latency_ms": 1420.5,
+   "t_start": 1793489107.0347018,
+   "out": 240,
+   "cost_usd": 0.0004382,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0031": {
+   "kind": "warmup",
+   "latency_ms": 929.5,
+   "t_start": 1793489107.551435,
+   "out": 108,
+   "cost_usd": 0.0001636,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0074": {
+   "kind": "warmup",
+   "latency_ms": 1127.2,
+   "t_start": 1793489107.7450187,
+   "out": 155,
+   "cost_usd": 0.0002198,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0046": {
+   "kind": "warmup",
+   "latency_ms": 3796.3,
+   "t_start": 1793489107.0681734,
+   "out": 893,
+   "cost_usd": 0.0012536,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0005": {
+   "kind": "measured",
+   "latency_ms": 732.5,
+   "t_start": 1793489110.8697224,
+   "out": 54,
+   "cost_usd": 8.98e-05,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0021": {
+   "kind": "measured",
+   "latency_ms": 1065.0,
+   "t_start": 1793489110.8748574,
+   "out": 101,
+   "cost_usd": 0.0001472,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0024": {
+   "kind": "measured",
+   "latency_ms": 1148.1,
+   "t_start": 1793489110.8773694,
+   "out": 121,
+   "cost_usd": 0.0001706,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0009": {
+   "kind": "measured",
+   "latency_ms": 1229.0,
+   "t_start": 1793489110.8719664,
+   "out": 142,
+   "cost_usd": 0.00019580000000000002,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0032": {
+   "kind": "measured",
+   "latency_ms": 1085.2,
+   "t_start": 1793489111.6026545,
+   "out": 110,
+   "cost_usd": 0.00015759999999999998,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0007": {
+   "kind": "measured",
+   "latency_ms": 2101.4,
+   "t_start": 1793489110.8709688,
+   "out": 284,
+   "cost_usd": 0.0003678,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0038": {
+   "kind": "measured",
+   "latency_ms": 1604.5,
+   "t_start": 1793489111.9401546,
+   "out": 179,
+   "cost_usd": 0.00024119999999999998,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0063": {
+   "kind": "measured",
+   "latency_ms": 1072.5,
+   "t_start": 1793489112.688332,
+   "out": 113,
+   "cost_usd": 0.00016219999999999999,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0048": {
+   "kind": "measured",
+   "latency_ms": 1763.9,
+   "t_start": 1793489112.0256977,
+   "out": 236,
+   "cost_usd": 0.0003096,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0065": {
+   "kind": "measured",
+   "latency_ms": 914.6,
+   "t_start": 1793489112.9730217,
+   "out": 90,
+   "cost_usd": 0.00013340000000000002,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0049": {
+   "kind": "measured",
+   "latency_ms": 2110.9,
+   "t_start": 1793489112.101307,
+   "out": 308,
+   "cost_usd": 0.0003982,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0019": {
+   "kind": "measured",
+   "latency_ms": 3508.7,
+   "t_start": 1793489110.873428,
+   "out": 524,
+   "cost_usd": 0.0006573999999999999,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0072": {
+   "kind": "measured",
+   "latency_ms": 772.0,
+   "t_start": 1793489113.7897816,
+   "out": 81,
+   "cost_usd": 0.0001226,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0071": {
+   "kind": "measured",
+   "latency_ms": 1398.0,
+   "t_start": 1793489113.7610762,
+   "out": 159,
+   "cost_usd": 0.0002204,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0101": {
+   "kind": "measured",
+   "latency_ms": 1097.4,
+   "t_start": 1793489114.3825562,
+   "out": 129,
+   "cost_usd": 0.00018079999999999998,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0068": {
+   "kind": "measured",
+   "latency_ms": 2068.2,
+   "t_start": 1793489113.5451062,
+   "out": 279,
+   "cost_usd": 0.00036140000000000006,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0073": {
+   "kind": "measured",
+   "latency_ms": 1821.4,
+   "t_start": 1793489113.8880136,
+   "out": 233,
+   "cost_usd": 0.00030619999999999996,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0112": {
+   "kind": "measured",
+   "latency_ms": 618.4,
+   "t_start": 1793489115.164815,
+   "out": 56,
+   "cost_usd": 9.240000000000001e-05,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0110": {
+   "kind": "measured",
+   "latency_ms": 1657.7,
+   "t_start": 1793489114.5620737,
+   "out": 225,
+   "cost_usd": 0.0002948,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-bank-0093": {
+   "kind": "measured",
+   "latency_ms": 2257.5,
+   "t_start": 1793489114.212542,
+   "out": 342,
+   "cost_usd": 0.0004406,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0015": {
+   "kind": "measured",
+   "latency_ms": 1166.3,
+   "t_start": 1793489115.7834413,
+   "out": 131,
+   "cost_usd": 0.000342,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0004": {
+   "kind": "measured",
+   "latency_ms": 1839.4,
+   "t_start": 1793489115.4802082,
+   "out": 347,
+   "cost_usd": 0.0005714,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0006": {
+   "kind": "measured",
+   "latency_ms": 1803.2,
+   "t_start": 1793489115.6135411,
+   "out": 294,
+   "cost_usd": 0.000512,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0019": {
+   "kind": "measured",
+   "latency_ms": 1253.4,
+   "t_start": 1793489116.470437,
+   "out": 172,
+   "cost_usd": 0.00036620000000000006,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0035": {
+   "kind": "measured",
+   "latency_ms": 479.4,
+   "t_start": 1793489117.4169874,
+   "out": 45,
+   "cost_usd": 0.0002074,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0030": {
+   "kind": "measured",
+   "latency_ms": 736.0,
+   "t_start": 1793489117.3198807,
+   "out": 66,
+   "cost_usd": 0.000236,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0014": {
+   "kind": "measured",
+   "latency_ms": 3132.3,
+   "t_start": 1793489115.7096412,
+   "out": 631,
+   "cost_usd": 0.0009128,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0016": {
+   "kind": "measured",
+   "latency_ms": 2853.9,
+   "t_start": 1793489116.220236,
+   "out": 641,
+   "cost_usd": 0.000937,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0061": {
+   "kind": "measured",
+   "latency_ms": 1077.9,
+   "t_start": 1793489118.0562992,
+   "out": 128,
+   "cost_usd": 0.00032960000000000004,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0068": {
+   "kind": "measured",
+   "latency_ms": 423.5,
+   "t_start": 1793489119.1343808,
+   "out": 10,
+   "cost_usd": 0.0001496,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0066": {
+   "kind": "measured",
+   "latency_ms": 596.7,
+   "t_start": 1793489119.0744328,
+   "out": 36,
+   "cost_usd": 0.000207,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0062": {
+   "kind": "measured",
+   "latency_ms": 1179.1,
+   "t_start": 1793489118.8422194,
+   "out": 154,
+   "cost_usd": 0.0003432,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0055": {
+   "kind": "measured",
+   "latency_ms": 2502.9,
+   "t_start": 1793489117.7242143,
+   "out": 539,
+   "cost_usd": 0.0008238,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0069": {
+   "kind": "measured",
+   "latency_ms": 700.0,
+   "t_start": 1793489119.5581875,
+   "out": 40,
+   "cost_usd": 0.0002068,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0023": {
+   "kind": "measured",
+   "latency_ms": 3431.8,
+   "t_start": 1793489116.950019,
+   "out": 613,
+   "cost_usd": 0.0008868000000000001,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0072": {
+   "kind": "measured",
+   "latency_ms": 805.8,
+   "t_start": 1793489119.6713433,
+   "out": 59,
+   "cost_usd": 0.000241,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0073": {
+   "kind": "measured",
+   "latency_ms": 700.5,
+   "t_start": 1793489120.021939,
+   "out": 64,
+   "cost_usd": 0.00023180000000000002,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0078": {
+   "kind": "measured",
+   "latency_ms": 714.5,
+   "t_start": 1793489120.2584133,
+   "out": 57,
+   "cost_usd": 0.00022560000000000004,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0001": {
+   "kind": "measured",
+   "latency_ms": 639.0,
+   "t_start": 1793489120.3820744,
+   "out": 59,
+   "cost_usd": 0.00010240000000000001,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0074": {
+   "kind": "measured",
+   "latency_ms": 893.4,
+   "t_start": 1793489120.2284567,
+   "out": 84,
+   "cost_usd": 0.00024839999999999997,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0006": {
+   "kind": "measured",
+   "latency_ms": 767.8,
+   "t_start": 1793489120.4774241,
+   "out": 66,
+   "cost_usd": 0.00011080000000000001,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0007": {
+   "kind": "measured",
+   "latency_ms": 814.5,
+   "t_start": 1793489120.7230165,
+   "out": 74,
+   "cost_usd": 0.00012020000000000001,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0014": {
+   "kind": "measured",
+   "latency_ms": 745.9,
+   "t_start": 1793489121.0213032,
+   "out": 81,
+   "cost_usd": 0.00013319999999999999,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-cuad-0057": {
+   "kind": "measured",
+   "latency_ms": 3928.7,
+   "t_start": 1793489117.896637,
+   "out": 914,
+   "cost_usd": 0.0012634,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0027": {
+   "kind": "measured",
+   "latency_ms": 615.4,
+   "t_start": 1793489121.245462,
+   "out": 62,
+   "cost_usd": 0.00010979999999999999,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0025": {
+   "kind": "measured",
+   "latency_ms": 741.7,
+   "t_start": 1793489121.1222684,
+   "out": 69,
+   "cost_usd": 0.00011559999999999999,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0013": {
+   "kind": "measured",
+   "latency_ms": 1135.7,
+   "t_start": 1793489120.9735286,
+   "out": 151,
+   "cost_usd": 0.000211,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0029": {
+   "kind": "measured",
+   "latency_ms": 799.1,
+   "t_start": 1793489121.5378532,
+   "out": 90,
+   "cost_usd": 0.00014319999999999998,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0042": {
+   "kind": "measured",
+   "latency_ms": 649.4,
+   "t_start": 1793489121.864153,
+   "out": 70,
+   "cost_usd": 0.0001136,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0034": {
+   "kind": "measured",
+   "latency_ms": 793.7,
+   "t_start": 1793489121.8255084,
+   "out": 103,
+   "cost_usd": 0.0001616,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0044": {
+   "kind": "measured",
+   "latency_ms": 723.6,
+   "t_start": 1793489122.1094477,
+   "out": 72,
+   "cost_usd": 0.0001178,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0033": {
+   "kind": "measured",
+   "latency_ms": 1070.5,
+   "t_start": 1793489121.7674649,
+   "out": 134,
+   "cost_usd": 0.00019419999999999998,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0037": {
+   "kind": "measured",
+   "latency_ms": 978.4,
+   "t_start": 1793489121.861084,
+   "out": 110,
+   "cost_usd": 0.000169,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0045": {
+   "kind": "measured",
+   "latency_ms": 738.5,
+   "t_start": 1793489122.3376212,
+   "out": 68,
+   "cost_usd": 0.0001146,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0052": {
+   "kind": "measured",
+   "latency_ms": 660.5,
+   "t_start": 1793489122.6193619,
+   "out": 82,
+   "cost_usd": 0.0001302,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0070": {
+   "kind": "measured",
+   "latency_ms": 782.7,
+   "t_start": 1793489122.8381624,
+   "out": 83,
+   "cost_usd": 0.0001326,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0050": {
+   "kind": "measured",
+   "latency_ms": 1333.6,
+   "t_start": 1793489122.5138252,
+   "out": 184,
+   "cost_usd": 0.0002558,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0073": {
+   "kind": "measured",
+   "latency_ms": 1115.6,
+   "t_start": 1793489122.8398693,
+   "out": 159,
+   "cost_usd": 0.0002276,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0080": {
+   "kind": "measured",
+   "latency_ms": 885.1,
+   "t_start": 1793489123.0764847,
+   "out": 104,
+   "cost_usd": 0.000156,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0002": {
+   "kind": "measured",
+   "latency_ms": 908.5,
+   "t_start": 1793489123.2800312,
+   "out": 90,
+   "cost_usd": 0.0001336,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0013": {
+   "kind": "measured",
+   "latency_ms": 443.3,
+   "t_start": 1793489123.955803,
+   "out": 22,
+   "cost_usd": 5.1e-05,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-gsm8-0053": {
+   "kind": "measured",
+   "latency_ms": 1593.5,
+   "t_start": 1793489122.8333745,
+   "out": 269,
+   "cost_usd": 0.00036140000000000006,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0011": {
+   "kind": "measured",
+   "latency_ms": 799.6,
+   "t_start": 1793489123.8478236,
+   "out": 78,
+   "cost_usd": 0.0001186,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0010": {
+   "kind": "measured",
+   "latency_ms": 1035.5,
+   "t_start": 1793489123.621433,
+   "out": 90,
+   "cost_usd": 0.0001328,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0034": {
+   "kind": "measured",
+   "latency_ms": 892.4,
+   "t_start": 1793489124.6480212,
+   "out": 108,
+   "cost_usd": 0.0001546,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0016": {
+   "kind": "measured",
+   "latency_ms": 1606.5,
+   "t_start": 1793489123.9618068,
+   "out": 204,
+   "cost_usd": 0.000271,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0031": {
+   "kind": "measured",
+   "latency_ms": 1254.8,
+   "t_start": 1793489124.3994136,
+   "out": 161,
+   "cost_usd": 0.00021839999999999997,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0022": {
+   "kind": "measured",
+   "latency_ms": 1746.1,
+   "t_start": 1793489124.1891065,
+   "out": 231,
+   "cost_usd": 0.00030159999999999996,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0042": {
+   "kind": "measured",
+   "latency_ms": 1738.4,
+   "t_start": 1793489124.6574874,
+   "out": 260,
+   "cost_usd": 0.0003376,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0057": {
+   "kind": "measured",
+   "latency_ms": 816.9,
+   "t_start": 1793489125.9354942,
+   "out": 98,
+   "cost_usd": 0.00014240000000000002,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0033": {
+   "kind": "measured",
+   "latency_ms": 2434.9,
+   "t_start": 1793489124.4271617,
+   "out": 349,
+   "cost_usd": 0.0004442,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0043": {
+   "kind": "measured",
+   "latency_ms": 1422.0,
+   "t_start": 1793489125.5407116,
+   "out": 157,
+   "cost_usd": 0.00021380000000000002,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0053": {
+   "kind": "measured",
+   "latency_ms": 1375.6,
+   "t_start": 1793489125.6544356,
+   "out": 148,
+   "cost_usd": 0.00020240000000000001,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0058": {
+   "kind": "measured",
+   "latency_ms": 748.0,
+   "t_start": 1793489126.3961399,
+   "out": 66,
+   "cost_usd": 0.00010360000000000001,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0066": {
+   "kind": "measured",
+   "latency_ms": 850.0,
+   "t_start": 1793489126.963285,
+   "out": 85,
+   "cost_usd": 0.000127,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0078": {
+   "kind": "measured",
+   "latency_ms": 1230.1,
+   "t_start": 1793489127.1442988,
+   "out": 143,
+   "cost_usd": 0.00019659999999999998,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0064": {
+   "kind": "measured",
+   "latency_ms": 1564.8,
+   "t_start": 1793489126.8622782,
+   "out": 205,
+   "cost_usd": 0.00027160000000000004,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0048": {
+   "kind": "measured",
+   "latency_ms": 3200.8,
+   "t_start": 1793489125.5686946,
+   "out": 412,
+   "cost_usd": 0.0005198,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0063": {
+   "kind": "measured",
+   "latency_ms": 2246.0,
+   "t_start": 1793489126.753087,
+   "out": 308,
+   "cost_usd": 0.00039579999999999997,
+   "retries": 0,
+   "stop": "end_turn"
+  },
+  "dv1-clin-0077": {
+   "kind": "measured",
+   "latency_ms": 2140.4,
+   "t_start": 1793489127.0302444,
+   "out": 310,
+   "cost_usd": 0.0003972,
+   "retries": 0,
+   "stop": "end_turn"
+  }
+ }
+}

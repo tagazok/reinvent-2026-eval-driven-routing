@@ -1,0 +1,60 @@
+{
+ "_label": "ESTIMATE ($0): dev measured per-item costs x heldout_v2 slice counts; NOT RUN",
+ "basis": "heldout_plan.fresh_estimate (PR #5, docs/fresh-heldout-plan.md) + always-Sonnet medium",
+ "heldout_v2_n": {
+  "faq": 450,
+  "out_of_scope": 300,
+  "reasoning": 300,
+  "extraction": 300
+ },
+ "per_item_dev_mean": {
+  "sonnet_answers": {
+   "faq": 0.0045186,
+   "out_of_scope": 0.0038949749999999997,
+   "reasoning": 0.0013624499999999999,
+   "extraction": 0.0044930249999999994
+  },
+  "opus_judge_sonnet": {
+   "faq": 0.008382036666666667,
+   "out_of_scope": 0.00941611,
+   "reasoning": 0.0028821100000000002,
+   "extraction": 0.010194085
+  }
+ },
+ "arms": {
+  "routed Sonnet 5.5 medium@0.98": {
+   "answers": 7.181859666666667,
+   "opus_judge": 10.5044115,
+   "worst": 168.28519312500003,
+   "typical": 17.686271166666668,
+   "high": 22.992152516666668
+  },
+  "always-Opus 5.5 medium": {
+   "answers": 14.398983377777778,
+   "opus_judge": 10.789878,
+   "worst": 223.71367095,
+   "typical": 25.188861377777776,
+   "high": 32.74551979111111
+  },
+  "always-Sonnet 5.5 medium": {
+   "answers": 4.995234666666667,
+   "opus_judge": 10.519608,
+   "worst": 124.38763665000002,
+   "typical": 15.514842666666667,
+   "high": 20.169295466666668
+  }
+ },
+ "total": {
+  "typical": 58.38997521111111,
+  "high": 75.90696777444444,
+  "worst": 516.386500725
+ },
+ "always_sonnet_if_reusing_routed_sonnet_answers": {
+  "typical": 2.6759473125,
+  "high": 3.47873150625,
+  "note": "routed run's Sonnet-medium first-tier answers reused; only escalated items get a new Opus verdict; same answers in two arms (paired), changes the procedure, needs Luca's OK"
+ },
+ "ledger_spent_usd": 156.05365040999982,
+ "cap_usd": 200.0,
+ "remaining_usd": 43.94634959000018
+}

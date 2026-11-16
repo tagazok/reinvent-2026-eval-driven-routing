@@ -1,0 +1,49 @@
+{
+ "answers": 406,
+ "items": 203,
+ "by_pred_type": {
+  "reasoning": 83,
+  "out_of_scope": 120
+ },
+ "by_true_slice": {
+  "faq": 44,
+  "reasoning": 80,
+  "out_of_scope": 79
+ },
+ "cross_family_sample": 100,
+ "families": {
+  "small": "Amazon",
+  "large": "Anthropic",
+  "final_judge": "OpenAI",
+  "same_family_as_final_judge": []
+ },
+ "recorded_same_answers": {
+  "candidates": 1.547915015,
+  "final_judge_sol": 0.965252,
+  "learning_judge": 0.0191124
+ },
+ "formula": {
+  "candidates": 2.1678894487500013,
+  "final_judge_sol": 3.8751240000000076,
+  "learning_judge": 0.0381046
+ },
+ "typical": {
+  "candidates": 2.1678894487500013,
+  "final_judge_sol": 3.8751240000000076,
+  "learning_judge": 0.0381046,
+  "cross_family_check": 0.0294925
+ },
+ "typical_total": 6.110610548750009,
+ "worst": {
+  "candidates": 9.049472048750003,
+  "final_judge_sol": 10.371123999999996,
+  "learning_judge": 0.1184926,
+  "cross_family_check": 0.3216185
+ },
+ "worst_total": 19.86070714875,
+ "mean_sol_judge_input_tokens": 267.5073891625616,
+ "spent_so_far": 27.22715033,
+ "budget": 65.0,
+ "fits_budget_typical": true,
+ "fits_budget_worst": true
+}

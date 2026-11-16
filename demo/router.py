@@ -21,6 +21,13 @@ CRITERIA = {
     "reasoning": "needs multi-step analysis, a calculation, a comparison, policy interpretation or a judgement",
 }
 
+# Dynamic router (dynamic_router.py / simulate.py): same question plus an explicit out-of-scope option, so the
+# request TYPE comes from the router at runtime (never from dataset labels). The stage demo keeps CRITERIA.
+CRITERIA_DYNAMIC = CRITERIA | {
+    "out_of_scope": "not something a customer-support assistant for this business should handle "
+                    "(general knowledge, personal assistant tasks, chit-chat, other services)",
+}
+
 
 @dataclass
 class Decision:
@@ -42,13 +49,14 @@ def decider_up() -> bool:
         return False
 
 
-def classify(text: str, client: httpx.Client | None = None) -> Decision:
+def classify(text: str, client: httpx.Client | None = None, criteria: dict[str, str] | None = None,
+             question: str | None = None) -> Decision:
     own = client is None
     client = client or httpx.Client(timeout=60)
     try:
         body = {
             "state": text,
-            "questions": {"slice": {"type": "choice", "instructions": QUESTION, "criteria": CRITERIA}},
+            "questions": {"slice": {"type": "choice", "instructions": question or QUESTION, "criteria": criteria or CRITERIA}},
         }
         t0 = time.perf_counter()
         r = client.post(DECIDER_URL, json=body)

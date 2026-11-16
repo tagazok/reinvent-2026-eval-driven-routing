@@ -1,0 +1,602 @@
+{
+ "_label": "ESTIMATE ($0, no Bedrock call). Cascade <first tier> -> Sonnet 5.5 medium -> Opus 5.5 medium on ARC dev 40 + held-out 300, independent cross-family check. First-tier figures are ESTIMATES unless token_source.kind == MEASURED; escalation rates are ASSUMED scenarios.",
+ "default_first_tiers": [
+  "haiku-5.5",
+  "gpt-6-luna"
+ ],
+ "first_tiers": {
+  "haiku-5.5": {
+   "label": "Claude Haiku 5.5 (thinking off)",
+   "id": "global.anthropic.claude-haiku-5-5",
+   "family": "Anthropic",
+   "price_per_1M": [
+    0.1,
+    0.5
+   ],
+   "role": "Haiku option (Luca 16 Nov)",
+   "access_status_in_config": "needs_access",
+   "token_source": {
+    "kind": "ESTIMATE",
+    "note": "no Haiku 5.5 data in the repo: Haiku 4.5 (off) ratios used (estimate of an estimate)",
+    "n_items": 80,
+    "in_ratio": 0.7482267640414018,
+    "out_ratio": 1.4005357394614408,
+    "latency_p50_ratio": 0.8675871619420007,
+    "pass_tier": 77,
+    "pass_sonnet": 79,
+    "source": "data/generic/haiku-4.5.off.dev.json vs sonnet-5.5.medium.dev.json, slice 'reasoning'"
+   },
+   "checker_on_first_tier": "deepseek-v3.2",
+   "checker_on_sonnet": "deepseek-v3.2",
+   "cheapest_allowed_checker": "gpt-6-luna",
+   "scenarios": {
+    "low": {
+     "assumptions": {
+      "tokens": "p25",
+      "e1": 0.05,
+      "e2": 0.0
+     },
+     "per_call_usd": {
+      "first": 8.13e-05,
+      "sonnet": 0.001396,
+      "opus": 0.0032252,
+      "check_on_first": 0.0004182,
+      "check_on_sonnet": 0.0003961
+     },
+     "tokens": {
+      "first_in": 189.3,
+      "first_out": 124.6,
+      "sonnet_in": 253.0,
+      "sonnet_out": 89.0,
+      "opus_out": 96.0,
+      "check_out_assumed": 66
+     },
+     "per_item_heldout_usd": 0.0005891,
+     "dev_usd": 0.0358,
+     "warmup_usd": 0.0008,
+     "heldout_usd": 0.1767,
+     "total_usd": 0.2134,
+     "check_overhead_share_heldout": 0.744
+    },
+    "expected": {
+     "assumptions": {
+      "tokens": "mean",
+      "e1": 0.1952,
+      "e2": 0.25
+     },
+     "per_call_usd": {
+      "first": 0.0001041,
+      "sonnet": 0.0017448,
+      "opus": 0.0041526,
+      "check_on_first": 0.0004593,
+      "check_on_sonnet": 0.0004298
+     },
+     "tokens": {
+      "first_in": 207.4,
+      "first_out": 166.7,
+      "sonnet_in": 277.2,
+      "sonnet_out": 119.0,
+      "opus_out": 133.3,
+      "check_out_assumed": 66
+     },
+     "per_item_heldout_usd": 0.0011905,
+     "dev_usd": 0.0397,
+     "warmup_usd": 0.001,
+     "heldout_usd": 0.3572,
+     "total_usd": 0.3979,
+     "check_overhead_share_heldout": 0.456
+    },
+    "high": {
+     "assumptions": {
+      "tokens": "p95",
+      "e1": 0.4,
+      "e2": 0.5
+     },
+     "per_call_usd": {
+      "first": 0.0001577,
+      "sonnet": 0.0025666,
+      "opus": 0.0067069,
+      "check_on_first": 0.0005578,
+      "check_on_sonnet": 0.0005109
+     },
+     "tokens": {
+      "first_in": 252.9,
+      "first_out": 264.8,
+      "sonnet_in": 338.1,
+      "sonnet_out": 189.1,
+      "opus_out": 237.3,
+      "check_out_assumed": 66
+     },
+     "per_item_heldout_usd": 0.0032879,
+     "dev_usd": 0.0491,
+     "warmup_usd": 0.0016,
+     "heldout_usd": 0.9864,
+     "total_usd": 1.037,
+     "check_overhead_share_heldout": 0.232
+    }
+   },
+   "sensitivity_e1_expected_tokens_e2_25pct": [
+    {
+     "e1": 0.0,
+     "per_item_usd": 0.0005634,
+     "vs_always_sonnet_measured": 0.323,
+     "vs_always_opus_measured": 0.135
+    },
+    {
+     "e1": 0.05,
+     "per_item_usd": 0.0007241,
+     "vs_always_sonnet_measured": 0.415,
+     "vs_always_opus_measured": 0.173
+    },
+    {
+     "e1": 0.1,
+     "per_item_usd": 0.0008847,
+     "vs_always_sonnet_measured": 0.507,
+     "vs_always_opus_measured": 0.212
+    },
+    {
+     "e1": 0.1952,
+     "per_item_usd": 0.0011905,
+     "vs_always_sonnet_measured": 0.682,
+     "vs_always_opus_measured": 0.285
+    },
+    {
+     "e1": 0.3,
+     "per_item_usd": 0.0015272,
+     "vs_always_sonnet_measured": 0.875,
+     "vs_always_opus_measured": 0.366
+    },
+    {
+     "e1": 0.4,
+     "per_item_usd": 0.0018485,
+     "vs_always_sonnet_measured": 1.059,
+     "vs_always_opus_measured": 0.443
+    },
+    {
+     "e1": 0.6,
+     "per_item_usd": 0.0024911,
+     "vs_always_sonnet_measured": 1.427,
+     "vs_always_opus_measured": 0.597
+    },
+    {
+     "e1": 1.0,
+     "per_item_usd": 0.0037761,
+     "vs_always_sonnet_measured": 2.162,
+     "vs_always_opus_measured": 0.904
+    }
+   ],
+   "per_item_expected_with_cheapest_checker_e1_19.52": 0.0008186,
+   "always_first_tier_per_item_usd_est": 0.0001041,
+   "breakeven_e1_vs_always_sonnet": 0.3682,
+   "breakeven_e1_vs_always_opus": 1.1244,
+   "always_first_tier_note": "the cascade always costs more than always-<first tier> (it adds a check, and escalations); its case vs always-<first tier> is accuracy only",
+   "worst_case_all_caps_all_escalate_usd": 69.72,
+   "latency_est_ms": {
+    "first_tier_p50": 1315,
+    "no_escalation": 2631,
+    "escalated_to_sonnet": 5462,
+    "escalated_to_opus": 7604,
+    "expected_by_scenario": {
+     "low": 2772,
+     "expected": 3288,
+     "high": 4192
+    },
+    "check_latency": "UNMEASURED; placeholder = first-tier p50"
+   },
+   "expected_vs_always_luna_est": 14.77
+  },
+  "haiku-4.5": {
+   "label": "Claude Haiku 4.5 (thinking off)",
+   "id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+   "family": "Anthropic",
+   "price_per_1M": [
+    1.0,
+    5.0
+   ],
+   "role": "fallback only",
+   "access_status_in_config": "invocable",
+   "token_source": {
+    "kind": "ESTIMATE",
+    "note": "Haiku 4.5 (off) measured on the dev matrix",
+    "n_items": 80,
+    "in_ratio": 0.7482267640414018,
+    "out_ratio": 1.4005357394614408,
+    "latency_p50_ratio": 0.8675871619420007,
+    "pass_tier": 77,
+    "pass_sonnet": 79,
+    "source": "data/generic/haiku-4.5.off.dev.json vs sonnet-5.5.medium.dev.json, slice 'reasoning'"
+   },
+   "checker_on_first_tier": "deepseek-v3.2",
+   "checker_on_sonnet": "deepseek-v3.2",
+   "cheapest_allowed_checker": "gpt-6-luna",
+   "scenarios": {
+    "low": {
+     "assumptions": {
+      "tokens": "p25",
+      "e1": 0.05,
+      "e2": 0.0
+     },
+     "per_call_usd": {
+      "first": 0.0008125,
+      "sonnet": 0.001396,
+      "opus": 0.0032252,
+      "check_on_first": 0.0004182,
+      "check_on_sonnet": 0.0003961
+     },
+     "tokens": {
+      "first_in": 189.3,
+      "first_out": 124.6,
+      "sonnet_in": 253.0,
+      "sonnet_out": 89.0,
+      "opus_out": 96.0,
+      "check_out_assumed": 66
+     },
+     "per_item_heldout_usd": 0.0013204,
+     "dev_usd": 0.0651,
+     "warmup_usd": 0.0081,
+     "heldout_usd": 0.3961,
+     "total_usd": 0.4693,
+     "check_overhead_share_heldout": 0.332
+    },
+    "expected": {
+     "assumptions": {
+      "tokens": "mean",
+      "e1": 0.1952,
+      "e2": 0.25
+     },
+     "per_call_usd": {
+      "first": 0.0010411,
+      "sonnet": 0.0017448,
+      "opus": 0.0041526,
+      "check_on_first": 0.0004593,
+      "check_on_sonnet": 0.0004298
+     },
+     "tokens": {
+      "first_in": 207.4,
+      "first_out": 166.7,
+      "sonnet_in": 277.2,
+      "sonnet_out": 119.0,
+      "opus_out": 133.3,
+      "check_out_assumed": 66
+     },
+     "per_item_heldout_usd": 0.0021275,
+     "dev_usd": 0.0772,
+     "warmup_usd": 0.0104,
+     "heldout_usd": 0.6382,
+     "total_usd": 0.7259,
+     "check_overhead_share_heldout": 0.255
+    },
+    "high": {
+     "assumptions": {
+      "tokens": "p95",
+      "e1": 0.4,
+      "e2": 0.5
+     },
+     "per_call_usd": {
+      "first": 0.0015768,
+      "sonnet": 0.0025666,
+      "opus": 0.0067069,
+      "check_on_first": 0.0005578,
+      "check_on_sonnet": 0.0005109
+     },
+     "tokens": {
+      "first_in": 252.9,
+      "first_out": 264.8,
+      "sonnet_in": 338.1,
+      "sonnet_out": 189.1,
+      "opus_out": 237.3,
+      "check_out_assumed": 66
+     },
+     "per_item_heldout_usd": 0.004707,
+     "dev_usd": 0.1058,
+     "warmup_usd": 0.0158,
+     "heldout_usd": 1.4121,
+     "total_usd": 1.5337,
+     "check_overhead_share_heldout": 0.162
+    }
+   },
+   "sensitivity_e1_expected_tokens_e2_25pct": [
+    {
+     "e1": 0.0,
+     "per_item_usd": 0.0015004,
+     "vs_always_sonnet_measured": 0.859,
+     "vs_always_opus_measured": 0.359
+    },
+    {
+     "e1": 0.05,
+     "per_item_usd": 0.001661,
+     "vs_always_sonnet_measured": 0.951,
+     "vs_always_opus_measured": 0.398
+    },
+    {
+     "e1": 0.1,
+     "per_item_usd": 0.0018216,
+     "vs_always_sonnet_measured": 1.043,
+     "vs_always_opus_measured": 0.436
+    },
+    {
+     "e1": 0.1952,
+     "per_item_usd": 0.0021275,
+     "vs_always_sonnet_measured": 1.218,
+     "vs_always_opus_measured": 0.509
+    },
+    {
+     "e1": 0.3,
+     "per_item_usd": 0.0024642,
+     "vs_always_sonnet_measured": 1.411,
+     "vs_always_opus_measured": 0.59
+    },
+    {
+     "e1": 0.4,
+     "per_item_usd": 0.0027855,
+     "vs_always_sonnet_measured": 1.595,
+     "vs_always_opus_measured": 0.667
+    },
+    {
+     "e1": 0.6,
+     "per_item_usd": 0.003428,
+     "vs_always_sonnet_measured": 1.963,
+     "vs_always_opus_measured": 0.821
+    },
+    {
+     "e1": 1.0,
+     "per_item_usd": 0.0047131,
+     "vs_always_sonnet_measured": 2.699,
+     "vs_always_opus_measured": 1.129
+    }
+   ],
+   "per_item_expected_with_cheapest_checker_e1_19.52": 0.0017556,
+   "always_first_tier_per_item_usd_est": 0.0010411,
+   "breakeven_e1_vs_always_sonnet": 0.0765,
+   "breakeven_e1_vs_always_opus": 0.8327,
+   "always_first_tier_note": "the cascade always costs more than always-<first tier> (it adds a check, and escalations); its case vs always-<first tier> is accuracy only",
+   "worst_case_all_caps_all_escalate_usd": 72.21,
+   "latency_est_ms": {
+    "first_tier_p50": 1315,
+    "no_escalation": 2631,
+    "escalated_to_sonnet": 5462,
+    "escalated_to_opus": 7604,
+    "expected_by_scenario": {
+     "low": 2772,
+     "expected": 3288,
+     "high": 4192
+    },
+    "check_latency": "UNMEASURED; placeholder = first-tier p50"
+   },
+   "expected_vs_always_luna_est": 26.396
+  },
+  "gpt-6-luna": {
+   "label": "GPT-6 Luna (effort low)",
+   "id": "global.openai.gpt-6-luna",
+   "family": "OpenAI",
+   "price_per_1M": [
+    0.1,
+    0.5
+   ],
+   "role": "alternative first tier",
+   "access_status_in_config": "invocable",
+   "token_source": {
+    "kind": "ESTIMATE",
+    "note": "GPT-6 Luna (low) measured on the dev matrix; 'low' = best overall dev-matrix pass of the Luna levels (273/360 vs none 268, medium 261), a generic choice",
+    "n_items": 80,
+    "in_ratio": 0.7180160773393579,
+    "out_ratio": 1.0201607218384323,
+    "latency_p50_ratio": 0.7591642228739004,
+    "pass_tier": 80,
+    "pass_sonnet": 79,
+    "source": "data/generic/gpt-6-luna.low.dev.json vs sonnet-5.5.medium.dev.json, slice 'reasoning'"
+   },
+   "checker_on_first_tier": "deepseek-v3.2",
+   "checker_on_sonnet": "deepseek-v3.2",
+   "cheapest_allowed_checker": "deepseek-v3.2",
+   "scenarios": {
+    "low": {
+     "assumptions": {
+      "tokens": "p25",
+      "e1": 0.05,
+      "e2": 0.0
+     },
+     "per_call_usd": {
+      "first": 6.36e-05,
+      "sonnet": 0.001396,
+      "opus": 0.0032252,
+      "check_on_first": 0.0003973,
+      "check_on_sonnet": 0.0003961
+     },
+     "tokens": {
+      "first_in": 181.7,
+      "first_out": 90.8,
+      "sonnet_in": 253.0,
+      "sonnet_out": 89.0,
+      "opus_out": 96.0,
+      "check_out_assumed": 66
+     },
+     "per_item_heldout_usd": 0.0005504,
+     "dev_usd": 0.0343,
+     "warmup_usd": 0.0006,
+     "heldout_usd": 0.1651,
+     "total_usd": 0.2,
+     "check_overhead_share_heldout": 0.758
+    },
+    "expected": {
+     "assumptions": {
+      "tokens": "mean",
+      "e1": 0.1952,
+      "e2": 0.25
+     },
+     "per_call_usd": {
+      "first": 8.06e-05,
+      "sonnet": 0.0017448,
+      "opus": 0.0041526,
+      "check_on_first": 0.0004312,
+      "check_on_sonnet": 0.0004298
+     },
+     "tokens": {
+      "first_in": 199.0,
+      "first_out": 121.5,
+      "sonnet_in": 277.2,
+      "sonnet_out": 119.0,
+      "opus_out": 133.3,
+      "check_out_assumed": 66
+     },
+     "per_item_heldout_usd": 0.001139,
+     "dev_usd": 0.0377,
+     "warmup_usd": 0.0008,
+     "heldout_usd": 0.3417,
+     "total_usd": 0.3802,
+     "check_overhead_share_heldout": 0.452
+    },
+    "high": {
+     "assumptions": {
+      "tokens": "p95",
+      "e1": 0.4,
+      "e2": 0.5
+     },
+     "per_call_usd": {
+      "first": 0.0001207,
+      "sonnet": 0.0025666,
+      "opus": 0.0067069,
+      "check_on_first": 0.0005133,
+      "check_on_sonnet": 0.0005109
+     },
+     "tokens": {
+      "first_in": 242.7,
+      "first_out": 192.9,
+      "sonnet_in": 338.1,
+      "sonnet_out": 189.1,
+      "opus_out": 237.3,
+      "check_out_assumed": 66
+     },
+     "per_item_heldout_usd": 0.0032064,
+     "dev_usd": 0.0458,
+     "warmup_usd": 0.0012,
+     "heldout_usd": 0.9619,
+     "total_usd": 1.0089,
+     "check_overhead_share_heldout": 0.224
+    }
+   },
+   "sensitivity_e1_expected_tokens_e2_25pct": [
+    {
+     "e1": 0.0,
+     "per_item_usd": 0.0005119,
+     "vs_always_sonnet_measured": 0.293,
+     "vs_always_opus_measured": 0.123
+    },
+    {
+     "e1": 0.05,
+     "per_item_usd": 0.0006725,
+     "vs_always_sonnet_measured": 0.385,
+     "vs_always_opus_measured": 0.161
+    },
+    {
+     "e1": 0.1,
+     "per_item_usd": 0.0008331,
+     "vs_always_sonnet_measured": 0.477,
+     "vs_always_opus_measured": 0.2
+    },
+    {
+     "e1": 0.1952,
+     "per_item_usd": 0.001139,
+     "vs_always_sonnet_measured": 0.652,
+     "vs_always_opus_measured": 0.273
+    },
+    {
+     "e1": 0.3,
+     "per_item_usd": 0.0014757,
+     "vs_always_sonnet_measured": 0.845,
+     "vs_always_opus_measured": 0.353
+    },
+    {
+     "e1": 0.4,
+     "per_item_usd": 0.001797,
+     "vs_always_sonnet_measured": 1.029,
+     "vs_always_opus_measured": 0.43
+    },
+    {
+     "e1": 0.6,
+     "per_item_usd": 0.0024395,
+     "vs_always_sonnet_measured": 1.397,
+     "vs_always_opus_measured": 0.584
+    },
+    {
+     "e1": 1.0,
+     "per_item_usd": 0.0037246,
+     "vs_always_sonnet_measured": 2.133,
+     "vs_always_opus_measured": 0.892
+    }
+   ],
+   "per_item_expected_with_cheapest_checker_e1_19.52": 0.001139,
+   "always_first_tier_per_item_usd_est": 8.06e-05,
+   "breakeven_e1_vs_always_sonnet": 0.3842,
+   "breakeven_e1_vs_always_opus": 1.1404,
+   "always_first_tier_note": "the cascade always costs more than always-<first tier> (it adds a check, and escalations); its case vs always-<first tier> is accuracy only",
+   "worst_case_all_caps_all_escalate_usd": 70.3,
+   "latency_est_ms": {
+    "first_tier_p50": 1151,
+    "no_escalation": 2302,
+    "escalated_to_sonnet": 4969,
+    "escalated_to_opus": 7111,
+    "expected_by_scenario": {
+     "low": 2435,
+     "expected": 2927,
+     "high": 3797
+    },
+    "check_latency": "UNMEASURED; placeholder = first-tier p50"
+   },
+   "expected_vs_always_luna_est": 14.132
+  }
+ },
+ "measured_arc": {
+  "dev_arc/sonnet": {
+   "n": 40,
+   "pass": 39,
+   "usd_sum": 0.069364,
+   "usd_per_answer": 0.001734,
+   "in_mean": 279.4,
+   "out_mean": 117.5,
+   "latency_p50_ms": 1478,
+   "latency_p95_ms": 2248
+  },
+  "dev_arc/opus": {
+   "n": 40,
+   "pass": 40,
+   "usd_sum": 0.159179,
+   "usd_per_answer": 0.003979,
+   "in_mean": 279.4,
+   "out_mean": 125,
+   "latency_p50_ms": 2034,
+   "latency_p95_ms": 3322
+  },
+  "heldout_arc/sonnet": {
+   "n": 300,
+   "pass": 300,
+   "usd_sum": 0.523878,
+   "usd_per_answer": 0.001746,
+   "in_mean": 276.9,
+   "out_mean": 119.3,
+   "latency_p50_ms": 1519,
+   "latency_p95_ms": 2277
+  },
+  "heldout_arc/opus": {
+   "n": 300,
+   "pass": 299,
+   "usd_sum": 1.252698,
+   "usd_per_answer": 0.004176,
+   "in_mean": 276.9,
+   "out_mean": 134.4,
+   "latency_p50_ms": 2155,
+   "latency_p95_ms": 3262
+  }
+ },
+ "baselines_per_item_usd": {
+  "always_sonnet_measured": 0.001746,
+  "always_opus_measured": 0.004176,
+  "always_luna_low_est": 8.06e-05
+ },
+ "check_preamble_tokens_assumption": 100,
+ "warmup_n": 10,
+ "latency_measured_p50_ms": {
+  "sonnet_arc": 1516,
+  "opus_arc": 2142
+ }
+}

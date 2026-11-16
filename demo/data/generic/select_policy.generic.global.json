@@ -1,0 +1,585 @@
+{
+ "procedure": "select_policy.cv_joint",
+ "rel": 1.0,
+ "k": 5,
+ "repeats": 5,
+ "seed": 20261031,
+ "scope": "global",
+ "arms": [
+  {
+   "name": "nova-micro:none+ministral-3-14b:none",
+   "cheap": "nova-micro:none",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/nova-micro.none.dev.json"
+  },
+  {
+   "name": "gpt-5.6-luna:high+ministral-3-14b:none",
+   "cheap": "gpt-5.6-luna:high",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-luna.high.dev.json"
+  },
+  {
+   "name": "gpt-5.6-luna:low+ministral-3-14b:none",
+   "cheap": "gpt-5.6-luna:low",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-luna.low.dev.json"
+  },
+  {
+   "name": "gpt-5.6-luna:medium+ministral-3-14b:none",
+   "cheap": "gpt-5.6-luna:medium",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-luna.medium.dev.json"
+  },
+  {
+   "name": "gpt-5.6-luna:none+ministral-3-14b:none",
+   "cheap": "gpt-5.6-luna:none",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-luna.none.dev.json"
+  },
+  {
+   "name": "gpt-5.6-sol:high+ministral-3-14b:none",
+   "cheap": "gpt-5.6-sol:high",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-sol.high.dev.json"
+  },
+  {
+   "name": "gpt-5.6-sol:low+ministral-3-14b:none",
+   "cheap": "gpt-5.6-sol:low",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-sol.low.dev.json"
+  },
+  {
+   "name": "gpt-5.6-sol:medium+ministral-3-14b:none",
+   "cheap": "gpt-5.6-sol:medium",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-sol.medium.dev.json"
+  },
+  {
+   "name": "gpt-5.6-sol:none+ministral-3-14b:none",
+   "cheap": "gpt-5.6-sol:none",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-sol.none.dev.json"
+  },
+  {
+   "name": "gpt-5.6-terra:high+ministral-3-14b:none",
+   "cheap": "gpt-5.6-terra:high",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-terra.high.dev.json"
+  },
+  {
+   "name": "gpt-5.6-terra:low+ministral-3-14b:none",
+   "cheap": "gpt-5.6-terra:low",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-terra.low.dev.json"
+  },
+  {
+   "name": "gpt-5.6-terra:medium+ministral-3-14b:none",
+   "cheap": "gpt-5.6-terra:medium",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-terra.medium.dev.json"
+  },
+  {
+   "name": "gpt-5.6-terra:none+ministral-3-14b:none",
+   "cheap": "gpt-5.6-terra:none",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-5.6-terra.none.dev.json"
+  },
+  {
+   "name": "gpt-6-luna:high+ministral-3-14b:none",
+   "cheap": "gpt-6-luna:high",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-6-luna.high.dev.json"
+  },
+  {
+   "name": "gpt-6-luna:low+ministral-3-14b:none",
+   "cheap": "gpt-6-luna:low",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-6-luna.low.dev.json"
+  },
+  {
+   "name": "gpt-6-luna:medium+ministral-3-14b:none",
+   "cheap": "gpt-6-luna:medium",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-6-luna.medium.dev.json"
+  },
+  {
+   "name": "gpt-6-luna:none+ministral-3-14b:none",
+   "cheap": "gpt-6-luna:none",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/gpt-6-luna.none.dev.json"
+  },
+  {
+   "name": "haiku-4.5:budget_1024+ministral-3-14b:none",
+   "cheap": "haiku-4.5:budget_1024",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": true,
+    "out_of_scope": false
+   },
+   "source": "generic/haiku-4.5.budget_1024.dev.json"
+  },
+  {
+   "name": "haiku-4.5:budget_4096+ministral-3-14b:none",
+   "cheap": "haiku-4.5:budget_4096",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": true,
+    "out_of_scope": false
+   },
+   "source": "generic/haiku-4.5.budget_4096.dev.json"
+  },
+  {
+   "name": "haiku-4.5:off+ministral-3-14b:none",
+   "cheap": "haiku-4.5:off",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": true,
+    "out_of_scope": false
+   },
+   "source": "generic/haiku-4.5.off.dev.json"
+  },
+  {
+   "name": "opus-5.5:high+ministral-3-14b:none",
+   "cheap": "opus-5.5:high",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": true,
+    "out_of_scope": false
+   },
+   "source": "generic/opus-5.5.high.dev.json"
+  },
+  {
+   "name": "opus-5.5:low+ministral-3-14b:none",
+   "cheap": "opus-5.5:low",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": true,
+    "out_of_scope": false
+   },
+   "source": "generic/opus-5.5.low.dev.json"
+  },
+  {
+   "name": "sonnet-5.5:high+ministral-3-14b:none",
+   "cheap": "sonnet-5.5:high",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": true,
+    "out_of_scope": false
+   },
+   "source": "generic/sonnet-5.5.high.dev.json"
+  },
+  {
+   "name": "sonnet-5.5:low+ministral-3-14b:none",
+   "cheap": "sonnet-5.5:low",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": false,
+    "out_of_scope": false
+   },
+   "source": "generic/sonnet-5.5.low.dev.json"
+  },
+  {
+   "name": "sonnet-5.5:medium+ministral-3-14b:none",
+   "cheap": "sonnet-5.5:medium",
+   "judge": "ministral-3-14b:none",
+   "gate": {
+    "faq": false,
+    "extraction": false,
+    "reasoning": true,
+    "out_of_scope": false
+   },
+   "source": "generic/sonnet-5.5.medium.dev.json"
+  }
+ ],
+ "gate": {
+  "faq": false,
+  "extraction": false,
+  "reasoning": false,
+  "out_of_scope": false
+ },
+ "full_dev_pick": {
+  "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+  "by_type": {
+   "faq": {
+    "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+    "policy": "always_large"
+   },
+   "extraction": {
+    "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+    "policy": "static:0.9"
+   },
+   "reasoning": {
+    "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+    "policy": "always_small"
+   },
+   "out_of_scope": {
+    "arm": "gpt-5.6-luna:medium+ministral-3-14b:none",
+    "policy": "always_small"
+   }
+  }
+ },
+ "policy_by_type": {
+  "faq": "always_large",
+  "extraction": "static:0.9",
+  "reasoning": "always_small",
+  "out_of_scope": "always_small"
+ },
+ "in_sample": {
+  "quality": 0.7305555555555555,
+  "cost": 1.8902744,
+  "vs_static": {
+   "quality": {
+    "diff": 0.002777777777777778,
+    "lo95": -0.03333333333333333,
+    "hi95": 0.03888888888888889,
+    "p_le_0": 0.4726
+   },
+   "cost": {
+    "diff": -1.8451029250000002,
+    "lo95": -2.0730752150000002,
+    "hi95": -1.619648815,
+    "p_le_0": 1.0
+   }
+  },
+  "vs_always_opus": {
+   "quality": {
+    "diff": 0.005555555555555556,
+    "lo95": -0.030555555555555555,
+    "hi95": 0.041666666666666664,
+    "p_le_0": 0.4124
+   },
+   "cost": {
+    "diff": -1.9212212,
+    "lo95": -2.1600294,
+    "hi95": -1.689087,
+    "p_le_0": 1.0
+   }
+  },
+  "vs_static_quality": {
+   "diff": 0.002777777777777778,
+   "lo95": -0.03333333333333333,
+   "hi95": 0.03888888888888889,
+   "p_le_0": 0.4726
+  },
+  "vs_static_cost": {
+   "diff": -1.8451029250000002,
+   "lo95": -2.0730752150000002,
+   "hi95": -1.619648815,
+   "p_le_0": 1.0
+  }
+ },
+ "folds": {
+  "composite": {
+   "quality": {
+    "mean": 0.7244444444444444,
+    "sd": 0.028240588949197416,
+    "min": 0.6666666666666666,
+    "max": 0.7777777777777778
+   },
+   "cost_per_360": {
+    "mean": 1.88478992,
+    "sd": 0.16055876902490748,
+    "min": 1.5127870000000003,
+    "max": 2.202133
+   }
+  },
+  "static": {
+   "quality": {
+    "mean": 0.7277777777777777,
+    "sd": 0.03513641844631533,
+    "min": 0.6388888888888888,
+    "max": 0.8194444444444444
+   },
+   "cost_per_360": {
+    "mean": 3.735377325,
+    "sd": 0.18585144121357092,
+    "min": 3.3858158,
+    "max": 4.088848850000001
+   }
+  },
+  "always_opus": {
+   "quality": {
+    "mean": 0.725,
+    "sd": 0.03600411499115478,
+    "min": 0.6388888888888888,
+    "max": 0.8194444444444444
+   },
+   "cost_per_360": {
+    "mean": 3.8114955999999998,
+    "sd": 0.18762981646124371,
+    "min": 3.422892,
+    "max": 4.154062
+   }
+  }
+ },
+ "fold_diff_vs_static": {
+  "quality": {
+   "mean": -0.0033333333333333214,
+   "sd": 0.042542643820170326,
+   "min": -0.11111111111111105,
+   "max": 0.08333333333333337
+  },
+  "cost_per_360": {
+   "mean": -1.850587405,
+   "sd": 0.1805469290881265,
+   "min": -2.174384625,
+   "max": -1.443071825
+  },
+  "folds_composite_cheaper": 25,
+  "n_folds": 25
+ },
+ "fold_diff_vs_always_opus": {
+  "quality": {
+   "mean": -0.0005555555555555447,
+   "sd": 0.04257890279191049,
+   "min": -0.11111111111111105,
+   "max": 0.08333333333333337
+  },
+  "cost_per_360": {
+   "mean": -1.92670568,
+   "sd": 0.19929515352134775,
+   "min": -2.4155420000000003,
+   "max": -1.5843740000000004
+  },
+  "folds_composite_cheaper": 25,
+  "n_folds": 25
+ },
+ "pick_stability": {
+  "faq": {
+   "gpt-5.6-luna:medium+ministral-3-14b:none | always_large": 0.48,
+   "gpt-5.6-luna:high+ministral-3-14b:none | always_large": 0.2,
+   "gpt-5.6-luna:medium+ministral-3-14b:none | static:0.85": 0.12,
+   "sonnet-5.5:high+ministral-3-14b:none | static:0.4": 0.08,
+   "gpt-5.6-luna:high+ministral-3-14b:none | static:0.65": 0.04,
+   "sonnet-5.5:low+ministral-3-14b:none | always_small": 0.04,
+   "sonnet-5.5:high+ministral-3-14b:none | always_small": 0.04
+  },
+  "extraction": {
+   "gpt-5.6-luna:medium+ministral-3-14b:none | static:0.9": 0.52,
+   "gpt-5.6-luna:high+ministral-3-14b:none | static:0.9": 0.16,
+   "gpt-5.6-luna:high+ministral-3-14b:none | always_large": 0.08,
+   "gpt-5.6-luna:medium+ministral-3-14b:none | always_large": 0.08,
+   "sonnet-5.5:high+ministral-3-14b:none | static:0.75": 0.08,
+   "sonnet-5.5:low+ministral-3-14b:none | static:0.75": 0.04,
+   "sonnet-5.5:high+ministral-3-14b:none | always_small": 0.04
+  },
+  "reasoning": {
+   "gpt-5.6-luna:medium+ministral-3-14b:none | always_small": 0.6,
+   "gpt-5.6-luna:high+ministral-3-14b:none | always_small": 0.24,
+   "sonnet-5.5:high+ministral-3-14b:none | dynamic(cap .95, fast)": 0.08,
+   "sonnet-5.5:low+ministral-3-14b:none | static:0.8": 0.04,
+   "sonnet-5.5:high+ministral-3-14b:none | always_small": 0.04
+  },
+  "out_of_scope": {
+   "gpt-5.6-luna:medium+ministral-3-14b:none | always_small": 0.6,
+   "gpt-5.6-luna:high+ministral-3-14b:none | always_small": 0.24,
+   "sonnet-5.5:high+ministral-3-14b:none | always_small": 0.12,
+   "sonnet-5.5:low+ministral-3-14b:none | always_small": 0.04
+  }
+ },
+ "wins": {
+  "arm": {
+   "gpt-5.6-luna:medium+ministral-3-14b:none": 0.6,
+   "gpt-5.6-luna:high+ministral-3-14b:none": 0.24,
+   "sonnet-5.5:high+ministral-3-14b:none": 0.12,
+   "sonnet-5.5:low+ministral-3-14b:none": 0.04
+  },
+  "cheap_model": {
+   "gpt-5.6-luna": 0.84,
+   "sonnet-5.5": 0.16
+  },
+  "cheap_level": {
+   "gpt-5.6-luna:medium": 0.6,
+   "gpt-5.6-luna:high": 0.24,
+   "sonnet-5.5:high": 0.12,
+   "sonnet-5.5:low": 0.04
+  },
+  "judge": {
+   "ministral-3-14b:none": 1.0
+  },
+  "combo": {
+   "faq=gpt-5.6-luna:medium+ministral-3-14b:none|always_large; extraction=gpt-5.6-luna:medium+ministral-3-14b:none|static:0.9; reasoning=gpt-5.6-luna:medium+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:medium+ministral-3-14b:none|always_small": 0.4,
+   "faq=gpt-5.6-luna:high+ministral-3-14b:none|always_large; extraction=gpt-5.6-luna:high+ministral-3-14b:none|static:0.9; reasoning=gpt-5.6-luna:high+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:high+ministral-3-14b:none|always_small": 0.16,
+   "faq=gpt-5.6-luna:medium+ministral-3-14b:none|static:0.85; extraction=gpt-5.6-luna:medium+ministral-3-14b:none|static:0.9; reasoning=gpt-5.6-luna:medium+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:medium+ministral-3-14b:none|always_small": 0.12,
+   "faq=gpt-5.6-luna:medium+ministral-3-14b:none|always_large; extraction=gpt-5.6-luna:medium+ministral-3-14b:none|always_large; reasoning=gpt-5.6-luna:medium+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:medium+ministral-3-14b:none|always_small": 0.08,
+   "faq=gpt-5.6-luna:high+ministral-3-14b:none|static:0.65; extraction=gpt-5.6-luna:high+ministral-3-14b:none|always_large; reasoning=gpt-5.6-luna:high+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:high+ministral-3-14b:none|always_small": 0.04,
+   "faq=sonnet-5.5:low+ministral-3-14b:none|always_small; extraction=sonnet-5.5:low+ministral-3-14b:none|static:0.75; reasoning=sonnet-5.5:low+ministral-3-14b:none|static:0.8; out_of_scope=sonnet-5.5:low+ministral-3-14b:none|always_small": 0.04,
+   "faq=sonnet-5.5:high+ministral-3-14b:none|static:0.4; extraction=sonnet-5.5:high+ministral-3-14b:none|always_small; reasoning=sonnet-5.5:high+ministral-3-14b:none|dynamic(cap .95, fast); out_of_scope=sonnet-5.5:high+ministral-3-14b:none|always_small": 0.04,
+   "faq=gpt-5.6-luna:high+ministral-3-14b:none|always_large; extraction=gpt-5.6-luna:high+ministral-3-14b:none|always_large; reasoning=gpt-5.6-luna:high+ministral-3-14b:none|always_small; out_of_scope=gpt-5.6-luna:high+ministral-3-14b:none|always_small": 0.04,
+   "faq=sonnet-5.5:high+ministral-3-14b:none|always_small; extraction=sonnet-5.5:high+ministral-3-14b:none|static:0.75; reasoning=sonnet-5.5:high+ministral-3-14b:none|dynamic(cap .95, fast); out_of_scope=sonnet-5.5:high+ministral-3-14b:none|always_small": 0.04,
+   "faq=sonnet-5.5:high+ministral-3-14b:none|static:0.4; extraction=sonnet-5.5:high+ministral-3-14b:none|static:0.75; reasoning=sonnet-5.5:high+ministral-3-14b:none|always_small; out_of_scope=sonnet-5.5:high+ministral-3-14b:none|always_small": 0.04
+  }
+ },
+ "oof": {
+  "quality": 0.7083333333333334,
+  "cost": 1.8766636,
+  "static_quality": 0.7277777777777777,
+  "static_cost": 3.735377325,
+  "opus_quality": 0.725,
+  "opus_cost": 3.8114956,
+  "vs_static": {
+   "quality": {
+    "diff": -0.019444444444444445,
+    "lo95": -0.058333333333333334,
+    "hi95": 0.019444444444444445,
+    "p_le_0": 0.86
+   },
+   "cost": {
+    "diff": -1.8587137249999999,
+    "lo95": -2.0868698,
+    "hi95": -1.6408721550000003,
+    "p_le_0": 1.0
+   }
+  },
+  "vs_always_opus": {
+   "quality": {
+    "diff": -0.016666666666666666,
+    "lo95": -0.05555555555555555,
+    "hi95": 0.022222222222222223,
+    "p_le_0": 0.8256
+   },
+   "cost": {
+    "diff": -1.934832,
+    "lo95": -2.172781,
+    "hi95": -1.7106578000000001,
+    "p_le_0": 1.0
+   }
+  },
+  "vs_static_quality": {
+   "diff": -0.019444444444444445,
+   "lo95": -0.058333333333333334,
+   "hi95": 0.019444444444444445,
+   "p_le_0": 0.86
+  },
+  "vs_static_cost": {
+   "diff": -1.8587137249999999,
+   "lo95": -2.0868698,
+   "hi95": -1.6408721550000003,
+   "p_le_0": 1.0
+  }
+ },
+ "caveats": [
+  "DEV only. Held-out has not been opened; the frozen pick goes there once.",
+  "Dynamic policies' per-item outcomes come from one full-stream replay (controller state learned on all dev items): a small leakage. Static, always and cascade outcomes are per item and leak-free.",
+  "The 85% agreement gate is measured on all dev items (not re-measured per fold); for a judge in Sol's family it is min(agreement vs Sol, agreement vs DeepSeek V3.2).",
+  "Cost is the running cost (candidate answers + learning judge), scaled to 360 requests; the Sol final vote is harness-only and not counted.",
+  "Quality is Sol's verdict; for an OpenAI-family cheap answerer Sol grades its own family (DeepSeek verdicts are stored with the pass for a cross-check, not used in the score).",
+  "Generic prompt for every model. Strong tier = Opus 5.5 medium (default effort); always Opus = that cell. Judge-dependent policies only on the reasoning type. OpenAI-family answers pass only if Sol AND DeepSeek pass them (lower-value rule)."
+ ]
+}

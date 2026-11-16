@@ -9,3 +9,10 @@ dependencies = [
     "rich==14.*",
     "strands-decider>=0.1.0",
 ]
+
+[dependency-groups]
+# only for data/build_heldout.py (reads the pinned parquet files); not needed on stage
+data = ["pyarrow>=17"]
+dev = ["pytest>=8"]
+# only for plot_curves.py (slide figures from simulate.py runs)
+plot = ["matplotlib>=3.9"]
