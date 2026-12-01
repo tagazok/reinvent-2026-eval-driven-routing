@@ -1,0 +1,762 @@
+{
+ "dbank-0001": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005852,
+  "has_reasoning_block": true,
+  "in": 960,
+  "latency_ms": 1787.2,
+  "out": 74,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_arrival"
+  },
+  "server_latency_ms": 1710,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_arrival",
+  "t_start": 1794839763.1882381,
+  "text": "The customer says they are still waiting for a card they expect to receive, which matches **card_arrival**.\n\nFinal answer: card_arrival"
+ },
+ "dbank-0002": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008571200000000001,
+  "has_reasoning_block": true,
+  "in": 973,
+  "latency_ms": 2942.3,
+  "out": 195,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_linking"
+  },
+  "server_latency_ms": 2862,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_linking",
+  "t_start": 1794839763.183369,
+  "text": "The customer found a card they thought was lost and wants to restore it to their account. In this intent set, that matches **card_linking** (re-linking an existing card) rather than activate_my_card (activating a newly received card).\n\nFinal answer: card_linking"
+ },
+ "dbank-0003": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0076736,
+  "has_reasoning_block": true,
+  "in": 959,
+  "latency_ms": 2408.0,
+  "out": 157,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_linking"
+  },
+  "server_latency_ms": 2329,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_linking",
+  "t_start": 1794839763.1845517,
+  "text": "This asks where to link a new card, which matches the card_linking intent.\n\nFinal answer: card_linking"
+ },
+ "dbank-0004": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0063756,
+  "has_reasoning_block": true,
+  "in": 964,
+  "latency_ms": 1916.9,
+  "out": 97,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "exchange_rate"
+  },
+  "server_latency_ms": 1833,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_rate",
+  "t_start": 1794839763.1863022,
+  "text": "The customer is asking about current exchange rates in general, not about a specific transaction or charge.\n\nFinal answer: exchange_rate"
+ },
+ "dbank-0005": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0094952,
+  "has_reasoning_block": true,
+  "in": 968,
+  "latency_ms": 3336.2,
+  "out": 238,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "extra_charge_on_statement"
+  },
+  "server_latency_ms": 3270,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "extra_charge_on_statement",
+  "t_start": 1794839763.1872034,
+  "text": "The customer is asking about an unexpected small charge on their statement, which matches this intent.\n\nFinal answer: extra_charge_on_statement"
+ },
+ "dbank-0006": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0076648,
+  "has_reasoning_block": true,
+  "in": 967,
+  "latency_ms": 2243.6,
+  "out": 155,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "extra_charge_on_statement"
+  },
+  "server_latency_ms": 2158,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "extra_charge_on_statement",
+  "t_start": 1794839764.9764094,
+  "text": "The customer sees an unexplained extra \u00a31 charge and doesn't know its source, so this is `extra_charge_on_statement`.\n\nFinal answer: extra_charge_on_statement"
+ },
+ "dbank-0007": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007018,
+  "has_reasoning_block": true,
+  "in": 970,
+  "latency_ms": 1985.3,
+  "out": 125,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pending_cash_withdrawal"
+  },
+  "server_latency_ms": 1915,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_cash_withdrawal",
+  "t_start": 1794839765.1241584,
+  "text": "The customer started an ATM cash withdrawal that hasn't completed yet. That makes it a pending withdrawal, not a declined one.\n\nFinal answer: pending_cash_withdrawal"
+ },
+ "dbank-0008": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0049192,
+  "has_reasoning_block": false,
+  "in": 968,
+  "latency_ms": 1169.1,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pending_cash_withdrawal"
+  },
+  "server_latency_ms": 1095,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_cash_withdrawal",
+  "t_start": 1794839765.5928774,
+  "text": "pending_cash_withdrawal\n\nFinal answer: pending_cash_withdrawal"
+ },
+ "dbank-0009": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006010400000000001,
+  "has_reasoning_block": true,
+  "in": 966,
+  "latency_ms": 1465.5,
+  "out": 80,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_by_bank_transfer_charge"
+  },
+  "server_latency_ms": 1391,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_bank_transfer_charge",
+  "t_start": 1794839766.1263602,
+  "text": "The customer is asking about fees for topping up their account by bank transfer.\n\nFinal answer: top_up_by_bank_transfer_charge"
+ },
+ "dbank-0010": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.009354400000000002,
+  "has_reasoning_block": true,
+  "in": 966,
+  "latency_ms": 2687.4,
+  "out": 232,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_into_account"
+  },
+  "server_latency_ms": 2620,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_bank_transfer_charge",
+  "t_start": 1794839766.5237374,
+  "text": "The customer is asking whether they can use a SWIFT transfer, most likely to move money into their account.\n\nFinal answer: transfer_into_account"
+ },
+ "dbank-0011": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0072556,
+  "has_reasoning_block": true,
+  "in": 969,
+  "latency_ms": 1961.0,
+  "out": 136,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "wrong_amount_of_cash_received"
+  },
+  "server_latency_ms": 1876,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "wrong_amount_of_cash_received",
+  "t_start": 1794839766.7622344,
+  "text": "The customer received less cash from the ATM than they requested, which matches **wrong_amount_of_cash_received**.\n\nFinal answer: wrong_amount_of_cash_received"
+ },
+ "dbank-0012": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0074844,
+  "has_reasoning_block": true,
+  "in": 971,
+  "latency_ms": 2166.9,
+  "out": 146,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_reverted"
+  },
+  "server_latency_ms": 2087,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_reverted",
+  "t_start": 1794839767.109759,
+  "text": "The customer added money (\"put some money in my account\") and it later disappeared (\"now its gone\"), which matches a top-up that was reversed.\n\nFinal answer: top_up_reverted"
+ },
+ "dbank-0013": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005601200000000001,
+  "has_reasoning_block": false,
+  "in": 973,
+  "latency_ms": 1422.3,
+  "out": 60,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  "server_latency_ms": 1343,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "balance_not_updated_after_cheque_or_cash_deposit",
+  "t_start": 1794839767.220271,
+  "text": "The customer deposited a cheque and their balance hasn't updated yet, which matches this intent.\n\nFinal answer: balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ "dbank-0014": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006393200000000001,
+  "has_reasoning_block": true,
+  "in": 983,
+  "latency_ms": 2027.5,
+  "out": 94,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_payment_not_recognised"
+  },
+  "server_latency_ms": 1950,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_not_recognised",
+  "t_start": 1794839767.5921643,
+  "text": "The customer sees card payments in the app that they did not make, which matches unrecognised card payments.\n\nFinal answer: card_payment_not_recognised"
+ },
+ "dbank-0015": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0069256000000000005,
+  "has_reasoning_block": true,
+  "in": 964,
+  "latency_ms": 2119.9,
+  "out": 122,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_payment_not_recognised"
+  },
+  "server_latency_ms": 2045,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_not_recognised",
+  "t_start": 1794839768.6428425,
+  "text": "The customer is asking about a payment they don't recognize and didn't authorize, which matches **card_payment_not_recognised**.\n\nFinal answer: card_payment_not_recognised"
+ },
+ "dbank-0016": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0052932000000000005,
+  "has_reasoning_block": false,
+  "in": 963,
+  "latency_ms": 1251.4,
+  "out": 48,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "visa_or_mastercard"
+  },
+  "server_latency_ms": 1176,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "visa_or_mastercard",
+  "t_start": 1794839768.7768078,
+  "text": "The customer is asking which card network the bank uses, which matches the intent visa_or_mastercard.\n\nFinal answer: visa_or_mastercard"
+ },
+ "dbank-0017": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006428400000000001,
+  "has_reasoning_block": true,
+  "in": 961,
+  "latency_ms": 1952.6,
+  "out": 100,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "request_refund"
+  },
+  "server_latency_ms": 1874,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "request_refund",
+  "t_start": 1794839769.2118783,
+  "text": "The message asks about refunds in general, without mentioning a missing or pending refund, so it best matches the intent for refund requests and policy questions.\n\nFinal answer: request_refund"
+ },
+ "dbank-0018": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005900400000000001,
+  "has_reasoning_block": true,
+  "in": 961,
+  "latency_ms": 1767.4,
+  "out": 76,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "declined_transfer"
+  },
+  "server_latency_ms": 1688,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_transfer",
+  "t_start": 1794839769.2925677,
+  "text": "The customer is asking why their transfer was declined, which matches **declined_transfer**.\n\nFinal answer: declined_transfer"
+ },
+ "dbank-0019": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0067408,
+  "has_reasoning_block": true,
+  "in": 967,
+  "latency_ms": 2250.5,
+  "out": 113,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 2178,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "Refund_not_showing_up",
+  "t_start": 1794839769.6201825,
+  "text": "The customer has already been promised a refund and is waiting for it to arrive, so this is not a new refund request.\n\nFinal answer: Refund_not_showing_up"
+ },
+ "dbank-0020": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.010630400000000002,
+  "has_reasoning_block": true,
+  "in": 996,
+  "latency_ms": 3661.8,
+  "out": 284,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 3586,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "Refund_not_showing_up",
+  "t_start": 1794839770.0285926,
+  "text": "The customer already asked the seller for a refund and says it still hasn't arrived. That is a refund that isn't showing up, not a new refund request.\n\nFinal answer: Refund_not_showing_up"
+ },
+ "dbank-0021": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006745200000000001,
+  "has_reasoning_block": true,
+  "in": 1003,
+  "latency_ms": 2005.6,
+  "out": 106,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 1928,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "Refund_not_showing_up",
+  "t_start": 1794839770.7630804,
+  "text": "The merchant has submitted the refund, and the customer wants to confirm the money has arrived in their account. That matches a refund not yet showing up.\n\nFinal answer: Refund_not_showing_up"
+ },
+ "dbank-0022": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007022400000000001,
+  "has_reasoning_block": true,
+  "in": 976,
+  "latency_ms": 1884.4,
+  "out": 124,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "declined_card_payment"
+  },
+  "server_latency_ms": 1819,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_card_payment",
+  "t_start": 1794839771.0602684,
+  "text": "The message describes a declined payment, and \"payment\" with no mention of a transfer or withdrawal most closely matches a card payment.\n\nFinal answer: declined_card_payment"
+ },
+ "dbank-0023": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.010023200000000001,
+  "has_reasoning_block": true,
+  "in": 978,
+  "latency_ms": 3281.7,
+  "out": 260,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "balance_not_updated_after_bank_transfer"
+  },
+  "server_latency_ms": 3203,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_transfer",
+  "t_start": 1794839771.1802952,
+  "text": "The customer completed a transfer and the money hasn't appeared in their balance yet. That fits balance_not_updated_after_bank_transfer. If the money was sent to someone else, transfer_not_received_by_recipient would fit instead, but \"funds haven't show up\" points to their own account.\n\nFinal answer: balance_not_updated_after_bank_transfer"
+ },
+ "dbank-0024": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0046464,
+  "has_reasoning_block": false,
+  "in": 966,
+  "latency_ms": 1274.6,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "terminate_account"
+  },
+  "server_latency_ms": 1200,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "terminate_account",
+  "t_start": 1794839771.8709872,
+  "text": "terminate_account\n\nFinal answer: terminate_account"
+ },
+ "dbank-0025": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056188,
+  "has_reasoning_block": true,
+  "in": 972,
+  "latency_ms": 1859.3,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_swallowed"
+  },
+  "server_latency_ms": 1734,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_swallowed",
+  "t_start": 1794839772.7689636,
+  "text": "The ATM kept the card, which is a swallowed card, and the user wants a replacement.\n\nFinal answer: card_swallowed"
+ },
+ "dbank-0026": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.013002,
+  "has_reasoning_block": true,
+  "in": 960,
+  "latency_ms": 4834.4,
+  "out": 399,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "why_verify_identity"
+  },
+  "server_latency_ms": 4768,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_source_of_funds",
+  "t_start": 1794839772.945036,
+  "text": "No intent in the list matches a general question about account security. The closest fit is **why_verify_identity**, since identity verification is the security measure the bank explains to customers. This is a best-fit choice rather than an exact match.\n\nFinal answer: why_verify_identity"
+ },
+ "dbank-0027": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0073128,
+  "has_reasoning_block": true,
+  "in": 962,
+  "latency_ms": 1975.4,
+  "out": 140,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "verify_source_of_funds"
+  },
+  "server_latency_ms": 1902,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_source_of_funds",
+  "t_start": 1794839773.1458468,
+  "text": "The message asks about tracing the source of funds, which matches **verify_source_of_funds**.\n\nFinal answer: verify_source_of_funds"
+ },
+ "dbank-0028": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0078848,
+  "has_reasoning_block": true,
+  "in": 962,
+  "latency_ms": 2537.3,
+  "out": 166,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_timing"
+  },
+  "server_latency_ms": 2460,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_timing",
+  "t_start": 1794839773.6910694,
+  "text": "The customer is asking how long a transfer will take, which matches transfer_timing.\n\nFinal answer: transfer_timing"
+ },
+ "dbank-0029": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006657200000000001,
+  "has_reasoning_block": true,
+  "in": 1003,
+  "latency_ms": 2071.3,
+  "out": 102,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "reverted_card_payment?"
+  },
+  "server_latency_ms": 2003,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "reverted_card_payment?",
+  "t_start": 1794839774.4622858,
+  "text": "The payment was deducted and then returned to the account, which points to a reverted card payment rather than one declined outright.\n\nFinal answer: reverted_card_payment?"
+ },
+ "dbank-0030": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007414,
+  "has_reasoning_block": true,
+  "in": 965,
+  "latency_ms": 2341.5,
+  "out": 144,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "receiving_money"
+  },
+  "server_latency_ms": 2264,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "receiving_money",
+  "t_start": 1794839774.6286066,
+  "text": "The customer wants to have their salary paid into the account, which is a request about receiving incoming funds.\n\nFinal answer: receiving_money"
+ },
+ "dbank-0031": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.009614,
+  "has_reasoning_block": true,
+  "in": 960,
+  "latency_ms": 3542.4,
+  "out": 245,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_into_account"
+  },
+  "server_latency_ms": 3451,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_cash_or_cheque",
+  "t_start": 1794839775.121583,
+  "text": "The customer is asking how to add funds to their account, which best matches the general intent of moving money into the account.\n\nFinal answer: transfer_into_account"
+ },
+ "dbank-0032": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0069652,
+  "has_reasoning_block": true,
+  "in": 968,
+  "latency_ms": 2303.7,
+  "out": 123,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_by_cash_or_cheque"
+  },
+  "server_latency_ms": 2228,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_cash_or_cheque",
+  "t_start": 1794839776.228654,
+  "text": "The customer wants to top up their account by cheque.\n\nFinal answer: top_up_by_cash_or_cheque"
+ },
+ "dbank-0033": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0068508,
+  "has_reasoning_block": true,
+  "in": 962,
+  "latency_ms": 2086.5,
+  "out": 119,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order_physical_card"
+  },
+  "server_latency_ms": 2006,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "order_physical_card",
+  "t_start": 1794839776.5339189,
+  "text": "The customer is asking about the cost of getting a physical card, which falls under ordering a physical card.\n\nFinal answer: order_physical_card"
+ },
+ "dbank-0034": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0073876,
+  "has_reasoning_block": true,
+  "in": 1014,
+  "latency_ms": 2077.7,
+  "out": 133,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "cash_withdrawal_charge"
+  },
+  "server_latency_ms": 2000,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "wrong_exchange_rate_for_cash_withdrawal",
+  "t_start": 1794839776.9704175,
+  "text": "The customer is complaining about a fee charged on an ATM cash withdrawal, so the intent is cash_withdrawal_charge.\n\nFinal answer: cash_withdrawal_charge"
+ },
+ "dbank-0035": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007854,
+  "has_reasoning_block": true,
+  "in": 970,
+  "latency_ms": 2519.2,
+  "out": 163,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_failed"
+  },
+  "server_latency_ms": 2451,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_failed",
+  "t_start": 1794839777.779773,
+  "text": "The customer says the top-up didn't work and asks what went wrong, which points to a failed top-up rather than a pending one.\n\nFinal answer: top_up_failed"
+ },
+ "dbank-0036": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005702400000000001,
+  "has_reasoning_block": true,
+  "in": 971,
+  "latency_ms": 1767.7,
+  "out": 65,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "exchange_charge"
+  },
+  "server_latency_ms": 1696,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_charge",
+  "t_start": 1794839778.5326774,
+  "text": "The customer is asking about the fee for converting their balance into another currency, which matches **exchange_charge**.\n\nFinal answer: exchange_charge"
+ },
+ "dbank-0037": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006912400000000001,
+  "has_reasoning_block": true,
+  "in": 961,
+  "latency_ms": 1920.9,
+  "out": 122,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "apple_pay_or_google_pay"
+  },
+  "server_latency_ms": 1834,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "apple_pay_or_google_pay",
+  "t_start": 1794839778.646539,
+  "text": "The message asks whether Google Pay can be used for topping up, which falls under the apple_pay_or_google_pay intent.\n\nFinal answer: apple_pay_or_google_pay"
+ },
+ "dbank-0038": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0051216000000000005,
+  "has_reasoning_block": false,
+  "in": 959,
+  "latency_ms": 1310.2,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 1227,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_my_identity",
+  "t_start": 1794839778.6850002,
+  "text": "The message asks how to complete identity verification, which matches `verify_my_identity`.\n\nFinal answer: verify_my_identity"
+ },
+ "dbank-0039": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057816000000000005,
+  "has_reasoning_block": true,
+  "in": 964,
+  "latency_ms": 1508.1,
+  "out": 70,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 1421,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_my_identity",
+  "t_start": 1794839779.048401,
+  "text": "The customer is asking how to complete identity verification, which matches **verify_my_identity**.\n\nFinal answer: verify_my_identity"
+ },
+ "dbank-0040": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006622,
+  "has_reasoning_block": true,
+  "in": 960,
+  "latency_ms": 1818.7,
+  "out": 109,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 1745,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_my_identity",
+  "t_start": 1794839779.995714,
+  "text": "The customer is asking what is needed to complete identity verification, which matches verify_my_identity.\n\nFinal answer: verify_my_identity"
+ }
+}

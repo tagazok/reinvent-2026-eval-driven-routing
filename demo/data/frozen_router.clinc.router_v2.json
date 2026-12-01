@@ -1,0 +1,179 @@
+{
+ "_label": "FROZEN CLINC150 (plus) router v2 (criteria v3 round 1, 150-item dev tier map) before any held-out decision or routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T18:24:08+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 4000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 4000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "clinc_v2:criteria_v3_r1+dev150_tier_map(margin max(1,floor(0.05n))):luna6none/opus55medium",
+  "criteria_round": 1,
+  "decider": {
+   "criteria": {
+    "calculation_howto": "Requests asking how to calculate or compute something numeric, or asking for a payoff, rate or unit-price computation, e.g. 'how do i compute the median', 'how long to pay off my card with an extra $50 a month'. Excludes plain account balance or spending lookups.",
+    "clear_assistant_task": "Clear, specific requests that match a typical assistant or bank function: card problems, fraud, transfers, credit limit, reservations, alarms, weather, voice or language settings, small talk, and nutrition. Excludes travel-duration questions and numeric how-to calculations.",
+    "general_knowledge_oos": "General factual, health, science, politics, news, how-to or advice questions unrelated to banking, travel, assistant settings or personal organization, e.g. 'is flu contagious', 'how to unclog a drain', 'why do we dream'.",
+    "reminder_calendar_misc": "Reminder, to-do list or calendar-related requests, and very short one-word or ambiguous fragments, e.g. 'remind me to get an oil change', 'create a reminder', 'scrap', 'facts'. Also bank notices about travel, or questions about past vehicle maintenance.",
+    "travel_duration_queries": "Questions asking how long a trip, drive, bus ride or journey to a place will take, e.g. 'how long to get to tacoma', 'how long is the drive to the gas station'. Excludes directions, traffic or other travel requests that do not ask about duration."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "criteria_file": "criteria.clinc.v3.r1.json",
+   "criteria_sha256": "f839eb59b9bebf0cfced9aed863ab724ba7eec86067011a8d49fa7ee7f94be78",
+   "dataset": "clinc",
+   "dev_decisions_sha256": "bbf5cc0016046dbf36f25403dbd7b6295d5d0554986a11405fd2e7c925ccef28",
+   "dev_file_sha256": "dba2f9e97e5f9c2e2c15e71b03eaeff8adf37b4326072000b9b7f8db79cc7970",
+   "dev_records_sha256": {
+    "luna": "0a5d518fd819fa37d7138c4bce51db556639838e2ebed580a6dbb25b864ab5e3",
+    "opus": "ebc90a2b7d6d6063dd03afd6147630f4b1214ff0a6d784ae81ba386062450ae4"
+   },
+   "dev_set": "dev150_clinc",
+   "heldout_used": false,
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "pre_registration": "ROUTER-V2.md"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "calculation_howto": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 5,
+     "dev_n": 8,
+     "dev_opus_pass": 8
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 8 vs Luna 5 of 8; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "clear_assistant_task": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 87,
+     "dev_n": 90,
+     "dev_opus_pass": 89
+    },
+    "margin": 4,
+    "policy": "always_small",
+    "reason": "Opus 89 vs Luna 87 of 90; margin 4 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "general_knowledge_oos": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 24,
+     "dev_n": 27,
+     "dev_opus_pass": 26
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 26 vs Luna 24 of 27; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "reminder_calendar_misc": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 5,
+     "dev_n": 10,
+     "dev_opus_pass": 6
+    },
+    "margin": 1,
+    "policy": "always_small",
+    "reason": "Opus 6 vs Luna 5 of 10; margin 1 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "travel_duration_queries": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 8,
+     "dev_n": 15,
+     "dev_opus_pass": 15
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 15 vs Luna 8 of 15; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "9d611371537895b8c5a791797fd8e1debebfc327d66ddab95928c14fe99c8d69"
+}

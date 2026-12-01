@@ -1,0 +1,56 @@
+{
+ "by_category_outcomes": {
+  "account_identity_admin": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 12,
+   "CHEAP_FAIL_STRONG_PASS": 1
+  },
+  "card_pin_atm": {
+   "BOTH_PASS": 28,
+   "CHEAP_FAIL_STRONG_PASS": 4
+  },
+  "fees_rates_policies": {
+   "BOTH_FAIL": 6,
+   "BOTH_PASS": 34,
+   "CHEAP_FAIL_STRONG_PASS": 5,
+   "CHEAP_PASS_STRONG_FAIL": 1
+  },
+  "transfer_payment_status": {
+   "BOTH_FAIL": 8,
+   "BOTH_PASS": 27,
+   "CHEAP_FAIL_STRONG_PASS": 5,
+   "CHEAP_PASS_STRONG_FAIL": 2
+  },
+  "unexplained_money_movement": {
+   "BOTH_FAIL": 3,
+   "BOTH_PASS": 9,
+   "CHEAP_FAIL_STRONG_PASS": 4
+  }
+ },
+ "cheap_fail_strong_pass": 19,
+ "cheap_fail_strong_pass_to_opus": 18,
+ "checks_failed": [],
+ "dataset": "banking77",
+ "dev_luna": 0.7533333333333333,
+ "dev_opus": 0.86,
+ "dev_opus_minus_luna_pp": 10.666666666666668,
+ "dev_routed_fit": 0.8533333333333334,
+ "dev_share_to_opus": 0.9066666666666666,
+ "label_counts": {
+  "account_identity_admin": 14,
+  "card_pin_atm": 32,
+  "fees_rates_policies": 46,
+  "transfer_payment_status": 42,
+  "unexplained_money_movement": 16
+ },
+ "n_dev_scored": 150,
+ "passes_checks": true,
+ "policy": {
+  "account_identity_admin": "Opus 13 vs Luna 12 of 14; margin 1 -> cheap",
+  "card_pin_atm": "Opus 32 vs Luna 28 of 32; margin 1 -> strong",
+  "fees_rates_policies": "Opus 39 vs Luna 35 of 46; margin 2 -> strong",
+  "transfer_payment_status": "Opus 32 vs Luna 29 of 42; margin 2 -> strong",
+  "unexplained_money_movement": "Opus 13 vs Luna 9 of 16; margin 1 -> strong"
+ },
+ "round": 1
+}

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="demo-token" content="__DEMO_TOKEN__">
+<title>Eval-driven LLM routing: interactive replay</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Eval-driven LLM routing</h1>
+  <p>An interactive replay of the experiment behind AWS re:Invent 2026 COM322. Send each request to the cheapest model that is good enough, and see what that costs in accuracy. Pick a router version (static, v1, v2, v3), step through its decisions on held-out requests, or compare the versions on one chart.</p>
+  <div class="badges" id="badges"><span class="badge">Loading…</span></div>
+  <div class="card modebar">
+    <div><label class="lbl">Data source</label>
+      <div class="seg" id="modeseg"><button data-v="recorded" aria-pressed="true">Recorded data · $0</button><button data-v="live" aria-pressed="false">Live Bedrock · paid</button></div></div>
+    <p class="small" id="modehelp">Replaying answers that Luna, Sonnet and Opus already gave. No AWS account needed and nothing is sent anywhere.</p>
+  </div>
+  <div class="card livepanel hide" id="livepanel"></div>
+</header>
+<nav><div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" id="tab-router" aria-selected="true" aria-controls="panel-router" tabindex="0">Router</button>
+    <button type="button" role="tab" id="tab-compare" aria-selected="false" aria-controls="panel-compare" tabindex="-1">Compare versions</button>
+  </div>
+  <span class="sections" id="sections">
+    <a href="#idea" data-go="idea">1 The idea</a><a href="#models" data-go="models">2 The three models</a><a href="#dial" data-go="dial">3 Operating point</a>
+    <a href="#datasets" data-go="datasets">4 Per dataset</a><a href="#replay" data-go="replay">5 Watch it route</a><a href="#custom" data-go="custom">6 Your own request</a><a href="#care" data-go="care">7 Read with care</a>
+  </span>
+  <span class="pill" id="modepill" style="margin-left:auto">RECORDED · $0</span>
+</div></nav>
+<main>
+<div id="panel-router" role="tabpanel" aria-labelledby="tab-router">
+
+<section id="version">
+  <h2>Router version</h2>
+  <p class="lede">Every version below was replayed on the same 2,697 held-out requests. Pick one: the sections that follow re-render for it.</p>
+  <div class="seg" id="verseg" role="group" aria-label="Router version"></div>
+  <p class="small" id="vernote"></p>
+  <div class="card" id="vercard"></div>
+  <div class="card"><h3>Status of this version</h3><dl id="verstatus"></dl></div>
+</section>
+
+<section id="idea">
+  <h2><span class="n">1</span>What you are looking at</h2>
+  <p class="lede">Three Amazon Bedrock models already answered 2,697 held-out requests from nine public benchmarks, and every answer was scored. A router decides which model <em>would</em> have been asked; this page then looks up that model's recorded answer (for v1, the answer from its own recorded routed run). In Recorded mode nothing is called live, so this demo costs $0 and needs no AWS credentials.</p>
+  <div class="grid g5">
+    <div class="card term"><h3>Held-out</h3><p>Requests the router never saw while it was tuned. Each router version read them once, after its rule was frozen.</p></div>
+    <div class="card term"><h3>Frozen router</h3><p>The routing rule is fixed and hashed before the held-out read, so it cannot be tuned to the answers. The hash is shown in the replay below and stored in <code>demo/data/frozen_router.*.json</code>.</p></div>
+    <div class="card term"><h3>Category</h3><p>A small classifier (the Decider) sorts each request into a category, for example <code>card_pin_atm</code>. The rule picks one model per category. Static has no category.</p></div>
+    <div class="card term"><h3>λ, the dial (v3)</h3><p>The most you would pay, in dollars per 1,000 answers, for one more point of accuracy. Low λ is frugal. High λ is quality-first.</p></div>
+    <div class="card term"><h3>Gold vs judge (v3)</h3><p><b>Gold</b> tunes the rule on the dataset's own labels. <b>Judge</b> tunes it on an LLM judge's scores, which is what you would have without labels.</p></div>
+  </div>
+</section>
+
+<section id="models">
+  <h2><span class="n">2</span>The three models, always-on</h2>
+  <p class="lede">These are the baselines: send every request to one model. Accuracy is the unweighted mean of the nine datasets' pass rates. Cost is the summed answer cost over all 2,697 requests.</p>
+  <div class="grid g3" id="modelcards"></div>
+</section>
+
+<section id="dial">
+  <h2><span class="n">3</span><span id="dialtitle">Turn the dial</span></h2>
+  <p class="lede" id="diallede">Each position is a frozen routing rule. Moving right spends more to stay closer to Opus. Pick a position and compare the routed result with the baselines.</p>
+  <div class="controls" id="dialctl">
+    <div><label class="lbl">Tune the rule on</label>
+      <div class="seg" id="srcseg"><button data-v="gold" aria-pressed="true">Gold labels</button><button data-v="judge" aria-pressed="false">LLM judge only</button></div></div>
+    <div class="dial"><label class="lbl" for="dialrange">Cost / quality setting</label>
+      <input type="range" id="dialrange" min="0" max="4" step="1" value="0">
+      <div class="ticks" id="ticks"></div></div>
+  </div>
+  <div class="dialnote" id="dialnote"></div>
+  <div id="judgewarn" class="callout warn hide"><b>Read this before trusting the judge-only curve.</b> It tunes the rule on an LLM judge instead of gold labels. On SQuAD 2.0, IFEval, BigCodeBench and DROP the judge disagrees with the gold labels often enough to be rated POOR, so it is not the headline result.</div>
+  <div class="stats" id="stats"></div>
+  <div class="callout" id="sentence"></div>
+  <div class="chartwrap"><svg id="chart" viewBox="0 0 760 380" width="100%" role="img" aria-label="Accuracy versus answer cost"></svg>
+    <div class="legend"><span style="--c:var(--luna)">Always Luna</span><span style="--c:var(--sonnet)">Always Sonnet</span><span style="--c:var(--opus)">Always Opus</span><span id="routedleg" style="--c:var(--routed)">Routed (the five dial positions)</span></div></div>
+  <p class="small">Up and to the left is better: more accurate for less money. Routed points that sit between Sonnet and Opus are the interesting region. A routed point to the right of Sonnet that is not clearly higher is not an improvement on always-Sonnet. The Compare tab puts every version on one chart.</p>
+</section>
+
+<section id="datasets">
+  <h2><span class="n">4</span><span id="dstitle">Same dial, nine datasets</span></h2>
+  <p class="lede">The saving is not uniform. Easy, well-separated tasks route cheaply; tasks where small models fail get sent to Opus. Click a row to replay that dataset below. Intervals are Wilson 95% on the routed pass rate.</p>
+  <div style="overflow:auto"><table id="dstable"><thead><tr>
+    <th>Dataset</th><th>n</th><th>Routed accuracy</th><th>Opus</th><th>Sonnet</th><th>Luna</th><th>Cost vs Opus</th><th>Routing mix</th></tr></thead><tbody></tbody></table></div>
+  <div class="legend"><span style="--c:var(--luna)">Luna</span><span style="--c:var(--sonnet)">Sonnet</span><span style="--c:var(--opus)">Opus</span></div>
+</section>
+
+<section id="replay">
+  <h2><span class="n">5</span>Watch it route, one request at a time</h2>
+  <p class="lede">Step through real held-out requests with the selected version (and, for v3, the dial setting above). For each one you see how it was classified, why the rule chose that model, what the model answered, and what Opus would have cost instead. In Live mode a button on step 3 runs the same request on Bedrock.</p>
+  <div class="controls">
+    <div><label class="lbl" for="dssel">Dataset</label><select id="dssel"></select></div>
+    <div><label class="lbl" for="filt">Show</label><select id="filt">
+      <option value="all">All requests</option><option value="luna">Sent to Luna</option><option value="sonnet">Sent to Sonnet</option><option value="opus">Sent to Opus</option>
+      <option value="saved">Cheaper than Opus and correct</option><option value="miss">Routed wrong, Opus right (the cost of saving)</option><option value="wrong">Routed wrong</option></select></div>
+    <div><label class="lbl">Playback</label>
+      <button class="btn" id="prev">◀ Prev</button> <button class="btn primary" id="play">▶ Play</button> <button class="btn" id="next">Next ▶</button></div>
+    <div><label class="lbl" for="speed">Speed</label><select id="speed"><option value="2000">Slow</option><option value="1100" selected>Normal</option><option value="450">Fast</option><option value="120">Very fast</option></select></div>
+  </div>
+  <div class="small" id="setting"></div>
+  <div class="card" id="reqcard"><div class="small">Loading…</div></div>
+  <div class="pipe" id="pipe"></div>
+  <div class="tally" id="tally"></div>
+</section>
+
+<section id="custom">
+  <h2><span class="n">6</span>Route your own request</h2>
+  <p class="lede">Paste a request and see which model the frozen rule would pick. The classification step uses the local Decider and is free. Running the answer needs Live mode. Each router is frozen for one dataset's categories, so choose the dataset closest to your task. The selected version applies (static has no classification step; for v3 the dial setting above applies too).</p>
+  <div class="card">
+    <div class="controls">
+      <div><label class="lbl" for="cds">Dataset router</label><select id="cds"></select></div>
+      <div><label class="lbl" for="ccat">Category</label><select id="ccat"><option value="">Let the Decider choose (local, free)</option></select></div>
+      <div><label class="lbl">&nbsp;</label><label class="small"><input type="checkbox" id="ccmp"> Also ask Opus, for comparison (second paid call)</label></div>
+    </div>
+    <label class="lbl" for="ctext">Request</label>
+    <textarea id="ctext" rows="5" maxlength="8000" placeholder="Paste a request here. For example, a customer message for the Banking77 router, or a multiple-choice question for ARC."></textarea>
+    <div class="controls" style="margin:10px 0 0">
+      <button class="btn" id="croute">Preview routing (free)</button>
+      <button class="btn primary" id="crun" disabled>Run live (paid)</button>
+      <span class="small" id="cnote"></span>
+    </div>
+  </div>
+  <div class="pipe" id="cout"></div>
+</section>
+
+<section id="care">
+  <h2><span class="n">7</span>Read with care</h2>
+  <ul class="care">
+    <li><b>Recorded mode is a replay.</b> Answers, costs and latencies are the values recorded when the models ran. Live results are single fresh calls: the text can differ from the recording (sampling), and latency depends on your network and region.</li><li><b>Live mode spends real money.</b> Cost is computed from each response's token usage and appended to <code>demo/data/spend_ledger.jsonl</code>. Your session cap and the repo's budget check both apply.</li>
+    <li><b>Accuracy is an unweighted mean of nine datasets.</b> A dataset with 300 requests counts the same as any other. Your traffic mix will differ, so your result will too.</li>
+    <li><b>Cost is answer cost only.</b> It is the token cost of the chosen model's answer, from the recorded token counts and prices of the time. Prices and model availability change; re-tune λ when they do.</li>
+    <li><b>Differences between neighbouring dial positions are often within noise.</b> Each dataset has about 300 requests. Paired-bootstrap intervals for routed-versus-Opus and routed-versus-Sonnet are in <code>BENCHMARK.md</code>.</li>
+    <li><b>The versions differ in dev data and rules, not only in the rule.</b> The Compare tab lists what differs. All were scored on the same held-out requests, and each held-out set was run once per version.</li>
+    <li><b>The judge-only v3 router is weaker where the judge is weak.</b> The judge audit flags four datasets as POOR. See the table in <code>BENCHMARK.md</code> under “Judge versus ground truth”.</li>
+    <li><b>A miss is part of the deal.</b> Use the “Routed wrong, Opus right” filter above to see exactly which requests a cheaper model got wrong.</li>
+  </ul>
+</section>
+</div>
+
+<div id="panel-compare" role="tabpanel" aria-labelledby="tab-compare" class="hide">
+<section id="compare">
+  <h2>Compare versions</h2>
+  <p class="lede">Accuracy against answer cost for the baselines, static, v1, v2 and the five v3 dial positions. All numbers come from recorded data in both modes; nothing on this tab calls a model. Click a point, a legend entry or a table row to open that version on the Router tab.</p>
+  <div class="controls">
+    <div><label class="lbl" for="cmpds">Dataset</label><select id="cmpds"></select></div>
+    <div><label class="lbl">v3 tuned on</label>
+      <div class="seg" id="cmpsrc"><button type="button" data-v="gold" aria-pressed="true">Gold labels</button><button type="button" data-v="judge" aria-pressed="false">LLM judge only</button></div></div>
+  </div>
+  <div id="cmpwarn" class="callout warn hide"><b>Judge-only numbers.</b> This changes only the v3 curve. On SQuAD 2.0, IFEval, BigCodeBench and DROP the judge disagrees with the gold labels often enough to be rated POOR, so read those datasets with care.</div>
+  <div class="chartwrap" id="cmpwrap"><svg id="cmpchart" viewBox="0 0 760 400" width="100%" role="group" aria-label="Accuracy versus answer cost for every router version"></svg><div class="tip hide" id="cmptip" role="status"></div>
+    <div class="legend" id="cmplegend"></div></div>
+  <p class="small" id="cmpaxes"></p>
+  <div style="overflow:auto;margin-top:14px"><table id="cmptable"><thead><tr>
+    <th>Version</th><th>Accuracy</th><th>Answer cost</th><th>Cheaper than Opus</th><th>Points vs Opus</th><th>Mix Luna / Sonnet / Opus</th><th>Numbers</th></tr></thead><tbody></tbody></table></div>
+  <h3 style="margin:22px 0 4px;font-size:16px">Reading this honestly</h3>
+  <ul class="care">
+    <li><b>The versions differ in dev data and rules.</b> v1 derived its criteria from 40 dev prompts per dataset; v2 uses 150 dev items per dataset. v1 and v2 choose between Luna and Opus; v3 may use all three models; static fixes one model per dataset (see its card on the Router tab for the rule). A gap between two versions is not only a gap between two rules.</li>
+    <li><b>Same held-out items, run once.</b> Every version is scored on the same 2,697 held-out requests, and each was run once after its rule was frozen. v1 uses the answers from its own recorded routed run, which can differ from the cached always-arm answers on a few requests (sampling). The other versions look up the cached answers.</li>
+    <li><b>Small gaps are noise.</b> A dataset has about 300 requests, so intervals are wide. Choose a dataset above to see Wilson 95% intervals in the table.</li>
+    <li><b>Judge source.</b> The judge-only v3 curve is tuned without gold labels. The judge audit rates SQuAD 2.0, IFEval, BigCodeBench and DROP as POOR, so judge-source numbers on those datasets matter more than the pooled figure suggests.</li>
+    <li><b>Static is computed, not checked against a committed file.</b> No held-out result file exists for it. Its numbers are computed here from the cached answers and equal the committed always-model result of the model it picks for each dataset. v1, v2 and v3 are checked against the committed result files at startup.</li>
+    <li><b>Pooled means:</b> unweighted mean of the nine datasets' accuracy, and the summed answer cost of all 2,697 requests. Cost is answer cost only.</li>
+  </ul>
+</section>
+</div>
+</main>
+<footer>Source: <code>demo/src/routing_demo/web/server.py</code>, <code>versions.py</code> and <code>live.py</code>. In Recorded mode the server reads the frozen routers and cached answers (v1: its recorded routed run) and checks the aggregates of v1, v2 and v3 against the committed <code>demo/data/&lt;dataset&gt;/heldout_&lt;dataset&gt;.result*.json</code> files before serving. Static has no committed result file and is marked as computed. v4 (cascade) has no recorded held-out run and is not selectable. Stop the server with Ctrl-C.</footer>
+<script src="app.js"></script>
+</body>
+</html>

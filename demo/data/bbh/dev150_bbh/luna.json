@@ -1,0 +1,2892 @@
+{
+ "dbbh-0001": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.76e-05,
+  "has_reasoning_block": false,
+  "in": 146,
+  "latency_ms": 535.7,
+  "out": 26,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "False"
+  },
+  "server_latency_ms": 464,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "boolean_expressions",
+  "t_start": 1794838922.4014294,
+  "text": "`not True` is `False`, and `False and True` is `False`.\n\nFinal answer: False"
+ },
+ "dbbh-0002": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.5600000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 146,
+  "latency_ms": 603.9,
+  "out": 22,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "True"
+  },
+  "server_latency_ms": 519,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "boolean_expressions",
+  "t_start": 1794838922.402464,
+  "text": "False or not False is True, and True or True is True.\n\nFinal answer: True"
+ },
+ "dbbh-0003": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.44e-05,
+  "has_reasoning_block": false,
+  "in": 679,
+  "latency_ms": 578.1,
+  "out": 33,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "Yes"
+  },
+  "server_latency_ms": 490,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "causal_judgement",
+  "t_start": 1794838922.4033134,
+  "text": "Yes. Benni\u2019s use of B Y33R was a necessary part of the combination that dried out the plants.  \nFinal answer: Yes"
+ },
+ "dbbh-0004": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.1200000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 232,
+  "latency_ms": 654.4,
+  "out": 36,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 564,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "date_understanding",
+  "t_start": 1794838922.4045177,
+  "text": "A week after July 29, 2002, is August 5, 2002. None of the options matches.\n\nFinal answer: (none)"
+ },
+ "dbbh-0005": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.72e-05,
+  "has_reasoning_block": false,
+  "in": 257,
+  "latency_ms": 834.5,
+  "out": 63,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 748,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "date_understanding",
+  "t_start": 1794838922.4054677,
+  "text": "Her 3-year work anniversary is in 2019. Since her second day at work was Dec 2, she started on Dec 1, making her anniversary Dec 1, 2019. Ten days earlier was November 21, 2019.\n\nFinal answer: (A)"
+ },
+ "dbbh-0006": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.77e-05,
+  "has_reasoning_block": false,
+  "in": 212,
+  "latency_ms": 443.1,
+  "out": 33,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 362,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "disambiguation_qa",
+  "t_start": 1794838922.9373477,
+  "text": "The pronoun \u201cshe\u201d could refer to either the cook or the assistant, so its antecedent is ambiguous.\n\nFinal answer: (C)"
+ },
+ "dbbh-0007": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.5900000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 209,
+  "latency_ms": 520.3,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 431,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "disambiguation_qa",
+  "t_start": 1794838922.9815905,
+  "text": "\u201cTheir\u201d could refer to either the manager or the employee, so the antecedent is ambiguous.\n\nFinal answer: (C)"
+ },
+ "dbbh-0008": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.7400000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 199,
+  "latency_ms": 1019.0,
+  "out": 15,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "} } } } } } } }"
+  },
+  "server_latency_ms": 928,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "dyck_languages",
+  "t_start": 1794838923.0320415,
+  "text": "Final answer: } } } } } } } }"
+ },
+ "dbbh-0009": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.000768,
+  "has_reasoning_block": false,
+  "in": 180,
+  "latency_ms": 8234.1,
+  "out": 1500,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "} ] } ) } ] } ) } ] } ) } ] } ) } } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } } } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ) ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ]"
+  },
+  "server_latency_ms": 8159,
+  "slice": "bbh",
+  "stop": "max_tokens",
+  "subset": "dyck_languages",
+  "t_start": 1794838923.0827796,
+  "text": "Final answer: } ] } ) } ] } ) } ] } ) } ] } ) } } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } } } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ) ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ] } ) } ]"
+ },
+ "dbbh-0010": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.8800000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 238,
+  "latency_ms": 748.4,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "invalid"
+  },
+  "server_latency_ms": 658,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "formal_fallacies",
+  "t_start": 1794838923.26065,
+  "text": "invalid\n\nFinal answer: invalid"
+ },
+ "dbbh-0011": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.1200000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 262,
+  "latency_ms": 517.3,
+  "out": 30,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "invalid"
+  },
+  "server_latency_ms": 442,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "formal_fallacies",
+  "t_start": 1794838923.4114237,
+  "text": "Invalid. The premises don\u2019t rule out that every ancestor of Martin is a stepbrother of Mathew.\n\nFinal answer: invalid"
+ },
+ "dbbh-0012": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.72e-05,
+  "has_reasoning_block": false,
+  "in": 237,
+  "latency_ms": 548.1,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(J)"
+  },
+  "server_latency_ms": 447,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "geometric_shapes",
+  "t_start": 1794838923.5533972,
+  "text": "The path connects three distinct vertices and closes back to the first, forming a triangle.\n\nFinal answer: (J)"
+ },
+ "dbbh-0013": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.03e-05,
+  "has_reasoning_block": false,
+  "in": 253,
+  "latency_ms": 569.1,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(I)"
+  },
+  "server_latency_ms": 499,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "geometric_shapes",
+  "t_start": 1794838923.9289746,
+  "text": "The path forms a circular wedge bounded by two straight segments and an arc, which is a sector.\n\nFinal answer: (I)"
+ },
+ "dbbh-0014": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.71e-05,
+  "has_reasoning_block": false,
+  "in": 166,
+  "latency_ms": 831.9,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 746,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "hyperbaton",
+  "t_start": 1794838924.05133,
+  "text": "Adjectives typically follow the order color before material, with shape before color. Neither option is in the standard order; it would be \u201csquare red silver chair\u201d only if \u201csilver\u201d describes the material, though \u201csilver\u201d can also describe color.\n\nFinal answer: (B)"
+ },
+ "dbbh-0015": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.4200000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 172,
+  "latency_ms": 1207.4,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 1133,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "hyperbaton",
+  "t_start": 1794838924.0524151,
+  "text": "The usual adjective order places opinion before size, age, shape, and color. Option (B) follows that order.\n\nFinal answer: (B)"
+ },
+ "dbbh-0016": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.86e-05,
+  "has_reasoning_block": false,
+  "in": 241,
+  "latency_ms": 673.2,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 584,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_five_objects",
+  "t_start": 1794838924.1579707,
+  "text": "Eve finished fifth and Mya finished third. Amy finished above Rob, who finished above Mel, so Amy, Rob, and Mel occupy the first, second, and fourth places, respectively.\n\nFinal answer: (E)"
+ },
+ "dbbh-0017": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8e-05,
+  "has_reasoning_block": false,
+  "in": 275,
+  "latency_ms": 436.3,
+  "out": 21,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 356,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_five_objects",
+  "t_start": 1794838924.4983196,
+  "text": "The paragraph states that the station wagon is the oldest.\n\nFinal answer: (D)"
+ },
+ "dbbh-0018": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.5299999999999996e-05,
+  "has_reasoning_block": false,
+  "in": 268,
+  "latency_ms": 725.7,
+  "out": 57,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 641,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_seven_objects",
+  "t_start": 1794838924.8314672,
+  "text": "Ada finished second-to-last, Mel third, and Rob fourth. The remaining positions are first, second, sixth, and seventh. Since Ada finished above Mya, Mya must be last. Thus the correct option is (E).\n\nFinal answer: (E)"
+ },
+ "dbbh-0019": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.690000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 344,
+  "latency_ms": 1234.6,
+  "out": 125,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(F)"
+  },
+  "server_latency_ms": 1158,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_seven_objects",
+  "t_start": 1794838924.903922,
+  "text": "The hummingbird is second from the left, the hawk is second from the right (sixth from the left), and the falcon is third from the right (fifth from the left). The remaining positions are 1, 3, 4, and 7. Since robin < raven < crow and the robin must be left of the raven, the raven cannot be in position 3: that would leave no earlier position for both the robin and a distinct bird. Thus the raven is in position 4, and the robin is in position 3.\n\nFinal answer: (F)"
+ },
+ "dbbh-0020": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.23e-05,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 477.5,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 407,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_three_objects",
+  "t_start": 1794838924.9559777,
+  "text": "The orange book is second from the left, and the red book is to its left, so the blue book is rightmost.\n\nFinal answer: (B)"
+ },
+ "dbbh-0021": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.22e-05,
+  "has_reasoning_block": false,
+  "in": 237,
+  "latency_ms": 1157.8,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 1081,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_three_objects",
+  "t_start": 1794838925.260089,
+  "text": "The mangoes are the cheapest, and the cantaloupes are second-most expensive, so the watermelons are the most expensive.\n\nFinal answer: (B)"
+ },
+ "dbbh-0022": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.9200000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 187,
+  "latency_ms": 1106.6,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 1027,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "movie_recommendation",
+  "t_start": 1794838925.4336712,
+  "text": "Of these options, **Babe** is the closest match: it\u2019s a family-friendly movie like *The Lion King* and *The Mask*.\n\nFinal answer: (A)"
+ },
+ "dbbh-0023": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.6200000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 157,
+  "latency_ms": 627.5,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "88"
+  },
+  "server_latency_ms": 542,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "multistep_arithmetic_two",
+  "t_start": 1794838925.5573912,
+  "text": "\\(0\\cdot8 - (-9\\cdot6)=54\\).  \n\\((-3\\cdot-9\\cdot-1)-7=-27-7=-34\\).  \nSo \\(54-(-34)=88\\).\n\nFinal answer: 88"
+ },
+ "dbbh-0024": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.0700000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 157,
+  "latency_ms": 653.8,
+  "out": 70,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "-262"
+  },
+  "server_latency_ms": 581,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "multistep_arithmetic_two",
+  "t_start": 1794838926.1388867,
+  "text": "First group: \u22123 \u2212 9 \u2212 3 \u2212 1 = \u221216.  \nSecond group: (\u22124 \u00d7 \u22129 \u00d7 \u22127) \u2212 (\u22126) = \u2212252 + 6 = \u2212246.  \nTotal: \u221216 + (\u2212246) = \u2212262.\n\nFinal answer: -262"
+ },
+ "dbbh-0025": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.490000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 174,
+  "latency_ms": 656.0,
+  "out": 35,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 541,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "navigate",
+  "t_start": 1794838926.2056136,
+  "text": "No. After the second set of 3 steps, you\u2019re back at the starting point, but you\u2019re facing the opposite direction.\n\nFinal answer: No"
+ },
+ "dbbh-0026": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.29e-05,
+  "has_reasoning_block": false,
+  "in": 179,
+  "latency_ms": 411.0,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 324,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "navigate",
+  "t_start": 1794838926.4182467,
+  "text": "No\n\nFinal answer: No"
+ },
+ "dbbh-0027": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.46e-05,
+  "has_reasoning_block": false,
+  "in": 171,
+  "latency_ms": 470.5,
+  "out": 15,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "15"
+  },
+  "server_latency_ms": 390,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "object_counting",
+  "t_start": 1794838926.5407026,
+  "text": "You have 15 objects.\n\nFinal answer: 15"
+ },
+ "dbbh-0028": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.4100000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 161,
+  "latency_ms": 370.7,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "9"
+  },
+  "server_latency_ms": 289,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "object_counting",
+  "t_start": 1794838926.7930653,
+  "text": "You have 9 musical instruments.\n\nFinal answer: 9"
+ },
+ "dbbh-0029": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.3e-05,
+  "has_reasoning_block": false,
+  "in": 280,
+  "latency_ms": 592.2,
+  "out": 50,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 496,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "penguins_in_a_table",
+  "t_start": 1794838926.8500967,
+  "text": "Vincent is 9, older than Bernard (5) and younger than Gwen (8)? Actually, 9 is not younger than 8. None of the listed penguins meet both conditions.\n\nFinal answer: (E)"
+ },
+ "dbbh-0030": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.7900000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 209,
+  "latency_ms": 523.4,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 434,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "reasoning_about_colored_objects",
+  "t_start": 1794838926.9027405,
+  "text": "The objects that are neither brown nor black are the red teddy bear, yellow textbook, and orange booklet: three objects.\n\nFinal answer: (D)"
+ },
+ "dbbh-0031": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.21e-05,
+  "has_reasoning_block": false,
+  "in": 186,
+  "latency_ms": 684.3,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 604,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "ruin_names",
+  "t_start": 1794838927.0474062,
+  "text": "The humorous edit is **\u201cthe colt,\u201d** a pun on \u201cThe Cult.\u201d\n\nFinal answer: (A)"
+ },
+ "dbbh-0032": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.28e-05,
+  "has_reasoning_block": false,
+  "in": 378,
+  "latency_ms": 592.5,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 505,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "salient_translation_error_detection",
+  "t_start": 1794838927.171521,
+  "text": "The number of districts changed from 37 to 17, so the error is in Numerical Values.\n\nFinal answer: (B)"
+ },
+ "dbbh-0033": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8900000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 204,
+  "latency_ms": 1802.2,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 1710,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "snarks",
+  "t_start": 1794838927.4738438,
+  "text": "(B) reverses the praise of whistleblowers by advocating punishment when they accuse someone in the speaker\u2019s group, creating sarcasm.\n\nFinal answer: (B)"
+ },
+ "dbbh-0034": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.46e-05,
+  "has_reasoning_block": false,
+  "in": 156,
+  "latency_ms": 610.2,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "no"
+  },
+  "server_latency_ms": 532,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "sports_understanding",
+  "t_start": 1794838927.5213048,
+  "text": "No. Arjen Robben was a footballer, not a hockey player, so crossing the blue line in the Stanley Cup is not plausible.  \nFinal answer: no"
+ },
+ "dbbh-0035": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.63e-05,
+  "has_reasoning_block": false,
+  "in": 288,
+  "latency_ms": 668.5,
+  "out": 55,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 583,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "temporal_sequences",
+  "t_start": 1794838927.742148,
+  "text": "Jessica was awake by 6am, and the bookstore was closed after 9pm. Her other activities rule out options A, C, and D, so the only possible time is 6am to 7am.\n\nFinal answer: (B)"
+ },
+ "dbbh-0036": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.5799999999999995e-05,
+  "has_reasoning_block": false,
+  "in": 298,
+  "latency_ms": 556.1,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 481,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_five_objects",
+  "t_start": 1794838927.7789052,
+  "text": "Bob starts as left winger. He swaps positions with Eve twice, so he ends up back at left winger. Final answer: (B)"
+ },
+ "dbbh-0037": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.14e-05,
+  "has_reasoning_block": false,
+  "in": 344,
+  "latency_ms": 870.1,
+  "out": 54,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 791,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_seven_objects",
+  "t_start": 1794838928.1318707,
+  "text": "Tracking Dave\u2019s book: he starts with *Ulysses*. Bob and Dave swap, so Dave gets *The Great Gatsby*. Dave and Eve later swap, so Dave gets Eve\u2019s book, *The Pearl*.\n\nFinal answer: (A)"
+ },
+ "dbbh-0038": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.69e-05,
+  "has_reasoning_block": false,
+  "in": 259,
+  "latency_ms": 522.5,
+  "out": 22,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 445,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_three_objects",
+  "t_start": 1794838928.3356261,
+  "text": "After the swaps, Alice has Bob\u2019s original black ball.\n\nFinal answer: (B)"
+ },
+ "dbbh-0039": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.8200000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 177,
+  "latency_ms": 794.3,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 718,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "web_of_lies",
+  "t_start": 1794838928.4364932,
+  "text": "Michael lies, so Leda\u2019s claim that Michael lies is true. Delbert\u2019s claim that Leda tells the truth is true, and Tamika\u2019s claim that Delbert tells the truth is true. Therefore, Fidel\u2019s claim that Tamika lies is false.\n\nFinal answer: No"
+ },
+ "dbbh-0040": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.65e-05,
+  "has_reasoning_block": false,
+  "in": 165,
+  "latency_ms": 575.4,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_bbh",
+  "score": {
+   "pred": "agrarian applicate candid colossus haddock honeymoon people pragmatic sheepskin"
+  },
+  "server_latency_ms": 487,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "word_sorting",
+  "t_start": 1794838928.8584847,
+  "text": "agrarian applicate candid colossus haddock honeymoon people pragmatic sheepskin\nFinal answer: agrarian applicate candid colossus haddock honeymoon people pragmatic sheepskin"
+ },
+ "dbbh2-0041": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.21e-05,
+  "has_reasoning_block": false,
+  "in": 146,
+  "latency_ms": 1660.9,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "True"
+  },
+  "server_latency_ms": 697,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "boolean_expressions",
+  "t_start": 1794848973.0871577,
+  "text": "The statement \u201cTrue or False or not True or True\u201d is logically true: it includes \u201cTrue\u201d as a disjunct.\n\nFinal answer: True"
+ },
+ "dbbh2-0042": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.86e-05,
+  "has_reasoning_block": false,
+  "in": 146,
+  "latency_ms": 1897.2,
+  "out": 28,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "True"
+  },
+  "server_latency_ms": 935,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "boolean_expressions",
+  "t_start": 1794848973.0887797,
+  "text": "`False or not False or False` = `False or True or False` = `True`.\n\nFinal answer: True"
+ },
+ "dbbh2-0043": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.9100000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 146,
+  "latency_ms": 1511.7,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "True"
+  },
+  "server_latency_ms": 564,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "boolean_expressions",
+  "t_start": 1794848973.0893786,
+  "text": "( True ) and False evaluates to False; not False evaluates to True. False or True is True.\n\nFinal answer: True"
+ },
+ "dbbh2-0044": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.76e-05,
+  "has_reasoning_block": false,
+  "in": 146,
+  "latency_ms": 2560.9,
+  "out": 46,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "False"
+  },
+  "server_latency_ms": 1591,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "boolean_expressions",
+  "t_start": 1794848973.0898132,
+  "text": "Using Python-style operator precedence: `not not not False and True or False` evaluates as `((not (not (not False))) and True) or False`, which is `False`.\n\nFinal answer: False"
+ },
+ "dbbh2-0045": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.360000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 651,
+  "latency_ms": 1736.1,
+  "out": 57,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "Yes"
+  },
+  "server_latency_ms": 777,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "causal_judgement",
+  "t_start": 1794848973.0906851,
+  "text": "Yes. Benni applied B Y33R to the same flower beds where Alex applied A X200R, and the plants dried out where both fertilizers were used. This supports the conclusion that Benni\u2019s fertilization contributed to the damage.  \nFinal answer: Yes"
+ },
+ "dbbh2-0046": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.57e-05,
+  "has_reasoning_block": false,
+  "in": 317,
+  "latency_ms": 1568.9,
+  "out": 8,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "Yes"
+  },
+  "server_latency_ms": 610,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "causal_judgement",
+  "t_start": 1794848973.0963714,
+  "text": "Final answer: Yes"
+ },
+ "dbbh2-0047": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.61e-05,
+  "has_reasoning_block": false,
+  "in": 371,
+  "latency_ms": 1746.3,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 785,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "causal_judgement",
+  "t_start": 1794848973.0968187,
+  "text": "No. George intended to hit the high-point region, but the dart slipped from his hand after he lost his balance, so the hit was accidental.\n\nFinal answer: No"
+ },
+ "dbbh2-0048": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.17e-05,
+  "has_reasoning_block": false,
+  "in": 372,
+  "latency_ms": 1761.6,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 817,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "causal_judgement",
+  "t_start": 1794848973.0973535,
+  "text": "No. The account would have been suspended because Anne and Jason logged in, even if Todd had not.\n\nFinal answer: No"
+ },
+ "dbbh2-0049": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.85e-05,
+  "has_reasoning_block": false,
+  "in": 235,
+  "latency_ms": 1355.7,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 1283,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "date_understanding",
+  "t_start": 1794848974.6013713,
+  "text": "One week after March 12, 2002, is March 19, 2002.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0050": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.93e-05,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 546.1,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(F)"
+  },
+  "server_latency_ms": 463,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "date_understanding",
+  "t_start": 1794848974.6706874,
+  "text": "One week after March 5, 1973, is March 12, 1973.\n\nFinal answer: (F)"
+ },
+ "dbbh2-0051": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.6200000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 217,
+  "latency_ms": 833.9,
+  "out": 29,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 741,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "date_understanding",
+  "t_start": 1794848974.7482777,
+  "text": "Ten days before 11/12/2019 is 11/02/2019.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0052": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.65e-05,
+  "has_reasoning_block": false,
+  "in": 245,
+  "latency_ms": 876.4,
+  "out": 44,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 785,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "date_understanding",
+  "t_start": 1794848974.8591754,
+  "text": "Jane ran out of eggs 40 days after May 9, on June 18, 2017. Ten days ago was June 8, 2017.\n\nFinal answer: (E)"
+ },
+ "dbbh2-0053": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.51e-05,
+  "has_reasoning_block": false,
+  "in": 206,
+  "latency_ms": 1266.3,
+  "out": 29,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 1190,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "disambiguation_qa",
+  "t_start": 1794848974.8808484,
+  "text": "\u201cShe\u201d could refer to either the technician or the customer, so the antecedent is ambiguous.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0054": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.6700000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 212,
+  "latency_ms": 673.3,
+  "out": 31,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 586,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "disambiguation_qa",
+  "t_start": 1794848974.9033287,
+  "text": "\u201cShe\u201d could refer to either the paralegal or the client, so the pronoun is ambiguous.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0055": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.71e-05,
+  "has_reasoning_block": false,
+  "in": 211,
+  "latency_ms": 893.6,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 817,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "disambiguation_qa",
+  "t_start": 1794848974.98622,
+  "text": "The pronoun \u201ctheir\u201d could refer to the producers or to Sam, so the antecedent is ambiguous.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0056": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.55e-05,
+  "has_reasoning_block": false,
+  "in": 210,
+  "latency_ms": 1773.5,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 1682,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "disambiguation_qa",
+  "t_start": 1794848975.263301,
+  "text": "\u201cThey\u201d could refer to either the scientist or the artist, so the antecedent is ambiguous.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0057": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.07e-05,
+  "has_reasoning_block": false,
+  "in": 167,
+  "latency_ms": 1267.2,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "}"
+  },
+  "server_latency_ms": 1186,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "dyck_languages",
+  "t_start": 1794848975.616356,
+  "text": "Final answer: }"
+ },
+ "dbbh2-0058": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.3e-05,
+  "has_reasoning_block": false,
+  "in": 165,
+  "latency_ms": 564.5,
+  "out": 13,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": ") ] >"
+  },
+  "server_latency_ms": 488,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "dyck_languages",
+  "t_start": 1794848975.6176515,
+  "text": ") ] >\n\nFinal answer: ) ] >"
+ },
+ "dbbh2-0059": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.8e-05,
+  "has_reasoning_block": false,
+  "in": 195,
+  "latency_ms": 1104.2,
+  "out": 17,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": ""
+  },
+  "server_latency_ms": 1015,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "dyck_languages",
+  "t_start": 1794848975.6819181,
+  "text": "Final answer: nothing to add; the sequence is already closed."
+ },
+ "dbbh2-0060": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.25e-05,
+  "has_reasoning_block": false,
+  "in": 165,
+  "latency_ms": 911.5,
+  "out": 12,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": ") )"
+  },
+  "server_latency_ms": 841,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "dyck_languages",
+  "t_start": 1794848975.777677,
+  "text": ") ) \nFinal answer: ) )"
+ },
+ "dbbh2-0061": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.2200000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 272,
+  "latency_ms": 480.4,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "valid"
+  },
+  "server_latency_ms": 394,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "formal_fallacies",
+  "t_start": 1794848975.8954787,
+  "text": "valid\n\nFinal answer: valid"
+ },
+ "dbbh2-0062": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.28e-05,
+  "has_reasoning_block": false,
+  "in": 278,
+  "latency_ms": 937.3,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "valid"
+  },
+  "server_latency_ms": 857,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "formal_fallacies",
+  "t_start": 1794848975.9573982,
+  "text": "valid\n\nFinal answer: valid"
+ },
+ "dbbh2-0063": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.5100000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 251,
+  "latency_ms": 2076.8,
+  "out": 60,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "invalid"
+  },
+  "server_latency_ms": 1993,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "formal_fallacies",
+  "t_start": 1794848976.1474206,
+  "text": "invalid. The premises say Sahara Saphire\u2019s ingredients are also in Pink Lotion Soap, but do not establish that every ingredient of Pink Lotion Soap is in Sahara Saphire. Cocamide could be in Pink Lotion Soap without being in Sahara Saphire.\n\nFinal answer: invalid"
+ },
+ "dbbh2-0064": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.190000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 264,
+  "latency_ms": 662.5,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "invalid"
+  },
+  "server_latency_ms": 580,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "formal_fallacies",
+  "t_start": 1794848976.1824005,
+  "text": "The premises do not rule out propylene oxide being an ingredient of Charged Up Cherry. The argument is invalid.\n\nFinal answer: invalid"
+ },
+ "dbbh2-0065": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.2e-05,
+  "has_reasoning_block": false,
+  "in": 300,
+  "latency_ms": 575.8,
+  "out": 24,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(G)"
+  },
+  "server_latency_ms": 493,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "geometric_shapes",
+  "t_start": 1794848976.3862026,
+  "text": "The path draws a five-sided shape, which is a pentagon.\n\nFinal answer: (G)"
+ },
+ "dbbh2-0066": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.6e-05,
+  "has_reasoning_block": false,
+  "in": 255,
+  "latency_ms": 546.4,
+  "out": 21,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(J)"
+  },
+  "server_latency_ms": 471,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "geometric_shapes",
+  "t_start": 1794848976.6895716,
+  "text": "The path connects three distinct points to form a triangle.\n\nFinal answer: (J)"
+ },
+ "dbbh2-0067": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.4e-05,
+  "has_reasoning_block": false,
+  "in": 300,
+  "latency_ms": 572.4,
+  "out": 28,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 482,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "geometric_shapes",
+  "t_start": 1794848976.8171618,
+  "text": "The path forms a closed shape with seven vertices, so it draws a heptagon.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0068": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.7900000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 264,
+  "latency_ms": 808.4,
+  "out": 23,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 729,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "geometric_shapes",
+  "t_start": 1794848976.8452513,
+  "text": "The path has six vertices, so it draws a hexagon.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0069": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.16e-05,
+  "has_reasoning_block": false,
+  "in": 176,
+  "latency_ms": 1095.3,
+  "out": 28,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 989,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "hyperbaton",
+  "t_start": 1794848976.9272194,
+  "text": "(B) follows the usual order: opinion, age, color, origin, and purpose.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0070": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.48e-05,
+  "has_reasoning_block": false,
+  "in": 168,
+  "latency_ms": 565.5,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 481,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "hyperbaton",
+  "t_start": 1794848976.9259362,
+  "text": "Adjectives generally follow the order size, shape, then material, so \u201cmidsize circular fiberglass knife\u201d is correct.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0071": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.53e-05,
+  "has_reasoning_block": false,
+  "in": 168,
+  "latency_ms": 1433.3,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 1332,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "hyperbaton",
+  "t_start": 1794848976.962182,
+  "text": "The usual order is opinion, age, color, then purpose/type. So \u201csilly ancient brown smoking shoe\u201d is correctly ordered.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0072": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.03e-05,
+  "has_reasoning_block": false,
+  "in": 178,
+  "latency_ms": 1432.1,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 1343,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "hyperbaton",
+  "t_start": 1794848977.0422935,
+  "text": "The usual adjective order is size, age, shape, color, origin, then noun. So the correct sequence is \u201cmedium-size archaic prismlike purple American car.\u201d\n\nFinal answer: (A)"
+ },
+ "dbbh2-0073": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.45e-05,
+  "has_reasoning_block": false,
+  "in": 240,
+  "latency_ms": 837.1,
+  "out": 61,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 751,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_five_objects",
+  "t_start": 1794848977.2825603,
+  "text": "The order from highest to lowest must be Amy, Dan, Rob, Joe, with Ana\u2019s position not fixed. Since Joe is below Ana and above Amy, this is inconsistent with Amy being above Joe. Therefore the statements cannot all be true as written.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0074": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.73e-05,
+  "has_reasoning_block": false,
+  "in": 303,
+  "latency_ms": 638.5,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 540,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_five_objects",
+  "t_start": 1794848977.3898857,
+  "text": "The order must be yellow, gray, red, orange, blue, so the red book is third from the left.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0075": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.740000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 274,
+  "latency_ms": 2284.2,
+  "out": 40,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 2204,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_five_objects",
+  "t_start": 1794848977.5429726,
+  "text": "The price order is oranges, apples, cantaloupes, loquats, peaches from most to least expensive. Therefore, peaches are the cheapest.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0076": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.6700000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 277,
+  "latency_ms": 6138.1,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 6047,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_five_objects",
+  "t_start": 1794848977.700106,
+  "text": "The order from least to most expensive is plums, apples, mangoes, oranges, pears. The mangoes are third-most expensive.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0077": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.03e-05,
+  "has_reasoning_block": false,
+  "in": 283,
+  "latency_ms": 1221.5,
+  "out": 24,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(G)"
+  },
+  "server_latency_ms": 1135,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_seven_objects",
+  "t_start": 1794848978.0399725,
+  "text": "Mel finished third-to-last, so the correct option is (G).\n\nFinal answer: (G)"
+ },
+ "dbbh2-0078": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.55e-05,
+  "has_reasoning_block": false,
+  "in": 345,
+  "latency_ms": 974.2,
+  "out": 62,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 893,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_seven_objects",
+  "t_start": 1794848978.0388513,
+  "text": "The black book is second from the left, so it cannot be leftmost. The white book is fourth. Since the green book is left of the white book and the orange book is left of the green book, the orange book must be leftmost.  \n\nFinal answer: (E)"
+ },
+ "dbbh2-0079": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.85e-05,
+  "has_reasoning_block": false,
+  "in": 330,
+  "latency_ms": 956.6,
+  "out": 91,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(G)"
+  },
+  "server_latency_ms": 882,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_seven_objects",
+  "t_start": 1794848978.1664746,
+  "text": "The minivan is third-newest, so it is fifth-oldest. The station wagon is fourth-newest, so it is fourth-oldest. The tractor is second-oldest. Since the convertible is older than the station wagon and the hatchback is older than the convertible, the hatchback and convertible must be first- and third-oldest, respectively. Thus, the convertible is third-oldest.\n\nFinal answer: (G)"
+ },
+ "dbbh2-0080": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.240000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 319,
+  "latency_ms": 1331.2,
+  "out": 21,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 1239,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_seven_objects",
+  "t_start": 1794848978.2503352,
+  "text": "The station wagon is explicitly stated to be the newest.\n\nFinal answer: (E)"
+ },
+ "dbbh2-0081": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4e-05,
+  "has_reasoning_block": false,
+  "in": 245,
+  "latency_ms": 1290.2,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 1205,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_three_objects",
+  "t_start": 1794848978.4470453,
+  "text": "The order from left to right is black, orange, blue, so the blue book is rightmost.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0082": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8100000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 231,
+  "latency_ms": 728.1,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 648,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_three_objects",
+  "t_start": 1794848978.4836826,
+  "text": "The price order is apples < pears < plums, so the plums are the most expensive.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0083": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.45e-05,
+  "has_reasoning_block": false,
+  "in": 245,
+  "latency_ms": 1014.9,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 926,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_three_objects",
+  "t_start": 1794848979.044278,
+  "text": "The crow is second from the left, and the hummingbird is to its left. Therefore the hummingbird is first and the quail is third.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0084": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.97e-05,
+  "has_reasoning_block": false,
+  "in": 247,
+  "latency_ms": 951.6,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 874,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_three_objects",
+  "t_start": 1794848979.123344,
+  "text": "The order is hummingbird, owl, falcon, so the owl is second from the left.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0085": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.940000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 194,
+  "latency_ms": 1282.7,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 1203,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "movie_recommendation",
+  "t_start": 1794848979.2376819,
+  "text": "(A) Schindler\u2019s List is similar in that it is a historical drama based on real events, like Dances with Wolves and Braveheart.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0086": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.490000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 199,
+  "latency_ms": 680.0,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 599,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "movie_recommendation",
+  "t_start": 1794848979.2617855,
+  "text": "The Lion King is similar to Aladdin as an animated Disney adventure with music and broad family appeal.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0087": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.25e-05,
+  "has_reasoning_block": false,
+  "in": 190,
+  "latency_ms": 635.0,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 553,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "movie_recommendation",
+  "t_start": 1794848979.6024995,
+  "text": "Independence Day is similar to Jurassic Park as a blockbuster science-fiction adventure film.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0088": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.35e-05,
+  "has_reasoning_block": false,
+  "in": 200,
+  "latency_ms": 663.8,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 582,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "movie_recommendation",
+  "t_start": 1794848979.7633097,
+  "text": "The Shawshank Redemption is most similar in genre and acclaim to the listed films.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0089": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.52e-05,
+  "has_reasoning_block": false,
+  "in": 192,
+  "latency_ms": 721.0,
+  "out": 32,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 633,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "movie_recommendation",
+  "t_start": 1794848979.8763144,
+  "text": "Cloud Atlas is the closest match, with an unconventional, nonlinear narrative like Pulp Fiction and Twelve Monkeys.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0090": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.72e-05,
+  "has_reasoning_block": false,
+  "in": 157,
+  "latency_ms": 847.3,
+  "out": 63,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "-89"
+  },
+  "server_latency_ms": 764,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "multistep_arithmetic_two",
+  "t_start": 1794848979.9419732,
+  "text": "((-2 \u00d7 4 - 3 - 3) - (-9 \u00d7 -3 - (-8) \u00d7 6))\n= (-8 - 3 - 3) - (27 - (-48))\n= -14 - 75\n= -89\n\nFinal answer: -89"
+ },
+ "dbbh2-0091": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.3200000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 157,
+  "latency_ms": 1303.0,
+  "out": 75,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "3"
+  },
+  "server_latency_ms": 1223,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "multistep_arithmetic_two",
+  "t_start": 1794848980.1074162,
+  "text": "First part: \\(7 - (-9) + 0 - 0 = 16\\).  \nSecond part: \\(-9 + 5 - (-9 \\times -1) = -9 + 5 - 9 = -13\\).  \nTotal: \\(16 + (-13) = 3\\).\n\nFinal answer: 3"
+ },
+ "dbbh2-0092": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.8700000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 157,
+  "latency_ms": 944.4,
+  "out": 66,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "48"
+  },
+  "server_latency_ms": 868,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "multistep_arithmetic_two",
+  "t_start": 1794848980.1064856,
+  "text": "\\[\n((-6 \\times -9 + 1 \\times 7) - (0 + 3 \\times 5 - 2))\n= (54 + 7) - (15 - 2)\n= 61 - 13\n= 48\n\\]\n\nFinal answer: 48"
+ },
+ "dbbh2-0093": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.57e-05,
+  "has_reasoning_block": false,
+  "in": 157,
+  "latency_ms": 850.1,
+  "out": 60,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "-50"
+  },
+  "server_latency_ms": 781,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "multistep_arithmetic_two",
+  "t_start": 1794848980.2450483,
+  "text": "\\(3 \\times -3 \\times 6 + -5 = -59\\), and \\(-2 + -7 - 7 - (-7) = -9\\). Thus, \\(-59 - (-9) = -50\\).\n\nFinal answer: -50"
+ },
+ "dbbh2-0094": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.35e-05,
+  "has_reasoning_block": false,
+  "in": 185,
+  "latency_ms": 625.5,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "Yes"
+  },
+  "server_latency_ms": 543,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "navigate",
+  "t_start": 1794848980.4376717,
+  "text": "Yes. Final answer: Yes"
+ },
+ "dbbh2-0095": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.4200000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 192,
+  "latency_ms": 988.2,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 907,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "navigate",
+  "t_start": 1794848980.5206308,
+  "text": "No. Final answer: No"
+ },
+ "dbbh2-0096": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.6e-05,
+  "has_reasoning_block": false,
+  "in": 210,
+  "latency_ms": 530.9,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 445,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "navigate",
+  "t_start": 1794848980.6234202,
+  "text": "No\n\nFinal answer: No"
+ },
+ "dbbh2-0097": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.3299999999999995e-05,
+  "has_reasoning_block": false,
+  "in": 198,
+  "latency_ms": 815.7,
+  "out": 47,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 736,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "navigate",
+  "t_start": 1794848980.789471,
+  "text": "Facing forward, the left steps total 25, which leaves you facing left but does not change your position relative to the starting point. The 15 forward steps then move you away from it.\n\nFinal answer: No"
+ },
+ "dbbh2-0098": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.32e-05,
+  "has_reasoning_block": false,
+  "in": 172,
+  "latency_ms": 620.6,
+  "out": 52,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "13"
+  },
+  "server_latency_ms": 548,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "object_counting",
+  "t_start": 1794848981.0923953,
+  "text": "You have 13 animals: a fish, a snake, a mouse, four bears, a rabbit, a pig, three goats, a cow, and two snails. The lettuce head isn\u2019t an animal.\n\nFinal answer: 13"
+ },
+ "dbbh2-0099": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.73e-05,
+  "has_reasoning_block": false,
+  "in": 148,
+  "latency_ms": 709.9,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "2"
+  },
+  "server_latency_ms": 642,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "object_counting",
+  "t_start": 1794848981.0912874,
+  "text": "You have one carrot and one head of broccoli, so that\u2019s two vegetables.\n\nFinal answer: 2"
+ },
+ "dbbh2-0100": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.4e-05,
+  "has_reasoning_block": false,
+  "in": 175,
+  "latency_ms": 756.7,
+  "out": 53,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "14"
+  },
+  "server_latency_ms": 676,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "object_counting",
+  "t_start": 1794848981.0953119,
+  "text": "4 carrots + 1 cabbage + 1 onion + 1 broccoli + 1 yam + 1 celery stalk + 1 lettuce head + 1 potato + 3 cauliflowers = 14 vegetables.\n\nFinal answer: 14"
+ },
+ "dbbh2-0101": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.4e-05,
+  "has_reasoning_block": false,
+  "in": 160,
+  "latency_ms": 473.7,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "6"
+  },
+  "server_latency_ms": 386,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "object_counting",
+  "t_start": 1794848981.1698508,
+  "text": "You have 6 musical instruments.\n\nFinal answer: 6"
+ },
+ "dbbh2-0102": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.1e-05,
+  "has_reasoning_block": false,
+  "in": 280,
+  "latency_ms": 1006.9,
+  "out": 26,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 918,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "penguins_in_a_table",
+  "t_start": 1794848981.4621236,
+  "text": "Vincent van Gogh was a famous painter, so the penguin is Vincent.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0103": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.5799999999999994e-05,
+  "has_reasoning_block": false,
+  "in": 313,
+  "latency_ms": 734.3,
+  "out": 49,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 654,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "penguins_in_a_table",
+  "t_start": 1794848981.517396,
+  "text": "Only Gwen weighs more than 12 kg, but she is 8 years old, not less than 8. So the count is 0, which is not among the options.\n\nFinal answer: (no listed option)"
+ },
+ "dbbh2-0104": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.2e-05,
+  "has_reasoning_block": false,
+  "in": 325,
+  "latency_ms": 1096.8,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 1005,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "penguins_in_a_table",
+  "t_start": 1794848981.6105933,
+  "text": "After adding James and deleting Bernard, only Gwen is older than 5 and weighs more than 12 kg. That makes 1 penguin.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0105": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.6e-05,
+  "has_reasoning_block": false,
+  "in": 265,
+  "latency_ms": 465.2,
+  "out": 19,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 376,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "reasoning_about_colored_objects",
+  "t_start": 1794848981.643755,
+  "text": "The left-most thing is a blue notebook.\n\nFinal answer: (E)"
+ },
+ "dbbh2-0106": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.26e-05,
+  "has_reasoning_block": false,
+  "in": 226,
+  "latency_ms": 770.4,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 681,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "reasoning_about_colored_objects",
+  "t_start": 1794848981.7645187,
+  "text": "To the right of the red jug are the gold puzzle, burgundy bracelet, and green notebook. None are magenta, so there are three.\n\nFinal answer: (D)"
+ },
+ "dbbh2-0107": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.13e-05,
+  "has_reasoning_block": false,
+  "in": 283,
+  "latency_ms": 916.7,
+  "out": 46,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 836,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "reasoning_about_colored_objects",
+  "t_start": 1794848981.8014014,
+  "text": "The turquoise sheet is at one end of the row, and the green plate is furthest from it. Green is not among the listed options, so none of the choices matches.\n\nFinal answer: (D)"
+ },
+ "dbbh2-0108": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.14e-05,
+  "has_reasoning_block": false,
+  "in": 284,
+  "latency_ms": 890.6,
+  "out": 46,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(H)"
+  },
+  "server_latency_ms": 799,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "reasoning_about_colored_objects",
+  "t_start": 1794848981.9034421,
+  "text": "There are three mauve keychains, three mauve mugs, and one mauve puzzle. Removing the dog leashes does not affect them, so seven mauve things remain.\n\nFinal answer: (H)"
+ },
+ "dbbh2-0109": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.6200000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 212,
+  "latency_ms": 692.5,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 609,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "reasoning_about_colored_objects",
+  "t_start": 1794848982.1653929,
+  "text": "The yellow notebook, red keychain, and orange pencil are neither purple nor blue: three objects.\n\nFinal answer: (D)"
+ },
+ "dbbh2-0110": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.28e-05,
+  "has_reasoning_block": false,
+  "in": 183,
+  "latency_ms": 532.3,
+  "out": 29,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 441,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "ruin_names",
+  "t_start": 1794848982.3033953,
+  "text": "\u201cBlades\u201d is a humorous edit of \u201cBlade\u201d by adding an \u201cs.\u201d  \nFinal answer: (A)"
+ },
+ "dbbh2-0111": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.3e-05,
+  "has_reasoning_block": false,
+  "in": 185,
+  "latency_ms": 586.8,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 504,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "ruin_names",
+  "t_start": 1794848982.4884684,
+  "text": "\u201cPope floats\u201d is the humorous edit, changing \u201cHope\u201d to \u201cPope.\u201d\n\nFinal answer: (B)"
+ },
+ "dbbh2-0112": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.3900000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 199,
+  "latency_ms": 1099.0,
+  "out": 28,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 1013,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "ruin_names",
+  "t_start": 1794848982.5658898,
+  "text": "The humorous edit is \u201cgodzilla vs. bong,\u201d a play on the movie title.\n\nFinal answer: (D)"
+ },
+ "dbbh2-0113": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.71e-05,
+  "has_reasoning_block": false,
+  "in": 206,
+  "latency_ms": 649.0,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 527,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "ruin_names",
+  "t_start": 1794848982.7338796,
+  "text": "The humorous edit is \u201ccat on a hot tin goof,\u201d which changes \u201croof\u201d to \u201cgoof.\u201d\n\nFinal answer: (D)"
+ },
+ "dbbh2-0114": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.0400000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 189,
+  "latency_ms": 981.2,
+  "out": 23,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 899,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "ruin_names",
+  "t_start": 1794848982.7611794,
+  "text": "\u201c8 male\u201d is a humorous edit of \u201c8 mile.\u201d\n\nFinal answer: (B)"
+ },
+ "dbbh2-0115": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.52e-05,
+  "has_reasoning_block": false,
+  "in": 402,
+  "latency_ms": 939.8,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 868,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "salient_translation_error_detection",
+  "t_start": 1794848982.8409936,
+  "text": "Final answer: (B)"
+ },
+ "dbbh2-0116": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.4e-05,
+  "has_reasoning_block": false,
+  "in": 375,
+  "latency_ms": 681.6,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 588,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "salient_translation_error_detection",
+  "t_start": 1794848982.8844614,
+  "text": "The translation changes \u201cBurkardroth\u201d to \u201cBurka,\u201d which is a named-entity error.\n\nFinal answer: (D)"
+ },
+ "dbbh2-0117": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.91e-05,
+  "has_reasoning_block": false,
+  "in": 426,
+  "latency_ms": 1016.6,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 934,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "salient_translation_error_detection",
+  "t_start": 1794848982.9077005,
+  "text": "The elevation is changed from 1410 meters to 1140 meters, so the error is in numerical values.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0118": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.6700000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 417,
+  "latency_ms": 371.0,
+  "out": 10,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 280,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "salient_translation_error_detection",
+  "t_start": 1794848983.1317573,
+  "text": "Final answer: (A)"
+ },
+ "dbbh2-0119": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.53e-05,
+  "has_reasoning_block": false,
+  "in": 368,
+  "latency_ms": 632.0,
+  "out": 37,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 545,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "salient_translation_error_detection",
+  "t_start": 1794848983.4345164,
+  "text": "\u201cTiroler\u201d means \u201cTyrolean,\u201d not \u201cHerculean,\u201d so the translation changes the named entity.  \nFinal answer: (D)"
+ },
+ "dbbh2-0120": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.48e-05,
+  "has_reasoning_block": false,
+  "in": 188,
+  "latency_ms": 680.7,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 582,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "snarks",
+  "t_start": 1794848983.554119,
+  "text": "(A) is sarcastic because \u201csociopaths\u201d is an exaggerated, insulting description of internet users.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0121": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.27e-05,
+  "has_reasoning_block": false,
+  "in": 182,
+  "latency_ms": 686.4,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 602,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "snarks",
+  "t_start": 1794848983.5860715,
+  "text": "(A) is sarcastic; it implies that simply creating more dollars makes more people rich.  \nFinal answer: (A)"
+ },
+ "dbbh2-0122": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.25e-05,
+  "has_reasoning_block": false,
+  "in": 200,
+  "latency_ms": 529.4,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 439,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "snarks",
+  "t_start": 1794848983.7163792,
+  "text": "(A) sarcastically calls an unreliable website a \u201crock-solid source.\u201d  \nFinal answer: (A)"
+ },
+ "dbbh2-0123": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.92e-05,
+  "has_reasoning_block": false,
+  "in": 152,
+  "latency_ms": 615.3,
+  "out": 28,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "no"
+  },
+  "server_latency_ms": 522,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "sports_understanding",
+  "t_start": 1794848983.7744126,
+  "text": "No. \u201cGot on base\u201d is baseball terminology, while Sergio Busquets is a soccer player.\n\nFinal answer: no"
+ },
+ "dbbh2-0124": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.92e-05,
+  "has_reasoning_block": false,
+  "in": 152,
+  "latency_ms": 493.0,
+  "out": 28,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "no"
+  },
+  "server_latency_ms": 405,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "sports_understanding",
+  "t_start": 1794848983.8383374,
+  "text": "No. Ketel Marte is a baseball player, and baseball doesn\u2019t have an end zone.  \nFinal answer: no"
+ },
+ "dbbh2-0125": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.07e-05,
+  "has_reasoning_block": false,
+  "in": 152,
+  "latency_ms": 666.0,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "no"
+  },
+  "server_latency_ms": 585,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "sports_understanding",
+  "t_start": 1794848983.8637757,
+  "text": "No. Nick Foles is a football player, so losing control of a puck is not a plausible description.  \nFinal answer: no"
+ },
+ "dbbh2-0126": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.83e-05,
+  "has_reasoning_block": false,
+  "in": 158,
+  "latency_ms": 554.0,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "no"
+  },
+  "server_latency_ms": 460,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "sports_understanding",
+  "t_start": 1794848983.976133,
+  "text": "No. Fred VanVleet is a basketball player, not a soccer player.  \nFinal answer: no"
+ },
+ "dbbh2-0127": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.690000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 289,
+  "latency_ms": 1038.8,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 951,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "temporal_sequences",
+  "t_start": 1794848984.1283643,
+  "text": "William was not seen at the orchestra hall between 10am and 12pm, so that is the only available option.  \nFinal answer: (A)"
+ },
+ "dbbh2-0128": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.7600000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 321,
+  "latency_ms": 717.4,
+  "out": 51,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 640,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "temporal_sequences",
+  "t_start": 1794848984.282339,
+  "text": "John was accounted for at the mall from 10am to 11am and at the office from 2pm to 3pm, leaving 11am to 2pm as the possible time.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0129": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.11e-05,
+  "has_reasoning_block": false,
+  "in": 301,
+  "latency_ms": 859.5,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 790,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "temporal_sequences",
+  "t_start": 1794848984.2835846,
+  "text": "Samantha was occupied through 3pm, and the bakery closed after 9pm, so she could have gone between 3pm and 9pm.\n\nFinal answer: (D)"
+ },
+ "dbbh2-0130": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.83e-05,
+  "has_reasoning_block": false,
+  "in": 323,
+  "latency_ms": 790.5,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 623,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "temporal_sequences",
+  "t_start": 1794848984.284559,
+  "text": "Anthony was not accounted for from 3pm to 5pm, and the orchestra hall was open then.\n\nFinal answer: (C)"
+ },
+ "dbbh2-0131": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8900000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 289,
+  "latency_ms": 861.8,
+  "out": 20,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 760,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_five_objects",
+  "t_start": 1794848984.3881576,
+  "text": "Tracking the partner swaps: Alice ends with Jamie.\n\nFinal answer: (E)"
+ },
+ "dbbh2-0132": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.7799999999999996e-05,
+  "has_reasoning_block": false,
+  "in": 303,
+  "latency_ms": 769.5,
+  "out": 35,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 686,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_five_objects",
+  "t_start": 1794848984.4238365,
+  "text": "Bob starts with the black ball. After the swaps, he receives Dave\u2019s gift, which was originally Alice\u2019s green present.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0133": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.5600000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 296,
+  "latency_ms": 693.1,
+  "out": 32,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 625,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_five_objects",
+  "t_start": 1794848984.5580287,
+  "text": "Eve starts as goalkeeper. After the swaps, she has Dave\u2019s original position, which is cheerleader.\n\nFinal answer: (D)"
+ },
+ "dbbh2-0134": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.0799999999999996e-05,
+  "has_reasoning_block": false,
+  "in": 308,
+  "latency_ms": 679.0,
+  "out": 20,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 599,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_five_objects",
+  "t_start": 1794848984.557083,
+  "text": "After the swaps, Claire has Moby Dick.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0135": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.0600000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 341,
+  "latency_ms": 620.3,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 549,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_seven_objects",
+  "t_start": 1794848985.0410619,
+  "text": "Alice swaps balls with Dave, receiving Dave\u2019s black ball. No later trade involves Alice, so she keeps it.\n\nFinal answer: (D)"
+ },
+ "dbbh2-0136": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.2300000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 353,
+  "latency_ms": 802.3,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 724,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_seven_objects",
+  "t_start": 1794848985.0998132,
+  "text": "Alice swaps her brown present with Bob\u2019s orange ball and receives no later swaps, so Alice ends with the orange ball.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0137": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.980000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 343,
+  "latency_ms": 1376.0,
+  "out": 131,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 1297,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_seven_objects",
+  "t_start": 1794848985.1433055,
+  "text": "Bob starts with the pink ball. After the first swap, Gertrude has it; after the second, Dave has it; after the sixth, Claire has it. Bob\u2019s final ball is blue: Gertrude gets the red ball in the last swap, while Bob still has the green ball? Tracking the swaps, Bob receives the green ball from Dave, then gives it to Alice, so Bob ends with the blue ball from Gertrude\u2019s first swap? Actually, Bob\u2019s ball after swapping with Alice is orange, and no later swap involves Bob. So Bob ends with the orange ball.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0138": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.36e-05,
+  "has_reasoning_block": false,
+  "in": 346,
+  "latency_ms": 1066.6,
+  "out": 38,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 987,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_seven_objects",
+  "t_start": 1794848985.2074225,
+  "text": "Dave swaps positions with Gertrude, then Gertrude\u2019s position is exchanged with Claire\u2019s. Dave remains in the striker position throughout.\n\nFinal answer: (D)"
+ },
+ "dbbh2-0139": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.690000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 259,
+  "latency_ms": 729.8,
+  "out": 62,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 655,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_three_objects",
+  "t_start": 1794848985.1936026,
+  "text": "Claire starts with the purple present. The first swap is between Bob and Alice, so Claire is unaffected. The second swap is between Claire and Alice, so Claire gets Alice\u2019s yellow present. The final swap is between Alice and Bob, so Claire is unaffected.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0140": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.440000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 259,
+  "latency_ms": 2597.7,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 2524,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_three_objects",
+  "t_start": 1794848985.2452285,
+  "text": "Alice starts with the pink ball and swaps with Claire, who is then holding the white present. So Alice ends with the white present.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0141": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.640000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 259,
+  "latency_ms": 1078.0,
+  "out": 61,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 997,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_three_objects",
+  "t_start": 1794848985.2501132,
+  "text": "Alice starts with the orange ball. After Claire and Bob swap, Alice still has the orange ball. Then Claire and Alice swap, so Alice gets Claire\u2019s blue present. The final swap is between Bob and Alice, so Alice gets Bob\u2019s purple present.\n\nFinal answer: (B)"
+ },
+ "dbbh2-0142": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.490000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 249,
+  "latency_ms": 532.2,
+  "out": 20,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 460,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_three_objects",
+  "t_start": 1794848985.2512696,
+  "text": "After the swaps, Bob has the green ball.\n\nFinal answer: (A)"
+ },
+ "dbbh2-0143": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.38e-05,
+  "has_reasoning_block": false,
+  "in": 183,
+  "latency_ms": 977.6,
+  "out": 71,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 901,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "web_of_lies",
+  "t_start": 1794848985.661616,
+  "text": "Gwenn tells the truth, so Millicent\u2019s claim that Gwenn lies is false. Antwan\u2019s claim that Millicent tells the truth is therefore false, so Antwan lies. Teressa correctly says Antwan lies, making Teressa truthful. Shenna says Teressa lies, which is false.\n\nFinal answer: No"
+ },
+ "dbbh2-0144": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.190000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 179,
+  "latency_ms": 1586.8,
+  "out": 68,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "Yes"
+  },
+  "server_latency_ms": 1512,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "web_of_lies",
+  "t_start": 1794848985.783711,
+  "text": "Assuming each person\u2019s statement concerns the previous person: Millie lies, so Andree\u2019s claim is true. Michaela\u2019s claim that Andree lies is false, so Leda\u2019s claim that Michaela tells the truth is false. Therefore Shenna\u2019s claim that Leda lies is true.\n\nFinal answer: Yes"
+ },
+ "dbbh2-0145": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.690000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 179,
+  "latency_ms": 1230.7,
+  "out": 78,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 1147,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "web_of_lies",
+  "t_start": 1794848985.9236743,
+  "text": "The statements alternate: Alejandro lies, so Amberly\u2019s claim that he tells the truth is false. Thus Amberly lies, making Osvaldo\u2019s claim true; Osvaldo tells the truth, so Vernell\u2019s claim that he lies is false. Therefore Vernell tells the truth, and Shenna\u2019s claim that Vernell lies is false.\n\nFinal answer: No"
+ },
+ "dbbh2-0146": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.46e-05,
+  "has_reasoning_block": false,
+  "in": 181,
+  "latency_ms": 1631.7,
+  "out": 113,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 1555,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "web_of_lies",
+  "t_start": 1794848985.924772,
+  "text": "Let Elanor\u2019s truthfulness be T. Then Ka\u2019s claim means Ka says Elanor lies, so Ka is truthful exactly when Elanor lies. Delbert says Ka tells the truth, and Michaela says Delbert lies, so Michaela is truthful exactly when Ka is truthful. Sherrie says Michaela lies, so she tells the truth exactly when Michaela lies.\n\nSince Elanor tells the truth, Ka lies; Delbert lies; Michaela tells the truth; therefore Sherrie\u2019s statement is false.\n\nFinal answer: No"
+ },
+ "dbbh2-0147": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.52e-05,
+  "has_reasoning_block": false,
+  "in": 182,
+  "latency_ms": 1270.6,
+  "out": 74,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "clearheaded christen despond driveway encapsulate fungi gob mendelevium midwinter purpose sisyphus stanhope strip studious symmetry trample vs wring"
+  },
+  "server_latency_ms": 1185,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "word_sorting",
+  "t_start": 1794848986.2798622,
+  "text": "clearheaded christen despond driveway encapsulate fungi mendelevium midwinter purpose sisyphus stanhope strip studious symmetry trample vs wring gob  \nFinal answer: clearheaded christen despond driveway encapsulate fungi gob mendelevium midwinter purpose sisyphus stanhope strip studious symmetry trample vs wring"
+ },
+ "dbbh2-0148": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8700000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 167,
+  "latency_ms": 1372.9,
+  "out": 44,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "charcuterie crucifix diatom footfall greenberg impenetrable muddle spoken synchronous"
+  },
+  "server_latency_ms": 1301,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "word_sorting",
+  "t_start": 1794848986.385182,
+  "text": "charcuterie crucifix diatom footfall greenberg impenetrable muddle spoken synchronous\nFinal answer: charcuterie crucifix diatom footfall greenberg impenetrable muddle spoken synchronous"
+ },
+ "dbbh2-0149": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.76e-05,
+  "has_reasoning_block": false,
+  "in": 166,
+  "latency_ms": 1064.9,
+  "out": 42,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "cunard crude danubian inscribe peculate perceptive posterior tragedian upraise"
+  },
+  "server_latency_ms": 981,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "word_sorting",
+  "t_start": 1794848986.5196514,
+  "text": "cunard crude danubian inscribe peculate perceptive posterior tragedian upraise\n\nFinal answer: cunard crude danubian inscribe peculate perceptive posterior tragedian upraise"
+ },
+ "dbbh2-0150": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.18e-05,
+  "has_reasoning_block": false,
+  "in": 188,
+  "latency_ms": 1005.7,
+  "out": 46,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "auxin awash bateau cubit eutectic gown gullible inane jurisprudential mistletoe nepenthe ow pirouette pussycat scottsdale schwartz shockley travelogue upbring"
+  },
+  "server_latency_ms": 925,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "word_sorting",
+  "t_start": 1794848986.639496,
+  "text": "Final answer: auxin awash bateau cubit eutectic gown gullible inane jurisprudential mistletoe nepenthe ow pirouette pussycat scottsdale schwartz shockley travelogue upbring"
+ }
+}

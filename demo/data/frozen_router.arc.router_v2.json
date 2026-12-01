@@ -1,0 +1,179 @@
+{
+ "_label": "FROZEN ARC (Easy+Challenge) router v2 (criteria v3 round 2, 150-item dev tier map) before any held-out decision or routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T18:24:16+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 6000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 6000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "arc_v2:criteria_v3_r2+dev150_tier_map(margin max(1,floor(0.05n))):luna6none/opus55medium",
+  "criteria_round": 2,
+  "decider": {
+   "criteria": {
+    "data_and_investigation": "Questions about designing, running or reporting a student investigation: choosing a chart, table or graph, selecting measuring tools or lab procedure, scientific-method steps, or how to present or handle data. e.g. best way to present converted daily temperatures; which tools to compare liquid density.",
+    "explanatory_scenario": "Questions with a multi-sentence passage or situation that ask which statement best explains, infers or predicts a cause, effect or evidence, usually in earth, life or physical science. e.g. why interior continents have bigger temperature swings; what evidence supports a theory of continent formation.",
+    "numeric_calculation": "Questions that need arithmetic, a formula, unit handling or a worked numeric/genetic-cross result, with numbers in the stem or options. e.g. average acceleration from a speed change over time; time to travel a distance at a given speed; allele combinations in a cross.",
+    "paired_option_combo": "Questions whose answer choices are combinations of two items joined by 'and' (two body systems, two resources, two processes, two tools), so each option must be judged as a pair. e.g. which two body systems the respiratory system depends on; which two processes form then remove a puddle.",
+    "short_factual_recall": "Short, single-sentence questions asking for a definition, label or well-known fact, with brief options and no multi-sentence setup. e.g. which gas trees release; what a mineral is; which part of a tree does photosynthesis."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "criteria_file": "criteria.arc.v3.r2.json",
+   "criteria_sha256": "2c392a9352d19ca6c022fd022be083ab68fe8c27bd555b1226ff9858dad1fdea",
+   "dataset": "arc",
+   "dev_decisions_sha256": "0d7eebb02ede52096919b1515638d902c5e288c450ab89f3df266996c04e2893",
+   "dev_file_sha256": "8f0137abaeb57c4f6b0d1a478e42248bed61d9ecb5569c5acf791e05c7fe6252",
+   "dev_records_sha256": {
+    "luna": "16ccaa8828f99bec9d9693b81f199d1ef7db258d0a87e3c654e1433fdeaa82d0",
+    "opus": "59574dc8dca51664a4aa6ed1d04aa1fe25f7429cec7d13e21d85d75f30b76d43"
+   },
+   "dev_set": "dev150_arc",
+   "heldout_used": false,
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "pre_registration": "ROUTER-V2.md"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "data_and_investigation": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 10,
+     "dev_n": 11,
+     "dev_opus_pass": 11
+    },
+    "margin": 1,
+    "policy": "always_small",
+    "reason": "Opus 11 vs Luna 10 of 11; margin 1 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "explanatory_scenario": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 58,
+     "dev_n": 58,
+     "dev_opus_pass": 57
+    },
+    "margin": 2,
+    "policy": "always_small",
+    "reason": "Opus 57 vs Luna 58 of 58; margin 2 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "numeric_calculation": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 5,
+     "dev_n": 5,
+     "dev_opus_pass": 5
+    },
+    "margin": 1,
+    "policy": "always_small",
+    "reason": "Opus 5 vs Luna 5 of 5; margin 1 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "paired_option_combo": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 4,
+     "dev_n": 5,
+     "dev_opus_pass": 5
+    },
+    "margin": 1,
+    "policy": "always_small",
+    "reason": "Opus 5 vs Luna 4 of 5; margin 1 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "short_factual_recall": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 71,
+     "dev_n": 71,
+     "dev_opus_pass": 71
+    },
+    "margin": 3,
+    "policy": "always_small",
+    "reason": "Opus 71 vs Luna 71 of 71; margin 3 -> cheap",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "4dec0e106b7ed33c1f87d5373ba905e854b7e924d5ef91de9070096e5af1169d"
+}

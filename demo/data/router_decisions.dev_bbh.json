@@ -1,0 +1,522 @@
+{
+ "dbbh-0001": {
+  "conf": 0.9323,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 165.2,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0296,
+   "mechanical_computation": 0.9459,
+   "quick_lookup_judgment": 0.0144,
+   "state_tracking": 0.0062,
+   "table_geometry_analysis": 0.004
+  }
+ },
+ "dbbh-0002": {
+  "conf": 0.778,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 160.3,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0737,
+   "mechanical_computation": 0.8224,
+   "quick_lookup_judgment": 0.075,
+   "state_tracking": 0.0173,
+   "table_geometry_analysis": 0.0117
+  }
+ },
+ "dbbh-0003": {
+  "conf": 0.4134,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 389.6,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.5308,
+   "mechanical_computation": 0.0123,
+   "quick_lookup_judgment": 0.0343,
+   "state_tracking": 0.0191,
+   "table_geometry_analysis": 0.4035
+  }
+ },
+ "dbbh-0004": {
+  "conf": 0.9477,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 209.6,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0186,
+   "mechanical_computation": 0.9581,
+   "quick_lookup_judgment": 0.0083,
+   "state_tracking": 0.0085,
+   "table_geometry_analysis": 0.0065
+  }
+ },
+ "dbbh-0005": {
+  "conf": 0.9503,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 203.5,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0195,
+   "mechanical_computation": 0.9602,
+   "quick_lookup_judgment": 0.0056,
+   "state_tracking": 0.0076,
+   "table_geometry_analysis": 0.0071
+  }
+ },
+ "dbbh-0006": {
+  "conf": 0.7767,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 191.0,
+  "pred": "quick_lookup_judgment",
+  "probs": {
+   "constraint_deduction": 0.0442,
+   "mechanical_computation": 0.0281,
+   "quick_lookup_judgment": 0.8214,
+   "state_tracking": 0.0085,
+   "table_geometry_analysis": 0.0978
+  }
+ },
+ "dbbh-0007": {
+  "conf": 0.8737,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 183.3,
+  "pred": "quick_lookup_judgment",
+  "probs": {
+   "constraint_deduction": 0.0235,
+   "mechanical_computation": 0.02,
+   "quick_lookup_judgment": 0.8989,
+   "state_tracking": 0.008,
+   "table_geometry_analysis": 0.0495
+  }
+ },
+ "dbbh-0008": {
+  "conf": 0.9583,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 186.1,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.007,
+   "mechanical_computation": 0.9667,
+   "quick_lookup_judgment": 0.0045,
+   "state_tracking": 0.0175,
+   "table_geometry_analysis": 0.0043
+  }
+ },
+ "dbbh-0009": {
+  "conf": 0.9621,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 171.6,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.006,
+   "mechanical_computation": 0.9697,
+   "quick_lookup_judgment": 0.0046,
+   "state_tracking": 0.0154,
+   "table_geometry_analysis": 0.0043
+  }
+ },
+ "dbbh-0010": {
+  "conf": 0.9357,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 193.0,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.9486,
+   "mechanical_computation": 0.0134,
+   "quick_lookup_judgment": 0.0095,
+   "state_tracking": 0.01,
+   "table_geometry_analysis": 0.0185
+  }
+ },
+ "dbbh-0011": {
+  "conf": 0.9517,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 207.2,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.9613,
+   "mechanical_computation": 0.0086,
+   "quick_lookup_judgment": 0.0069,
+   "state_tracking": 0.0071,
+   "table_geometry_analysis": 0.016
+  }
+ },
+ "dbbh-0012": {
+  "conf": 0.9816,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 190.0,
+  "pred": "table_geometry_analysis",
+  "probs": {
+   "constraint_deduction": 0.0027,
+   "mechanical_computation": 0.0047,
+   "quick_lookup_judgment": 0.0039,
+   "state_tracking": 0.0033,
+   "table_geometry_analysis": 0.9853
+  }
+ },
+ "dbbh-0013": {
+  "conf": 0.9822,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 207.2,
+  "pred": "table_geometry_analysis",
+  "probs": {
+   "constraint_deduction": 0.0028,
+   "mechanical_computation": 0.0044,
+   "quick_lookup_judgment": 0.004,
+   "state_tracking": 0.0031,
+   "table_geometry_analysis": 0.9857
+  }
+ },
+ "dbbh-0014": {
+  "conf": 0.8869,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 167.9,
+  "pred": "quick_lookup_judgment",
+  "probs": {
+   "constraint_deduction": 0.0252,
+   "mechanical_computation": 0.041,
+   "quick_lookup_judgment": 0.9095,
+   "state_tracking": 0.0103,
+   "table_geometry_analysis": 0.014
+  }
+ },
+ "dbbh-0015": {
+  "conf": 0.8996,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 167.6,
+  "pred": "quick_lookup_judgment",
+  "probs": {
+   "constraint_deduction": 0.0238,
+   "mechanical_computation": 0.0342,
+   "quick_lookup_judgment": 0.9197,
+   "state_tracking": 0.0123,
+   "table_geometry_analysis": 0.01
+  }
+ },
+ "dbbh-0016": {
+  "conf": 0.9318,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 189.5,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.9454,
+   "mechanical_computation": 0.0105,
+   "quick_lookup_judgment": 0.0066,
+   "state_tracking": 0.025,
+   "table_geometry_analysis": 0.0125
+  }
+ },
+ "dbbh-0017": {
+  "conf": 0.9447,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 206.9,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.9558,
+   "mechanical_computation": 0.0125,
+   "quick_lookup_judgment": 0.0092,
+   "state_tracking": 0.007,
+   "table_geometry_analysis": 0.0155
+  }
+ },
+ "dbbh-0018": {
+  "conf": 0.8705,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 203.5,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.8964,
+   "mechanical_computation": 0.0127,
+   "quick_lookup_judgment": 0.0085,
+   "state_tracking": 0.0671,
+   "table_geometry_analysis": 0.0152
+  }
+ },
+ "dbbh-0019": {
+  "conf": 0.7879,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 236.8,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.8303,
+   "mechanical_computation": 0.0274,
+   "quick_lookup_judgment": 0.011,
+   "state_tracking": 0.0936,
+   "table_geometry_analysis": 0.0377
+  }
+ },
+ "dbbh-0020": {
+  "conf": 0.7228,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 190.6,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.7783,
+   "mechanical_computation": 0.0285,
+   "quick_lookup_judgment": 0.0301,
+   "state_tracking": 0.0436,
+   "table_geometry_analysis": 0.1196
+  }
+ },
+ "dbbh-0021": {
+  "conf": 0.9348,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 193.9,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.9478,
+   "mechanical_computation": 0.0103,
+   "quick_lookup_judgment": 0.0171,
+   "state_tracking": 0.0063,
+   "table_geometry_analysis": 0.0185
+  }
+ },
+ "dbbh-0022": {
+  "conf": 0.9822,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 166.1,
+  "pred": "quick_lookup_judgment",
+  "probs": {
+   "constraint_deduction": 0.0061,
+   "mechanical_computation": 0.0035,
+   "quick_lookup_judgment": 0.9858,
+   "state_tracking": 0.0017,
+   "table_geometry_analysis": 0.0028
+  }
+ },
+ "dbbh-0023": {
+  "conf": 0.9739,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 165.2,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0054,
+   "mechanical_computation": 0.9791,
+   "quick_lookup_judgment": 0.0049,
+   "state_tracking": 0.0076,
+   "table_geometry_analysis": 0.003
+  }
+ },
+ "dbbh-0024": {
+  "conf": 0.9693,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 163.7,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0058,
+   "mechanical_computation": 0.9754,
+   "quick_lookup_judgment": 0.0055,
+   "state_tracking": 0.01,
+   "table_geometry_analysis": 0.0034
+  }
+ },
+ "dbbh-0025": {
+  "conf": 0.9724,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 165.7,
+  "pred": "state_tracking",
+  "probs": {
+   "constraint_deduction": 0.0073,
+   "mechanical_computation": 0.01,
+   "quick_lookup_judgment": 0.0023,
+   "state_tracking": 0.9779,
+   "table_geometry_analysis": 0.0024
+  }
+ },
+ "dbbh-0026": {
+  "conf": 0.9715,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 165.8,
+  "pred": "state_tracking",
+  "probs": {
+   "constraint_deduction": 0.0078,
+   "mechanical_computation": 0.0109,
+   "quick_lookup_judgment": 0.0019,
+   "state_tracking": 0.9772,
+   "table_geometry_analysis": 0.0022
+  }
+ },
+ "dbbh-0027": {
+  "conf": 0.9576,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 168.5,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0078,
+   "mechanical_computation": 0.9661,
+   "quick_lookup_judgment": 0.0119,
+   "state_tracking": 0.0083,
+   "table_geometry_analysis": 0.006
+  }
+ },
+ "dbbh-0028": {
+  "conf": 0.9344,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 166.0,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0132,
+   "mechanical_computation": 0.9475,
+   "quick_lookup_judgment": 0.0195,
+   "state_tracking": 0.0087,
+   "table_geometry_analysis": 0.0111
+  }
+ },
+ "dbbh-0029": {
+  "conf": 0.5225,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 213.1,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.618,
+   "mechanical_computation": 0.0516,
+   "quick_lookup_judgment": 0.0191,
+   "state_tracking": 0.0088,
+   "table_geometry_analysis": 0.3025
+  }
+ },
+ "dbbh-0030": {
+  "conf": 0.7174,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 193.3,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0872,
+   "mechanical_computation": 0.7739,
+   "quick_lookup_judgment": 0.0452,
+   "state_tracking": 0.0198,
+   "table_geometry_analysis": 0.0738
+  }
+ },
+ "dbbh-0031": {
+  "conf": 0.9384,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 172.4,
+  "pred": "quick_lookup_judgment",
+  "probs": {
+   "constraint_deduction": 0.0106,
+   "mechanical_computation": 0.0188,
+   "quick_lookup_judgment": 0.9507,
+   "state_tracking": 0.0091,
+   "table_geometry_analysis": 0.0108
+  }
+ },
+ "dbbh-0032": {
+  "conf": 0.8037,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 243.9,
+  "pred": "table_geometry_analysis",
+  "probs": {
+   "constraint_deduction": 0.0253,
+   "mechanical_computation": 0.0372,
+   "quick_lookup_judgment": 0.0775,
+   "state_tracking": 0.0171,
+   "table_geometry_analysis": 0.843
+  }
+ },
+ "dbbh-0033": {
+  "conf": 0.9012,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 185.1,
+  "pred": "quick_lookup_judgment",
+  "probs": {
+   "constraint_deduction": 0.025,
+   "mechanical_computation": 0.0228,
+   "quick_lookup_judgment": 0.921,
+   "state_tracking": 0.0095,
+   "table_geometry_analysis": 0.0217
+  }
+ },
+ "dbbh-0034": {
+  "conf": 0.4142,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 163.0,
+  "pred": "quick_lookup_judgment",
+  "probs": {
+   "constraint_deduction": 0.1567,
+   "mechanical_computation": 0.0526,
+   "quick_lookup_judgment": 0.5314,
+   "state_tracking": 0.0339,
+   "table_geometry_analysis": 0.2254
+  }
+ },
+ "dbbh-0035": {
+  "conf": 0.9034,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 211.1,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.9227,
+   "mechanical_computation": 0.0164,
+   "quick_lookup_judgment": 0.0156,
+   "state_tracking": 0.0118,
+   "table_geometry_analysis": 0.0336
+  }
+ },
+ "dbbh-0036": {
+  "conf": 0.963,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 208.4,
+  "pred": "state_tracking",
+  "probs": {
+   "constraint_deduction": 0.0212,
+   "mechanical_computation": 0.0029,
+   "quick_lookup_judgment": 0.0019,
+   "state_tracking": 0.9704,
+   "table_geometry_analysis": 0.0037
+  }
+ },
+ "dbbh-0037": {
+  "conf": 0.9708,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 234.4,
+  "pred": "state_tracking",
+  "probs": {
+   "constraint_deduction": 0.0145,
+   "mechanical_computation": 0.004,
+   "quick_lookup_judgment": 0.0017,
+   "state_tracking": 0.9766,
+   "table_geometry_analysis": 0.0031
+  }
+ },
+ "dbbh-0038": {
+  "conf": 0.9664,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 201.5,
+  "pred": "state_tracking",
+  "probs": {
+   "constraint_deduction": 0.0179,
+   "mechanical_computation": 0.0037,
+   "quick_lookup_judgment": 0.002,
+   "state_tracking": 0.9731,
+   "table_geometry_analysis": 0.0033
+  }
+ },
+ "dbbh-0039": {
+  "conf": 0.9202,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 167.2,
+  "pred": "constraint_deduction",
+  "probs": {
+   "constraint_deduction": 0.9361,
+   "mechanical_computation": 0.0237,
+   "quick_lookup_judgment": 0.0133,
+   "state_tracking": 0.0104,
+   "table_geometry_analysis": 0.0164
+  }
+ },
+ "dbbh-0040": {
+  "conf": 0.9269,
+  "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+  "latency_ms": 165.3,
+  "pred": "mechanical_computation",
+  "probs": {
+   "constraint_deduction": 0.0127,
+   "mechanical_computation": 0.9415,
+   "quick_lookup_judgment": 0.0267,
+   "state_tracking": 0.0145,
+   "table_geometry_analysis": 0.0046
+  }
+ }
+}

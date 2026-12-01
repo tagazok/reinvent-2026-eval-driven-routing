@@ -1,0 +1,762 @@
+{
+ "dbank-0001": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.00283,
+  "has_reasoning_block": false,
+  "in": 960,
+  "latency_ms": 1317.7,
+  "out": 91,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_arrival"
+  },
+  "server_latency_ms": 1241,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_arrival",
+  "t_start": 1794839745.4428177,
+  "text": "The message \"I am still waiting on my card?\" is about a card that hasn't arrived yet. This matches card_arrival, which covers a customer asking where their card is. It is not card_delivery_estimate, which would be a question about how long delivery will take.\n\nFinal answer: card_arrival"
+ },
+ "dbank-0002": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.003086,
+  "has_reasoning_block": false,
+  "in": 973,
+  "latency_ms": 1403.9,
+  "out": 114,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "activate_my_card"
+  },
+  "server_latency_ms": 1316,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_linking",
+  "t_start": 1794839745.4414544,
+  "text": "The customer found a card they thought was lost and wants to reactivate it. In the list, \"activate_my_card\" fits a request to activate or reactivate a card. \"lost_or_stolen_card\" covers reporting a card as lost or stolen, which no longer applies because the card was found. So the best match is activate_my_card.\n\nFinal answer: activate_my_card"
+ },
+ "dbank-0003": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002258,
+  "has_reasoning_block": false,
+  "in": 959,
+  "latency_ms": 923.3,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_linking"
+  },
+  "server_latency_ms": 837,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_linking",
+  "t_start": 1794839745.4404743,
+  "text": "The message asks where to link a new card, which matches the card_linking intent.\n\nFinal answer: card_linking"
+ },
+ "dbank-0004": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002328,
+  "has_reasoning_block": false,
+  "in": 964,
+  "latency_ms": 827.3,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "exchange_rate"
+  },
+  "server_latency_ms": 751,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_rate",
+  "t_start": 1794839745.4375777,
+  "text": "The message asks about current exchange rates, which matches the intent \"exchange_rate\".\n\nFinal answer: exchange_rate"
+ },
+ "dbank-0005": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002476,
+  "has_reasoning_block": false,
+  "in": 968,
+  "latency_ms": 982.4,
+  "out": 54,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "extra_charge_on_statement"
+  },
+  "server_latency_ms": 898,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "extra_charge_on_statement",
+  "t_start": 1794839745.4387698,
+  "text": "The message is about an unexplained $1 charge on a statement. The closest intent is extra_charge_on_statement.\n\nFinal answer: extra_charge_on_statement"
+ },
+ "dbank-0006": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.003054,
+  "has_reasoning_block": false,
+  "in": 967,
+  "latency_ms": 1409.3,
+  "out": 112,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "extra_charge_on_statement"
+  },
+  "server_latency_ms": 1319,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "extra_charge_on_statement",
+  "t_start": 1794839746.2657013,
+  "text": "The message reports an unexplained extra \u00a31 charge. The two closest intents are extra_charge_on_statement and card_payment_fee_charged. The message doesn't mention a card payment or a specific fee, only an unexplained extra charge, so the more general extra_charge_on_statement fits best.\n\nFinal answer: extra_charge_on_statement"
+ },
+ "dbank-0007": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.00288,
+  "has_reasoning_block": false,
+  "in": 970,
+  "latency_ms": 1163.3,
+  "out": 94,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pending_cash_withdrawal"
+  },
+  "server_latency_ms": 1085,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_cash_withdrawal",
+  "t_start": 1794839746.3694034,
+  "text": "The message describes a cash withdrawal at an ATM that is taking too long to complete, which matches a withdrawal that has not yet gone through (pending) rather than a decline or an incorrect amount.\n\npending_cash_withdrawal\n\nFinal answer: pending_cash_withdrawal"
+ },
+ "dbank-0008": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002236,
+  "has_reasoning_block": false,
+  "in": 968,
+  "latency_ms": 805.0,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pending_cash_withdrawal"
+  },
+  "server_latency_ms": 731,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_cash_withdrawal",
+  "t_start": 1794839746.4267743,
+  "text": "pending_cash_withdrawal\n\nFinal answer: pending_cash_withdrawal"
+ },
+ "dbank-0009": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002682,
+  "has_reasoning_block": false,
+  "in": 966,
+  "latency_ms": 1124.6,
+  "out": 75,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_by_bank_transfer_charge"
+  },
+  "server_latency_ms": 1044,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_bank_transfer_charge",
+  "t_start": 1794839746.7609231,
+  "text": "The message asks about fees for using a transfer to top up the account. That points to the fee for topping up by bank transfer.\n\ntop_up_by_bank_transfer_charge\n\nFinal answer: top_up_by_bank_transfer_charge"
+ },
+ "dbank-0010": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002782,
+  "has_reasoning_block": false,
+  "in": 966,
+  "latency_ms": 1289.3,
+  "out": 85,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_into_account"
+  },
+  "server_latency_ms": 1219,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_bank_transfer_charge",
+  "t_start": 1794839746.845688,
+  "text": "The message asks whether a SWIFT transfer is acceptable, which most likely means whether the user can top up or send money into their account that way. In the banking77 dataset, this kind of question usually maps to transfer_into_account.\n\nFinal answer: transfer_into_account"
+ },
+ "dbank-0011": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002518,
+  "has_reasoning_block": false,
+  "in": 969,
+  "latency_ms": 1140.9,
+  "out": 58,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "wrong_amount_of_cash_received"
+  },
+  "server_latency_ms": 1066,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "wrong_amount_of_cash_received",
+  "t_start": 1794839747.232149,
+  "text": "The customer received less cash from the ATM than they requested, which matches the intent for receiving the wrong amount of cash.\n\nFinal answer: wrong_amount_of_cash_received"
+ },
+ "dbank-0012": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002542,
+  "has_reasoning_block": false,
+  "in": 971,
+  "latency_ms": 1119.0,
+  "out": 60,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_reverted"
+  },
+  "server_latency_ms": 1043,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_reverted",
+  "t_start": 1794839747.5329804,
+  "text": "The message describes money that was added to the account and then disappeared. That matches a top-up that was reversed, so the best fit is top_up_reverted.\n\nFinal answer: top_up_reverted"
+ },
+ "dbank-0013": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002716,
+  "has_reasoning_block": false,
+  "in": 973,
+  "latency_ms": 1146.5,
+  "out": 77,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  "server_latency_ms": 1067,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "balance_not_updated_after_cheque_or_cash_deposit",
+  "t_start": 1794839747.6850085,
+  "text": "The customer deposited a check and the funds aren't showing in their balance, which matches the intent for a balance not updating after a cheque or cash deposit.\n\nFinal answer: balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ "dbank-0014": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002706,
+  "has_reasoning_block": false,
+  "in": 983,
+  "latency_ms": 1221.6,
+  "out": 74,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_payment_not_recognised"
+  },
+  "server_latency_ms": 1144,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_not_recognised",
+  "t_start": 1794839747.8859074,
+  "text": "The customer sees card payments in the app that they didn't make and wants to know what they are. This matches the intent for unrecognised card payments, not cash withdrawals or direct debits.\n\nFinal answer: card_payment_not_recognised"
+ },
+ "dbank-0015": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002968,
+  "has_reasoning_block": false,
+  "in": 964,
+  "latency_ms": 1522.2,
+  "out": 104,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_payment_not_recognised"
+  },
+  "server_latency_ms": 1437,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_not_recognised",
+  "t_start": 1794839748.1357884,
+  "text": "The message is about a payment the customer didn't make, which matches card_payment_not_recognised. The related intents fit less well: request_refund is about getting money back for a legitimate purchase, and compromised_card is about a card that has been compromised, not about disputing a specific payment.\n\nFinal answer: card_payment_not_recognised"
+ },
+ "dbank-0016": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002386,
+  "has_reasoning_block": false,
+  "in": 963,
+  "latency_ms": 985.7,
+  "out": 46,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "visa_or_mastercard"
+  },
+  "server_latency_ms": 915,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "visa_or_mastercard",
+  "t_start": 1794839748.3735564,
+  "text": "The message asks which card network the provider uses, which matches the intent visa_or_mastercard.\n\nFinal answer: visa_or_mastercard"
+ },
+ "dbank-0017": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002402,
+  "has_reasoning_block": false,
+  "in": 961,
+  "latency_ms": 949.3,
+  "out": 48,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "request_refund"
+  },
+  "server_latency_ms": 870,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "request_refund",
+  "t_start": 1794839748.6526995,
+  "text": "The message asks about the refund policy in general, not about a refund that hasn't arrived. That fits request_refund best.\n\nFinal answer: request_refund"
+ },
+ "dbank-0018": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002122,
+  "has_reasoning_block": false,
+  "in": 961,
+  "latency_ms": 854.2,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "declined_transfer"
+  },
+  "server_latency_ms": 760,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_transfer",
+  "t_start": 1794839748.831794,
+  "text": "declined_transfer\n\nFinal answer: declined_transfer"
+ },
+ "dbank-0019": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002714,
+  "has_reasoning_block": false,
+  "in": 967,
+  "latency_ms": 1348.2,
+  "out": 78,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 1262,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "Refund_not_showing_up",
+  "t_start": 1794839749.1083457,
+  "text": "The customer says they are still waiting on a refund, which means the refund has not arrived. That fits Refund_not_showing_up. It is not request_refund, because they are not asking to start a refund.\n\nFinal answer: Refund_not_showing_up"
+ },
+ "dbank-0020": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002542,
+  "has_reasoning_block": false,
+  "in": 996,
+  "latency_ms": 986.8,
+  "out": 55,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 914,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "Refund_not_showing_up",
+  "t_start": 1794839749.3595405,
+  "text": "The customer asked the seller for a refund and still hasn't received it, so the intent is that the refund isn't showing up.\n\nFinal answer: Refund_not_showing_up"
+ },
+ "dbank-0021": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002996,
+  "has_reasoning_block": false,
+  "in": 1003,
+  "latency_ms": 1325.5,
+  "out": 99,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 1254,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "Refund_not_showing_up",
+  "t_start": 1794839749.6023998,
+  "text": "The customer cancelled a purchase and the merchant says a refund was submitted. They want confirmation that the money was returned. This matches a refund that hasn't been confirmed or isn't visible yet, not a new refund request.\n\nRefund_not_showing_up\n\nFinal answer: Refund_not_showing_up"
+ },
+ "dbank-0022": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002462,
+  "has_reasoning_block": false,
+  "in": 976,
+  "latency_ms": 1011.7,
+  "out": 51,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "declined_card_payment"
+  },
+  "server_latency_ms": 932,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_card_payment",
+  "t_start": 1794839749.6582737,
+  "text": "The message describes a payment being declined, which matches the card payment intent rather than a cash withdrawal or transfer.\n\nFinal answer: declined_card_payment"
+ },
+ "dbank-0023": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.003756,
+  "has_reasoning_block": false,
+  "in": 978,
+  "latency_ms": 1975.8,
+  "out": 180,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "balance_not_updated_after_bank_transfer"
+  },
+  "server_latency_ms": 1897,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_transfer",
+  "t_start": 1794839749.7323759,
+  "text": "The message describes funds from a transfer that haven't shown up. The wording is ambiguous about whether the user sent a transfer to someone else or is waiting for money to arrive in their own account. \"Funds haven't show up from a transfer completed this morning\" most likely means a bank transfer to top up the account whose balance hasn't updated. That fits balance_not_updated_after_bank_transfer better than transfer_not_received_by_recipient, which would normally describe a recipient not getting the money.\n\nFinal answer: balance_not_updated_after_bank_transfer"
+ },
+ "dbank-0024": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002112,
+  "has_reasoning_block": false,
+  "in": 966,
+  "latency_ms": 838.2,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "terminate_account"
+  },
+  "server_latency_ms": 767,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "terminate_account",
+  "t_start": 1794839750.3469632,
+  "text": "terminate_account\n\nFinal answer: terminate_account"
+ },
+ "dbank-0025": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002494,
+  "has_reasoning_block": false,
+  "in": 972,
+  "latency_ms": 1018.7,
+  "out": 55,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_swallowed"
+  },
+  "server_latency_ms": 941,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_swallowed",
+  "t_start": 1794839750.4825938,
+  "text": "The message describes an ATM keeping the customer's card (\"bank machine didn't give my card back\"), which matches card_swallowed.\n\nFinal answer: card_swallowed"
+ },
+ "dbank-0026": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.00346,
+  "has_reasoning_block": false,
+  "in": 960,
+  "latency_ms": 1821.4,
+  "out": 154,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "why_verify_identity"
+  },
+  "server_latency_ms": 1748,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_source_of_funds",
+  "t_start": 1794839750.6702335,
+  "text": "The message asks about general security protecting the user's money. None of the listed intents directly covers general account security. The closest is why_verify_identity, since identity verification is a security measure, but it is a loose fit. Other candidates, such as compromised_card or verify_source_of_funds, deal with specific incidents or requirements. In the BANKING77 dataset, questions like this one are usually labeled as why_verify_identity.\n\nwhy_verify_identity\n\nFinal answer: why_verify_identity"
+ },
+ "dbank-0027": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.003024,
+  "has_reasoning_block": false,
+  "in": 962,
+  "latency_ms": 1565.3,
+  "out": 110,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "verify_source_of_funds"
+  },
+  "server_latency_ms": 1491,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_source_of_funds",
+  "t_start": 1794839750.928646,
+  "text": "The message asks how to find out where funds came from. In the Banking77 dataset, \"verify_source_of_funds\" covers questions about proving or verifying the source of funds. This message most likely fits there, since the others (like \"receiving_money\" or \"card_payment_not_recognised\") don't match as well.\n\nFinal answer: verify_source_of_funds"
+ },
+ "dbank-0028": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002344,
+  "has_reasoning_block": false,
+  "in": 962,
+  "latency_ms": 931.2,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_timing"
+  },
+  "server_latency_ms": 860,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_timing",
+  "t_start": 1794839751.185538,
+  "text": "The message asks how long a transfer from Europe will take, which is a question about transfer timing.\n\nFinal answer: transfer_timing"
+ },
+ "dbank-0029": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002926,
+  "has_reasoning_block": false,
+  "in": 1003,
+  "latency_ms": 2669.0,
+  "out": 92,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "reverted_card_payment?"
+  },
+  "server_latency_ms": 2594,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "reverted_card_payment?",
+  "t_start": 1794839751.5016427,
+  "text": "The message describes a payment that was deducted and then returned to the account, and the seller never received it. This matches a reverted card payment. The list writes it as \"reverted_card_payment?\", with a trailing question mark, so I'm using that exact string.\n\nFinal answer: reverted_card_payment?"
+ },
+ "dbank-0030": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.00296,
+  "has_reasoning_block": false,
+  "in": 965,
+  "latency_ms": 1288.9,
+  "out": 103,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_into_account"
+  },
+  "server_latency_ms": 1211,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "receiving_money",
+  "t_start": 1794839751.7084796,
+  "text": "The message asks about transferring payroll into the account, which is about receiving money into the account. The closest intents are `transfer_into_account` and `receiving_money`. \"Transfer my payroll to the bank\" is about moving funds into the account, so `transfer_into_account` fits best.\n\nFinal answer: transfer_into_account"
+ },
+ "dbank-0031": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.00417,
+  "has_reasoning_block": false,
+  "in": 960,
+  "latency_ms": 2061.4,
+  "out": 225,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "topping_up_by_card"
+  },
+  "server_latency_ms": 1991,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_cash_or_cheque",
+  "t_start": 1794839752.1171238,
+  "text": "The message asks how to add money to the account, which is a general top-up question. The best-fitting intent is \"topping_up_by_card\" among the top-up options, though the message doesn't name a method. The alternatives are \"top_up_by_bank_transfer_charge\" (about fees), \"top_up_by_cash_or_cheque\" (a specific method), and \"transfer_into_account\" (about transferring money in). Because \"put more money into my account\" is generic and no method is mentioned, \"transfer_into_account\" and \"topping_up_by_card\" are both plausible. In this type of dataset, \"How can I put more money into my account?\" most often maps to \"topping_up_by_card\".\n\nFinal answer: topping_up_by_card"
+ },
+ "dbank-0032": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002496,
+  "has_reasoning_block": false,
+  "in": 968,
+  "latency_ms": 941.1,
+  "out": 56,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_by_cash_or_cheque"
+  },
+  "server_latency_ms": 864,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_cash_or_cheque",
+  "t_start": 1794839752.4920022,
+  "text": "The message asks who to make a check out to in order to add money to the account, which is about topping up by cash or cheque.\n\nFinal answer: top_up_by_cash_or_cheque"
+ },
+ "dbank-0033": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.003004,
+  "has_reasoning_block": false,
+  "in": 962,
+  "latency_ms": 1398.9,
+  "out": 108,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order_physical_card"
+  },
+  "server_latency_ms": 1323,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "order_physical_card",
+  "t_start": 1794839752.4941926,
+  "text": "The message asks about a fee for physical cards. In the Banking77 dataset, queries like \"Is there a fee for physical cards?\" are typically labeled get_physical_card or order_physical_card. Since the question is about the cost of obtaining a physical card, the closest fit is order_physical_card.\n\nFinal answer: order_physical_card"
+ },
+ "dbank-0034": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002628,
+  "has_reasoning_block": false,
+  "in": 1014,
+  "latency_ms": 1029.7,
+  "out": 60,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "cash_withdrawal_charge"
+  },
+  "server_latency_ms": 949,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "wrong_exchange_rate_for_cash_withdrawal",
+  "t_start": 1794839752.9976711,
+  "text": "The message complains about an unexpected fee charged on an ATM withdrawal, which matches the cash withdrawal charge intent.\n\nFinal answer: cash_withdrawal_charge"
+ },
+ "dbank-0035": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.00254,
+  "has_reasoning_block": false,
+  "in": 970,
+  "latency_ms": 1056.4,
+  "out": 60,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_failed"
+  },
+  "server_latency_ms": 968,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_failed",
+  "t_start": 1794839753.4335186,
+  "text": "The message says the top-up did not work and asks what went wrong. That matches a failed top-up, not a pending or reverted one.\n\ntop_up_failed\n\nFinal answer: top_up_failed"
+ },
+ "dbank-0036": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002552,
+  "has_reasoning_block": false,
+  "in": 971,
+  "latency_ms": 1012.6,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "exchange_charge"
+  },
+  "server_latency_ms": 941,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_charge",
+  "t_start": 1794839753.893404,
+  "text": "The message asks about the cost of exchanging balance into a foreign currency, which is about the fee for currency exchange, so it matches exchange_charge.\n\nFinal answer: exchange_charge"
+ },
+ "dbank-0037": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002712,
+  "has_reasoning_block": false,
+  "in": 961,
+  "latency_ms": 1165.7,
+  "out": 79,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "apple_pay_or_google_pay"
+  },
+  "server_latency_ms": 1088,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "apple_pay_or_google_pay",
+  "t_start": 1794839754.0277042,
+  "text": "The message asks about topping up via Google Pay. In the BANKING77 dataset, \"Can I top up my Google Pay?\" style queries map to apple_pay_or_google_pay.\n\nFinal answer: apple_pay_or_google_pay"
+ },
+ "dbank-0038": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002818,
+  "has_reasoning_block": false,
+  "in": 959,
+  "latency_ms": 1559.2,
+  "out": 90,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 1470,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_my_identity",
+  "t_start": 1794839754.1710157,
+  "text": "The message asks how to verify identity, which matches the intent \"verify_my_identity\". The similar \"why_verify_identity\" is about the reason for verification, and \"unable_to_verify_identity\" is about a failed attempt, so neither fits.\n\nFinal answer: verify_my_identity"
+ },
+ "dbank-0039": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.002918,
+  "has_reasoning_block": false,
+  "in": 964,
+  "latency_ms": 1366.2,
+  "out": 99,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 1293,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_my_identity",
+  "t_start": 1794839754.1787257,
+  "text": "The message asks how to carry out identity checks, which is a request for the steps to verify identity. That fits verify_my_identity. It does not fit why_verify_identity, which asks why a check is needed, or unable_to_verify_identity, which reports a failed attempt.\n\nFinal answer: verify_my_identity"
+ },
+ "dbank-0040": {
+  "cell": "sonnet-5.5:medium",
+  "cost_usd": 0.00284,
+  "has_reasoning_block": false,
+  "in": 960,
+  "latency_ms": 1200.6,
+  "out": 92,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 1130,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_my_identity",
+  "t_start": 1794839754.490543,
+  "text": "The message asks what is required for identity verification, which matches \"verify_my_identity\" (how to verify, what's needed) rather than \"why_verify_identity\" (the reason for verification) or \"unable_to_verify_identity\" (a failed attempt).\n\nFinal answer: verify_my_identity"
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "_label": "FROZEN DROP router v3 (\u03bb rule over Luna/Sonnet/Opus), before any v3 held-out read.",
+ "frozen_at": "2026-11-16T21:22:24+0100",
+ "router": {
+  "categories_from": "v2 frozen criteria round 1",
+  "cells": {
+   "luna": "gpt-6-luna:none",
+   "opus": "opus-5.5:medium",
+   "sonnet": "sonnet-5.5:medium"
+  },
+  "dataset": "drop",
+  "dev_evidence": {
+   "gold": {
+    "date_interval_math": {
+     "dc_opus_usd": 0.005956869230769231,
+     "dc_sonnet_usd": 0.0023678846153846154,
+     "dq_opus": 61.53846153846154,
+     "dq_sonnet": 69.23076923076923,
+     "n": 13
+    },
+    "entity_fact_lookup": {
+     "dc_opus_usd": 0.005700511111111112,
+     "dc_sonnet_usd": 0.002023111111111111,
+     "dq_opus": 27.77777777777778,
+     "dq_sonnet": 22.22222222222222,
+     "n": 18
+    },
+    "football_stat_calc": {
+     "dc_opus_usd": 0.005722272602739727,
+     "dc_sonnet_usd": 0.0022835328767123286,
+     "dq_opus": 21.91780821917808,
+     "dq_sonnet": 23.28767123287671,
+     "n": 73
+    },
+    "numeric_difference_math": {
+     "dc_opus_usd": 0.005024057894736842,
+     "dc_sonnet_usd": 0.0018819947368421052,
+     "dq_opus": 47.36842105263158,
+     "dq_sonnet": 47.36842105263158,
+     "n": 19
+    },
+    "pick_between_options": {
+     "dc_opus_usd": 0.005802077777777778,
+     "dc_sonnet_usd": 0.0022083,
+     "dq_opus": 25.925925925925927,
+     "dq_sonnet": 25.925925925925927,
+     "n": 27
+    }
+   },
+   "judge": {
+    "date_interval_math": {
+     "dc_opus_usd": 0.005956869230769231,
+     "dc_sonnet_usd": 0.0023678846153846154,
+     "dq_opus": 3.7888461538461535,
+     "dq_sonnet": 6.154615384615385,
+     "n": 13
+    },
+    "entity_fact_lookup": {
+     "dc_opus_usd": 0.005700511111111112,
+     "dc_sonnet_usd": 0.002023111111111111,
+     "dq_opus": -2.3674999999999997,
+     "dq_sonnet": 6.942222222222223,
+     "n": 18
+    },
+    "football_stat_calc": {
+     "dc_opus_usd": 0.005722272602739727,
+     "dc_sonnet_usd": 0.0022835328767123286,
+     "dq_opus": 12.51554794520548,
+     "dq_sonnet": 9.270890410958904,
+     "n": 73
+    },
+    "numeric_difference_math": {
+     "dc_opus_usd": 0.005024057894736842,
+     "dc_sonnet_usd": 0.0018819947368421052,
+     "dq_opus": 11.087631578947368,
+     "dq_sonnet": 2.7131578947368418,
+     "n": 19
+    },
+    "pick_between_options": {
+     "dc_opus_usd": 0.005802077777777778,
+     "dc_sonnet_usd": 0.0022083,
+     "dq_opus": 11.662777777777778,
+     "dq_sonnet": 12.78111111111111,
+     "n": 27
+    }
+   }
+  },
+  "dev_records_sha256": {
+   "judge_v3": "86883735d32201ba97dac3a0bfc720b5a78ed6ce763228f5490c8ea3be367762",
+   "luna": "7a9c492266a7c8c540c098a93dc2068c151f661404681042392bc8f0757d01c6",
+   "opus": "b27f00d5213e9ba6376c0e3d582e63f7dca3c0210ed5015033e1350a9fa6ce41",
+   "sonnet": "6418d6838baefdcea1916787c7577865501a45e7c478e855a39ab8835c96414e"
+  },
+  "heldout_used": false,
+  "judge_rubric_sha256": "a1587573e2ee26b091ecb0d2c29f931f3770eb668a96231425dc3a34610ce8c3",
+  "lambda_usd_per_1000_answers_per_point": {
+   "L50": 1.0,
+   "L60": 1.2589254117941675,
+   "L70": 2.5118864315095824,
+   "L80": 5.011872336272725,
+   "L86": null
+  },
+  "pre_registration": "ROUTER-V3.md",
+  "routers": {
+   "gold": {
+    "L50": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "opus",
+      "football_stat_calc": "sonnet",
+      "numeric_difference_math": "sonnet",
+      "pick_between_options": "sonnet"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "opus",
+      "football_stat_calc": "sonnet",
+      "numeric_difference_math": "sonnet",
+      "pick_between_options": "sonnet"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "opus",
+      "football_stat_calc": "sonnet",
+      "numeric_difference_math": "sonnet",
+      "pick_between_options": "sonnet"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "opus",
+      "football_stat_calc": "sonnet",
+      "numeric_difference_math": "sonnet",
+      "pick_between_options": "sonnet"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "opus",
+      "football_stat_calc": "sonnet",
+      "numeric_difference_math": "sonnet",
+      "pick_between_options": "sonnet"
+     }
+    }
+   },
+   "judge": {
+    "L50": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "sonnet",
+      "football_stat_calc": "sonnet",
+      "numeric_difference_math": "opus",
+      "pick_between_options": "sonnet"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "sonnet",
+      "football_stat_calc": "opus",
+      "numeric_difference_math": "opus",
+      "pick_between_options": "sonnet"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "sonnet",
+      "football_stat_calc": "opus",
+      "numeric_difference_math": "opus",
+      "pick_between_options": "sonnet"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "sonnet",
+      "football_stat_calc": "opus",
+      "numeric_difference_math": "opus",
+      "pick_between_options": "sonnet"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "date_interval_math": "sonnet",
+      "entity_fact_lookup": "sonnet",
+      "football_stat_calc": "opus",
+      "numeric_difference_math": "opus",
+      "pick_between_options": "sonnet"
+     }
+    }
+   }
+  },
+  "rule": "argmax_m dq_m - 1000*dc_m/lambda; Luna (0,0); ties -> cheaper; <5 dev items -> dataset-level choice; label outside policy -> opus",
+  "v2_router_sha256": "e0b2aac9f08afe0913bf5a962b04d0b8aa770370ec46b7396d91488ec94a5124"
+ },
+ "router_config_sha256": "1e74def57178cfdb52751d36a7a0321727b87ea3c9775ec7b6bbb2f532e0a1e2"
+}

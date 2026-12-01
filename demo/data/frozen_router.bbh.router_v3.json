@@ -1,0 +1,214 @@
+{
+ "_label": "FROZEN BIG-Bench Hard router v3 (\u03bb rule over Luna/Sonnet/Opus), before any v3 held-out read.",
+ "frozen_at": "2026-11-16T21:22:24+0100",
+ "router": {
+  "categories_from": "v2 frozen criteria round 1",
+  "cells": {
+   "luna": "gpt-6-luna:none",
+   "opus": "opus-5.5:medium",
+   "sonnet": "sonnet-5.5:medium"
+  },
+  "dataset": "bbh",
+  "dev_evidence": {
+   "gold": {
+    "arithmetic_and_schedules": {
+     "dc_opus_usd": 0.0042606125,
+     "dc_sonnet_usd": 0.0013803125,
+     "dq_opus": 12.5,
+     "dq_sonnet": 12.5,
+     "n": 8
+    },
+    "bracket_and_sorting": {
+     "dc_opus_usd": 0.00613314347826087,
+     "dc_sonnet_usd": 0.0021837695652173915,
+     "dq_opus": 47.82608695652174,
+     "dq_sonnet": 43.47826086956522,
+     "n": 23
+    },
+    "language_judgment": {
+     "dc_opus_usd": 0.005725305405405405,
+     "dc_sonnet_usd": 0.0019658135135135137,
+     "dq_opus": 16.216216216216218,
+     "dq_sonnet": 5.405405405405405,
+     "n": 37
+    },
+    "ordering_and_table_logic": {
+     "dc_opus_usd": 0.006609064,
+     "dc_sonnet_usd": 0.002389128,
+     "dq_opus": 18.0,
+     "dq_sonnet": 18.0,
+     "n": 50
+    },
+    "state_tracking_swaps": {
+     "dc_opus_usd": 0.00679181875,
+     "dc_sonnet_usd": 0.00229198125,
+     "dq_opus": 31.25,
+     "dq_sonnet": 31.25,
+     "n": 32
+    }
+   },
+   "judge": {
+    "arithmetic_and_schedules": {
+     "dc_opus_usd": 0.0042606125,
+     "dc_sonnet_usd": 0.0013803125,
+     "dq_opus": 13.26,
+     "dq_sonnet": 0.5900000000000007,
+     "n": 8
+    },
+    "bracket_and_sorting": {
+     "dc_opus_usd": 0.00613314347826087,
+     "dc_sonnet_usd": 0.0021837695652173915,
+     "dq_opus": 17.65326086956522,
+     "dq_sonnet": 14.637608695652174,
+     "n": 23
+    },
+    "language_judgment": {
+     "dc_opus_usd": 0.005725305405405405,
+     "dc_sonnet_usd": 0.0019658135135135137,
+     "dq_opus": 15.624594594594594,
+     "dq_sonnet": 16.507297297297296,
+     "n": 37
+    },
+    "ordering_and_table_logic": {
+     "dc_opus_usd": 0.006609064,
+     "dc_sonnet_usd": 0.002389128,
+     "dq_opus": 10.5808,
+     "dq_sonnet": 14.6792,
+     "n": 50
+    },
+    "state_tracking_swaps": {
+     "dc_opus_usd": 0.00679181875,
+     "dc_sonnet_usd": 0.00229198125,
+     "dq_opus": 21.6315625,
+     "dq_sonnet": 24.248281249999998,
+     "n": 32
+    }
+   }
+  },
+  "dev_records_sha256": {
+   "judge_v3": "2d824f572890d4e62c445c556c4f4dcde7a2ab5c122142ff848f800537fc9b53",
+   "luna": "d13073597d2868f5295b00ddfbbc5acee9e4e7119817c7cdec5e7c09d6a4f490",
+   "opus": "4a812ca7d0725fc022560dc30eb050c10c2215303b9aff6b7198cffd369df9ba",
+   "sonnet": "945dcc8e249fb43759b1eb7dda50b1ffd6a4f260e7e477756c6d5094721ba7ab"
+  },
+  "heldout_used": false,
+  "judge_rubric_sha256": "a1587573e2ee26b091ecb0d2c29f931f3770eb668a96231425dc3a34610ce8c3",
+  "lambda_usd_per_1000_answers_per_point": {
+   "L50": 1.0,
+   "L60": 1.2589254117941675,
+   "L70": 2.5118864315095824,
+   "L80": 5.011872336272725,
+   "L86": null
+  },
+  "pre_registration": "ROUTER-V3.md",
+  "routers": {
+   "gold": {
+    "L50": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "arithmetic_and_schedules": "sonnet",
+      "bracket_and_sorting": "opus",
+      "language_judgment": "opus",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "arithmetic_and_schedules": "sonnet",
+      "bracket_and_sorting": "opus",
+      "language_judgment": "opus",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "arithmetic_and_schedules": "sonnet",
+      "bracket_and_sorting": "opus",
+      "language_judgment": "opus",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "arithmetic_and_schedules": "sonnet",
+      "bracket_and_sorting": "opus",
+      "language_judgment": "opus",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "arithmetic_and_schedules": "sonnet",
+      "bracket_and_sorting": "opus",
+      "language_judgment": "opus",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    }
+   },
+   "judge": {
+    "L50": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "arithmetic_and_schedules": "opus",
+      "bracket_and_sorting": "sonnet",
+      "language_judgment": "sonnet",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "arithmetic_and_schedules": "opus",
+      "bracket_and_sorting": "sonnet",
+      "language_judgment": "sonnet",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "arithmetic_and_schedules": "opus",
+      "bracket_and_sorting": "opus",
+      "language_judgment": "sonnet",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "arithmetic_and_schedules": "opus",
+      "bracket_and_sorting": "opus",
+      "language_judgment": "sonnet",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "arithmetic_and_schedules": "opus",
+      "bracket_and_sorting": "opus",
+      "language_judgment": "sonnet",
+      "ordering_and_table_logic": "sonnet",
+      "state_tracking_swaps": "sonnet"
+     }
+    }
+   }
+  },
+  "rule": "argmax_m dq_m - 1000*dc_m/lambda; Luna (0,0); ties -> cheaper; <5 dev items -> dataset-level choice; label outside policy -> opus",
+  "v2_router_sha256": "d39ebd12cca5133d654e4996e5bf95d5a6dd9664491190ee1751401fa5bfd92d"
+ },
+ "router_config_sha256": "ddde6b14d1579edd1c2d43992bb0ce049893a73ba3956b5160e455868ce23eba"
+}

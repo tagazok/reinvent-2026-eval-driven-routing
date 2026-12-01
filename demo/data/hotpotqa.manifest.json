@@ -1,0 +1,66 @@
+{
+ "config": "distractor",
+ "dataset": "hotpotqa/hotpot_qa",
+ "dev": {
+  "by_subset": {
+   "bridge": 32,
+   "comparison": 8
+  },
+  "ids_sha256": "d16973f8aed4a6e45161a580a52b532e58da0f4139a789d19badaac380a99fe9",
+  "n": 40,
+  "sha256": "6f4f67e716c0b7a59f7039c29ade3c8f21b55dc466bcb58f875912b5f11d32a8"
+ },
+ "dev_source_splits": [
+  "train (level=hard)"
+ ],
+ "heldout": {
+  "by_subset": {
+   "bridge": 240,
+   "comparison": 60
+  },
+  "ids_sha256": "5598b9d28c9590e178a9004ae37f6cecd04ad3957114d50f9c2f49e061588917",
+  "n": 300,
+  "sha256": "2fec32f9e04d005004334fc80439b4c8e62073d82b270e3cca40ba69639fe277"
+ },
+ "heldout_source_splits": [
+  "validation"
+ ],
+ "judge": false,
+ "license": "CC-BY-SA-4.0",
+ "metric": "hotpot_f1>=0.8",
+ "overlap": {
+  "dev_internal_id_dupes": 0,
+  "dev_source_id_dupes": 0,
+  "gold_title_pair_overlap": 0,
+  "heldout_internal_id_dupes": 0,
+  "heldout_source_id_dupes": 0,
+  "prompt_norm": 0,
+  "question_norm_overlap": 0,
+  "source_id": 0
+ },
+ "revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+ "seed": 20261116,
+ "sizes": {
+  "dev": 40,
+  "heldout": 300
+ },
+ "sources": {
+  "train-00000-of-00002.parquet": {
+   "sha256": "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68",
+   "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/train-00000-of-00002.parquet"
+  },
+  "train-00001-of-00002.parquet": {
+   "sha256": "713661628434fbb19fff7392e2e321e4ed107e3c7c7784d0690946e5f722763f",
+   "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/train-00001-of-00002.parquet"
+  },
+  "validation-00000-of-00001.parquet": {
+   "sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+   "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/validation-00000-of-00001.parquet"
+  }
+ },
+ "stratified_by": "type, proportional to validation counts",
+ "validation_type_counts": {
+  "bridge": 5918,
+  "comparison": 1487
+ }
+}

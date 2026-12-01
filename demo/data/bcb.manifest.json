@@ -1,0 +1,96 @@
+{
+ "dataset": "bigcode/bigcodebench",
+ "dataset_hard": "bigcode/bigcodebench-hard",
+ "dev": {
+  "by_subset": {
+   "hard": 20,
+   "other": 20
+  },
+  "distinct_libs": 44,
+  "ids_sha256": "28b7a1785e47ba6f12ec4624da14e6dbe7e6708ba7ddb05070a500685cb42eec",
+  "n": 40,
+  "sha256": "2e5610046ff85a198b13fc1e1456c467b223f2334a9b091dccee3d0f9c8ca853",
+  "top_libs": {
+   "collections": 4,
+   "csv": 3,
+   "datetime": 4,
+   "json": 3,
+   "lxml": 2,
+   "matplotlib": 9,
+   "nltk": 2,
+   "numpy": 11,
+   "os": 9,
+   "pandas": 16,
+   "pathlib": 2,
+   "random": 7,
+   "re": 3,
+   "scipy": 3,
+   "time": 3
+  }
+ },
+ "heldout": {
+  "by_subset": {
+   "hard": 100,
+   "other": 200
+  },
+  "distinct_libs": 84,
+  "ids_sha256": "836eb79d05465a36df1d3a54a99a4dd8d0961b2ead5af4423d18a0dcd6a91c7a",
+  "n": 300,
+  "sha256": "cf2a310145c51e509e00f31d58ce8d5bd6f3fc63f00006c1a3995a84f32185b0",
+  "top_libs": {
+   "collections": 29,
+   "csv": 15,
+   "datetime": 28,
+   "itertools": 21,
+   "json": 25,
+   "math": 14,
+   "matplotlib": 93,
+   "numpy": 89,
+   "os": 57,
+   "pandas": 127,
+   "random": 50,
+   "re": 39,
+   "scipy": 19,
+   "seaborn": 21,
+   "sklearn": 50
+  }
+ },
+ "instruction_prefix": "Please provide a self-contained Python script that solves the following problem in a markdown code block:",
+ "judge": false,
+ "license": "Apache-2.0",
+ "metric": "bcb_unit_tests_pass@1",
+ "overlap": {
+  "dev_internal_id_dupes": 0,
+  "dev_source_id_dupes": 0,
+  "heldout_internal_id_dupes": 0,
+  "heldout_source_id_dupes": 0,
+  "prompt_norm": 0,
+  "source_id": 0
+ },
+ "prompt_source_commit": "09dd993f46c3fbf3a799465bb96d524edcb0b199",
+ "revision": "b74c0d0bf70d2c0bc459be537895cca163007f1a",
+ "revision_hard": "298d2cc7b96612e15e47313c3603ee124cee0c1f",
+ "seed": 20261116,
+ "sizes": {
+  "hard": {
+   "dev": 20,
+   "heldout": 100
+  },
+  "other": {
+   "dev": 20,
+   "heldout": 200
+  }
+ },
+ "sources": {
+  "full_v0.1.4.parquet": {
+   "sha256": "d9a4965821c9507ebdfb551c288656b2d5fe553234f5183044333ca8a4018267",
+   "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/b74c0d0bf70d2c0bc459be537895cca163007f1a/data/v0.1.4-00000-of-00001.parquet"
+  },
+  "hard_v0.1.4.parquet": {
+   "sha256": "73a4270b43feb81abefad7bb1b592937c768ea45c3263bedc1cabd30a9a6ce79",
+   "url": "https://huggingface.co/datasets/bigcode/bigcodebench-hard/resolve/298d2cc7b96612e15e47313c3603ee124cee0c1f/data/v0.1.4-00000-of-00001.parquet"
+  }
+ },
+ "variant": "instruct",
+ "version_split": "v0.1.4"
+}

@@ -1,0 +1,78 @@
+{
+ "check_max_tokens": 1200,
+ "check_model": {
+  "id": "deepseek.v3.2",
+  "in": 0.62,
+  "label": "DeepSeek V3.2",
+  "name": "deepseek",
+  "out": 1.85
+ },
+ "check_prompt_sha256": "12cf0016b008cf5a28d1815a8320477b7d0207938e2d7c2f4a617b34e4ca56b1",
+ "checker_selection": {
+  "candidates": [
+   "deepseek",
+   "qwen-next",
+   "qwen235"
+  ],
+  "rule": "meets_rule, then lowest usd_per_item, ties within $0.000001 to higher AUROC; dev150 only",
+  "selected": "deepseek",
+  "why": "meets the rule at the lowest pooled dev cost per item"
+ },
+ "design": "docs/DESIGN-eval-driven-cascade.md",
+ "dev": {
+  "always_sonnet_accuracy": 0.8592592592592593,
+  "chosen": {
+   "accuracy": 0.8592592592592593,
+   "meets_rule": true,
+   "tau1": 0.9,
+   "tau2": 0.95,
+   "to_opus": 226,
+   "to_sonnet": 490,
+   "usd_per_item": 0.00393606715555555
+  },
+  "n": 1350
+ },
+ "router": "cascade",
+ "router_config_sha256": "ebdfb9faa9dd67188ff34c275ed26a1f42c140d95abc4340d109c5284fc39246",
+ "rule": "lowest pooled dev150 cost per item with pooled dev cascade accuracy >= pooled dev always-Sonnet accuracy; ties go to the higher tau (design \u00a71.4)",
+ "structural_rules": "v1: escalate without a check if the answer is empty or stopped at max_tokens",
+ "tau1": 0.9,
+ "tau2": 0.95,
+ "tier_request_shapes": {
+  "gpt-6-luna:none": [
+   {
+    "maxTokens": 1500
+   },
+   {
+    "reasoning": {
+     "effort": "none"
+    }
+   }
+  ],
+  "opus-5.5:medium": [
+   {
+    "maxTokens": 6000
+   },
+   {
+    "output_config": {
+     "effort": "medium"
+    }
+   }
+  ],
+  "sonnet-5.5:medium": [
+   {
+    "maxTokens": 6000
+   },
+   {
+    "output_config": {
+     "effort": "medium"
+    }
+   }
+  ]
+ },
+ "tiers": [
+  "gpt-6-luna:none",
+  "sonnet-5.5:medium",
+  "opus-5.5:medium"
+ ]
+}

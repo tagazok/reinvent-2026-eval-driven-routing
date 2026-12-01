@@ -1,0 +1,60 @@
+{
+ "config": "plus",
+ "dataset": "clinc/clinc_oos",
+ "dev": {
+  "by_subset": {
+   "in_scope": 33,
+   "oos": 7
+  },
+  "ids_sha256": "243abcc7e4d95081b676dc87e0bc2f4326ed0eac7a49dd7812f29c54a246ed80",
+  "n": 40,
+  "n_subsets": 2,
+  "sha256": "bb6acf042f9859438dd3dbffc309c5e27539677fd749b6271d4d898d0e1c9506"
+ },
+ "dev_source_splits": [
+  "validation"
+ ],
+ "heldout": {
+  "by_subset": {
+   "in_scope": 245,
+   "oos": 55
+  },
+  "ids_sha256": "670c519e90fd4646770323689bb907211289fd8677a94a537a39adbd7ef337df",
+  "n": 300,
+  "n_subsets": 2,
+  "sha256": "e4ab1ab55fc23e00aa8245d6c02918d35dc5653f9a8004e47b8d21a6e32548bf"
+ },
+ "heldout_source_splits": [
+  "test"
+ ],
+ "judge": false,
+ "license": "CC-BY-3.0",
+ "metric": "intent_exact_match",
+ "n_intents": 151,
+ "overlap": {
+  "dev_internal_id_dupes": 0,
+  "dev_source_id_dupes": 0,
+  "heldout_internal_id_dupes": 0,
+  "heldout_source_id_dupes": 0,
+  "prompt_norm": 0,
+  "source_id": 0,
+  "text_norm_overlap": 0
+ },
+ "revision": "155b9c710419136e17307b80d0a13e68cd46b4ec",
+ "seed": 20261116,
+ "sizes": {
+  "dev": 40,
+  "heldout": 300
+ },
+ "sources": {
+  "plus/test-00000-of-00001.parquet": {
+   "sha256": "3e60e45b25bf86543aa5df8ba4fcc674114164e6184f0197690648c2908d0102",
+   "url": "https://huggingface.co/datasets/clinc/clinc_oos/resolve/155b9c710419136e17307b80d0a13e68cd46b4ec/plus/test-00000-of-00001.parquet"
+  },
+  "plus/validation-00000-of-00001.parquet": {
+   "sha256": "fbd545b46c611c4a7ba4b48cae6c7f09bb5b59f33ff56206ad1cd366c85cdfaa",
+   "url": "https://huggingface.co/datasets/clinc/clinc_oos/resolve/155b9c710419136e17307b80d0a13e68cd46b4ec/plus/validation-00000-of-00001.parquet"
+  }
+ },
+ "stratified_by": "in_scope/oos proportional to test"
+}

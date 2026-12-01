@@ -1,0 +1,63 @@
+{
+ "checkers": {
+  "deepseek": {
+   "always_sonnet_accuracy": 0.8592592592592593,
+   "auroc": 0.7153004368331063,
+   "catch_rate": 0.5817843866171004,
+   "checks": 2697,
+   "dev_accuracy": 0.8592592592592593,
+   "false_escalation_rate": 0.22603056970819824,
+   "meets_rule": true,
+   "model": {
+    "id": "deepseek.v3.2",
+    "in": 0.62,
+    "label": "DeepSeek V3.2",
+    "name": "deepseek",
+    "out": 1.85
+   },
+   "p50_check_ms": 621.9,
+   "parse_fail": 0,
+   "right_escalated": 488,
+   "right_released": 1671,
+   "tau1": 0.9,
+   "tau2": 0.95,
+   "to_opus": 226,
+   "to_sonnet": 490,
+   "usd_per_check": 0.0003084924137931034,
+   "usd_per_item": 0.00393606715555555,
+   "wrong_caught": 313,
+   "wrong_missed": 225
+  },
+  "qwen-next": {
+   "always_sonnet_accuracy": 0.8592592592592593,
+   "auroc": 0.6726674541256364,
+   "catch_rate": 0.26022304832713755,
+   "checks": 2697,
+   "dev_accuracy": 0.7955555555555556,
+   "false_escalation_rate": 0.06067623899953682,
+   "meets_rule": false,
+   "model": {
+    "id": "qwen.qwen3-next-80b-a3b",
+    "in": 0.15,
+    "label": "Qwen3-Next 80B A3B",
+    "name": "qwen-next",
+    "out": 1.2
+   },
+   "p50_check_ms": 472.4,
+   "parse_fail": 0,
+   "right_escalated": 131,
+   "right_released": 2028,
+   "tau1": 0.95,
+   "tau2": 0.95,
+   "to_opus": 54,
+   "to_sonnet": 160,
+   "usd_per_check": 8.475222469410455e-05,
+   "usd_per_item": 0.0011944204814814837,
+   "wrong_caught": 140,
+   "wrong_missed": 398
+  }
+ },
+ "rule": "meets_rule, then lowest usd_per_item, ties within $0.000001 to higher AUROC; dev150 only",
+ "selected": "deepseek",
+ "why": "meets the rule at the lowest pooled dev cost per item"
+}

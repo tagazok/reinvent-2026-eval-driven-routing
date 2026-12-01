@@ -1,0 +1,53 @@
+{
+ "by_category_outcomes": {
+  "date_or_number": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 20,
+   "CHEAP_FAIL_STRONG_PASS": 4,
+   "CHEAP_PASS_STRONG_FAIL": 1
+  },
+  "negated_or_contrary": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 4,
+   "CHEAP_FAIL_STRONG_PASS": 2,
+   "CHEAP_PASS_STRONG_FAIL": 1
+  },
+  "reasoning_or_open": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 2,
+   "CHEAP_FAIL_STRONG_PASS": 3
+  },
+  "simple_entity_lookup": {
+   "BOTH_FAIL": 11,
+   "BOTH_PASS": 76,
+   "CHEAP_FAIL_STRONG_PASS": 21,
+   "CHEAP_PASS_STRONG_FAIL": 2
+  }
+ },
+ "cheap_fail_strong_pass": 30,
+ "cheap_fail_strong_pass_to_opus": 28,
+ "checks_failed": [
+  "(a) one category holds 73% of dev items"
+ ],
+ "dataset": "squad",
+ "dev_luna": 0.7066666666666667,
+ "dev_opus": 0.88,
+ "dev_opus_minus_luna_pp": 17.333333333333336,
+ "dev_routed_fit": 0.8733333333333333,
+ "dev_share_to_opus": 0.9466666666666667,
+ "label_counts": {
+  "date_or_number": 26,
+  "negated_or_contrary": 8,
+  "reasoning_or_open": 6,
+  "simple_entity_lookup": 110
+ },
+ "n_dev_scored": 150,
+ "passes_checks": false,
+ "policy": {
+  "date_or_number": "Opus 24 vs Luna 21 of 26; margin 1 -> strong",
+  "negated_or_contrary": "Opus 6 vs Luna 5 of 8; margin 1 -> cheap",
+  "reasoning_or_open": "Opus 5 vs Luna 2 of 6; margin 1 -> strong",
+  "simple_entity_lookup": "Opus 97 vs Luna 78 of 110; margin 5 -> strong"
+ },
+ "round": 2
+}

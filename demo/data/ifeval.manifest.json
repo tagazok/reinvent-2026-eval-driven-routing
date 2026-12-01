@@ -1,0 +1,75 @@
+{
+ "dataset": "google/IFEval",
+ "dev": {
+  "by_n_instructions": {
+   "1": 29,
+   "2": 8,
+   "3": 3
+  },
+  "by_subset": {
+   "change_case": 5,
+   "combination": 4,
+   "detectable_content": 2,
+   "detectable_format": 8,
+   "keywords": 6,
+   "language": 2,
+   "length_constraints": 6,
+   "punctuation": 3,
+   "startend": 4
+  },
+  "distinct_instruction_ids": 19,
+  "ids_sha256": "c706a3b5c3d3e14cc0ffe1cfa12bc229f1d0326f74dba759593ffb2555fc41d2",
+  "n": 40,
+  "n_instructions_total": 54,
+  "sha256": "7eac42ab28482f2aa161d8e483a86868d0ef294ef977cbee5ac6b8900359eb00"
+ },
+ "heldout": {
+  "by_n_instructions": {
+   "1": 172,
+   "2": 98,
+   "3": 30
+  },
+  "by_subset": {
+   "change_case": 36,
+   "combination": 32,
+   "detectable_content": 19,
+   "detectable_format": 63,
+   "keywords": 49,
+   "language": 11,
+   "length_constraints": 43,
+   "punctuation": 19,
+   "startend": 28
+  },
+  "distinct_instruction_ids": 25,
+  "ids_sha256": "b4f7c125ccad265694e07d68e6b4e251d85414fff8ff657f726fd8bdfcb7ea64",
+  "n": 300,
+  "n_instructions_total": 458,
+  "sha256": "94af4bc7329b16149ce0073d7e8ad585abb18af226aeae986fd22a10af1f5c83"
+ },
+ "judge": false,
+ "license": "Apache-2.0",
+ "metric": "ifeval_prompt_strict",
+ "n_source": 541,
+ "overlap": {
+  "dev_internal_id_dupes": 0,
+  "dev_source_id_dupes": 0,
+  "heldout_internal_id_dupes": 0,
+  "heldout_source_id_dupes": 0,
+  "prompt_norm": 0,
+  "source_id": 0
+ },
+ "revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+ "seed": 20261116,
+ "sizes": {
+  "dev": 40,
+  "heldout": 300,
+  "unused": 201
+ },
+ "sources": {
+  "ifeval_input_data.jsonl": {
+   "sha256": "6a85310ca8ce15eff755aa08a3a4ff931c7e273e7515ebb3c492ea85fd8288f2",
+   "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/ifeval_input_data.jsonl"
+  }
+ },
+ "stratified_by": "group of the first instruction id (proportional, largest remainder)"
+}

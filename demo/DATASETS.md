@@ -39,7 +39,7 @@ All files come from the Hugging Face Hub at a **pinned commit**. Each file is ch
 | GSM8K | `openai/gsm8k` config `main` @ `740312add88f781978c0658806c59bc2815b9866` | test (1,319) / train (7,473) | **MIT** (Hub card; LICENSE in openai/grade-school-math is MIT, © 2021 OpenAI) | Cobbe et al., *Training Verifiers to Solve Math Word Problems*, 2021 |
 | CUAD v1 | `theatticusproject/cuad-qa`, Hub parquet conversion `refs/convert/parquet` @ `d9c4ee0250ae2eb97bdb5b50773ab14ea62d0631` (of main @ `6d9a118f…`) | test (4,182 QA rows, 102 contracts) / train (22,450 rows, 408 contracts) = the official CUAD `test.json` / `train_separate_questions.json` split | **CC BY 4.0** (Hub card, loader `_LICENSE`, Zenodo record 10.5281/zenodo.4595826) | Hendrycks et al., *CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review*, NeurIPS 2021 |
 
-Attribution: the derived JSONL files contain text from these datasets, under their licences above. CC BY needs attribution, and this table is it. CC BY 3.0 (CLINC150) and CC BY 4.0 both allow redistribution with attribution. Changes we made: we sampled the items, put them in our own prompt template, and cut the CUAD contracts into excerpts. No LIDIA/MESA, Delta Kai or Radixia data is used. The local workshop copy `/workspace/codemotion-cuad` is not used: it has no official split, and its `gold/` fields are our own drafts.
+Attribution: the derived JSONL files contain text from these datasets, under their licences above. CC BY needs attribution, and this table is it. CC BY 3.0 (CLINC150) and CC BY 4.0 both allow redistribution with attribution. Changes we made: we sampled the items, put them in our own prompt template, and cut the CUAD contracts into excerpts. No LIDIA/MESA, Delta Kai or Radixia data is used. A separate local workshop copy of CUAD is not used: it has no official split, and its `gold/` fields are our own drafts.
 
 ## Seed, split rule, overlap checks
 
@@ -52,8 +52,8 @@ Attribution: the derived JSONL files contain text from these datasets, under the
 
 - **GSM8K contamination risk (high).** The GSM8K test set has been public since 2021 and is widely used in training and evaluation. Modern models (Nova, Claude, the GPT judge) may have seen the problems or their solutions. Its pass rates are probably **optimistic**. Read GSM8K as "can the cheap model do multi-step arithmetic at all", not as a clean generalization number. Mitigations if it matters: perturbed variants (e.g. GSM-Symbolic-style number swaps) or a private reasoning slice. `--gsm8k 0` drops it.
 - Banking77, CLINC150 and CUAD are public too and may be partly memorized. That matters less here because their labels are intents/spans, not answers.
-- **Domain shift.** Banking77 is retail banking, not the demo's retail store. Held-out rows carry `domain`, and `models.ask` uses `config.json` → `system_prompt_by_domain.banking` for them (DRAFT, (proposed, pending Luca)). The stage demo prompts are unchanged.
-- **References are labels, not answers** for Banking77 (intent) and CLINC150 (out-of-scope). The judge checks that the answer serves the labelled intent / handles out-of-scope safely, using the new DRAFT rubrics `faq_banking`, `out_of_scope`, `reasoning_numeric`, `extraction_cuad` in `models.py`. Validate them on dev first (`judge_agreement.py`).
+- **Domain shift.** Banking77 is retail banking, not the demo's retail store. Mixed-set rows carry `domain`, and `models.ask` uses `config.json` → `system_prompt_by_domain.banking` for them (DRAFT, proposed, pending Luca). The nine-dataset Banking77 run does not read that prompt: `ds_run.py` sends `generic_matrix.system_prompt`, and pass/fail is `intent_exact_match`. The stage demo prompts are unchanged.
+- **References are labels, not answers** for the mixed Banking77 and CLINC150 rows. Plan D's Opus judge uses `faq_banking`, `out_of_scope`, `reasoning_numeric`, and `extraction_cuad` in `models.py`. Those four stay DRAFT. `judge_agreement.py` only scores constructed CUAD candidates (`data/judge_agreement.dev_calib_v1.json`, agreement 1.0, n=100). That file is not a pass rule for the other three, and it is not the frozen v3 Decider rubric (`data/judge_rubric.v3.json`). Nine-dataset held-out pass/fail is `scorers_ds.score_row`.
 - **CUAD output length.** Some reference clauses are long (up to ~2,800 characters). With `max_tokens: 400` a few extraction answers will be truncated and fail. (proposed, pending Luca) Raise `max_tokens` for the held-out run, or accept and report it.
 
 ## Configurable builder options
@@ -78,14 +78,14 @@ Attribution: the derived JSONL files contain text from these datasets, under the
 cd demo
 uv run --group data python data/build_heldout.py --check      # verify the committed sets (downloads ~14 MB once)
 uv run --group dev pytest -q tests                            # dataset, sizing, bootstrap, judge-agreement tests
-uv run python sizing.py --set heldout                         # 95% CI half-width per slice for this n
-uv run python benchmark.py --set heldout --estimate           # call count + cost estimate, no calls
+uv run python -m routing_demo.core.sizing --set heldout                         # 95% CI half-width per slice for this n
+uv run python -m routing_demo.harness.benchmark --set heldout --estimate           # call count + cost estimate, no calls
 
 # order of the real run (PAID / local model):
-uv run python judge_agreement.py                    # 1. judge vs CUAD on 50 dev items: 100 judge calls
-./decider.sh start && uv run python calibrate.py --set dev     # 2. T from dev: 360 local Decider calls, 0 Bedrock
-uv run python benchmark.py --set heldout            # 3. 1,350 x 2 eval tiers (Nova Micro, Opus 5.5) = 2,700 Bedrock + 2,700 judge calls
-uv run python calibrate.py --evaluate heldout       # 4. router on held-out with the FROZEN dev T: 1,350 local calls
-uv run python bootstrap.py --set heldout --tier large          # clustered CIs (no calls)
-uv run python bootstrap.py --set heldout --routed --vs large
+uv run python -m routing_demo.harness.judge_agreement                    # 1. judge vs CUAD on 50 dev items: 100 judge calls
+./decider.sh start && uv run python -m routing_demo.harness.calibrate --set dev     # 2. T from dev: 360 local Decider calls, 0 Bedrock
+uv run python -m routing_demo.harness.benchmark --set heldout            # 3. 1,350 x 2 eval tiers (Nova Micro, Opus 5.5) = 2,700 Bedrock + 2,700 judge calls
+uv run python -m routing_demo.harness.calibrate --evaluate heldout       # 4. router on held-out with the FROZEN dev T: 1,350 local calls
+uv run python -m routing_demo.core.bootstrap --set heldout --tier large          # clustered CIs (no calls)
+uv run python -m routing_demo.core.bootstrap --set heldout --routed --vs large
 ```

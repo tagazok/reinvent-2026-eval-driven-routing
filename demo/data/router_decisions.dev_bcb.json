@@ -1,0 +1,522 @@
+{
+ "dbcb-hard-0001": {
+  "conf": 0.9657,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 400.2,
+  "pred": "file_system_ops",
+  "probs": {
+   "data_plotting": 0.004,
+   "dataframe_processing": 0.0046,
+   "file_system_ops": 0.9726,
+   "network_and_services": 0.0139,
+   "text_and_algorithms": 0.005
+  }
+ },
+ "dbcb-hard-0002": {
+  "conf": 0.8654,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 499.7,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.0883,
+   "dataframe_processing": 0.8923,
+   "file_system_ops": 0.0045,
+   "network_and_services": 0.0037,
+   "text_and_algorithms": 0.0112
+  }
+ },
+ "dbcb-hard-0003": {
+  "conf": 0.8856,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 599.4,
+  "pred": "data_plotting",
+  "probs": {
+   "data_plotting": 0.9085,
+   "dataframe_processing": 0.0599,
+   "file_system_ops": 0.0027,
+   "network_and_services": 0.0021,
+   "text_and_algorithms": 0.0267
+  }
+ },
+ "dbcb-hard-0004": {
+  "conf": 0.8995,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 633.2,
+  "pred": "file_system_ops",
+  "probs": {
+   "data_plotting": 0.0044,
+   "dataframe_processing": 0.0178,
+   "file_system_ops": 0.9196,
+   "network_and_services": 0.0042,
+   "text_and_algorithms": 0.054
+  }
+ },
+ "dbcb-hard-0005": {
+  "conf": 0.8814,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 768.9,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.0618,
+   "dataframe_processing": 0.9051,
+   "file_system_ops": 0.0079,
+   "network_and_services": 0.0058,
+   "text_and_algorithms": 0.0194
+  }
+ },
+ "dbcb-hard-0006": {
+  "conf": 0.9805,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 680.5,
+  "pred": "data_plotting",
+  "probs": {
+   "data_plotting": 0.9844,
+   "dataframe_processing": 0.0087,
+   "file_system_ops": 0.0019,
+   "network_and_services": 0.0018,
+   "text_and_algorithms": 0.0032
+  }
+ },
+ "dbcb-hard-0007": {
+  "conf": 0.8374,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 655.6,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.0998,
+   "dataframe_processing": 0.8699,
+   "file_system_ops": 0.0074,
+   "network_and_services": 0.0064,
+   "text_and_algorithms": 0.0165
+  }
+ },
+ "dbcb-hard-0008": {
+  "conf": 0.6388,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 583.6,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.2713,
+   "dataframe_processing": 0.711,
+   "file_system_ops": 0.0042,
+   "network_and_services": 0.0031,
+   "text_and_algorithms": 0.0104
+  }
+ },
+ "dbcb-hard-0009": {
+  "conf": 0.359,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 577.1,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.2714,
+   "dataframe_processing": 0.4872,
+   "file_system_ops": 0.2199,
+   "network_and_services": 0.0084,
+   "text_and_algorithms": 0.0131
+  }
+ },
+ "dbcb-hard-0010": {
+  "conf": 0.9781,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 535.3,
+  "pred": "data_plotting",
+  "probs": {
+   "data_plotting": 0.9825,
+   "dataframe_processing": 0.0053,
+   "file_system_ops": 0.002,
+   "network_and_services": 0.0017,
+   "text_and_algorithms": 0.0085
+  }
+ },
+ "dbcb-hard-0011": {
+  "conf": 0.978,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 537.7,
+  "pred": "text_and_algorithms",
+  "probs": {
+   "data_plotting": 0.0063,
+   "dataframe_processing": 0.0059,
+   "file_system_ops": 0.0031,
+   "network_and_services": 0.0023,
+   "text_and_algorithms": 0.9824
+  }
+ },
+ "dbcb-hard-0012": {
+  "conf": 0.9709,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 501.6,
+  "pred": "file_system_ops",
+  "probs": {
+   "data_plotting": 0.0086,
+   "dataframe_processing": 0.0057,
+   "file_system_ops": 0.9767,
+   "network_and_services": 0.0036,
+   "text_and_algorithms": 0.0055
+  }
+ },
+ "dbcb-hard-0013": {
+  "conf": 0.988,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 578.2,
+  "pred": "file_system_ops",
+  "probs": {
+   "data_plotting": 0.0023,
+   "dataframe_processing": 0.0024,
+   "file_system_ops": 0.9904,
+   "network_and_services": 0.0023,
+   "text_and_algorithms": 0.0026
+  }
+ },
+ "dbcb-hard-0014": {
+  "conf": 0.9843,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 515.6,
+  "pred": "file_system_ops",
+  "probs": {
+   "data_plotting": 0.0024,
+   "dataframe_processing": 0.0028,
+   "file_system_ops": 0.9874,
+   "network_and_services": 0.0049,
+   "text_and_algorithms": 0.0025
+  }
+ },
+ "dbcb-hard-0015": {
+  "conf": 0.9866,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 520.9,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.0031,
+   "dataframe_processing": 0.9893,
+   "file_system_ops": 0.0016,
+   "network_and_services": 0.0012,
+   "text_and_algorithms": 0.0048
+  }
+ },
+ "dbcb-hard-0016": {
+  "conf": 0.9446,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 788.0,
+  "pred": "text_and_algorithms",
+  "probs": {
+   "data_plotting": 0.0065,
+   "dataframe_processing": 0.0265,
+   "file_system_ops": 0.0076,
+   "network_and_services": 0.0037,
+   "text_and_algorithms": 0.9557
+  }
+ },
+ "dbcb-hard-0017": {
+  "conf": 0.9469,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 703.0,
+  "pred": "network_and_services",
+  "probs": {
+   "data_plotting": 0.0028,
+   "dataframe_processing": 0.0281,
+   "file_system_ops": 0.0081,
+   "network_and_services": 0.9576,
+   "text_and_algorithms": 0.0035
+  }
+ },
+ "dbcb-hard-0018": {
+  "conf": 0.779,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 553.9,
+  "pred": "network_and_services",
+  "probs": {
+   "data_plotting": 0.0036,
+   "dataframe_processing": 0.0032,
+   "file_system_ops": 0.1661,
+   "network_and_services": 0.8232,
+   "text_and_algorithms": 0.0039
+  }
+ },
+ "dbcb-hard-0019": {
+  "conf": 0.9768,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 635.7,
+  "pred": "network_and_services",
+  "probs": {
+   "data_plotting": 0.0035,
+   "dataframe_processing": 0.0062,
+   "file_system_ops": 0.0052,
+   "network_and_services": 0.9815,
+   "text_and_algorithms": 0.0035
+  }
+ },
+ "dbcb-hard-0020": {
+  "conf": 0.9817,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 516.4,
+  "pred": "network_and_services",
+  "probs": {
+   "data_plotting": 0.0031,
+   "dataframe_processing": 0.0035,
+   "file_system_ops": 0.0029,
+   "network_and_services": 0.9854,
+   "text_and_algorithms": 0.0051
+  }
+ },
+ "dbcb-other-0001": {
+  "conf": 0.8367,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 525.2,
+  "pred": "text_and_algorithms",
+  "probs": {
+   "data_plotting": 0.0069,
+   "dataframe_processing": 0.1168,
+   "file_system_ops": 0.0033,
+   "network_and_services": 0.0036,
+   "text_and_algorithms": 0.8694
+  }
+ },
+ "dbcb-other-0002": {
+  "conf": 0.9404,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 620.7,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.032,
+   "dataframe_processing": 0.9523,
+   "file_system_ops": 0.0041,
+   "network_and_services": 0.0034,
+   "text_and_algorithms": 0.0082
+  }
+ },
+ "dbcb-other-0003": {
+  "conf": 0.9025,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 654.3,
+  "pred": "data_plotting",
+  "probs": {
+   "data_plotting": 0.922,
+   "dataframe_processing": 0.0174,
+   "file_system_ops": 0.005,
+   "network_and_services": 0.0043,
+   "text_and_algorithms": 0.0513
+  }
+ },
+ "dbcb-other-0004": {
+  "conf": 0.9831,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 531.4,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.006,
+   "dataframe_processing": 0.9865,
+   "file_system_ops": 0.0022,
+   "network_and_services": 0.0018,
+   "text_and_algorithms": 0.0036
+  }
+ },
+ "dbcb-other-0005": {
+  "conf": 0.835,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 482.3,
+  "pred": "file_system_ops",
+  "probs": {
+   "data_plotting": 0.0082,
+   "dataframe_processing": 0.0898,
+   "file_system_ops": 0.868,
+   "network_and_services": 0.0084,
+   "text_and_algorithms": 0.0255
+  }
+ },
+ "dbcb-other-0006": {
+  "conf": 0.427,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 496.7,
+  "pred": "text_and_algorithms",
+  "probs": {
+   "data_plotting": 0.1303,
+   "dataframe_processing": 0.2784,
+   "file_system_ops": 0.0282,
+   "network_and_services": 0.0215,
+   "text_and_algorithms": 0.5416
+  }
+ },
+ "dbcb-other-0007": {
+  "conf": 0.4898,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 472.2,
+  "pred": "text_and_algorithms",
+  "probs": {
+   "data_plotting": 0.0202,
+   "dataframe_processing": 0.0226,
+   "file_system_ops": 0.3317,
+   "network_and_services": 0.0337,
+   "text_and_algorithms": 0.5918
+  }
+ },
+ "dbcb-other-0008": {
+  "conf": 0.8641,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 569.9,
+  "pred": "text_and_algorithms",
+  "probs": {
+   "data_plotting": 0.0147,
+   "dataframe_processing": 0.0798,
+   "file_system_ops": 0.0081,
+   "network_and_services": 0.0061,
+   "text_and_algorithms": 0.8913
+  }
+ },
+ "dbcb-other-0009": {
+  "conf": 0.9915,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 511.8,
+  "pred": "data_plotting",
+  "probs": {
+   "data_plotting": 0.9932,
+   "dataframe_processing": 0.0023,
+   "file_system_ops": 0.0011,
+   "network_and_services": 0.001,
+   "text_and_algorithms": 0.0024
+  }
+ },
+ "dbcb-other-0010": {
+  "conf": 0.9117,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 534.1,
+  "pred": "file_system_ops",
+  "probs": {
+   "data_plotting": 0.0127,
+   "dataframe_processing": 0.0315,
+   "file_system_ops": 0.9293,
+   "network_and_services": 0.0086,
+   "text_and_algorithms": 0.0179
+  }
+ },
+ "dbcb-other-0011": {
+  "conf": 0.8107,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 560.3,
+  "pred": "file_system_ops",
+  "probs": {
+   "data_plotting": 0.0094,
+   "dataframe_processing": 0.0107,
+   "file_system_ops": 0.8486,
+   "network_and_services": 0.0076,
+   "text_and_algorithms": 0.1237
+  }
+ },
+ "dbcb-other-0012": {
+  "conf": 0.3997,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 569.0,
+  "pred": "data_plotting",
+  "probs": {
+   "data_plotting": 0.5197,
+   "dataframe_processing": 0.466,
+   "file_system_ops": 0.0032,
+   "network_and_services": 0.0024,
+   "text_and_algorithms": 0.0086
+  }
+ },
+ "dbcb-other-0013": {
+  "conf": 0.648,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 466.9,
+  "pred": "data_plotting",
+  "probs": {
+   "data_plotting": 0.7184,
+   "dataframe_processing": 0.0347,
+   "file_system_ops": 0.0038,
+   "network_and_services": 0.2358,
+   "text_and_algorithms": 0.0073
+  }
+ },
+ "dbcb-other-0014": {
+  "conf": 0.955,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 459.1,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.0078,
+   "dataframe_processing": 0.964,
+   "file_system_ops": 0.0036,
+   "network_and_services": 0.0025,
+   "text_and_algorithms": 0.0221
+  }
+ },
+ "dbcb-other-0015": {
+  "conf": 0.8723,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 450.0,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.0769,
+   "dataframe_processing": 0.8979,
+   "file_system_ops": 0.0066,
+   "network_and_services": 0.0043,
+   "text_and_algorithms": 0.0144
+  }
+ },
+ "dbcb-other-0016": {
+  "conf": 0.6,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 431.9,
+  "pred": "file_system_ops",
+  "probs": {
+   "data_plotting": 0.0172,
+   "dataframe_processing": 0.2794,
+   "file_system_ops": 0.68,
+   "network_and_services": 0.0063,
+   "text_and_algorithms": 0.0171
+  }
+ },
+ "dbcb-other-0017": {
+  "conf": 0.9699,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 533.6,
+  "pred": "text_and_algorithms",
+  "probs": {
+   "data_plotting": 0.0047,
+   "dataframe_processing": 0.0137,
+   "file_system_ops": 0.0029,
+   "network_and_services": 0.0028,
+   "text_and_algorithms": 0.9759
+  }
+ },
+ "dbcb-other-0018": {
+  "conf": 0.8967,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 475.6,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.0122,
+   "dataframe_processing": 0.9174,
+   "file_system_ops": 0.0054,
+   "network_and_services": 0.0036,
+   "text_and_algorithms": 0.0615
+  }
+ },
+ "dbcb-other-0019": {
+  "conf": 0.4267,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 500.9,
+  "pred": "dataframe_processing",
+  "probs": {
+   "data_plotting": 0.0239,
+   "dataframe_processing": 0.5414,
+   "file_system_ops": 0.4081,
+   "network_and_services": 0.012,
+   "text_and_algorithms": 0.0146
+  }
+ },
+ "dbcb-other-0020": {
+  "conf": 0.9851,
+  "criteria_sha256": "890b823a8185d5ac2d05bac76e6b2f94dbbeb647e7880c9f946d46689c68f6c1",
+  "latency_ms": 495.1,
+  "pred": "data_plotting",
+  "probs": {
+   "data_plotting": 0.988,
+   "dataframe_processing": 0.0073,
+   "file_system_ops": 0.0013,
+   "network_and_services": 0.0011,
+   "text_and_algorithms": 0.0022
+  }
+ }
+}

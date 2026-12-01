@@ -1,0 +1,11 @@
+title = "reinvent-2026-eval-driven-routing"
+
+[extend]
+useDefault = true
+
+# BigCodeBench prompts embed the public DLPtest FTP fixture (ftp_user dlpuser).
+# Held-out answer records copy that prompt. It is not a credential for this repo.
+[[allowlists]]
+description = "Public DLPtest FTP fixture inside BigCodeBench prompts and copied answers"
+regexTarget = "match"
+regexes = ['''ftp_password\s*=''']

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# The live web app: web UI in Live mode with the local Decider.     Cost: PAID, but only after you arm it in the browser
+#   (your own session spend cap, at most $25, plus the ledger budget in config.json). Starting this script spends nothing.
+# Needs: uv, AWS credentials with Bedrock access (profile typed in the page, or DEMO_AWS_PROFILE / AWS_PROFILE / key variables).
+#        Optional: the local Decider (free; ./demo/run setup installs it). It is started here if installed and not running.
+# Does, and says so line by line: checks Python and uv, chooses the environment, checks AWS with one free STS call, starts the
+#   Decider if installed (--no-decider skips that), asks which router version and parameter to open (skipped by flags or --yes),
+#   verifies the recorded data, serves http://127.0.0.1:8780 and opens it. Whether a run uses the Decider is decided per run
+#   in the page (switch "Classify with the local Decider (live)"). If the Decider is not installed, the switch is disabled.
+# Expected: the page opens in Live mode, "not armed". Nothing is billed until you arm it and press a live button.
+#   ./demo/app [--no-decider] [--port N] [--no-open] [--version v3] [--point L80] [--source gold|judge] [--yes]
+# Same as: ./demo/run web --app ...   For recorded answers ($0) use ./demo/launch-web.sh.
+set -euo pipefail
+CDPATH= cd "$(dirname "$0")"
+exec ./run web --app "$@"

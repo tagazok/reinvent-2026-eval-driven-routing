@@ -1,0 +1,2892 @@
+{
+ "dbank-0001": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.220000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 793.5,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "card_arrival"
+  },
+  "server_latency_ms": 708,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_arrival",
+  "t_start": 1794839734.8510518,
+  "text": "card_arrival\nFinal answer: card_arrival"
+ },
+ "dbank-0002": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.13e-05,
+  "has_reasoning_block": false,
+  "in": 563,
+  "latency_ms": 473.8,
+  "out": 10,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "activate_my_card"
+  },
+  "server_latency_ms": 387,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_linking",
+  "t_start": 1794839734.854294,
+  "text": "Final answer: activate_my_card"
+ },
+ "dbank-0003": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.02e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 430.7,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "card_linking"
+  },
+  "server_latency_ms": 358,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_linking",
+  "t_start": 1794839734.8528426,
+  "text": "Final answer: card_linking"
+ },
+ "dbank-0004": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.12e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 760.3,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "exchange_rate"
+  },
+  "server_latency_ms": 691,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_rate",
+  "t_start": 1794839734.8561504,
+  "text": "exchange_rate\nFinal answer: exchange_rate"
+ },
+ "dbank-0005": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.37e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 876.9,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "extra_charge_on_statement"
+  },
+  "server_latency_ms": 800,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "extra_charge_on_statement",
+  "t_start": 1794839734.8572407,
+  "text": "extra_charge_on_statement\nFinal answer: extra_charge_on_statement"
+ },
+ "dbank-0006": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.12e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 423.2,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "extra_charge_on_statement"
+  },
+  "server_latency_ms": 339,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "extra_charge_on_statement",
+  "t_start": 1794839735.2839875,
+  "text": "Final answer: extra_charge_on_statement"
+ },
+ "dbank-0007": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.5e-05,
+  "has_reasoning_block": false,
+  "in": 560,
+  "latency_ms": 444.1,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "pending_cash_withdrawal"
+  },
+  "server_latency_ms": 349,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_cash_withdrawal",
+  "t_start": 1794839735.3284183,
+  "text": "pending_cash_withdrawal\n\nFinal answer: pending_cash_withdrawal"
+ },
+ "dbank-0008": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.45e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 422.2,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "pending_cash_withdrawal"
+  },
+  "server_latency_ms": 345,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_cash_withdrawal",
+  "t_start": 1794839735.6167445,
+  "text": "pending_cash_withdrawal\n\nFinal answer: pending_cash_withdrawal"
+ },
+ "dbank-0009": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.57e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 501.0,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "top_up_by_bank_transfer_charge"
+  },
+  "server_latency_ms": 415,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_bank_transfer_charge",
+  "t_start": 1794839735.6708143,
+  "text": "top_up_by_bank_transfer_charge\nFinal answer: top_up_by_bank_transfer_charge"
+ },
+ "dbank-0010": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.41e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 1150.2,
+  "out": 18,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "supported_cards_and_currencies"
+  },
+  "server_latency_ms": 1070,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_bank_transfer_charge",
+  "t_start": 1794839735.7504742,
+  "text": "supported_cards_and_currencies\n\nFinal answer: supported_cards_and_currencies"
+ },
+ "dbank-0011": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.480000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 558,
+  "latency_ms": 498.9,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "wrong_amount_of_cash_received"
+  },
+  "server_latency_ms": 414,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "wrong_amount_of_cash_received",
+  "t_start": 1794839735.7702858,
+  "text": "wrong_amount_of_cash_received\nFinal answer: wrong_amount_of_cash_received"
+ },
+ "dbank-0012": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.530000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 563,
+  "latency_ms": 428.4,
+  "out": 18,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 353,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_reverted",
+  "t_start": 1794839735.7729588,
+  "text": "Refund_not_showing_up\n\nFinal answer: Refund_not_showing_up"
+ },
+ "dbank-0013": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.430000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 558,
+  "latency_ms": 469.4,
+  "out": 17,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  "server_latency_ms": 387,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "balance_not_updated_after_cheque_or_cash_deposit",
+  "t_start": 1794839736.05567,
+  "text": "Final answer: balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ "dbank-0014": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.35e-05,
+  "has_reasoning_block": false,
+  "in": 570,
+  "latency_ms": 684.8,
+  "out": 13,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "card_payment_not_recognised"
+  },
+  "server_latency_ms": 605,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_not_recognised",
+  "t_start": 1794839736.2017362,
+  "text": "Final answer: card_payment_not_recognised"
+ },
+ "dbank-0015": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.54e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 420.2,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "card_payment_not_recognised"
+  },
+  "server_latency_ms": 351,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_not_recognised",
+  "t_start": 1794839736.2036805,
+  "text": "card_payment_not_recognised\nFinal answer: card_payment_not_recognised"
+ },
+ "dbank-0016": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.05e-05,
+  "has_reasoning_block": false,
+  "in": 550,
+  "latency_ms": 585.2,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "visa_or_mastercard"
+  },
+  "server_latency_ms": 495,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "visa_or_mastercard",
+  "t_start": 1794839736.285073,
+  "text": "Final answer: visa_or_mastercard"
+ },
+ "dbank-0017": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.430000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 448.4,
+  "out": 18,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 367,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "request_refund",
+  "t_start": 1794839736.536045,
+  "text": "Refund_not_showing_up\nFinal answer: Refund_not_showing_up"
+ },
+ "dbank-0018": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.96e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 482.5,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "declined_transfer"
+  },
+  "server_latency_ms": 398,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_transfer",
+  "t_start": 1794839736.6241264,
+  "text": "Final answer: declined_transfer"
+ },
+ "dbank-0019": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.170000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 363.8,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 283,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "Refund_not_showing_up",
+  "t_start": 1794839736.9048896,
+  "text": "Final answer: Refund_not_showing_up"
+ },
+ "dbank-0020": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.440000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 584,
+  "latency_ms": 410.7,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 325,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "Refund_not_showing_up",
+  "t_start": 1794839736.9063745,
+  "text": "Final answer: Refund_not_showing_up"
+ },
+ "dbank-0021": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.709999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 581,
+  "latency_ms": 467.8,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "refund_not_showing_up"
+  },
+  "server_latency_ms": 384,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "Refund_not_showing_up",
+  "t_start": 1794839736.908032,
+  "text": "Refund_not_showing_up\nFinal answer: Refund_not_showing_up"
+ },
+ "dbank-0022": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.38e-05,
+  "has_reasoning_block": false,
+  "in": 563,
+  "latency_ms": 1095.5,
+  "out": 15,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "declined_card_payment"
+  },
+  "server_latency_ms": 1006,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_card_payment",
+  "t_start": 1794839736.9847121,
+  "text": "declined_card_payment\n\nFinal answer: declined_card_payment"
+ },
+ "dbank-0023": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.230000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 563,
+  "latency_ms": 947.0,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "pending_transfer"
+  },
+  "server_latency_ms": 841,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_transfer",
+  "t_start": 1794839737.155843,
+  "text": "pending_transfer\nFinal answer: pending_transfer"
+ },
+ "dbank-0024": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.02e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 451.8,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "terminate_account"
+  },
+  "server_latency_ms": 359,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "terminate_account",
+  "t_start": 1794839737.2690308,
+  "text": "Final answer: terminate_account"
+ },
+ "dbank-0025": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.110000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 561,
+  "latency_ms": 367.7,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "card_swallowed"
+  },
+  "server_latency_ms": 282,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_swallowed",
+  "t_start": 1794839737.342087,
+  "text": "Final answer: card_swallowed"
+ },
+ "dbank-0026": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.12e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 674.9,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "verify_source_of_funds"
+  },
+  "server_latency_ms": 573,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_source_of_funds",
+  "t_start": 1794839737.4272876,
+  "text": "Final answer: verify_source_of_funds"
+ },
+ "dbank-0027": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.2e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 413.0,
+  "out": 13,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "receiving_money"
+  },
+  "server_latency_ms": 343,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_source_of_funds",
+  "t_start": 1794839737.75111,
+  "text": "receiving_money\nFinal answer: receiving_money"
+ },
+ "dbank-0028": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.03e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 447.8,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "transfer_timing"
+  },
+  "server_latency_ms": 345,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_timing",
+  "t_start": 1794839737.7529502,
+  "text": "Final answer: transfer_timing"
+ },
+ "dbank-0029": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.41e-05,
+  "has_reasoning_block": false,
+  "in": 586,
+  "latency_ms": 429.2,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "reverted_card_payment?"
+  },
+  "server_latency_ms": 340,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "reverted_card_payment?",
+  "t_start": 1794839738.110073,
+  "text": "Final answer: reverted_card_payment?"
+ },
+ "dbank-0030": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.230000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 379.6,
+  "out": 14,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "transfer_into_account"
+  },
+  "server_latency_ms": 292,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "receiving_money",
+  "t_start": 1794839738.1086035,
+  "text": "transfer_into_account\nFinal answer: transfer_into_account"
+ },
+ "dbank-0031": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.09e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 479.8,
+  "out": 11,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "topping_up_by_card"
+  },
+  "server_latency_ms": 404,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_cash_or_cheque",
+  "t_start": 1794839738.1220312,
+  "text": "Final answer: topping_up_by_card"
+ },
+ "dbank-0032": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.709999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 561,
+  "latency_ms": 440.0,
+  "out": 22,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "top_up_by_cash_or_cheque"
+  },
+  "server_latency_ms": 369,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_cash_or_cheque",
+  "t_start": 1794839738.1643372,
+  "text": "top_up_by_cash_or_cheque\nFinal answer: top_up_by_cash_or_cheque"
+ },
+ "dbank-0033": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.0700000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 402.5,
+  "out": 11,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "get_physical_card"
+  },
+  "server_latency_ms": 327,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "order_physical_card",
+  "t_start": 1794839738.2010496,
+  "text": "Final answer: get_physical_card"
+ },
+ "dbank-0034": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.38e-05,
+  "has_reasoning_block": false,
+  "in": 578,
+  "latency_ms": 812.2,
+  "out": 12,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "cash_withdrawal_charge"
+  },
+  "server_latency_ms": 725,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "wrong_exchange_rate_for_cash_withdrawal",
+  "t_start": 1794839738.5039508,
+  "text": "Final answer: cash_withdrawal_charge"
+ },
+ "dbank-0035": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.290000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 559,
+  "latency_ms": 743.5,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "top_up_failed"
+  },
+  "server_latency_ms": 671,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_failed",
+  "t_start": 1794839738.5447953,
+  "text": "top_up_failed\n\nFinal answer: top_up_failed"
+ },
+ "dbank-0036": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.38e-05,
+  "has_reasoning_block": false,
+  "in": 558,
+  "latency_ms": 683.1,
+  "out": 16,
+  "pass": false,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "exchange_via_app"
+  },
+  "server_latency_ms": 608,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_charge",
+  "t_start": 1794839738.6020827,
+  "text": "exchange_via_app\nFinal answer: exchange_via_app"
+ },
+ "dbank-0037": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.42e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 639.8,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "apple_pay_or_google_pay"
+  },
+  "server_latency_ms": 559,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "apple_pay_or_google_pay",
+  "t_start": 1794839738.6046636,
+  "text": "apple_pay_or_google_pay\n\nFinal answer: apple_pay_or_google_pay"
+ },
+ "dbank-0038": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.0100000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 687.0,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 610,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_my_identity",
+  "t_start": 1794839738.6058457,
+  "text": "Final answer: verify_my_identity"
+ },
+ "dbank-0039": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.25e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 360.6,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 281,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_my_identity",
+  "t_start": 1794839739.2602358,
+  "text": "verify_my_identity\nFinal answer: verify_my_identity"
+ },
+ "dbank-0040": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.220000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 460.4,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_banking77",
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 383,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_my_identity",
+  "t_start": 1794839739.285635,
+  "text": "verify_my_identity\nFinal answer: verify_my_identity"
+ },
+ "dbank2-0041": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.0100000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 1411.3,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "activate_my_card"
+  },
+  "server_latency_ms": 342,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "activate_my_card",
+  "t_start": 1794849185.8644962,
+  "text": "Final answer: activate_my_card"
+ },
+ "dbank2-0042": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.14e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 1895.5,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "age_limit"
+  },
+  "server_latency_ms": 866,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "age_limit",
+  "t_start": 1794849185.8746204,
+  "text": "age_limit\n\nFinal answer: age_limit"
+ },
+ "dbank2-0043": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.13e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 1326.4,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "apple_pay_or_google_pay"
+  },
+  "server_latency_ms": 318,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "apple_pay_or_google_pay",
+  "t_start": 1794849185.8752985,
+  "text": "Final answer: apple_pay_or_google_pay"
+ },
+ "dbank2-0044": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.12e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 1873.4,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "atm_support"
+  },
+  "server_latency_ms": 855,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "atm_support",
+  "t_start": 1794849185.8758883,
+  "text": "atm_support\n\nFinal answer: atm_support"
+ },
+ "dbank2-0045": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.18e-05,
+  "has_reasoning_block": false,
+  "in": 558,
+  "latency_ms": 1410.4,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "atm_support"
+  },
+  "server_latency_ms": 347,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "atm_support",
+  "t_start": 1794849185.8763278,
+  "text": "atm_support\n\nFinal answer: atm_support"
+ },
+ "dbank2-0046": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.220000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 2012.1,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "automatic_top_up"
+  },
+  "server_latency_ms": 988,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "automatic_top_up",
+  "t_start": 1794849185.876972,
+  "text": "automatic_top_up\nFinal answer: automatic_top_up"
+ },
+ "dbank2-0047": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.220000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 2057.6,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "automatic_top_up"
+  },
+  "server_latency_ms": 1003,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "automatic_top_up",
+  "t_start": 1794849185.878826,
+  "text": "automatic_top_up\n\nFinal answer: automatic_top_up"
+ },
+ "dbank2-0048": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.430000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 573,
+  "latency_ms": 1406.0,
+  "out": 14,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_timing"
+  },
+  "server_latency_ms": 365,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "balance_not_updated_after_bank_transfer",
+  "t_start": 1794849185.8811672,
+  "text": "transfer_timing\n\nFinal answer: transfer_timing"
+ },
+ "dbank2-0049": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.280000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 558,
+  "latency_ms": 2758.2,
+  "out": 14,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_timing"
+  },
+  "server_latency_ms": 2676,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "balance_not_updated_after_bank_transfer",
+  "t_start": 1794849187.2021008,
+  "text": "transfer_timing\nFinal answer: transfer_timing"
+ },
+ "dbank2-0050": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.42e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 459.4,
+  "out": 17,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  "server_latency_ms": 368,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "balance_not_updated_after_cheque_or_cash_deposit",
+  "t_start": 1794849187.322828,
+  "text": "Final answer: balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ "dbank2-0051": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.9900000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 580.0,
+  "out": 9,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "failed_transfer"
+  },
+  "server_latency_ms": 500,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "beneficiary_not_allowed",
+  "t_start": 1794849187.3343143,
+  "text": "Final answer: failed_transfer"
+ },
+ "dbank2-0052": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.02e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 521.8,
+  "out": 9,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "failed_transfer"
+  },
+  "server_latency_ms": 430,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "beneficiary_not_allowed",
+  "t_start": 1794849187.3564293,
+  "text": "Final answer: failed_transfer"
+ },
+ "dbank2-0053": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.1e-05,
+  "has_reasoning_block": false,
+  "in": 565,
+  "latency_ms": 451.6,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "cancel_transfer"
+  },
+  "server_latency_ms": 378,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "cancel_transfer",
+  "t_start": 1794849187.7598312,
+  "text": "Final answer: cancel_transfer"
+ },
+ "dbank2-0054": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.0100000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 437.8,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "cancel_transfer"
+  },
+  "server_latency_ms": 353,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "cancel_transfer",
+  "t_start": 1794849187.7704077,
+  "text": "Final answer: cancel_transfer"
+ },
+ "dbank2-0055": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.32e-05,
+  "has_reasoning_block": false,
+  "in": 572,
+  "latency_ms": 360.1,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_about_to_expire"
+  },
+  "server_latency_ms": 276,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_about_to_expire",
+  "t_start": 1794849187.7824924,
+  "text": "Final answer: card_about_to_expire"
+ },
+ "dbank2-0056": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.480000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 558,
+  "latency_ms": 411.4,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_about_to_expire"
+  },
+  "server_latency_ms": 328,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_about_to_expire",
+  "t_start": 1794849187.8784575,
+  "text": "card_about_to_expire\nFinal answer: card_about_to_expire"
+ },
+ "dbank2-0057": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.220000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 420.5,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_acceptance"
+  },
+  "server_latency_ms": 325,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_acceptance",
+  "t_start": 1794849187.8954601,
+  "text": "card_acceptance\n\nFinal answer: card_acceptance"
+ },
+ "dbank2-0058": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.21e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 1061.5,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_acceptance"
+  },
+  "server_latency_ms": 974,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_acceptance",
+  "t_start": 1794849187.9144962,
+  "text": "card_acceptance\nFinal answer: card_acceptance"
+ },
+ "dbank2-0059": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.09e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 485.0,
+  "out": 11,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "unable_to_verify_identity"
+  },
+  "server_latency_ms": 397,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_arrival",
+  "t_start": 1794849187.9775639,
+  "text": "Final answer: unable_to_verify_identity"
+ },
+ "dbank2-0060": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.240000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 474.2,
+  "out": 14,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "card_arrival"
+  },
+  "server_latency_ms": 372,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_delivery_estimate",
+  "t_start": 1794849188.1847742,
+  "text": "card_arrival\nFinal answer: card_arrival"
+ },
+ "dbank2-0061": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.05e-05,
+  "has_reasoning_block": false,
+  "in": 550,
+  "latency_ms": 397.4,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_delivery_estimate"
+  },
+  "server_latency_ms": 318,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_delivery_estimate",
+  "t_start": 1794849188.2085743,
+  "text": "Final answer: card_delivery_estimate"
+ },
+ "dbank2-0062": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.36e-05,
+  "has_reasoning_block": false,
+  "in": 561,
+  "latency_ms": 426.1,
+  "out": 15,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "declined_card_payment"
+  },
+  "server_latency_ms": 349,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_not_working",
+  "t_start": 1794849188.2116585,
+  "text": "declined_card_payment\nFinal answer: declined_card_payment"
+ },
+ "dbank2-0063": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.05e-05,
+  "has_reasoning_block": false,
+  "in": 550,
+  "latency_ms": 423.4,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_not_working"
+  },
+  "server_latency_ms": 340,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_not_working",
+  "t_start": 1794849188.3420582,
+  "text": "Final answer: card_not_working"
+ },
+ "dbank2-0064": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.38e-05,
+  "has_reasoning_block": false,
+  "in": 558,
+  "latency_ms": 624.7,
+  "out": 16,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "extra_charge_on_statement"
+  },
+  "server_latency_ms": 511,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_fee_charged",
+  "t_start": 1794849188.3737135,
+  "text": "extra_charge_on_statement\n\nFinal answer: extra_charge_on_statement"
+ },
+ "dbank2-0065": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.35e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 656.6,
+  "out": 16,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "extra_charge_on_statement"
+  },
+  "server_latency_ms": 573,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_fee_charged",
+  "t_start": 1794849188.4628005,
+  "text": "extra_charge_on_statement\nFinal answer: extra_charge_on_statement"
+ },
+ "dbank2-0066": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.13e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 404.1,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_payment_wrong_exchange_rate"
+  },
+  "server_latency_ms": 325,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_wrong_exchange_rate",
+  "t_start": 1794849188.674515,
+  "text": "Final answer: card_payment_wrong_exchange_rate"
+ },
+ "dbank2-0067": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.720000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 596.1,
+  "out": 24,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "wrong_exchange_rate_for_cash_withdrawal"
+  },
+  "server_latency_ms": 501,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_payment_wrong_exchange_rate",
+  "t_start": 1794849188.6888208,
+  "text": "wrong_exchange_rate_for_cash_withdrawal\nFinal answer: wrong_exchange_rate_for_cash_withdrawal"
+ },
+ "dbank2-0068": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.27e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 534.5,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_swallowed"
+  },
+  "server_latency_ms": 454,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "card_swallowed",
+  "t_start": 1794849188.6898634,
+  "text": "card_swallowed\n\nFinal answer: card_swallowed"
+ },
+ "dbank2-0069": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.26e-05,
+  "has_reasoning_block": false,
+  "in": 566,
+  "latency_ms": 481.6,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "cash_withdrawal_charge"
+  },
+  "server_latency_ms": 370,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "cash_withdrawal_charge",
+  "t_start": 1794849188.7760353,
+  "text": "Final answer: cash_withdrawal_charge"
+ },
+ "dbank2-0070": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.15e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 484.2,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "cash_withdrawal_charge"
+  },
+  "server_latency_ms": 391,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "cash_withdrawal_charge",
+  "t_start": 1794849188.98647,
+  "text": "Final answer: cash_withdrawal_charge"
+ },
+ "dbank2-0071": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.77e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 483.2,
+  "out": 24,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "cash_withdrawal_not_recognised"
+  },
+  "server_latency_ms": 395,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "cash_withdrawal_not_recognised",
+  "t_start": 1794849189.0142798,
+  "text": "cash_withdrawal_not_recognised\nFinal answer: cash_withdrawal_not_recognised"
+ },
+ "dbank2-0072": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.980000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 558,
+  "latency_ms": 1166.4,
+  "out": 28,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  "server_latency_ms": 1066,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "cash_withdrawal_not_recognised",
+  "t_start": 1794849189.078884,
+  "text": "balance_not_updated_after_cheque_or_cash_deposit\nFinal answer: balance_not_updated_after_cheque_or_cash_deposit"
+ },
+ "dbank2-0073": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.170000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 368.2,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_pin"
+  },
+  "server_latency_ms": 265,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "change_pin",
+  "t_start": 1794849189.155505,
+  "text": "change_pin\n\nFinal answer: change_pin"
+ },
+ "dbank2-0074": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.9900000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 379.5,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_pin"
+  },
+  "server_latency_ms": 292,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "change_pin",
+  "t_start": 1794849189.2629337,
+  "text": "Final answer: change_pin"
+ },
+ "dbank2-0075": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.96e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 384.1,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "compromised_card"
+  },
+  "server_latency_ms": 308,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "compromised_card",
+  "t_start": 1794849189.3183894,
+  "text": "Final answer: compromised_card"
+ },
+ "dbank2-0076": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.51e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 511.6,
+  "out": 20,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "card_payment_not_recognised"
+  },
+  "server_latency_ms": 436,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "compromised_card",
+  "t_start": 1794849189.357441,
+  "text": "card_payment_not_recognised\n\nFinal answer: card_payment_not_recognised"
+ },
+ "dbank2-0077": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.35e-05,
+  "has_reasoning_block": false,
+  "in": 575,
+  "latency_ms": 496.1,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "contactless_not_working"
+  },
+  "server_latency_ms": 419,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "contactless_not_working",
+  "t_start": 1794849189.53279,
+  "text": "Final answer: contactless_not_working"
+ },
+ "dbank2-0078": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.13e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 593.4,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "contactless_not_working"
+  },
+  "server_latency_ms": 511,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "contactless_not_working",
+  "t_start": 1794849189.535061,
+  "text": "Final answer: contactless_not_working"
+ },
+ "dbank2-0079": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 527.3,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "country_support"
+  },
+  "server_latency_ms": 435,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "country_support",
+  "t_start": 1794849189.5341604,
+  "text": "Final answer: country_support"
+ },
+ "dbank2-0080": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.16e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 391.7,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "country_support"
+  },
+  "server_latency_ms": 323,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "country_support",
+  "t_start": 1794849189.6426861,
+  "text": "country_support\n\nFinal answer: country_support"
+ },
+ "dbank2-0081": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.530000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 578,
+  "latency_ms": 530.0,
+  "out": 15,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "declined_card_payment"
+  },
+  "server_latency_ms": 437,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_card_payment",
+  "t_start": 1794849189.7027595,
+  "text": "declined_card_payment\n\nFinal answer: declined_card_payment"
+ },
+ "dbank2-0082": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.47e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 479.2,
+  "out": 19,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "declined_cash_withdrawal"
+  },
+  "server_latency_ms": 403,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_cash_withdrawal",
+  "t_start": 1794849189.8693469,
+  "text": "declined_cash_withdrawal\nFinal answer: declined_cash_withdrawal"
+ },
+ "dbank2-0083": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.31e-05,
+  "has_reasoning_block": false,
+  "in": 571,
+  "latency_ms": 333.1,
+  "out": 12,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "atm_support"
+  },
+  "server_latency_ms": 261,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_cash_withdrawal",
+  "t_start": 1794849189.9605834,
+  "text": "atm_support\nFinal answer: atm_support"
+ },
+ "dbank2-0084": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.96e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 522.7,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "declined_transfer"
+  },
+  "server_latency_ms": 429,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "declined_transfer",
+  "t_start": 1794849190.0292044,
+  "text": "Final answer: declined_transfer"
+ },
+ "dbank2-0085": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.790000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 559,
+  "latency_ms": 621.2,
+  "out": 24,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "cash_withdrawal_not_recognised"
+  },
+  "server_latency_ms": 525,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "direct_debit_payment_not_recognised",
+  "t_start": 1794849190.0346432,
+  "text": "cash_withdrawal_not_recognised\nFinal answer: cash_withdrawal_not_recognised"
+ },
+ "dbank2-0086": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.52e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 448.2,
+  "out": 20,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "card_payment_not_recognised"
+  },
+  "server_latency_ms": 354,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "direct_debit_payment_not_recognised",
+  "t_start": 1794849190.0979586,
+  "text": "card_payment_not_recognised\nFinal answer: card_payment_not_recognised"
+ },
+ "dbank2-0087": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.06e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 431.3,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "disposable_card_limits"
+  },
+  "server_latency_ms": 339,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "disposable_card_limits",
+  "t_start": 1794849190.1695952,
+  "text": "Final answer: disposable_card_limits"
+ },
+ "dbank2-0088": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.05e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 559.9,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "disposable_card_limits"
+  },
+  "server_latency_ms": 483,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "disposable_card_limits",
+  "t_start": 1794849190.2609708,
+  "text": "Final answer: disposable_card_limits"
+ },
+ "dbank2-0089": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.36e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 506.1,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "edit_personal_details"
+  },
+  "server_latency_ms": 426,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "edit_personal_details",
+  "t_start": 1794849190.298982,
+  "text": "edit_personal_details\n\nFinal answer: edit_personal_details"
+ },
+ "dbank2-0090": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.31e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 900.8,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "edit_personal_details"
+  },
+  "server_latency_ms": 823,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "edit_personal_details",
+  "t_start": 1794849190.342162,
+  "text": "edit_personal_details\n\nFinal answer: edit_personal_details"
+ },
+ "dbank2-0091": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.27e-05,
+  "has_reasoning_block": false,
+  "in": 562,
+  "latency_ms": 528.6,
+  "out": 13,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "receiving_money"
+  },
+  "server_latency_ms": 445,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_charge",
+  "t_start": 1794849190.3585546,
+  "text": "receiving_money\nFinal answer: receiving_money"
+ },
+ "dbank2-0092": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.13e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 361.1,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "exchange_rate"
+  },
+  "server_latency_ms": 256,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_rate",
+  "t_start": 1794849190.5831573,
+  "text": "exchange_rate\nFinal answer: exchange_rate"
+ },
+ "dbank2-0093": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.390000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 559,
+  "latency_ms": 864.7,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "exchange_via_app"
+  },
+  "server_latency_ms": 766,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_via_app",
+  "t_start": 1794849190.626937,
+  "text": "exchange_via_app\nFinal answer: exchange_via_app"
+ },
+ "dbank2-0094": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.45e-05,
+  "has_reasoning_block": false,
+  "in": 565,
+  "latency_ms": 705.0,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "exchange_via_app"
+  },
+  "server_latency_ms": 608,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "exchange_via_app",
+  "t_start": 1794849190.6489725,
+  "text": "exchange_via_app\nFinal answer: exchange_via_app"
+ },
+ "dbank2-0095": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.05e-05,
+  "has_reasoning_block": false,
+  "in": 560,
+  "latency_ms": 666.1,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "failed_transfer"
+  },
+  "server_latency_ms": 589,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "failed_transfer",
+  "t_start": 1794849190.6872537,
+  "text": "Final answer: failed_transfer"
+ },
+ "dbank2-0096": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.19e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 580.9,
+  "out": 13,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "declined_transfer"
+  },
+  "server_latency_ms": 499,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "failed_transfer",
+  "t_start": 1794849190.8262742,
+  "text": "declined_transfer\n\nFinal answer: declined_transfer"
+ },
+ "dbank2-0097": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.06e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 547.9,
+  "out": 11,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "exchange_via_app"
+  },
+  "server_latency_ms": 466,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "fiat_currency_support",
+  "t_start": 1794849190.8483782,
+  "text": "Final answer: exchange_via_app"
+ },
+ "dbank2-0098": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.35e-05,
+  "has_reasoning_block": false,
+  "in": 560,
+  "latency_ms": 1054.5,
+  "out": 15,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "fiat_currency_support"
+  },
+  "server_latency_ms": 973,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "fiat_currency_support",
+  "t_start": 1794849190.8873134,
+  "text": "fiat_currency_support\nFinal answer: fiat_currency_support"
+ },
+ "dbank2-0099": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.61e-05,
+  "has_reasoning_block": false,
+  "in": 571,
+  "latency_ms": 888.3,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "get_disposable_virtual_card"
+  },
+  "server_latency_ms": 808,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "get_disposable_virtual_card",
+  "t_start": 1794849190.9750824,
+  "text": "get_disposable_virtual_card\n\nFinal answer: get_disposable_virtual_card"
+ },
+ "dbank2-0100": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.1e-05,
+  "has_reasoning_block": false,
+  "in": 550,
+  "latency_ms": 1054.6,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "get_disposable_virtual_card"
+  },
+  "server_latency_ms": 986,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "get_disposable_virtual_card",
+  "t_start": 1794849191.2432272,
+  "text": "Final answer: get_disposable_virtual_card"
+ },
+ "dbank2-0101": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.9800000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 474.8,
+  "out": 9,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "change_pin"
+  },
+  "server_latency_ms": 376,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "get_physical_card",
+  "t_start": 1794849191.3667166,
+  "text": "Final answer: change_pin"
+ },
+ "dbank2-0102": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.31e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 407.8,
+  "out": 16,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "getting_physical_card"
+  },
+  "server_latency_ms": 330,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "get_physical_card",
+  "t_start": 1794849191.3677256,
+  "text": "getting_physical_card\nFinal answer: getting_physical_card"
+ },
+ "dbank2-0103": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.32e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 515.8,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "getting_spare_card"
+  },
+  "server_latency_ms": 439,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "getting_spare_card",
+  "t_start": 1794849191.4916859,
+  "text": "getting_spare_card\n\nFinal answer: getting_spare_card"
+ },
+ "dbank2-0104": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.110000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 482.9,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "getting_spare_card"
+  },
+  "server_latency_ms": 396,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "getting_spare_card",
+  "t_start": 1794849191.453266,
+  "text": "Final answer: getting_spare_card"
+ },
+ "dbank2-0105": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.03e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 467.1,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "getting_virtual_card"
+  },
+  "server_latency_ms": 379,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "getting_virtual_card",
+  "t_start": 1794849191.5322225,
+  "text": "Final answer: getting_virtual_card"
+ },
+ "dbank2-0106": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.02e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 738.9,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "getting_virtual_card"
+  },
+  "server_latency_ms": 660,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "getting_virtual_card",
+  "t_start": 1794849191.8169553,
+  "text": "Final answer: getting_virtual_card"
+ },
+ "dbank2-0107": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.13e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 541.0,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "lost_or_stolen_card"
+  },
+  "server_latency_ms": 456,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "lost_or_stolen_card",
+  "t_start": 1794849191.8421447,
+  "text": "Final answer: lost_or_stolen_card"
+ },
+ "dbank2-0108": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.25e-05,
+  "has_reasoning_block": false,
+  "in": 565,
+  "latency_ms": 563.1,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "lost_or_stolen_card"
+  },
+  "server_latency_ms": 450,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "lost_or_stolen_card",
+  "t_start": 1794849191.8636658,
+  "text": "Final answer: lost_or_stolen_card"
+ },
+ "dbank2-0109": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.59e-05,
+  "has_reasoning_block": false,
+  "in": 569,
+  "latency_ms": 614.2,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "lost_or_stolen_phone"
+  },
+  "server_latency_ms": 529,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "lost_or_stolen_phone",
+  "t_start": 1794849191.9472048,
+  "text": "lost_or_stolen_phone\n\nFinal answer: lost_or_stolen_phone"
+ },
+ "dbank2-0110": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.440000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 489.1,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "lost_or_stolen_phone"
+  },
+  "server_latency_ms": 409,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "lost_or_stolen_phone",
+  "t_start": 1794849191.9976373,
+  "text": "lost_or_stolen_phone\n\nFinal answer: lost_or_stolen_phone"
+ },
+ "dbank2-0111": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.06e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 423.8,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order_physical_card"
+  },
+  "server_latency_ms": 354,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "order_physical_card",
+  "t_start": 1794849192.0047288,
+  "text": "Final answer: order_physical_card"
+ },
+ "dbank2-0112": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.440000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 531.3,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "passcode_forgotten"
+  },
+  "server_latency_ms": 448,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "passcode_forgotten",
+  "t_start": 1794849192.0077062,
+  "text": "passcode_forgotten\n\nFinal answer: passcode_forgotten"
+ },
+ "dbank2-0113": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.15e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 452.0,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "passcode_forgotten"
+  },
+  "server_latency_ms": 374,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "passcode_forgotten",
+  "t_start": 1794849192.2981164,
+  "text": "Final answer: passcode_forgotten"
+ },
+ "dbank2-0114": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.220000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 498.5,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pending_card_payment"
+  },
+  "server_latency_ms": 408,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_card_payment",
+  "t_start": 1794849192.3834574,
+  "text": "pending_card_payment\n\nFinal answer: pending_card_payment"
+ },
+ "dbank2-0115": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.280000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 558,
+  "latency_ms": 385.5,
+  "out": 14,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "card_arrival"
+  },
+  "server_latency_ms": 305,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_card_payment",
+  "t_start": 1794849192.427125,
+  "text": "card_arrival\nFinal answer: card_arrival"
+ },
+ "dbank2-0116": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.230000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 573,
+  "latency_ms": 497.4,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pending_top_up"
+  },
+  "server_latency_ms": 430,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_top_up",
+  "t_start": 1794849192.4287157,
+  "text": "Final answer: pending_top_up"
+ },
+ "dbank2-0117": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.430000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 573,
+  "latency_ms": 411.9,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pending_top_up"
+  },
+  "server_latency_ms": 338,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_top_up",
+  "t_start": 1794849192.4870064,
+  "text": "pending_top_up\nFinal answer: pending_top_up"
+ },
+ "dbank2-0118": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.13e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 564.0,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pending_transfer"
+  },
+  "server_latency_ms": 468,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pending_transfer",
+  "t_start": 1794849192.5392458,
+  "text": "pending_transfer\n\nFinal answer: pending_transfer"
+ },
+ "dbank2-0119": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.2e-05,
+  "has_reasoning_block": false,
+  "in": 550,
+  "latency_ms": 418.0,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pin_blocked"
+  },
+  "server_latency_ms": 336,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pin_blocked",
+  "t_start": 1794849192.603462,
+  "text": "pin_blocked\nFinal answer: pin_blocked"
+ },
+ "dbank2-0120": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.27e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 1170.6,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pin_blocked"
+  },
+  "server_latency_ms": 1073,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "pin_blocked",
+  "t_start": 1794849192.5821917,
+  "text": "pin_blocked\nFinal answer: pin_blocked"
+ },
+ "dbank2-0121": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.26e-05,
+  "has_reasoning_block": false,
+  "in": 561,
+  "latency_ms": 450.7,
+  "out": 13,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "receiving_money"
+  },
+  "server_latency_ms": 363,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "receiving_money",
+  "t_start": 1794849192.7655845,
+  "text": "receiving_money\n\nFinal answer: receiving_money"
+ },
+ "dbank2-0122": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.06e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 421.8,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "request_refund"
+  },
+  "server_latency_ms": 336,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "request_refund",
+  "t_start": 1794849192.8128786,
+  "text": "Final answer: request_refund"
+ },
+ "dbank2-0123": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.83e-05,
+  "has_reasoning_block": false,
+  "in": 603,
+  "latency_ms": 799.9,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "reverted_card_payment?"
+  },
+  "server_latency_ms": 714,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "reverted_card_payment?",
+  "t_start": 1794849192.882189,
+  "text": "reverted_card_payment?\nFinal answer: reverted_card_payment?"
+ },
+ "dbank2-0124": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.47e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 411.3,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "supported_cards_and_currencies"
+  },
+  "server_latency_ms": 333,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "supported_cards_and_currencies",
+  "t_start": 1794849192.8991442,
+  "text": "supported_cards_and_currencies\nFinal answer: supported_cards_and_currencies"
+ },
+ "dbank2-0125": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.430000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 767.8,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "supported_cards_and_currencies"
+  },
+  "server_latency_ms": 691,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "supported_cards_and_currencies",
+  "t_start": 1794849192.9263263,
+  "text": "supported_cards_and_currencies\n\nFinal answer: supported_cards_and_currencies"
+ },
+ "dbank2-0126": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.0100000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 403.6,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "terminate_account"
+  },
+  "server_latency_ms": 339,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "terminate_account",
+  "t_start": 1794849193.0220141,
+  "text": "Final answer: terminate_account"
+ },
+ "dbank2-0127": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.42e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 533.9,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_by_card_charge"
+  },
+  "server_latency_ms": 457,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_card_charge",
+  "t_start": 1794849193.1035094,
+  "text": "top_up_by_card_charge\n\nFinal answer: top_up_by_card_charge"
+ },
+ "dbank2-0128": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.59e-05,
+  "has_reasoning_block": false,
+  "in": 559,
+  "latency_ms": 843.2,
+  "out": 20,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_by_bank_transfer_charge"
+  },
+  "server_latency_ms": 756,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_by_card_charge",
+  "t_start": 1794849193.226978,
+  "text": "top_up_by_bank_transfer_charge\nFinal answer: top_up_by_bank_transfer_charge"
+ },
+ "dbank2-0129": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.26e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 463.0,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_failed"
+  },
+  "server_latency_ms": 375,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_failed",
+  "t_start": 1794849193.2604809,
+  "text": "top_up_failed\nFinal answer: top_up_failed"
+ },
+ "dbank2-0130": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.02e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 492.4,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_limits"
+  },
+  "server_latency_ms": 412,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_limits",
+  "t_start": 1794849193.3444169,
+  "text": "Final answer: top_up_limits"
+ },
+ "dbank2-0131": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.03e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 373.7,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_limits"
+  },
+  "server_latency_ms": 295,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_limits",
+  "t_start": 1794849193.4258416,
+  "text": "Final answer: top_up_limits"
+ },
+ "dbank2-0132": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.12e-05,
+  "has_reasoning_block": false,
+  "in": 557,
+  "latency_ms": 499.0,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "top_up_reverted"
+  },
+  "server_latency_ms": 402,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "top_up_reverted",
+  "t_start": 1794849193.63769,
+  "text": "Final answer: top_up_reverted"
+ },
+ "dbank2-0133": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.2e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 423.5,
+  "out": 13,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "receiving_money"
+  },
+  "server_latency_ms": 351,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "topping_up_by_card",
+  "t_start": 1794849193.6823578,
+  "text": "receiving_money\nFinal answer: receiving_money"
+ },
+ "dbank2-0134": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.06e-05,
+  "has_reasoning_block": false,
+  "in": 561,
+  "latency_ms": 442.8,
+  "out": 9,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "declined_transfer"
+  },
+  "server_latency_ms": 356,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "topping_up_by_card",
+  "t_start": 1794849193.699476,
+  "text": "Final answer: declined_transfer"
+ },
+ "dbank2-0135": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.21e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 481.2,
+  "out": 13,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transaction_charged_twice"
+  },
+  "server_latency_ms": 398,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transaction_charged_twice",
+  "t_start": 1794849193.728991,
+  "text": "Final answer: transaction_charged_twice"
+ },
+ "dbank2-0136": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.51e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 1481.2,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transaction_charged_twice"
+  },
+  "server_latency_ms": 1393,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transaction_charged_twice",
+  "t_start": 1794849193.753077,
+  "text": "transaction_charged_twice\nFinal answer: transaction_charged_twice"
+ },
+ "dbank2-0137": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.430000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 553,
+  "latency_ms": 438.8,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_fee_charged"
+  },
+  "server_latency_ms": 365,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_fee_charged",
+  "t_start": 1794849193.835281,
+  "text": "transfer_fee_charged\nFinal answer: transfer_fee_charged"
+ },
+ "dbank2-0138": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.42e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 512.8,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_fee_charged"
+  },
+  "server_latency_ms": 421,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_fee_charged",
+  "t_start": 1794849193.8369827,
+  "text": "transfer_fee_charged\n\nFinal answer: transfer_fee_charged"
+ },
+ "dbank2-0139": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.26e-05,
+  "has_reasoning_block": false,
+  "in": 556,
+  "latency_ms": 450.4,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_into_account"
+  },
+  "server_latency_ms": 375,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_into_account",
+  "t_start": 1794849194.1027203,
+  "text": "transfer_into_account\nFinal answer: transfer_into_account"
+ },
+ "dbank2-0140": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.05e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 619.8,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_into_account"
+  },
+  "server_latency_ms": 533,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_into_account",
+  "t_start": 1794849194.1061614,
+  "text": "Final answer: transfer_into_account"
+ },
+ "dbank2-0141": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.52e-05,
+  "has_reasoning_block": false,
+  "in": 552,
+  "latency_ms": 907.2,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_not_received_by_recipient"
+  },
+  "server_latency_ms": 832,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_not_received_by_recipient",
+  "t_start": 1794849194.1631782,
+  "text": "transfer_not_received_by_recipient\nFinal answer: transfer_not_received_by_recipient"
+ },
+ "dbank2-0142": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.51e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 523.2,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transfer_not_received_by_recipient"
+  },
+  "server_latency_ms": 420,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_not_received_by_recipient",
+  "t_start": 1794849194.1801648,
+  "text": "transfer_not_received_by_recipient\nFinal answer: transfer_not_received_by_recipient"
+ },
+ "dbank2-0143": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.15e-05,
+  "has_reasoning_block": false,
+  "in": 555,
+  "latency_ms": 1017.8,
+  "out": 12,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "pending_transfer"
+  },
+  "server_latency_ms": 933,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "transfer_timing",
+  "t_start": 1794849194.2103877,
+  "text": "pending_transfer\nFinal answer: pending_transfer"
+ },
+ "dbank2-0144": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.31e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 479.1,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "unable_to_verify_identity"
+  },
+  "server_latency_ms": 403,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "unable_to_verify_identity",
+  "t_start": 1794849194.2743552,
+  "text": "unable_to_verify_identity\nFinal answer: unable_to_verify_identity"
+ },
+ "dbank2-0145": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6e-05,
+  "has_reasoning_block": false,
+  "in": 550,
+  "latency_ms": 637.2,
+  "out": 10,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "verify_my_identity"
+  },
+  "server_latency_ms": 547,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "unable_to_verify_identity",
+  "t_start": 1794849194.4070616,
+  "text": "Final answer: verify_my_identity"
+ },
+ "dbank2-0146": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.240000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 436.4,
+  "out": 14,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "why_verify_identity"
+  },
+  "server_latency_ms": 357,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_top_up",
+  "t_start": 1794849194.5533485,
+  "text": "why_verify_identity\n\nFinal answer: why_verify_identity"
+ },
+ "dbank2-0147": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.37e-05,
+  "has_reasoning_block": false,
+  "in": 567,
+  "latency_ms": 561.9,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "verify_top_up"
+  },
+  "server_latency_ms": 466,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "verify_top_up",
+  "t_start": 1794849194.7036054,
+  "text": "verify_top_up\n\nFinal answer: verify_top_up"
+ },
+ "dbank2-0148": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.14e-05,
+  "has_reasoning_block": false,
+  "in": 554,
+  "latency_ms": 407.8,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "virtual_card_not_working"
+  },
+  "server_latency_ms": 307,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "virtual_card_not_working",
+  "t_start": 1794849194.7364175,
+  "text": "Final answer: virtual_card_not_working"
+ },
+ "dbank2-0149": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.110000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 551,
+  "latency_ms": 469.7,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "virtual_card_not_working"
+  },
+  "server_latency_ms": 387,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "virtual_card_not_working",
+  "t_start": 1794849194.7588959,
+  "text": "Final answer: virtual_card_not_working"
+ },
+ "dbank2-0150": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.2e-05,
+  "has_reasoning_block": false,
+  "in": 550,
+  "latency_ms": 434.7,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "why_verify_identity"
+  },
+  "server_latency_ms": 361,
+  "slice": "banking77",
+  "stop": "end_turn",
+  "subset": "why_verify_identity",
+  "t_start": 1794849194.9900506,
+  "text": "why_verify_identity\n\nFinal answer: why_verify_identity"
+ }
+}

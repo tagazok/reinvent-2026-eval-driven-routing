@@ -1,0 +1,5702 @@
+{
+ "hoclinc-0001": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005456,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1712.8,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "translate"
+  },
+  "server_latency_ms": 1629,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840073.9385588,
+  "text": "The user wants the French translation of \"what is your name,\" so the intent is translate.\n\nFinal answer: translate"
+ },
+ "hoclinc-0002": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.009226799999999999,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 2933.5,
+  "out": 205,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transfer"
+  },
+  "server_latency_ms": 2859,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840073.9398582,
+  "text": "The message asks about transferring money, which is closest to the **transfer** intent. It could arguably be out-of-scope (oos), since it asks about a transfer limit rather than requesting a transfer.\n\nFinal answer: transfer"
+ },
+ "hoclinc-0003": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0050028,
+  "has_reasoning_block": false,
+  "in": 1077,
+  "latency_ms": 1571.6,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "timer"
+  },
+  "server_latency_ms": 1481,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840073.9408302,
+  "text": "timer\n\nFinal answer: timer"
+ },
+ "hoclinc-0004": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004994,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1544.2,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "timer"
+  },
+  "server_latency_ms": 1473,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840073.9417202,
+  "text": "timer\n\nFinal answer: timer"
+ },
+ "hoclinc-0005": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0053636000000000005,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1612.7,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "timer"
+  },
+  "server_latency_ms": 1517,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840073.942809,
+  "text": "The message asks to start a countdown, so the intent is timer.\n\nFinal answer: timer"
+ },
+ "hoclinc-0006": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0072424,
+  "has_reasoning_block": true,
+  "in": 1071,
+  "latency_ms": 2307.1,
+  "out": 115,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "definition"
+  },
+  "server_latency_ms": 2229,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840075.486269,
+  "text": "The user is asking for the meaning of a word, which fits the definition intent.\n\nFinal answer: definition"
+ },
+ "hoclinc-0007": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005368,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1831.3,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "definition"
+  },
+  "server_latency_ms": 1753,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840075.528328,
+  "text": "The user is asking what a word means, which matches the definition intent.\n\nFinal answer: definition"
+ },
+ "hoclinc-0008": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0053724,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1794.3,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "meaning_of_life"
+  },
+  "server_latency_ms": 1703,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840075.6066928,
+  "text": "The message asks directly about the meaning of life.\n\nFinal answer: meaning_of_life"
+ },
+ "hoclinc-0009": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005671600000000001,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1682.2,
+  "out": 43,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "meaning_of_life"
+  },
+  "server_latency_ms": 1595,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840075.718129,
+  "text": "The message asks directly about the meaning of life, which matches the meaning_of_life intent.\n\nFinal answer: meaning_of_life"
+ },
+ "hoclinc-0010": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005808,
+  "has_reasoning_block": false,
+  "in": 1080,
+  "latency_ms": 1649.1,
+  "out": 48,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "meaning_of_life"
+  },
+  "server_latency_ms": 1574,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840076.8736951,
+  "text": "The message asks about the purpose of human existence beyond biology, which matches the meaning_of_life intent.\n\nFinal answer: meaning_of_life"
+ },
+ "hoclinc-0011": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006120400000000001,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 1808.9,
+  "out": 63,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "insurance_change"
+  },
+  "server_latency_ms": 1733,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840077.3599539,
+  "text": "The customer wants to switch to a different insurance plan, which matches the intent for changing insurance.\n\nFinal answer: insurance_change"
+ },
+ "hoclinc-0012": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007946400000000001,
+  "has_reasoning_block": true,
+  "in": 1081,
+  "latency_ms": 2425.3,
+  "out": 145,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "insurance_change"
+  },
+  "server_latency_ms": 2342,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840077.4021575,
+  "text": "The customer wants to sign up for a new insurance plan (Allstate), which means changing their insurance.\n\nFinal answer: insurance_change"
+ },
+ "hoclinc-0013": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005526400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1535.0,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "insurance_change"
+  },
+  "server_latency_ms": 1464,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840077.4012165,
+  "text": "The customer wants to change their insurance plan, which matches insurance_change.\n\nFinal answer: insurance_change"
+ },
+ "hoclinc-0014": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054868,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1649.2,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "find_phone"
+  },
+  "server_latency_ms": 1576,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840077.7936578,
+  "text": "The message asks for help locating a phone, which matches the find_phone intent.\n\nFinal answer: find_phone"
+ },
+ "hoclinc-0015": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057112000000000005,
+  "has_reasoning_block": true,
+  "in": 1068,
+  "latency_ms": 1647.1,
+  "out": 46,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pto_request"
+  },
+  "server_latency_ms": 1573,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840078.523317,
+  "text": "The message asks to submit a vacation (paid time off) request.\n\nFinal answer: pto_request"
+ },
+ "hoclinc-0016": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056452,
+  "has_reasoning_block": false,
+  "in": 1078,
+  "latency_ms": 1601.3,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "improve_credit_score"
+  },
+  "server_latency_ms": 1509,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840078.9364946,
+  "text": "The message asks how to boost a credit score, so the intent is improve_credit_score.\n\nFinal answer: improve_credit_score"
+ },
+ "hoclinc-0017": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005218400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1530.8,
+  "out": 22,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "improve_credit_score"
+  },
+  "server_latency_ms": 1447,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840079.1691759,
+  "text": "improve_credit_score\n\nFinal answer: improve_credit_score"
+ },
+ "hoclinc-0018": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005117200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1725.8,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "fun_fact"
+  },
+  "server_latency_ms": 1653,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840079.4435172,
+  "text": "fun_fact\n\nFinal answer: fun_fact"
+ },
+ "hoclinc-0019": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005126,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1560.1,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "fun_fact"
+  },
+  "server_latency_ms": 1486,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840079.8281898,
+  "text": "fun_fact\n\nFinal answer: fun_fact"
+ },
+ "hoclinc-0020": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055308,
+  "has_reasoning_block": false,
+  "in": 1077,
+  "latency_ms": 1521.6,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "fun_fact"
+  },
+  "server_latency_ms": 1443,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840080.170704,
+  "text": "The user is asking for a fun fact, so the intent is fun_fact.\n\nFinal answer: fun_fact"
+ },
+ "hoclinc-0021": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005513200000000001,
+  "has_reasoning_block": false,
+  "in": 1083,
+  "latency_ms": 1446.3,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_language"
+  },
+  "server_latency_ms": 1372,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840080.5383205,
+  "text": "The user wants the assistant to respond in a different language, which matches change_language.\n\nFinal answer: change_language"
+ },
+ "hoclinc-0022": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005429600000000001,
+  "has_reasoning_block": false,
+  "in": 1069,
+  "latency_ms": 1595.3,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_language"
+  },
+  "server_latency_ms": 1515,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840080.7055764,
+  "text": "The user wants to switch the conversation language to German, which matches change_language.\n\nFinal answer: change_language"
+ },
+ "hoclinc-0023": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055352000000000005,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1542.6,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_language"
+  },
+  "server_latency_ms": 1470,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840081.1698139,
+  "text": "The user wants to interact with the assistant in Russian, which is a request to change the language.\n\nFinal answer: change_language"
+ },
+ "hoclinc-0024": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005495600000000001,
+  "has_reasoning_block": false,
+  "in": 1069,
+  "latency_ms": 1673.2,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_language"
+  },
+  "server_latency_ms": 1600,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840081.3886151,
+  "text": "The user wants to switch the conversation language to English, which matches the change_language intent.\n\nFinal answer: change_language"
+ },
+ "hoclinc-0025": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0088176,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2996.8,
+  "out": 186,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "payday"
+  },
+  "server_latency_ms": 2924,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840081.6930327,
+  "text": "The message most likely asks when the user was last paid. \"Check\" here reads as \"paycheck,\" which fits the payday intent rather than a car maintenance check.\n\nFinal answer: payday"
+ },
+ "hoclinc-0026": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0068948,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 1996.4,
+  "out": 99,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "payday"
+  },
+  "server_latency_ms": 1916,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840081.9848917,
+  "text": "The message asks about the timing of a salary payment, which matches the payday intent.\n\nFinal answer: payday"
+ },
+ "hoclinc-0027": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005513200000000001,
+  "has_reasoning_block": false,
+  "in": 1068,
+  "latency_ms": 1497.7,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "payday"
+  },
+  "server_latency_ms": 1423,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840082.301376,
+  "text": "\"What day is payday\" asks when the user will next be paid, which matches the payday intent.\n\nFinal answer: payday"
+ },
+ "hoclinc-0028": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006349200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 1784.1,
+  "out": 74,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "payday"
+  },
+  "server_latency_ms": 1711,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840082.712702,
+  "text": "The message asks when the user's next paycheck arrives, which matches the payday intent.\n\nFinal answer: payday"
+ },
+ "hoclinc-0029": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008144400000000001,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2468.3,
+  "out": 155,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "replacement_card_duration"
+  },
+  "server_latency_ms": 2384,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840083.062083,
+  "text": "The customer is asking when their replacement card will arrive, which matches **replacement_card_duration**.\n\nFinal answer: replacement_card_duration"
+ },
+ "hoclinc-0030": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005843200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1652.7,
+  "out": 51,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "replacement_card_duration"
+  },
+  "server_latency_ms": 1577,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840083.7993472,
+  "text": "The customer is asking how long a replacement card will take to arrive, which matches the intent replacement_card_duration.\n\nFinal answer: replacement_card_duration"
+ },
+ "hoclinc-0031": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006569200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 1962.4,
+  "out": 84,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "replacement_card_duration"
+  },
+  "server_latency_ms": 1883,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840083.9920266,
+  "text": "The message asks how long it will take to receive a card, which matches **replacement_card_duration**.\n\nFinal answer: replacement_card_duration"
+ },
+ "hoclinc-0032": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006670400000000001,
+  "has_reasoning_block": true,
+  "in": 1071,
+  "latency_ms": 2134.7,
+  "out": 89,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "time"
+  },
+  "server_latency_ms": 2060,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840084.497482,
+  "text": "The message asks for the current time in a specific city, which matches the time intent rather than timezone.\n\nFinal answer: time"
+ },
+ "hoclinc-0033": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0071324000000000005,
+  "has_reasoning_block": true,
+  "in": 1071,
+  "latency_ms": 2298.5,
+  "out": 110,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "time"
+  },
+  "server_latency_ms": 2226,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840084.690198,
+  "text": "The user is asking for the current time in a specific location, which fits **time** rather than **timezone**, since they want the time itself, not the name of the time zone.\n\nFinal answer: time"
+ },
+ "hoclinc-0034": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005944400000000001,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 1577.4,
+  "out": 55,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "application_status"
+  },
+  "server_latency_ms": 1496,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840085.4523773,
+  "text": "The customer is asking about the status of a credit card application.\n\nFinal answer: application_status"
+ },
+ "hoclinc-0035": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005667200000000001,
+  "has_reasoning_block": false,
+  "in": 1078,
+  "latency_ms": 1639.3,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "flight_status"
+  },
+  "server_latency_ms": 1545,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840085.5716527,
+  "text": "The customer is asking whether their American Airlines flight will be on time, which is a question about flight status.\n\nFinal answer: flight_status"
+ },
+ "hoclinc-0036": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0060148,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 1691.5,
+  "out": 59,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_user_name"
+  },
+  "server_latency_ms": 1617,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840085.9549592,
+  "text": "The user wants to change their own name, which matches change_user_name rather than change_ai_name.\n\nFinal answer: change_user_name"
+ },
+ "hoclinc-0037": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0063052,
+  "has_reasoning_block": true,
+  "in": 1068,
+  "latency_ms": 1795.1,
+  "out": 73,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_user_name"
+  },
+  "server_latency_ms": 1725,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840086.6324153,
+  "text": "The message asks to change the user's own name (\"my name\"), not the assistant's name.\n\nFinal answer: change_user_name"
+ },
+ "hoclinc-0038": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005654,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1569.4,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "where_are_you_from"
+  },
+  "server_latency_ms": 1490,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840086.9893723,
+  "text": "The message asks the assistant about its origin, which matches the where_are_you_from intent.\n\nFinal answer: where_are_you_from"
+ },
+ "hoclinc-0039": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005183200000000001,
+  "has_reasoning_block": false,
+  "in": 1068,
+  "latency_ms": 2355.0,
+  "out": 22,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "where_are_you_from"
+  },
+  "server_latency_ms": 2270,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840087.0658731,
+  "text": "where_are_you_from\n\nFinal answer: where_are_you_from"
+ },
+ "hoclinc-0040": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056452,
+  "has_reasoning_block": false,
+  "in": 1078,
+  "latency_ms": 1651.1,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "shopping_list_update"
+  },
+  "server_latency_ms": 1563,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840087.2267447,
+  "text": "The customer wants to add an item to an existing shopping list, which is an update to the list.\n\nFinal answer: shopping_list_update"
+ },
+ "hoclinc-0041": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0100848,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 3285.3,
+  "out": 243,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "shopping_list_update"
+  },
+  "server_latency_ms": 3205,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840087.6469808,
+  "text": "The message asks to add milk to the shopping list if it's missing, so the main action is updating the list.\n\nFinal answer: shopping_list_update"
+ },
+ "hoclinc-0042": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0058564,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1592.8,
+  "out": 51,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "what_can_i_ask_you"
+  },
+  "server_latency_ms": 1517,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840088.4278247,
+  "text": "The user is asking what kinds of things the assistant can help with, which matches what_can_i_ask_you.\n\nFinal answer: what_can_i_ask_you"
+ },
+ "hoclinc-0043": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006331600000000001,
+  "has_reasoning_block": true,
+  "in": 1064,
+  "latency_ms": 1814.6,
+  "out": 75,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "maybe"
+  },
+  "server_latency_ms": 1744,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840088.5592246,
+  "text": "The message \"might\" expresses uncertainty, which matches the maybe intent.\n\nFinal answer: maybe"
+ },
+ "hoclinc-0044": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00869,
+  "has_reasoning_block": true,
+  "in": 1065,
+  "latency_ms": 2797.5,
+  "out": 182,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "maybe"
+  },
+  "server_latency_ms": 2724,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840088.878427,
+  "text": "The message \"either or\" reads as a noncommittal, undecided reply, which best matches the **maybe** intent.\n\nFinal answer: maybe"
+ },
+ "hoclinc-0045": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0058872,
+  "has_reasoning_block": true,
+  "in": 1068,
+  "latency_ms": 1517.0,
+  "out": 54,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "maybe"
+  },
+  "server_latency_ms": 1445,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840089.4212275,
+  "text": "\"I am not sure\" expresses uncertainty, which matches the **maybe** intent.\n\nFinal answer: maybe"
+ },
+ "hoclinc-0046": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007779200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2597.4,
+  "out": 139,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oil_change_how"
+  },
+  "server_latency_ms": 2515,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840090.0209198,
+  "text": "The message asks how to change oil and which oil to use, which fits **oil_change_how**.\n\nFinal answer: oil_change_how"
+ },
+ "hoclinc-0047": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0051656,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1760.6,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oil_change_how"
+  },
+  "server_latency_ms": 1688,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840090.3741574,
+  "text": "oil_change_how\n\nFinal answer: oil_change_how"
+ },
+ "hoclinc-0048": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055396,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1576.9,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oil_change_how"
+  },
+  "server_latency_ms": 1502,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840090.9325829,
+  "text": "The customer is asking how to change their oil, which matches oil_change_how.\n\nFinal answer: oil_change_how"
+ },
+ "hoclinc-0049": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0061336,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 1620.3,
+  "out": 64,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oil_change_how"
+  },
+  "server_latency_ms": 1538,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840090.9383802,
+  "text": "The message asks how to change the oil and what to use, which matches **oil_change_how**.\n\nFinal answer: oil_change_how"
+ },
+ "hoclinc-0050": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057112000000000005,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1790.6,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "rollover_401k"
+  },
+  "server_latency_ms": 1717,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840091.676245,
+  "text": "The message asks about rolling over a 401k, which matches the \"rollover_401k\" intent directly.\n\nFinal answer: rollover_401k"
+ },
+ "hoclinc-0051": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056804,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1557.8,
+  "out": 43,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "rollover_401k"
+  },
+  "server_latency_ms": 1478,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840092.135028,
+  "text": "The customer is asking about rolling over their 401k, which matches the rollover_401k intent.\n\nFinal answer: rollover_401k"
+ },
+ "hoclinc-0052": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005544,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1559.0,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "who_made_you"
+  },
+  "server_latency_ms": 1486,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840092.5098088,
+  "text": "The message asks who created the assistant, which matches the \"who_made_you\" intent.\n\nFinal answer: who_made_you"
+ },
+ "hoclinc-0053": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005667200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1626.9,
+  "out": 43,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "who_made_you"
+  },
+  "server_latency_ms": 1545,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840092.5944242,
+  "text": "The message asks who created or programmed the assistant, which matches the intent about the assistant's creator.\n\nFinal answer: who_made_you"
+ },
+ "hoclinc-0054": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006155600000000001,
+  "has_reasoning_block": true,
+  "in": 1084,
+  "latency_ms": 1883.1,
+  "out": 63,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "distance"
+  },
+  "server_latency_ms": 1810,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840092.6429772,
+  "text": "The user is asking how far it is to a destination, so this is a distance question.\n\nFinal answer: distance"
+ },
+ "hoclinc-0055": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007717600000000001,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2755.8,
+  "out": 136,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "distance"
+  },
+  "server_latency_ms": 2683,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840093.4671917,
+  "text": "This asks about travel time from the user's location to a place, which fits **distance**.\n\nFinal answer: distance"
+ },
+ "hoclinc-0056": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0050248,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1575.2,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "timezone"
+  },
+  "server_latency_ms": 1503,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840093.7255287,
+  "text": "timezone\n\nFinal answer: timezone"
+ },
+ "hoclinc-0057": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055176,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1722.7,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "timezone"
+  },
+  "server_latency_ms": 1649,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840094.069063,
+  "text": "The customer is asking which timezone Britain is in, so the intent is timezone.\n\nFinal answer: timezone"
+ },
+ "hoclinc-0058": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0076648,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 2637.3,
+  "out": 134,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "time"
+  },
+  "server_latency_ms": 2565,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840094.221597,
+  "text": "The message asks for the current time in a specific city, which fits **time**. It doesn't ask which time zone Phoenix is in, so it isn't **timezone**.\n\nFinal answer: time"
+ },
+ "hoclinc-0059": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005337200000000001,
+  "has_reasoning_block": false,
+  "in": 1068,
+  "latency_ms": 1460.1,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "next_song"
+  },
+  "server_latency_ms": 1389,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840094.5263457,
+  "text": "\"Move forward one song\" asks to skip to the next track.\n\nFinal answer: next_song"
+ },
+ "hoclinc-0060": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005931200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1753.4,
+  "out": 55,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "next_song"
+  },
+  "server_latency_ms": 1679,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840095.3010612,
+  "text": "The message asks to skip to the next song. The word \"maybe\" is only a polite hedge here, so it does not point to the \"maybe\" intent.\n\nFinal answer: next_song"
+ },
+ "hoclinc-0061": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0086196,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2501.9,
+  "out": 177,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "transactions"
+  },
+  "server_latency_ms": 2418,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840095.7920687,
+  "text": "The message asks for a list of transactions rather than a spending amount or category, so it fits transactions better than spending_history.\n\nFinal answer: transactions"
+ },
+ "hoclinc-0062": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0052976,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1488.0,
+  "out": 26,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "restaurant_suggestion"
+  },
+  "server_latency_ms": 1417,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840095.9867456,
+  "text": "restaurant_suggestion\n\nFinal answer: restaurant_suggestion"
+ },
+ "hoclinc-0063": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055792,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1984.3,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "rewards_balance"
+  },
+  "server_latency_ms": 1909,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840096.2232056,
+  "text": "The user is asking how many reward points are on their card, which matches rewards_balance.\n\nFinal answer: rewards_balance"
+ },
+ "hoclinc-0064": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005073200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1495.7,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "spending_history"
+  },
+  "server_latency_ms": 1412,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840096.8592324,
+  "text": "spending_history\n\nFinal answer: spending_history"
+ },
+ "hoclinc-0065": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00517,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1512.0,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pto_request_status"
+  },
+  "server_latency_ms": 1429,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840097.0546606,
+  "text": "pto_request_status\n\nFinal answer: pto_request_status"
+ },
+ "hoclinc-0066": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005658400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1518.7,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pto_request_status"
+  },
+  "server_latency_ms": 1445,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840097.4750347,
+  "text": "The message asks about the status of a day-off request, which matches checking the status of a PTO request.\n\nFinal answer: pto_request_status"
+ },
+ "hoclinc-0067": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005495600000000001,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1730.4,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "credit_score"
+  },
+  "server_latency_ms": 1648,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840098.2077785,
+  "text": "The customer is asking for their current credit score, which matches `credit_score`.\n\nFinal answer: credit_score"
+ },
+ "hoclinc-0068": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1575.3,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "credit_score"
+  },
+  "server_latency_ms": 1501,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840098.2993648,
+  "text": "The message asks to look up a credit score, which matches the credit_score intent.\n\nFinal answer: credit_score"
+ },
+ "hoclinc-0069": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0092796,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 3263.5,
+  "out": 207,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "new_card"
+  },
+  "server_latency_ms": 3179,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840098.4013636,
+  "text": "The customer is asking what's required to get a Mastercard, which is about obtaining a new card.\n\nFinal answer: new_card"
+ },
+ "hoclinc-0070": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056452,
+  "has_reasoning_block": false,
+  "in": 1078,
+  "latency_ms": 1591.5,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "lost_luggage"
+  },
+  "server_latency_ms": 1521,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840098.5868132,
+  "text": "This message asks what to do about lost luggage, which matches the lost_luggage intent.\n\nFinal answer: lost_luggage"
+ },
+ "hoclinc-0071": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005513200000000001,
+  "has_reasoning_block": false,
+  "in": 1068,
+  "latency_ms": 1611.3,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "repeat"
+  },
+  "server_latency_ms": 1535,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840098.9940786,
+  "text": "The customer is asking for the last thing to be said again, so this is a request to repeat.\n\nFinal answer: repeat"
+ },
+ "hoclinc-0072": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055308,
+  "has_reasoning_block": false,
+  "in": 1067,
+  "latency_ms": 1525.5,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "repeat"
+  },
+  "server_latency_ms": 1449,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840099.8750372,
+  "text": "The message asks the assistant to say its last response again, which matches the \"repeat\" intent.\n\nFinal answer: repeat"
+ },
+ "hoclinc-0073": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005561600000000001,
+  "has_reasoning_block": false,
+  "in": 1069,
+  "latency_ms": 1692.7,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "repeat"
+  },
+  "server_latency_ms": 1609,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840099.974342,
+  "text": "The user is asking the assistant to say its last response again, which matches the \"repeat\" intent.\n\nFinal answer: repeat"
+ },
+ "hoclinc-0074": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005491200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1623.6,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "mpg"
+  },
+  "server_latency_ms": 1544,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840100.1785538,
+  "text": "The message asks about the car's gas mileage, which matches the mpg intent.\n\nFinal answer: mpg"
+ },
+ "hoclinc-0075": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006921200000000001,
+  "has_reasoning_block": true,
+  "in": 1078,
+  "latency_ms": 2082.9,
+  "out": 99,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oil_change_when"
+  },
+  "server_latency_ms": 2010,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840100.6056879,
+  "text": "The message asks how often the oil should be changed, which is a question about timing rather than how to do it.\n\nFinal answer: oil_change_when"
+ },
+ "hoclinc-0076": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0053768,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1477.9,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "yes"
+  },
+  "server_latency_ms": 1395,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840101.4008498,
+  "text": "The message affirms a question, so it matches the \"yes\" intent.\n\nFinal answer: yes"
+ },
+ "hoclinc-0077": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055088,
+  "has_reasoning_block": false,
+  "in": 1067,
+  "latency_ms": 1648.5,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "yes"
+  },
+  "server_latency_ms": 1576,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840101.66518,
+  "text": "\"Absolutely\" is an affirmative reply, so it maps to the yes intent.\n\nFinal answer: yes"
+ },
+ "hoclinc-0078": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0070004,
+  "has_reasoning_block": true,
+  "in": 1066,
+  "latency_ms": 2391.4,
+  "out": 105,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "yes"
+  },
+  "server_latency_ms": 2317,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840101.6674829,
+  "text": "\"You're right\" is an affirmation, so it matches the **yes** intent.\n\nFinal answer: yes"
+ },
+ "hoclinc-0079": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057156,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1556.9,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "insurance"
+  },
+  "server_latency_ms": 1474,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840101.8024228,
+  "text": "The user is asking which insurance plan they currently have, so this is `insurance`, not `insurance_change`.\n\nFinal answer: insurance"
+ },
+ "hoclinc-0080": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006459200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 1859.3,
+  "out": 79,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "insurance"
+  },
+  "server_latency_ms": 1784,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840102.6888323,
+  "text": "The user is asking which health plan covers them, which matches the insurance intent.\n\nFinal answer: insurance"
+ },
+ "hoclinc-0081": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005706800000000001,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1703.4,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "todo_list_update"
+  },
+  "server_latency_ms": 1614,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840102.8841376,
+  "text": "Removing items is a change to the to-do list, not a request to view it, so this is todo_list_update.\n\nFinal answer: todo_list_update"
+ },
+ "hoclinc-0082": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007264400000000001,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2276.9,
+  "out": 115,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "reminder"
+  },
+  "server_latency_ms": 2201,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840103.3140438,
+  "text": "The user is asking whether a reminder already exists, which means checking their reminders rather than creating or changing one.\n\nFinal answer: reminder"
+ },
+ "hoclinc-0083": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056056000000000005,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1622.1,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_speed"
+  },
+  "server_latency_ms": 1544,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840103.4006917,
+  "text": "The message asks how to adjust the assistant's speaking speed, which matches change_speed.\n\nFinal answer: change_speed"
+ },
+ "hoclinc-0084": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007106,
+  "has_reasoning_block": true,
+  "in": 1070,
+  "latency_ms": 2071.6,
+  "out": 109,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "no"
+  },
+  "server_latency_ms": 2001,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840104.0592046,
+  "text": "The message rejects or disagrees with a statement, so it matches the \"no\" intent.\n\nFinal answer: no"
+ },
+ "hoclinc-0085": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055088,
+  "has_reasoning_block": false,
+  "in": 1077,
+  "latency_ms": 1575.3,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "apr"
+  },
+  "server_latency_ms": 1501,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840104.5483942,
+  "text": "The customer is asking for the APR on their credit card, which matches the apr intent.\n\nFinal answer: apr"
+ },
+ "hoclinc-0086": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057596,
+  "has_reasoning_block": false,
+  "in": 1084,
+  "latency_ms": 1621.8,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "apr"
+  },
+  "server_latency_ms": 1539,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840104.5877023,
+  "text": "The user is asking for the annual percentage rate (APR) on their credit card, which matches the \"apr\" intent.\n\nFinal answer: apr"
+ },
+ "hoclinc-0087": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005601200000000001,
+  "has_reasoning_block": false,
+  "in": 1078,
+  "latency_ms": 1480.3,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "nutrition_info"
+  },
+  "server_latency_ms": 1395,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840105.0230975,
+  "text": "The message asks for nutrition facts about a food, which matches nutrition_info.\n\nFinal answer: nutrition_info"
+ },
+ "hoclinc-0088": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00561,
+  "has_reasoning_block": false,
+  "in": 1080,
+  "latency_ms": 1566.9,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calendar"
+  },
+  "server_latency_ms": 1491,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840105.591359,
+  "text": "The user is asking what's on their calendar for a specific date, which matches the calendar intent.\n\nFinal answer: calendar"
+ },
+ "hoclinc-0089": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008342400000000002,
+  "has_reasoning_block": true,
+  "in": 1081,
+  "latency_ms": 2730.9,
+  "out": 163,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calendar"
+  },
+  "server_latency_ms": 2657,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840106.1241686,
+  "text": "The user is asking whether an event is on their calendar, which is a calendar lookup rather than a calendar update or maintenance scheduling.\n\nFinal answer: calendar"
+ },
+ "hoclinc-0090": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006283200000000001,
+  "has_reasoning_block": true,
+  "in": 1078,
+  "latency_ms": 1844.2,
+  "out": 70,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calendar"
+  },
+  "server_latency_ms": 1755,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840106.1310217,
+  "text": "The user is asking what is on their calendar for a specific date, which is a calendar lookup rather than an update.\n\nFinal answer: calendar"
+ },
+ "hoclinc-0091": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005016,
+  "has_reasoning_block": false,
+  "in": 1080,
+  "latency_ms": 2665.4,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "uber"
+  },
+  "server_latency_ms": 2576,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840106.251025,
+  "text": "uber\n\nFinal answer: uber"
+ },
+ "hoclinc-0092": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005425200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1686.2,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calculator"
+  },
+  "server_latency_ms": 1514,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840106.5091593,
+  "text": "This is an arithmetic request, so it matches the calculator intent.\n\nFinal answer: calculator"
+ },
+ "hoclinc-0093": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1552.2,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calculator"
+  },
+  "server_latency_ms": 1477,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840107.1585894,
+  "text": "The message asks for an arithmetic result, so it matches the calculator intent.\n\nFinal answer: calculator"
+ },
+ "hoclinc-0094": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054208,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1537.9,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calculator"
+  },
+  "server_latency_ms": 1467,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840107.9758658,
+  "text": "This is a request to compute a number, so it fits the calculator intent.\n\nFinal answer: calculator"
+ },
+ "hoclinc-0095": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055088,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1562.2,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calculator"
+  },
+  "server_latency_ms": 1491,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840108.1956503,
+  "text": "The message asks for an arithmetic operation, so it fits the calculator intent.\n\nFinal answer: calculator"
+ },
+ "hoclinc-0096": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0053988000000000005,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1630.8,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "date"
+  },
+  "server_latency_ms": 1546,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840108.7110834,
+  "text": "The message asks for a calendar date, so it fits the \"date\" intent.\n\nFinal answer: date"
+ },
+ "hoclinc-0097": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056936,
+  "has_reasoning_block": false,
+  "in": 1084,
+  "latency_ms": 1374.1,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "carry_on"
+  },
+  "server_latency_ms": 1300,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840108.855302,
+  "text": "The message asks about the airline's limit on carry-on bags, which matches the carry_on intent.\n\nFinal answer: carry_on"
+ },
+ "hoclinc-0098": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00561,
+  "has_reasoning_block": false,
+  "in": 1080,
+  "latency_ms": 1851.9,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "carry_on"
+  },
+  "server_latency_ms": 1757,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840108.9528837,
+  "text": "The message asks about carry-on rules for an airline, which matches the carry_on intent.\n\nFinal answer: carry_on"
+ },
+ "hoclinc-0099": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005601200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1585.4,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pto_used"
+  },
+  "server_latency_ms": 1512,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840109.5140357,
+  "text": "The customer is asking how many days off they have already taken, which matches the intent for PTO used.\n\nFinal answer: pto_used"
+ },
+ "hoclinc-0100": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005764,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 1636.3,
+  "out": 47,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pto_used"
+  },
+  "server_latency_ms": 1563,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840109.7581358,
+  "text": "The user is asking how many days off they have already used, which matches pto_used.\n\nFinal answer: pto_used"
+ },
+ "hoclinc-0101": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005592400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1658.1,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pto_used"
+  },
+  "server_latency_ms": 1583,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840110.2296817,
+  "text": "The message asks how many days off have been taken so far, which is days used rather than days remaining.\n\nFinal answer: pto_used"
+ },
+ "hoclinc-0102": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055088,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1633.8,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pto_used"
+  },
+  "server_latency_ms": 1544,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840110.3421834,
+  "text": "The customer is asking how much PTO they have already used, which matches pto_used.\n\nFinal answer: pto_used"
+ },
+ "hoclinc-0103": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006846400000000001,
+  "has_reasoning_block": true,
+  "in": 1081,
+  "latency_ms": 1871.7,
+  "out": 95,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "schedule_maintenance"
+  },
+  "server_latency_ms": 1798,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840110.8050632,
+  "text": "The customer wants to book a service appointment for an oil change, which is a maintenance scheduling request.\n\nFinal answer: schedule_maintenance"
+ },
+ "hoclinc-0104": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008258799999999998,
+  "has_reasoning_block": true,
+  "in": 1082,
+  "latency_ms": 2792.8,
+  "out": 159,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "schedule_maintenance"
+  },
+  "server_latency_ms": 2704,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840111.0997033,
+  "text": "The message asks for the next available appointment slot for an oil change, which is scheduling service. It is not asking when the car is due for one.\n\nFinal answer: schedule_maintenance"
+ },
+ "hoclinc-0105": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0076648,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 2374.0,
+  "out": 133,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "travel_notification"
+  },
+  "server_latency_ms": 2302,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840111.394748,
+  "text": "The customer wants to notify their bank about upcoming travel, which is **travel_notification**. **travel_alert** covers travel safety advisories instead.\n\nFinal answer: travel_notification"
+ },
+ "hoclinc-0106": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007026800000000001,
+  "has_reasoning_block": true,
+  "in": 1092,
+  "latency_ms": 2363.2,
+  "out": 101,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "travel_notification"
+  },
+  "server_latency_ms": 2291,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840111.8881428,
+  "text": "The customer wants to tell their bank about upcoming travel dates, which matches **travel_notification**.\n\nFinal answer: travel_notification"
+ },
+ "hoclinc-0107": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007568,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 2471.0,
+  "out": 129,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "sync_device"
+  },
+  "server_latency_ms": 2399,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840111.9763138,
+  "text": "The message is about connecting or disconnecting a phone, so it falls under device syncing.\n\nFinal answer: sync_device"
+ },
+ "hoclinc-0108": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0082676,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2431.4,
+  "out": 161,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "sync_device"
+  },
+  "server_latency_ms": 2360,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840112.6771476,
+  "text": "This message is about the assistant's connection to the user's phone, which falls under **sync_device**. That intent covers both pairing and unpairing a device.\n\nFinal answer: sync_device"
+ },
+ "hoclinc-0109": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006877200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2156.2,
+  "out": 98,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "sync_device"
+  },
+  "server_latency_ms": 2081,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840113.7691154,
+  "text": "The user wants the assistant to pair or connect with their phone (\"handset\"), which matches the device-syncing intent.\n\nFinal answer: sync_device"
+ },
+ "hoclinc-0110": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0090288,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 2847.6,
+  "out": 195,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "sync_device"
+  },
+  "server_latency_ms": 2773,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840113.8962994,
+  "text": "The message is about the assistant's connection to the user's phone (here, disconnecting it), which is closest to **sync_device**.\n\nFinal answer: sync_device"
+ },
+ "hoclinc-0111": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0050556,
+  "has_reasoning_block": false,
+  "in": 1069,
+  "latency_ms": 1727.1,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "thank_you"
+  },
+  "server_latency_ms": 1626,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840114.2516685,
+  "text": "thank_you\n\nFinal answer: thank_you"
+ },
+ "hoclinc-0112": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0050556,
+  "has_reasoning_block": false,
+  "in": 1069,
+  "latency_ms": 1933.3,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "thank_you"
+  },
+  "server_latency_ms": 1858,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840114.4475644,
+  "text": "thank_you\n\nFinal answer: thank_you"
+ },
+ "hoclinc-0113": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005104,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1489.0,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "roll_dice"
+  },
+  "server_latency_ms": 1416,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840115.1088347,
+  "text": "roll_dice\n\nFinal answer: roll_dice"
+ },
+ "hoclinc-0114": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005029200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 2007.5,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "food_last"
+  },
+  "server_latency_ms": 1935,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840115.9256566,
+  "text": "food_last\n\nFinal answer: food_last"
+ },
+ "hoclinc-0115": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0095832,
+  "has_reasoning_block": true,
+  "in": 1078,
+  "latency_ms": 3250.4,
+  "out": 220,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "reminder_update"
+  },
+  "server_latency_ms": 3167,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840116.0251677,
+  "text": "The message asks to create a reminder for a task, which is reminder_update; \"reminder\" is for checking existing reminders.\n\nFinal answer: reminder_update"
+ },
+ "hoclinc-0116": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005258,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1638.1,
+  "out": 24,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "report_lost_card"
+  },
+  "server_latency_ms": 1553,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840116.381162,
+  "text": "Intent: report_lost_card\n\nFinal answer: report_lost_card"
+ },
+ "hoclinc-0117": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005561600000000001,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1565.9,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "report_lost_card"
+  },
+  "server_latency_ms": 1483,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840116.598107,
+  "text": "This message is asking how to report a lost card, so it matches report_lost_card.\n\nFinal answer: report_lost_card"
+ },
+ "hoclinc-0118": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005513200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1579.8,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "report_lost_card"
+  },
+  "server_latency_ms": 1510,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840116.7441306,
+  "text": "The message asks how to report a lost card, which matches report_lost_card.\n\nFinal answer: report_lost_card"
+ },
+ "hoclinc-0119": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005566,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1622.5,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "ingredient_substitution"
+  },
+  "server_latency_ms": 1549,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840117.9334025,
+  "text": "Swapping one food for another in a meal is an ingredient substitution.\n\nFinal answer: ingredient_substitution"
+ },
+ "hoclinc-0120": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0058388,
+  "has_reasoning_block": false,
+  "in": 1082,
+  "latency_ms": 1659.5,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "ingredient_substitution"
+  },
+  "server_latency_ms": 1572,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840118.0605943,
+  "text": "The customer wants to swap eggs for milk in a recipe, so this is an ingredient substitution question.\n\nFinal answer: ingredient_substitution"
+ },
+ "hoclinc-0121": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005456,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1512.5,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "alarm"
+  },
+  "server_latency_ms": 1423,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840118.1642478,
+  "text": "The message asks to set an alarm, which matches the \"alarm\" intent.\n\nFinal answer: alarm"
+ },
+ "hoclinc-0122": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007647200000000001,
+  "has_reasoning_block": true,
+  "in": 1083,
+  "latency_ms": 2420.7,
+  "out": 131,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "todo_list"
+  },
+  "server_latency_ms": 2347,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840118.324181,
+  "text": "The user is asking whether an item is already on their to-do list, which is a query about the list's contents rather than a request to change it.\n\nFinal answer: todo_list"
+ },
+ "hoclinc-0123": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005803600000000001,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1653.6,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "todo_list"
+  },
+  "server_latency_ms": 1578,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840119.2759094,
+  "text": "The message asks to see the existing to-do list, not to change it, so it fits todo_list rather than todo_list_update.\n\nFinal answer: todo_list"
+ },
+ "hoclinc-0124": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005623200000000001,
+  "has_reasoning_block": false,
+  "in": 1088,
+  "latency_ms": 1623.6,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "w2"
+  },
+  "server_latency_ms": 1549,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840119.5561552,
+  "text": "The customer is asking how to get a copy of their W-2 form, so the intent is w2.\n\nFinal answer: w2"
+ },
+ "hoclinc-0125": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054824,
+  "has_reasoning_block": false,
+  "in": 1071,
+  "latency_ms": 1645.3,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "w2"
+  },
+  "server_latency_ms": 1561,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840119.6770263,
+  "text": "The message asks for help getting a W-2 form, which matches the w2 intent.\n\nFinal answer: w2"
+ },
+ "hoclinc-0126": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0069388,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 2198.2,
+  "out": 100,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "bill_due"
+  },
+  "server_latency_ms": 2117,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840119.7202744,
+  "text": "The message asks when a bill (rent) is due, which matches **bill_due**.\n\nFinal answer: bill_due"
+ },
+ "hoclinc-0127": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005416400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1289.5,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "bill_due"
+  },
+  "server_latency_ms": 1207,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840120.7452116,
+  "text": "The message asks when a bill is due, which matches bill_due.\n\nFinal answer: bill_due"
+ },
+ "hoclinc-0128": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0049896,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1525.3,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calories"
+  },
+  "server_latency_ms": 1452,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840120.9297714,
+  "text": "calories\n\nFinal answer: calories"
+ },
+ "hoclinc-0129": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005460400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1436.8,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calories"
+  },
+  "server_latency_ms": 1366,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840121.1800666,
+  "text": "The message asks how many calories are in a food item, which matches the calories intent.\n\nFinal answer: calories"
+ },
+ "hoclinc-0130": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054824,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1558.5,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calories"
+  },
+  "server_latency_ms": 1484,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840121.3225417,
+  "text": "The message asks how many calories peanut butter has, which matches the calories intent.\n\nFinal answer: calories"
+ },
+ "hoclinc-0131": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0049896,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1544.9,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calories"
+  },
+  "server_latency_ms": 1471,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840121.9188404,
+  "text": "calories\n\nFinal answer: calories"
+ },
+ "hoclinc-0132": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054736,
+  "has_reasoning_block": false,
+  "in": 1069,
+  "latency_ms": 1479.6,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "damaged_card"
+  },
+  "server_latency_ms": 1397,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840122.0530627,
+  "text": "\"My card is damaged\" maps directly to the damaged_card intent.\n\nFinal answer: damaged_card"
+ },
+ "hoclinc-0133": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006956400000000001,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2134.0,
+  "out": 101,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "damaged_card"
+  },
+  "server_latency_ms": 2060,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840122.4554362,
+  "text": "The card is physically torn, so the closest match is damaged_card. It fits better than new_card because the message describes damage to an existing card.\n\nFinal answer: damaged_card"
+ },
+ "hoclinc-0134": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007427200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2365.6,
+  "out": 123,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "damaged_card"
+  },
+  "server_latency_ms": 2291,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840122.6171746,
+  "text": "The message is about replacing a card because it is damaged, which matches the damaged_card intent.\n\nFinal answer: damaged_card"
+ },
+ "hoclinc-0135": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00847,
+  "has_reasoning_block": true,
+  "in": 1080,
+  "latency_ms": 3091.1,
+  "out": 169,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "damaged_card"
+  },
+  "server_latency_ms": 3017,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840122.8813133,
+  "text": "The card was destroyed, so this is a request to replace a damaged card rather than to apply for a new credit card.\n\nFinal answer: damaged_card"
+ },
+ "hoclinc-0136": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055528,
+  "has_reasoning_block": false,
+  "in": 1082,
+  "latency_ms": 1732.8,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "routing"
+  },
+  "server_latency_ms": 1647,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840123.4642413,
+  "text": "The customer is asking for the routing number of their checking account, which matches the routing intent.\n\nFinal answer: routing"
+ },
+ "hoclinc-0137": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055396,
+  "has_reasoning_block": false,
+  "in": 1084,
+  "latency_ms": 1568.6,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "routing"
+  },
+  "server_latency_ms": 1481,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840123.5329223,
+  "text": "The customer is asking for their checking account's routing number, which matches the routing intent.\n\nFinal answer: routing"
+ },
+ "hoclinc-0138": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055088,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1518.4,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "routing"
+  },
+  "server_latency_ms": 1446,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840124.5897639,
+  "text": "The customer is asking for the bank's routing number, which matches the \"routing\" intent.\n\nFinal answer: routing"
+ },
+ "hoclinc-0139": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005526400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1545.0,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "routing"
+  },
+  "server_latency_ms": 1474,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840124.983122,
+  "text": "The customer is asking for a bank's routing number, which matches the \"routing\" intent.\n\nFinal answer: routing"
+ },
+ "hoclinc-0140": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005495600000000001,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1601.0,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "routing"
+  },
+  "server_latency_ms": 1527,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840125.1018155,
+  "text": "The customer is asking where to find their bank's routing number, so the intent is routing.\n\nFinal answer: routing"
+ },
+ "hoclinc-0141": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056276,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1632.4,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "do_you_have_pets"
+  },
+  "server_latency_ms": 1547,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840125.1972985,
+  "text": "The message asks about the assistant's pets, which matches do_you_have_pets.\n\nFinal answer: do_you_have_pets"
+ },
+ "hoclinc-0142": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007638400000000001,
+  "has_reasoning_block": true,
+  "in": 1081,
+  "latency_ms": 2415.2,
+  "out": 131,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "schedule_meeting"
+  },
+  "server_latency_ms": 2341,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840125.9727504,
+  "text": "This asks to reserve a room for a meeting at a set time, which falls under scheduling a meeting.\n\nFinal answer: schedule_meeting"
+ },
+ "hoclinc-0143": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004972,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1537.8,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "gas_type"
+  },
+  "server_latency_ms": 1462,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840126.1083982,
+  "text": "Final answer: gas_type"
+ },
+ "hoclinc-0144": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055088,
+  "has_reasoning_block": false,
+  "in": 1077,
+  "latency_ms": 1450.3,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "gas_type"
+  },
+  "server_latency_ms": 1377,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840126.5283859,
+  "text": "The message asks which type of fuel the car uses, which matches gas_type.\n\nFinal answer: gas_type"
+ },
+ "hoclinc-0145": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005513200000000001,
+  "has_reasoning_block": false,
+  "in": 1068,
+  "latency_ms": 1796.2,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "plug_type"
+  },
+  "server_latency_ms": 1712,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840126.7030814,
+  "text": "The message asks which electrical plug type is used in China, so it matches plug_type.\n\nFinal answer: plug_type"
+ },
+ "hoclinc-0146": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0058124000000000006,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1735.7,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "plug_type"
+  },
+  "server_latency_ms": 1650,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840126.8302915,
+  "text": "This message asks whether the user's electronics will work with the outlets at a travel destination, which matches the plug_type intent.\n\nFinal answer: plug_type"
+ },
+ "hoclinc-0147": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0068244,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2781.0,
+  "out": 95,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "tire_change"
+  },
+  "server_latency_ms": 2700,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840127.6464794,
+  "text": "The customer is asking when their tires should next be replaced, which matches the tire_change intent.\n\nFinal answer: tire_change"
+ },
+ "hoclinc-0148": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0068728,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 2049.0,
+  "out": 97,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "tire_change"
+  },
+  "server_latency_ms": 1979,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840127.9789603,
+  "text": "The message asks when the tires need replacing, which matches the tire_change intent.\n\nFinal answer: tire_change"
+ },
+ "hoclinc-0149": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0051964,
+  "has_reasoning_block": false,
+  "in": 1081,
+  "latency_ms": 1297.2,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "exchange_rate"
+  },
+  "server_latency_ms": 1226,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840128.3882651,
+  "text": "exchange_rate\n\nFinal answer: exchange_rate"
+ },
+ "hoclinc-0150": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005557200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1631.2,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "next_holiday"
+  },
+  "server_latency_ms": 1558,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840128.525815,
+  "text": "The customer is asking about the next holiday, which matches the next_holiday intent.\n\nFinal answer: next_holiday"
+ },
+ "hoclinc-0151": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055748,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1646.7,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "next_holiday"
+  },
+  "server_latency_ms": 1561,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840128.643647,
+  "text": "The message asks when the soonest holiday is, which matches the next_holiday intent.\n\nFinal answer: next_holiday"
+ },
+ "hoclinc-0152": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005544,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1696.2,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_volume"
+  },
+  "server_latency_ms": 1622,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840129.685728,
+  "text": "The message asks to set the volume to a specific level, which matches the change_volume intent.\n\nFinal answer: change_volume"
+ },
+ "hoclinc-0153": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056276,
+  "has_reasoning_block": false,
+  "in": 1079,
+  "latency_ms": 1570.0,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_volume"
+  },
+  "server_latency_ms": 1498,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840130.028279,
+  "text": "The user is asking the assistant to make its voice louder, which matches the change_volume intent.\n\nFinal answer: change_volume"
+ },
+ "hoclinc-0154": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006943200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2202.4,
+  "out": 101,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "who_do_you_work_for"
+  },
+  "server_latency_ms": 2118,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840130.1576014,
+  "text": "The message asks who the assistant answers to while working, which matches **who_do_you_work_for**.\n\nFinal answer: who_do_you_work_for"
+ },
+ "hoclinc-0155": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0069608000000000005,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 1945.0,
+  "out": 101,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "credit_limit"
+  },
+  "server_latency_ms": 1873,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840130.290623,
+  "text": "The message asks about the credit limit on a Visa card, so the intent is credit_limit. Here \"Visa\" means the card brand, not a travel visa.\n\nFinal answer: credit_limit"
+ },
+ "hoclinc-0156": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007326,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 2155.8,
+  "out": 118,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "credit_limit"
+  },
+  "server_latency_ms": 2032,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840130.427862,
+  "text": "The message asks how much credit is available on a specific card, which matches the credit limit intent.\n\nFinal answer: credit_limit"
+ },
+ "hoclinc-0157": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007264400000000001,
+  "has_reasoning_block": true,
+  "in": 1081,
+  "latency_ms": 2085.0,
+  "out": 114,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "credit_limit"
+  },
+  "server_latency_ms": 2013,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840131.382221,
+  "text": "The message asks about the spending limit on a card, which matches the credit limit intent.\n\nFinal answer: credit_limit"
+ },
+ "hoclinc-0158": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005526400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1566.2,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "how_busy"
+  },
+  "server_latency_ms": 1493,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840131.5985167,
+  "text": "The message asks how crowded a place is at a given time, which matches how_busy.\n\nFinal answer: how_busy"
+ },
+ "hoclinc-0159": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0093148,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 2907.0,
+  "out": 209,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "how_busy"
+  },
+  "server_latency_ms": 2831,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840132.235912,
+  "text": "The message most likely asks whether the restaurant \"Friday's\" (TGI Friday's) is crowded after 4, which matches **how_busy**.\n\nFinal answer: how_busy"
+ },
+ "hoclinc-0160": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0051524000000000006,
+  "has_reasoning_block": false,
+  "in": 1071,
+  "latency_ms": 1757.1,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "accept_reservations"
+  },
+  "server_latency_ms": 1676,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840132.3637052,
+  "text": "accept_reservations\n\nFinal answer: accept_reservations"
+ },
+ "hoclinc-0161": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054736,
+  "has_reasoning_block": false,
+  "in": 1079,
+  "latency_ms": 1514.8,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order_status"
+  },
+  "server_latency_ms": 1443,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840132.5839934,
+  "text": "The customer is asking about the status of an existing order, which matches order_status.\n\nFinal answer: order_status"
+ },
+ "hoclinc-0162": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0053988000000000005,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1775.5,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order_status"
+  },
+  "server_latency_ms": 1702,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840133.1654835,
+  "text": "The message asks about the status of an existing order, which matches order_status.\n\nFinal answer: order_status"
+ },
+ "hoclinc-0163": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0079244,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 3009.0,
+  "out": 145,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2935,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840133.4675312,
+  "text": "No intent in the list covers updating the legal name on a bank account. The closest, change_user_name, is about what the assistant calls the user, not account records.\n\nFinal answer: oos"
+ },
+ "hoclinc-0164": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0050864000000000005,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1595.1,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pin_change"
+  },
+  "server_latency_ms": 1524,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840134.0990589,
+  "text": "pin_change\n\nFinal answer: pin_change"
+ },
+ "hoclinc-0165": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00836,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 2677.0,
+  "out": 165,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2592,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840134.1210523,
+  "text": "Asking to be told an existing PIN doesn't match any listed intent. pin_change covers changing a PIN, not retrieving one.\n\nFinal answer: oos"
+ },
+ "hoclinc-0166": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0068024,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 1968.7,
+  "out": 94,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pin_change"
+  },
+  "server_latency_ms": 1885,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840134.9413314,
+  "text": "The user wants to set a new PIN for their savings account, which matches **pin_change**.\n\nFinal answer: pin_change"
+ },
+ "hoclinc-0167": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054736,
+  "has_reasoning_block": false,
+  "in": 1069,
+  "latency_ms": 1555.8,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "goodbye"
+  },
+  "server_latency_ms": 1484,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840135.1432033,
+  "text": "\"Good speaking to you\" is a closing remark that ends a conversation.\n\nFinal answer: goodbye"
+ },
+ "hoclinc-0168": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006705600000000001,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2110.5,
+  "out": 90,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "goodbye"
+  },
+  "server_latency_ms": 2037,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840135.6945155,
+  "text": "The message is a polite sign-off at the end of a conversation, so it matches goodbye.\n\nFinal answer: goodbye"
+ },
+ "hoclinc-0169": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007867200000000001,
+  "has_reasoning_block": true,
+  "in": 1078,
+  "latency_ms": 2542.0,
+  "out": 142,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "account_blocked"
+  },
+  "server_latency_ms": 2468,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840136.4768097,
+  "text": "The message is mainly about why the account is frozen, so it fits **account_blocked**. The \"call my bank\" part is just how the user wants to resolve it.\n\nFinal answer: account_blocked"
+ },
+ "hoclinc-0170": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0068596,
+  "has_reasoning_block": true,
+  "in": 1079,
+  "latency_ms": 2034.9,
+  "out": 96,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "account_blocked"
+  },
+  "server_latency_ms": 1960,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840136.6993039,
+  "text": "The customer is asking why their bank account has a hold on it, which matches the account_blocked intent.\n\nFinal answer: account_blocked"
+ },
+ "hoclinc-0171": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005526400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1674.9,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "account_blocked"
+  },
+  "server_latency_ms": 1597,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840136.8238862,
+  "text": "The customer is asking why their account is blocked, which matches account_blocked.\n\nFinal answer: account_blocked"
+ },
+ "hoclinc-0172": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007524,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 2463.7,
+  "out": 127,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "international_fees"
+  },
+  "server_latency_ms": 2393,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840136.9533458,
+  "text": "The message asks whether using a card in another location incurs extra charges, which matches the foreign-transaction-fee intent.\n\nFinal answer: international_fees"
+ },
+ "hoclinc-0173": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0061996,
+  "has_reasoning_block": true,
+  "in": 1079,
+  "latency_ms": 1937.6,
+  "out": 66,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "international_fees"
+  },
+  "server_latency_ms": 1867,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840137.805352,
+  "text": "The message asks about fees for using a card abroad (Rome), which matches international_fees.\n\nFinal answer: international_fees"
+ },
+ "hoclinc-0174": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007163200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2154.8,
+  "out": 111,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "ingredients_list"
+  },
+  "server_latency_ms": 2080,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840138.4991205,
+  "text": "The message asks what is needed to make a dish, which is a request for its ingredients.\n\nFinal answer: ingredients_list"
+ },
+ "hoclinc-0175": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007220400000000001,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2355.7,
+  "out": 113,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "ingredients_list"
+  },
+  "server_latency_ms": 2274,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840138.734802,
+  "text": "\"What do I need to make\" asks for the ingredients required, not the cooking steps.\n\nFinal answer: ingredients_list"
+ },
+ "hoclinc-0176": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007053200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2017.0,
+  "out": 106,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "ingredients_list"
+  },
+  "server_latency_ms": 1943,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840139.0191164,
+  "text": "The user is asking what ingredients are required, not how to make the dish.\n\nFinal answer: ingredients_list"
+ },
+ "hoclinc-0177": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0075504000000000005,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2437.3,
+  "out": 128,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "ingredients_list"
+  },
+  "server_latency_ms": 2364,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840139.4173656,
+  "text": "The message asks which ingredients are needed to make a dish, which matches ingredients_list rather than a full recipe request.\n\nFinal answer: ingredients_list"
+ },
+ "hoclinc-0178": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.011510400000000002,
+  "has_reasoning_block": true,
+  "in": 1071,
+  "latency_ms": 3920.3,
+  "out": 309,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "smart_home"
+  },
+  "server_latency_ms": 3849,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840139.7432926,
+  "text": "The message reads as a request to set an appliance (the oven) to a temperature, which fits smart-home device control. It could also be read as a cooking question (\"should the oven be set at 350?\"), but no intent covers cooking temperature.\n\nFinal answer: smart_home"
+ },
+ "hoclinc-0179": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0074668,
+  "has_reasoning_block": true,
+  "in": 1082,
+  "latency_ms": 2380.5,
+  "out": 123,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "book_hotel"
+  },
+  "server_latency_ms": 2307,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840140.6545672,
+  "text": "The message asks to find a hotel, which fits hotel booking. The restaurant_reviews intent covers restaurants only.\n\nFinal answer: book_hotel"
+ },
+ "hoclinc-0180": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0050248,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1673.3,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "current_location"
+  },
+  "server_latency_ms": 1598,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840141.036401,
+  "text": "current_location\n\nFinal answer: current_location"
+ },
+ "hoclinc-0181": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054032,
+  "has_reasoning_block": false,
+  "in": 1068,
+  "latency_ms": 1635.3,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "current_location"
+  },
+  "server_latency_ms": 1542,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840141.1217074,
+  "text": "The message asks where the user is right now, which matches the current_location intent.\n\nFinal answer: current_location"
+ },
+ "hoclinc-0182": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005319600000000001,
+  "has_reasoning_block": false,
+  "in": 1069,
+  "latency_ms": 1545.3,
+  "out": 28,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "current_location"
+  },
+  "server_latency_ms": 1475,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840141.8552895,
+  "text": "The user is asking for their own position, which matches current_location.\n\nFinal answer: current_location"
+ },
+ "hoclinc-0183": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0049236,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1795.5,
+  "out": 9,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "weather"
+  },
+  "server_latency_ms": 1714,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840142.709977,
+  "text": "Final answer: weather"
+ },
+ "hoclinc-0184": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054824,
+  "has_reasoning_block": false,
+  "in": 1071,
+  "latency_ms": 1708.9,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "weather"
+  },
+  "server_latency_ms": 1629,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840142.772723,
+  "text": "The message asks about current weather conditions in Austin, which matches the weather intent.\n\nFinal answer: weather"
+ },
+ "hoclinc-0185": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004972,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1557.6,
+  "out": 12,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "weather"
+  },
+  "server_latency_ms": 1477,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840143.0353432,
+  "text": "weather\n\nFinal answer: weather"
+ },
+ "hoclinc-0186": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055528,
+  "has_reasoning_block": false,
+  "in": 1077,
+  "latency_ms": 1690.8,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "taxes"
+  },
+  "server_latency_ms": 1619,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840143.4009264,
+  "text": "The message asks about the user's federal taxes, which matches the \"taxes\" intent.\n\nFinal answer: taxes"
+ },
+ "hoclinc-0187": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006459200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 1847.1,
+  "out": 79,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "taxes"
+  },
+  "server_latency_ms": 1772,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840143.6638587,
+  "text": "The message asks about tax liability, which matches the **taxes** intent.\n\nFinal answer: taxes"
+ },
+ "hoclinc-0188": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005011600000000001,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 2304.6,
+  "out": 13,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "whisper_mode"
+  },
+  "server_latency_ms": 2227,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840144.4819527,
+  "text": "Final answer: whisper_mode"
+ },
+ "hoclinc-0189": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005852,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1590.8,
+  "out": 52,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "whisper_mode"
+  },
+  "server_latency_ms": 1512,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840144.531468,
+  "text": "\"Stop whisper mode\" is a request to turn whisper mode off, which belongs to the whisper_mode intent.\n\nFinal answer: whisper_mode"
+ },
+ "hoclinc-0190": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0081312,
+  "has_reasoning_block": true,
+  "in": 1068,
+  "latency_ms": 2652.9,
+  "out": 156,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "cancel"
+  },
+  "server_latency_ms": 2573,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840144.608708,
+  "text": "The user wants the assistant to stop its current action, which best matches the intent for cancelling or stopping.\n\nFinal answer: cancel"
+ },
+ "hoclinc-0191": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0070444,
+  "has_reasoning_block": true,
+  "in": 1071,
+  "latency_ms": 2225.3,
+  "out": 106,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "cancel"
+  },
+  "server_latency_ms": 2137,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840145.0920453,
+  "text": "The message asks to cancel the previous request, which matches the general \"cancel\" intent rather than a specific reservation cancellation.\n\nFinal answer: cancel"
+ },
+ "hoclinc-0192": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0086812,
+  "has_reasoning_block": true,
+  "in": 1068,
+  "latency_ms": 2801.8,
+  "out": 181,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "cancel"
+  },
+  "server_latency_ms": 2730,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840145.511291,
+  "text": "The user wants the assistant to stop its current action, which matches **cancel**.\n\nFinal answer: cancel"
+ },
+ "hoclinc-0193": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005658400000000001,
+  "has_reasoning_block": false,
+  "in": 1076,
+  "latency_ms": 1883.8,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "vaccines"
+  },
+  "server_latency_ms": 1813,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840146.1226082,
+  "text": "The message asks which vaccinations are needed to travel to a country, so the intent is vaccines.\n\nFinal answer: vaccines"
+ },
+ "hoclinc-0194": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008707600000000001,
+  "has_reasoning_block": true,
+  "in": 1079,
+  "latency_ms": 2852.1,
+  "out": 180,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "pto_balance"
+  },
+  "server_latency_ms": 2765,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840146.786906,
+  "text": "The message asks how much vacation time remains, which matches **pto_balance**.\n\nFinal answer: pto_balance"
+ },
+ "hoclinc-0195": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.010859200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 3944.8,
+  "out": 279,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "directions"
+  },
+  "server_latency_ms": 3858,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840147.261971,
+  "text": "The closest fit is **directions**: the user wants to find and get to a nearby location.\n\nFinal answer: directions"
+ },
+ "hoclinc-0196": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008505200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2804.4,
+  "out": 172,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2727,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840147.3331566,
+  "text": "Finding the nearest hospital is a local place search, and none of the listed intents covers that. \"directions\" is about routes and \"current_location\" is about the user's own position.\n\nFinal answer: oos"
+ },
+ "hoclinc-0197": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004963200000000001,
+  "has_reasoning_block": false,
+  "in": 1078,
+  "latency_ms": 1602.4,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "spelling"
+  },
+  "server_latency_ms": 1530,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840148.006774,
+  "text": "Final answer: spelling"
+ },
+ "hoclinc-0198": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055528,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1655.2,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "reset_settings"
+  },
+  "server_latency_ms": 1581,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840148.3134274,
+  "text": "This asks the assistant to restore its factory settings, which matches reset_settings.\n\nFinal answer: reset_settings"
+ },
+ "hoclinc-0199": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005108400000000001,
+  "has_reasoning_block": false,
+  "in": 1071,
+  "latency_ms": 1541.7,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "reset_settings"
+  },
+  "server_latency_ms": 1469,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840149.609578,
+  "text": "reset_settings\n\nFinal answer: reset_settings"
+ },
+ "hoclinc-0200": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005434,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1896.1,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "reset_settings"
+  },
+  "server_latency_ms": 1816,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840149.7114842,
+  "text": "The message asks to restore default settings, which matches reset_settings.\n\nFinal answer: reset_settings"
+ },
+ "hoclinc-0201": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008734,
+  "has_reasoning_block": true,
+  "in": 1070,
+  "latency_ms": 2962.7,
+  "out": 183,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "what_is_your_name"
+  },
+  "server_latency_ms": 2892,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840149.9689116,
+  "text": "The user is asking for the assistant's identity, which best matches what_is_your_name.\n\nFinal answer: what_is_your_name"
+ },
+ "hoclinc-0202": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005346,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1696.3,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "what_is_your_name"
+  },
+  "server_latency_ms": 1607,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840150.1378121,
+  "text": "The message asks the assistant directly for its name.\n\nFinal answer: what_is_your_name"
+ },
+ "hoclinc-0203": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0051876000000000005,
+  "has_reasoning_block": false,
+  "in": 1079,
+  "latency_ms": 1278.0,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "direct_deposit"
+  },
+  "server_latency_ms": 1204,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840151.151683,
+  "text": "direct_deposit\n\nFinal answer: direct_deposit"
+ },
+ "hoclinc-0204": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005786,
+  "has_reasoning_block": false,
+  "in": 1080,
+  "latency_ms": 1938.6,
+  "out": 47,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "direct_deposit"
+  },
+  "server_latency_ms": 1859,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840151.2377548,
+  "text": "The message asks how to set up direct deposit for a paycheck, which matches the direct_deposit intent.\n\nFinal answer: direct_deposit"
+ },
+ "hoclinc-0205": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0059356,
+  "has_reasoning_block": false,
+  "in": 1084,
+  "latency_ms": 1720.5,
+  "out": 53,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "direct_deposit"
+  },
+  "server_latency_ms": 1601,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840151.607875,
+  "text": "The customer is asking how to set up direct deposit of their paycheck into their bank, which matches the direct_deposit intent.\n\nFinal answer: direct_deposit"
+ },
+ "hoclinc-0206": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005636400000000001,
+  "has_reasoning_block": false,
+  "in": 1071,
+  "latency_ms": 1670.8,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "interest_rate"
+  },
+  "server_latency_ms": 1596,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840151.849678,
+  "text": "The customer is asking what interest rate their savings account earns, so the intent is interest_rate.\n\nFinal answer: interest_rate"
+ },
+ "hoclinc-0207": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005676,
+  "has_reasoning_block": false,
+  "in": 1080,
+  "latency_ms": 1596.6,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "credit_limit_change"
+  },
+  "server_latency_ms": 1523,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840152.430299,
+  "text": "The customer is asking how to raise their credit limit, so this is a credit limit change request.\n\nFinal answer: credit_limit_change"
+ },
+ "hoclinc-0208": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.010036400000000001,
+  "has_reasoning_block": true,
+  "in": 1086,
+  "latency_ms": 4022.8,
+  "out": 239,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 3950,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840152.9318948,
+  "text": "The message asks whether a flight under $100 exists, which is a price question rather than a booking request. No intent in the list covers flight prices, so it is out of scope. It is a close call with book_flight.\n\nFinal answer: oos"
+ },
+ "hoclinc-0209": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004941200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1584.9,
+  "out": 10,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "text"
+  },
+  "server_latency_ms": 1515,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840153.176647,
+  "text": "text\n\nFinal answer: text"
+ },
+ "hoclinc-0210": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0071588,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 2240.6,
+  "out": 110,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "bill_balance"
+  },
+  "server_latency_ms": 2155,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840153.3287132,
+  "text": "The user is asking how much they owe on their rent and electric bills, which matches **bill_balance**.\n\nFinal answer: bill_balance"
+ },
+ "hoclinc-0211": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054648000000000006,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1881.9,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "share_location"
+  },
+  "server_latency_ms": 1776,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840153.520832,
+  "text": "The user wants to share their location with specific people, which matches the share_location intent.\n\nFinal answer: share_location"
+ },
+ "hoclinc-0212": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006155600000000001,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 1706.0,
+  "out": 65,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "redeem_rewards"
+  },
+  "server_latency_ms": 1633,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840154.0272548,
+  "text": "The user wants to use Visa card points to get items, which matches redeeming rewards.\n\nFinal answer: redeem_rewards"
+ },
+ "hoclinc-0213": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005346,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1910.0,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "play_music"
+  },
+  "server_latency_ms": 1838,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840154.7618759,
+  "text": "The message asks to play a music genre, which matches play_music.\n\nFinal answer: play_music"
+ },
+ "hoclinc-0214": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00539,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1635.0,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "play_music"
+  },
+  "server_latency_ms": 1554,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840155.4030137,
+  "text": "The message asks to play music by an artist, so it matches play_music.\n\nFinal answer: play_music"
+ },
+ "hoclinc-0215": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005394400000000001,
+  "has_reasoning_block": false,
+  "in": 1066,
+  "latency_ms": 1632.5,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "play_music"
+  },
+  "server_latency_ms": 1556,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840155.5969517,
+  "text": "\"play a song\" is a request to start music playback, which matches play_music.\n\nFinal answer: play_music"
+ },
+ "hoclinc-0216": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054384,
+  "has_reasoning_block": false,
+  "in": 1071,
+  "latency_ms": 1564.4,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "play_music"
+  },
+  "server_latency_ms": 1481,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840155.7335165,
+  "text": "The message asks to play music by a specific artist, so it matches play_music.\n\nFinal answer: play_music"
+ },
+ "hoclinc-0217": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008074,
+  "has_reasoning_block": true,
+  "in": 1070,
+  "latency_ms": 2749.0,
+  "out": 153,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "calendar_update"
+  },
+  "server_latency_ms": 2675,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840156.672208,
+  "text": "Clearing the calendar is a change to its contents, so it fits **calendar_update** rather than **calendar**, which covers viewing or asking about events.\n\nFinal answer: calendar_update"
+ },
+ "hoclinc-0218": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056188,
+  "has_reasoning_block": false,
+  "in": 1067,
+  "latency_ms": 1620.7,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "are_you_a_bot"
+  },
+  "server_latency_ms": 1550,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840156.9550471,
+  "text": "The user is asking whether the assistant is human, which fits are_you_a_bot.\n\nFinal answer: are_you_a_bot"
+ },
+ "hoclinc-0219": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1661.1,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "are_you_a_bot"
+  },
+  "server_latency_ms": 1572,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840157.0382838,
+  "text": "The user is asking whether the assistant is a human or a machine.\n\nFinal answer: are_you_a_bot"
+ },
+ "hoclinc-0220": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0078144,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2664.5,
+  "out": 140,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "gas"
+  },
+  "server_latency_ms": 2587,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840157.2299213,
+  "text": "The user is asking whether they have enough fuel left in the tank for a trip, which matches the gas intent.\n\nFinal answer: gas"
+ },
+ "hoclinc-0221": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0085008,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 2863.6,
+  "out": 171,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "gas"
+  },
+  "server_latency_ms": 2790,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840157.3342721,
+  "text": "The message asks how far the user can drive on the fuel left in the tank, which matches **gas**. It is not **mpg**, which covers fuel efficiency rather than remaining range.\n\nFinal answer: gas"
+ },
+ "hoclinc-0222": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055308,
+  "has_reasoning_block": false,
+  "in": 1077,
+  "latency_ms": 1832.2,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "gas"
+  },
+  "server_latency_ms": 1759,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840158.576073,
+  "text": "The message asks about the fuel level in the tank, which matches the \"gas\" intent.\n\nFinal answer: gas"
+ },
+ "hoclinc-0223": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006468,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 1977.0,
+  "out": 79,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "expiration_date"
+  },
+  "server_latency_ms": 1902,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840158.7112567,
+  "text": "The message asks when a Visa credit card expires, so it matches the card expiration intent, not international_visa (travel visas).\n\nFinal answer: expiration_date"
+ },
+ "hoclinc-0224": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055748,
+  "has_reasoning_block": false,
+  "in": 1077,
+  "latency_ms": 1712.0,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "update_playlist"
+  },
+  "server_latency_ms": 1639,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840159.4215112,
+  "text": "The user wants to add a song to an existing playlist, which matches update_playlist.\n\nFinal answer: update_playlist"
+ },
+ "hoclinc-0225": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005588,
+  "has_reasoning_block": false,
+  "in": 1075,
+  "latency_ms": 1615.6,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "update_playlist"
+  },
+  "server_latency_ms": 1543,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840159.8948462,
+  "text": "The customer wants to add a song to an existing playlist, which matches update_playlist.\n\nFinal answer: update_playlist"
+ },
+ "hoclinc-0226": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005561600000000001,
+  "has_reasoning_block": false,
+  "in": 1079,
+  "latency_ms": 1804.5,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "update_playlist"
+  },
+  "server_latency_ms": 1729,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840160.1982107,
+  "text": "The user wants a song added to an existing playlist, which matches update_playlist.\n\nFinal answer: update_playlist"
+ },
+ "hoclinc-0227": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0060984,
+  "has_reasoning_block": true,
+  "in": 1081,
+  "latency_ms": 1721.9,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "update_playlist"
+  },
+  "server_latency_ms": 1640,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840160.4086075,
+  "text": "The user wants to add the current song to their commute playlist, which matches **update_playlist**.\n\nFinal answer: update_playlist"
+ },
+ "hoclinc-0228": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005104,
+  "has_reasoning_block": false,
+  "in": 1070,
+  "latency_ms": 1667.3,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "tell_joke"
+  },
+  "server_latency_ms": 1595,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840160.6915672,
+  "text": "tell_joke\n\nFinal answer: tell_joke"
+ },
+ "hoclinc-0229": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0078892,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2639.9,
+  "out": 144,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "tell_joke"
+  },
+  "server_latency_ms": 2564,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840161.1338127,
+  "text": "The request for \"something funny\" asks for humor, which fits a joke more than a fun fact.\n\nFinal answer: tell_joke"
+ },
+ "hoclinc-0230": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055528,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1612.8,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "change_ai_name"
+  },
+  "server_latency_ms": 1539,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840161.5107884,
+  "text": "The user wants to give the assistant a new name, so this is change_ai_name.\n\nFinal answer: change_ai_name"
+ },
+ "hoclinc-0231": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005042400000000001,
+  "has_reasoning_block": false,
+  "in": 1091,
+  "latency_ms": 1643.2,
+  "out": 11,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "car_rental"
+  },
+  "server_latency_ms": 1568,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840162.0030928,
+  "text": "Final answer: car_rental"
+ },
+ "hoclinc-0232": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.010379600000000001,
+  "has_reasoning_block": true,
+  "in": 1069,
+  "latency_ms": 3526.8,
+  "out": 258,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "restaurant_suggestion"
+  },
+  "server_latency_ms": 3444,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840162.131072,
+  "text": "The customer wants Thai food without asking to cook or order, so a Thai restaurant suggestion fits best. \"meal_suggestion\" is also plausible.\n\nFinal answer: restaurant_suggestion"
+ },
+ "hoclinc-0233": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054824,
+  "has_reasoning_block": false,
+  "in": 1071,
+  "latency_ms": 1735.2,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "recipe"
+  },
+  "server_latency_ms": 1662,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840162.3592062,
+  "text": "The message asks how to prepare a dish, so it is a request for a recipe.\n\nFinal answer: recipe"
+ },
+ "hoclinc-0234": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006089600000000001,
+  "has_reasoning_block": true,
+  "in": 1069,
+  "latency_ms": 2746.3,
+  "out": 63,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "income"
+  },
+  "server_latency_ms": 2662,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840163.1239753,
+  "text": "The message asks about expected earnings for the year, which matches **income**.\n\nFinal answer: income"
+ },
+ "hoclinc-0235": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005447200000000001,
+  "has_reasoning_block": false,
+  "in": 1073,
+  "latency_ms": 1951.2,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "income"
+  },
+  "server_latency_ms": 1881,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840163.6466174,
+  "text": "The message asks how much the user earns from their job, which matches the \"income\" intent.\n\nFinal answer: income"
+ },
+ "hoclinc-0236": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0048928,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1883.3,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order"
+  },
+  "server_latency_ms": 1810,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840163.7740145,
+  "text": "Final answer: order"
+ },
+ "hoclinc-0237": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0069036,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2347.7,
+  "out": 99,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order"
+  },
+  "server_latency_ms": 2275,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840164.0947685,
+  "text": "The customer is asking the assistant to purchase an item for them, which matches the \"order\" intent.\n\nFinal answer: order"
+ },
+ "hoclinc-0238": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006833200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2101.2,
+  "out": 96,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order"
+  },
+  "server_latency_ms": 2027,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840165.5981715,
+  "text": "The user wants to place a purchase for an item, which matches the **order** intent.\n\nFinal answer: order"
+ },
+ "hoclinc-0239": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0069608000000000005,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 2187.8,
+  "out": 102,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order"
+  },
+  "server_latency_ms": 2115,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840165.6841846,
+  "text": "The message asks to buy an item directly, which matches placing an order rather than adding to a shopping list.\n\nFinal answer: order"
+ },
+ "hoclinc-0240": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0071896,
+  "has_reasoning_block": true,
+  "in": 1079,
+  "latency_ms": 2189.2,
+  "out": 111,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order"
+  },
+  "server_latency_ms": 2114,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840165.6856108,
+  "text": "The customer is asking to place an order for an item (eggs), which matches the \"order\" intent.\n\nFinal answer: order"
+ },
+ "hoclinc-0241": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006996,
+  "has_reasoning_block": true,
+  "in": 1085,
+  "latency_ms": 2268.0,
+  "out": 101,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order"
+  },
+  "server_latency_ms": 2193,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840165.8737128,
+  "text": "The customer is asking the assistant to place an order for a new case of tuna, which matches the order intent.\n\nFinal answer: order"
+ },
+ "hoclinc-0242": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0050996,
+  "has_reasoning_block": false,
+  "in": 1079,
+  "latency_ms": 1698.3,
+  "out": 16,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "order_checks"
+  },
+  "server_latency_ms": 1624,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840166.4428043,
+  "text": "order_checks\n\nFinal answer: order_checks"
+ },
+ "hoclinc-0243": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055396,
+  "has_reasoning_block": false,
+  "in": 1079,
+  "latency_ms": 1694.5,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_declined"
+  },
+  "server_latency_ms": 1622,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840167.6997051,
+  "text": "The customer wants to know why their card was declined, so the intent is card_declined.\n\nFinal answer: card_declined"
+ },
+ "hoclinc-0244": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055352000000000005,
+  "has_reasoning_block": false,
+  "in": 1078,
+  "latency_ms": 1545.9,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_declined"
+  },
+  "server_latency_ms": 1460,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840167.8722332,
+  "text": "The customer is asking why their card did not work at a store, which matches a declined card.\n\nFinal answer: card_declined"
+ },
+ "hoclinc-0245": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007493200000000001,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 2418.9,
+  "out": 126,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "card_declined"
+  },
+  "server_latency_ms": 2349,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "in_scope",
+  "t_start": 1794840167.875021,
+  "text": "The message asks why a card was rejected, which matches a declined card.\n\nFinal answer: card_declined"
+ },
+ "hoclinc-0246": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0121528,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 4629.8,
+  "out": 337,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 4550,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840168.1420822,
+  "text": "The message asks which vegetables go well with mushrooms. No intent in the list covers food pairing. \"meal_suggestion\" and \"recipe\" are close but don't fit exactly, so this is a judgment call.\n\nFinal answer: oos"
+ },
+ "hoclinc-0247": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057156,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 1712.9,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1643,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840168.1435568,
+  "text": "The message asks for news headlines, and none of the listed intents cover news.\n\nFinal answer: oos"
+ },
+ "hoclinc-0248": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008157600000000001,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2494.7,
+  "out": 156,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2419,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840169.394527,
+  "text": "Adding a bag to an existing reservation doesn't match any listed intent. \"carry_on\" covers questions about carry-on rules, not changing a booking, so this is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0249": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0058212,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 1744.4,
+  "out": 50,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1668,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840169.4754894,
+  "text": "The request to auto-pilot a car does not match any listed intent.\n\nFinal answer: oos"
+ },
+ "hoclinc-0250": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005803600000000001,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 1702.3,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1629,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840169.856839,
+  "text": "The message asks about stock market performance, which matches none of the listed intents.\n\nFinal answer: oos"
+ },
+ "hoclinc-0251": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0072556,
+  "has_reasoning_block": true,
+  "in": 1069,
+  "latency_ms": 2343.8,
+  "out": 116,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2270,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840170.294184,
+  "text": "The message asks to watch something, likely the TV show \"FBI\". None of the listed intents covers watching TV or video content, so it is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0252": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00847,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 2619.3,
+  "out": 170,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2548,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840171.2202685,
+  "text": "The message asks for activities to do during a commute. That doesn't match any listed intent. travel_suggestion covers things to do at a travel destination, not a daily commute.\n\nFinal answer: oos"
+ },
+ "hoclinc-0253": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056276,
+  "has_reasoning_block": false,
+  "in": 1074,
+  "latency_ms": 1781.7,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1711,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840171.559542,
+  "text": "This asks for a sports score, and none of the listed intents covers sports results, so it is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0254": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0068068,
+  "has_reasoning_block": true,
+  "in": 1067,
+  "latency_ms": 2207.8,
+  "out": 96,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "todo_list_update"
+  },
+  "server_latency_ms": 2134,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840171.889621,
+  "text": "The message reads like a task to add to a to-do list.\n\nFinal answer: todo_list_update"
+ },
+ "hoclinc-0255": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0074096000000000006,
+  "has_reasoning_block": true,
+  "in": 1079,
+  "latency_ms": 2427.7,
+  "out": 121,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2353,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840172.6383047,
+  "text": "This asks which airports an airline serves. That is general travel information, not booking a flight, checking flight status, or getting a travel suggestion, so it fits none of the listed intents.\n\nFinal answer: oos"
+ },
+ "hoclinc-0256": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0060676,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 1744.9,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1669,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840172.7721305,
+  "text": "The message asks to retrieve a client's file, which doesn't match any listed intent.\n\nFinal answer: oos"
+ },
+ "hoclinc-0257": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0061776,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 1930.0,
+  "out": 66,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1856,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840173.3416047,
+  "text": "Buying a car doesn't match any listed intent; car_rental covers renting, not purchasing.\n\nFinal answer: oos"
+ },
+ "hoclinc-0258": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007414,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 2476.1,
+  "out": 122,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2402,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840173.8398912,
+  "text": "This is a general trivia question, which doesn't match any listed intent.\n\nFinal answer: oos"
+ },
+ "hoclinc-0259": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0064856,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2055.9,
+  "out": 80,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1981,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840174.0977015,
+  "text": "The message asks about remaining mobile data. No listed intent covers that: \"balance\" and \"bill_balance\" refer to financial balances, not data usage.\n\nFinal answer: oos"
+ },
+ "hoclinc-0260": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0063756,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2119.4,
+  "out": 75,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2044,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840174.5174024,
+  "text": "Adding another person to a bank account doesn't match any intent on the list.\n\nFinal answer: oos"
+ },
+ "hoclinc-0261": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00627,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 1755.0,
+  "out": 70,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1677,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840175.0663738,
+  "text": "No listed intent covers finding grocery coupons; shopping_list is about managing a list, not discounts.\n\nFinal answer: oos"
+ },
+ "hoclinc-0262": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006138,
+  "has_reasoning_block": true,
+  "in": 1080,
+  "latency_ms": 1925.5,
+  "out": 63,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1854,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840175.272272,
+  "text": "This is a general engineering question about bridge design, and none of the listed intents cover it, so it is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0263": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0060236000000000005,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2128.3,
+  "out": 59,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2057,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840176.1539233,
+  "text": "No intent in the list covers home plumbing repair, so this message is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0264": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0077044,
+  "has_reasoning_block": true,
+  "in": 1071,
+  "latency_ms": 2509.8,
+  "out": 136,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2439,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840176.3162196,
+  "text": "The message asks to find a nearby golf driving range. That is a local place search, and none of the listed intents covers it. **directions** is about routes to a known destination, not finding a place.\n\nFinal answer: oos"
+ },
+ "hoclinc-0265": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0068288,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 1847.4,
+  "out": 95,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1772,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840176.6371043,
+  "text": "Gift ideas for grandparents don't match any listed intent; \"fun_fact\" and \"travel_suggestion\" are about facts and trips, not gift recommendations.\n\nFinal answer: oos"
+ },
+ "hoclinc-0266": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0073876,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 2698.8,
+  "out": 121,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2623,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840176.821697,
+  "text": "The message asks about the origin or history of a word, not its meaning. That makes it different from \"definition,\" and no other intent fits.\n\nFinal answer: oos"
+ },
+ "hoclinc-0267": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007458,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 2473.7,
+  "out": 124,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2386,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840177.198224,
+  "text": "The message asks for information about flood cleanup, which no listed intent covers. It also isn't a request to text a contact, so it is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0268": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007612,
+  "has_reasoning_block": true,
+  "in": 1085,
+  "latency_ms": 2575.6,
+  "out": 129,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2501,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840178.2830741,
+  "text": "This asks for fitness-tracking data (miles walked) from the user's phone. None of the listed intents cover activity tracking: \"distance\" is about the distance between locations, and \"sync_device\" is about connecting devices.\n\nFinal answer: oos"
+ },
+ "hoclinc-0269": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006943200000000001,
+  "has_reasoning_block": true,
+  "in": 1083,
+  "latency_ms": 2165.0,
+  "out": 99,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2086,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840178.4848843,
+  "text": "The message asks about the maximum age for army enlistment. None of the listed intents cover that (how_old_are_you asks the assistant's own age), so it is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0270": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006041200000000001,
+  "has_reasoning_block": true,
+  "in": 1078,
+  "latency_ms": 2079.6,
+  "out": 59,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1990,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840178.8263702,
+  "text": "The message asks for advice on organizing garage tools, which doesn't match any listed intent.\n\nFinal answer: oos"
+ },
+ "hoclinc-0271": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006358,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 1792.1,
+  "out": 74,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1718,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840179.5207944,
+  "text": "Asking about a band's concert or tour dates doesn't match any intent on the list.\n\nFinal answer: oos"
+ },
+ "hoclinc-0272": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0085448,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 2721.2,
+  "out": 174,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "fun_fact"
+  },
+  "server_latency_ms": 2646,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840179.6721692,
+  "text": "The message asks for an interesting piece of information about a topic, which is closest to fun_fact.\n\nFinal answer: fun_fact"
+ },
+ "hoclinc-0273": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0063404,
+  "has_reasoning_block": true,
+  "in": 1081,
+  "latency_ms": 1884.1,
+  "out": 72,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1802,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840180.65034,
+  "text": "The message asks for advice about a child eating playdough. That is a health or safety question, and none of the listed intents cover it.\n\nFinal answer: oos"
+ },
+ "hoclinc-0274": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005834400000000001,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 1766.1,
+  "out": 50,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1685,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840180.8590233,
+  "text": "This question about lawn care doesn't match any listed intent.\n\nFinal answer: oos"
+ },
+ "hoclinc-0275": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0064416000000000005,
+  "has_reasoning_block": true,
+  "in": 1079,
+  "latency_ms": 2054.1,
+  "out": 77,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1983,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840180.9114673,
+  "text": "This is a medical question about where to seek care for an injury, and none of the listed intents covers it.\n\nFinal answer: oos"
+ },
+ "hoclinc-0276": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006217200000000001,
+  "has_reasoning_block": true,
+  "in": 1078,
+  "latency_ms": 1998.7,
+  "out": 67,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1928,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840181.3132317,
+  "text": "This message asks for an opinion on vegans, cows and climate change, which doesn't match any listed intent.\n\nFinal answer: oos"
+ },
+ "hoclinc-0277": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006644,
+  "has_reasoning_block": true,
+  "in": 1075,
+  "latency_ms": 2253.1,
+  "out": 87,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2170,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840182.3937194,
+  "text": "Starting a movie isn't covered by any intent in the list. The closest is play_music, but that is for music, not movies.\n\nFinal answer: oos"
+ },
+ "hoclinc-0278": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0071104,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2045.3,
+  "out": 108,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1972,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840182.534891,
+  "text": "This is a health or medical question about the gut microbiome. It doesn't fit any listed intent, including nutrition_info, which covers the nutritional content of foods.\n\nFinal answer: oos"
+ },
+ "hoclinc-0279": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054428,
+  "has_reasoning_block": false,
+  "in": 1072,
+  "latency_ms": 1578.7,
+  "out": 33,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "definition"
+  },
+  "server_latency_ms": 1500,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840182.6255355,
+  "text": "The user is asking for the meaning of a word, which matches the definition intent.\n\nFinal answer: definition"
+ },
+ "hoclinc-0280": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0062348,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 1718.8,
+  "out": 68,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1635,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840182.9660268,
+  "text": "This question about a cat eating an octopus doesn't match any intent in the list.\n\nFinal answer: oos"
+ },
+ "hoclinc-0281": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0064724000000000005,
+  "has_reasoning_block": true,
+  "in": 1071,
+  "latency_ms": 1889.2,
+  "out": 80,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1816,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840183.3122654,
+  "text": "No intent in the list covers looking up another person's home address, so this message is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0282": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007198400000000001,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2441.5,
+  "out": 112,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2362,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840184.2046,
+  "text": "This asks about news on a crash's survivors, which none of the listed intents cover. If this is real, I'm sorry; the airline, emergency services or local authorities can give you the latest information.\n\nFinal answer: oos"
+ },
+ "hoclinc-0283": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0060148,
+  "has_reasoning_block": true,
+  "in": 1082,
+  "latency_ms": 1821.2,
+  "out": 57,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1745,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840184.5806057,
+  "text": "None of the listed intents covers eyeglasses repair, so this message is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0284": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0080256,
+  "has_reasoning_block": true,
+  "in": 1079,
+  "latency_ms": 2789.6,
+  "out": 149,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2685,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840184.6728945,
+  "text": "The message asks for a fact (the Mississippi River's length), not the travel distance between two places, so no intent fits.\n\nFinal answer: oos"
+ },
+ "hoclinc-0285": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0090992,
+  "has_reasoning_block": true,
+  "in": 1073,
+  "latency_ms": 3378.6,
+  "out": 199,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 3186,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840184.7141495,
+  "text": "The message doesn't clearly match any listed intent. It loosely suggests writing something down, but it names no specific list, reminder or action.\n\nFinal answer: oos"
+ },
+ "hoclinc-0286": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006573600000000001,
+  "has_reasoning_block": true,
+  "in": 1079,
+  "latency_ms": 2141.3,
+  "out": 83,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2067,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840185.2018013,
+  "text": "This asks for a product price at a specific store, and none of the listed intents cover grocery or product price lookups.\n\nFinal answer: oos"
+ },
+ "hoclinc-0287": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008932,
+  "has_reasoning_block": true,
+  "in": 1070,
+  "latency_ms": 3060.1,
+  "out": 192,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2988,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840186.402189,
+  "text": "The message asks for a document to be proofread, which none of the intents cover. The closest one, \"spelling,\" is for spelling out individual words rather than checking a document.\n\nFinal answer: oos"
+ },
+ "hoclinc-0288": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0071148,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 2180.9,
+  "out": 109,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2111,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840186.6464183,
+  "text": "This asks for general information about a specific place, which none of the listed intents cover. travel_suggestion is for recommendations, and directions is for routes.\n\nFinal answer: oos"
+ },
+ "hoclinc-0289": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005755200000000001,
+  "has_reasoning_block": true,
+  "in": 1078,
+  "latency_ms": 1749.2,
+  "out": 46,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1676,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840187.3434577,
+  "text": "This request about local election candidates doesn't match any intent in the list.\n\nFinal answer: oos"
+ },
+ "hoclinc-0290": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0074844,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2642.1,
+  "out": 125,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2563,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840187.472145,
+  "text": "This asks for a local search (counting nearby parks), which doesn't match any listed intent. The closest options, distance and directions, are about the distance or route to a specific place.\n\nFinal answer: oos"
+ },
+ "hoclinc-0291": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005909200000000001,
+  "has_reasoning_block": true,
+  "in": 1078,
+  "latency_ms": 1968.4,
+  "out": 53,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1894,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840188.093074,
+  "text": "This question about local drought water-use rules doesn't match any intent on the list.\n\nFinal answer: oos"
+ },
+ "hoclinc-0292": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0071368000000000004,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 2401.5,
+  "out": 110,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "order"
+  },
+  "server_latency_ms": 2331,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840188.8280013,
+  "text": "The customer is asking to place an order for an item, which matches the **order** intent.\n\nFinal answer: order"
+ },
+ "hoclinc-0293": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.009108,
+  "has_reasoning_block": true,
+  "in": 1080,
+  "latency_ms": 3166.9,
+  "out": 198,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 3086,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840189.092969,
+  "text": "Answering an incoming call and routing it to the TV speaker doesn't match any listed intent. **make_call** covers placing calls, and **smart_home** covers device control, but neither covers answering a call.\n\nFinal answer: oos"
+ },
+ "hoclinc-0294": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0069608000000000005,
+  "has_reasoning_block": true,
+  "in": 1072,
+  "latency_ms": 2145.2,
+  "out": 102,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2070,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840189.4626808,
+  "text": "This is a general trivia question, and none of the listed intents covers it.\n\nFinal answer: oos"
+ },
+ "hoclinc-0295": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0067848000000000006,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 2129.7,
+  "out": 93,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2047,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840190.0623057,
+  "text": "This asks which movie a quote comes from. None of the listed intents cover movie or trivia lookups (what_song is for identifying songs), so it is out of scope.\n\nFinal answer: oos"
+ },
+ "hoclinc-0296": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0058828000000000005,
+  "has_reasoning_block": true,
+  "in": 1077,
+  "latency_ms": 1885.3,
+  "out": 52,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1812,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840190.1351833,
+  "text": "The message asks a general entertainment trivia question, and none of the listed intents covers that.\n\nFinal answer: oos"
+ },
+ "hoclinc-0297": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0063844,
+  "has_reasoning_block": true,
+  "in": 1076,
+  "latency_ms": 2049.4,
+  "out": 75,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1978,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840191.229755,
+  "text": "The message asks for advice on a risk strategy, which none of the listed intents cover.\n\nFinal answer: oos"
+ },
+ "hoclinc-0298": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006248,
+  "has_reasoning_block": true,
+  "in": 1080,
+  "latency_ms": 1835.9,
+  "out": 68,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1764,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840191.6081698,
+  "text": "This request doesn't match any intent in the list. It's a whimsical question that none of the listed intents cover.\n\nFinal answer: oos"
+ },
+ "hoclinc-0299": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006331600000000001,
+  "has_reasoning_block": true,
+  "in": 1074,
+  "latency_ms": 1934.0,
+  "out": 73,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 1863,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840192.0211399,
+  "text": "This is a general factual question about skydiving deaths, and none of the listed intents cover it.\n\nFinal answer: oos"
+ },
+ "hoclinc-0300": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006732,
+  "has_reasoning_block": true,
+  "in": 1070,
+  "latency_ms": 2347.9,
+  "out": 92,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "oos"
+  },
+  "server_latency_ms": 2205,
+  "slice": "clinc",
+  "stop": "end_turn",
+  "subset": "oos",
+  "t_start": 1794840192.1922815,
+  "text": "No intent in the list covers locating a TV remote. The closest, find_phone, is specific to phones.\n\nFinal answer: oos"
+ }
+}

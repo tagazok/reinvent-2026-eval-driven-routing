@@ -1,0 +1,214 @@
+{
+ "_label": "FROZEN IFEval router v3 (\u03bb rule over Luna/Sonnet/Opus), before any v3 held-out read.",
+ "frozen_at": "2026-11-16T21:22:24+0100",
+ "router": {
+  "categories_from": "v2 frozen criteria round 1",
+  "cells": {
+   "luna": "gpt-6-luna:none",
+   "opus": "opus-5.5:medium",
+   "sonnet": "sonnet-5.5:medium"
+  },
+  "dataset": "ifeval",
+  "dev_evidence": {
+   "gold": {
+    "case_and_format_constraints": {
+     "dc_opus_usd": 0.021697846666666666,
+     "dc_sonnet_usd": 0.0064874066666666666,
+     "dq_opus": 23.333333333333332,
+     "dq_sonnet": 3.3333333333333335,
+     "n": 30
+    },
+    "creative_writing_other": {
+     "dc_opus_usd": 0.023139265714285713,
+     "dc_sonnet_usd": 0.006734025714285714,
+     "dq_opus": 5.714285714285714,
+     "dq_sonnet": 0.0,
+     "n": 70
+    },
+    "factual_qa_and_tasks": {
+     "dc_opus_usd": 0.021023161538461538,
+     "dc_sonnet_usd": 0.005487530769230769,
+     "dq_opus": 7.6923076923076925,
+     "dq_sonnet": 7.6923076923076925,
+     "n": 13
+    },
+    "length_and_placeholders": {
+     "dc_opus_usd": 0.03194371666666666,
+     "dc_sonnet_usd": 0.011108694444444445,
+     "dq_opus": 27.77777777777778,
+     "dq_sonnet": 16.666666666666668,
+     "n": 18
+    },
+    "letter_count_limits": {
+     "dc_opus_usd": 0.028991726315789473,
+     "dc_sonnet_usd": 0.008452042105263157,
+     "dq_opus": 31.57894736842105,
+     "dq_sonnet": 10.526315789473685,
+     "n": 19
+    }
+   },
+   "judge": {
+    "case_and_format_constraints": {
+     "dc_opus_usd": 0.021697846666666666,
+     "dc_sonnet_usd": 0.0064874066666666666,
+     "dq_opus": 14.673166666666667,
+     "dq_sonnet": 6.103,
+     "n": 30
+    },
+    "creative_writing_other": {
+     "dc_opus_usd": 0.023139265714285713,
+     "dc_sonnet_usd": 0.006734025714285714,
+     "dq_opus": 14.261928571428571,
+     "dq_sonnet": 14.284857142857144,
+     "n": 70
+    },
+    "factual_qa_and_tasks": {
+     "dc_opus_usd": 0.021023161538461538,
+     "dc_sonnet_usd": 0.005487530769230769,
+     "dq_opus": 20.655384615384616,
+     "dq_sonnet": 20.003461538461536,
+     "n": 13
+    },
+    "length_and_placeholders": {
+     "dc_opus_usd": 0.03194371666666666,
+     "dc_sonnet_usd": 0.011108694444444445,
+     "dq_opus": 14.700833333333332,
+     "dq_sonnet": 17.18361111111111,
+     "n": 18
+    },
+    "letter_count_limits": {
+     "dc_opus_usd": 0.028991726315789473,
+     "dc_sonnet_usd": 0.008452042105263157,
+     "dq_opus": 15.381315789473684,
+     "dq_sonnet": 22.677631578947366,
+     "n": 19
+    }
+   }
+  },
+  "dev_records_sha256": {
+   "judge_v3": "554824f023c6850d9b754f78c7454eb10beaeb3b2849b5301335303223be3446",
+   "luna": "8265ee9f043c1c093677357e806d6e7716d83846f636139bc4ae3e552dd43738",
+   "opus": "42f97fa4414817434538afc9ea40511b830b8aa7c0a49a666394671c99c4906c",
+   "sonnet": "505ff21267deef3c7d669a469873d388aeb816ff480db0eb1ce303a8c798d344"
+  },
+  "heldout_used": false,
+  "judge_rubric_sha256": "a1587573e2ee26b091ecb0d2c29f931f3770eb668a96231425dc3a34610ce8c3",
+  "lambda_usd_per_1000_answers_per_point": {
+   "L50": 1.0,
+   "L60": 1.2589254117941675,
+   "L70": 2.5118864315095824,
+   "L80": 5.011872336272725,
+   "L86": null
+  },
+  "pre_registration": "ROUTER-V3.md",
+  "routers": {
+   "gold": {
+    "L50": {
+     "dataset_level_choice": "luna",
+     "policy": {
+      "case_and_format_constraints": "opus",
+      "creative_writing_other": "luna",
+      "factual_qa_and_tasks": "sonnet",
+      "length_and_placeholders": "sonnet",
+      "letter_count_limits": "opus"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "luna",
+     "policy": {
+      "case_and_format_constraints": "opus",
+      "creative_writing_other": "luna",
+      "factual_qa_and_tasks": "sonnet",
+      "length_and_placeholders": "sonnet",
+      "letter_count_limits": "opus"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_and_format_constraints": "opus",
+      "creative_writing_other": "luna",
+      "factual_qa_and_tasks": "sonnet",
+      "length_and_placeholders": "opus",
+      "letter_count_limits": "opus"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_and_format_constraints": "opus",
+      "creative_writing_other": "opus",
+      "factual_qa_and_tasks": "sonnet",
+      "length_and_placeholders": "opus",
+      "letter_count_limits": "opus"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_and_format_constraints": "opus",
+      "creative_writing_other": "opus",
+      "factual_qa_and_tasks": "sonnet",
+      "length_and_placeholders": "opus",
+      "letter_count_limits": "opus"
+     }
+    }
+   },
+   "judge": {
+    "L50": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "case_and_format_constraints": "luna",
+      "creative_writing_other": "sonnet",
+      "factual_qa_and_tasks": "sonnet",
+      "length_and_placeholders": "sonnet",
+      "letter_count_limits": "sonnet"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "case_and_format_constraints": "sonnet",
+      "creative_writing_other": "sonnet",
+      "factual_qa_and_tasks": "sonnet",
+      "length_and_placeholders": "sonnet",
+      "letter_count_limits": "sonnet"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "case_and_format_constraints": "opus",
+      "creative_writing_other": "sonnet",
+      "factual_qa_and_tasks": "sonnet",
+      "length_and_placeholders": "sonnet",
+      "letter_count_limits": "sonnet"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "case_and_format_constraints": "opus",
+      "creative_writing_other": "sonnet",
+      "factual_qa_and_tasks": "sonnet",
+      "length_and_placeholders": "sonnet",
+      "letter_count_limits": "sonnet"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_and_format_constraints": "opus",
+      "creative_writing_other": "sonnet",
+      "factual_qa_and_tasks": "opus",
+      "length_and_placeholders": "sonnet",
+      "letter_count_limits": "sonnet"
+     }
+    }
+   }
+  },
+  "rule": "argmax_m dq_m - 1000*dc_m/lambda; Luna (0,0); ties -> cheaper; <5 dev items -> dataset-level choice; label outside policy -> opus",
+  "v2_router_sha256": "3ad71645871c2763b3fc676e9590b963bead315e32988ccd0a3e88148c4590d7"
+ },
+ "router_config_sha256": "d84c93bcdd4a7bc70f19102251debd4b03f9f4448868b73bf8a430dcc694934c"
+}

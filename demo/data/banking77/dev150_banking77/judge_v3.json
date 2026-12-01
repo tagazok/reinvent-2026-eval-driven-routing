@@ -1,0 +1,7802 @@
+{
+ "dbank-0001": {
+  "latency_ms": 3195.9000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5386,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.35,
+     "first_much_better": 0.2657,
+     "second_better": 0.1138,
+     "second_much_better": 0.1145,
+     "tie": 0.1561
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5236,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3066,
+     "first_much_better": 0.3018,
+     "second_better": 0.1146,
+     "second_much_better": 0.136,
+     "tie": 0.141
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.626325,
+    "correctness": 0.628525,
+    "hallucination": 0.65215,
+    "recall": 0.593125,
+    "relevancy": 0.659825
+   },
+   "opus": {
+    "completeness": 0.64925,
+    "correctness": 0.6708,
+    "hallucination": 0.6685,
+    "recall": 0.635025,
+    "relevancy": 0.697925
+   },
+   "sonnet": {
+    "completeness": 0.655975,
+    "correctness": 0.6519,
+    "hallucination": 0.66305,
+    "recall": 0.64425,
+    "relevancy": 0.70175
+   }
+  }
+ },
+ "dbank-0002": {
+  "latency_ms": 3674.3999999999996,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6603,
+    "cheap_verdict": -2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.1465,
+     "first_much_better": 0.1327,
+     "second_better": 0.2236,
+     "second_much_better": 0.4243,
+     "tie": 0.0729
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.635,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3776,
+     "first_much_better": 0.288,
+     "second_better": 0.0968,
+     "second_much_better": 0.1109,
+     "tie": 0.1267
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64115,
+    "correctness": 0.661975,
+    "hallucination": 0.67205,
+    "recall": 0.62125,
+    "relevancy": 0.682375
+   },
+   "opus": {
+    "completeness": 0.5931,
+    "correctness": 0.50725,
+    "hallucination": 0.5394,
+    "recall": 0.55995,
+    "relevancy": 0.622025
+   },
+   "sonnet": {
+    "completeness": 0.639575,
+    "correctness": 0.621875,
+    "hallucination": 0.6302,
+    "recall": 0.62295,
+    "relevancy": 0.689275
+   }
+  }
+ },
+ "dbank-0003": {
+  "latency_ms": 3370.0,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6924,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3214,
+     "first_much_better": 0.3424,
+     "second_better": 0.0894,
+     "second_much_better": 0.1122,
+     "tie": 0.1347
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6718999999999999,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3297,
+     "first_much_better": 0.3261,
+     "second_better": 0.091,
+     "second_much_better": 0.1095,
+     "tie": 0.1437
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65195,
+    "correctness": 0.6735,
+    "hallucination": 0.681725,
+    "recall": 0.623925,
+    "relevancy": 0.684725
+   },
+   "opus": {
+    "completeness": 0.67395,
+    "correctness": 0.675925,
+    "hallucination": 0.675725,
+    "recall": 0.65215,
+    "relevancy": 0.706225
+   },
+   "sonnet": {
+    "completeness": 0.67675,
+    "correctness": 0.680525,
+    "hallucination": 0.679125,
+    "recall": 0.6571,
+    "relevancy": 0.70785
+   }
+  }
+ },
+ "dbank-0004": {
+  "latency_ms": 3376.0999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.3186,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3008,
+     "first_much_better": 0.245,
+     "second_better": 0.1422,
+     "second_much_better": 0.165,
+     "tie": 0.1471
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.17080000000000004,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2805,
+     "first_much_better": 0.221,
+     "second_better": 0.1771,
+     "second_much_better": 0.1873,
+     "tie": 0.1342
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65855,
+    "correctness": 0.66455,
+    "hallucination": 0.664075,
+    "recall": 0.62385,
+    "relevancy": 0.698275
+   },
+   "opus": {
+    "completeness": 0.64525,
+    "correctness": 0.6401,
+    "hallucination": 0.641975,
+    "recall": 0.612,
+    "relevancy": 0.690325
+   },
+   "sonnet": {
+    "completeness": 0.667075,
+    "correctness": 0.67905,
+    "hallucination": 0.681275,
+    "recall": 0.64555,
+    "relevancy": 0.709625
+   }
+  }
+ },
+ "dbank-0005": {
+  "latency_ms": 3424.1000000000004,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.2411,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2232,
+     "first_much_better": 0.266,
+     "second_better": 0.1831,
+     "second_much_better": 0.1655,
+     "tie": 0.1622
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.542,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3461,
+     "first_much_better": 0.2678,
+     "second_better": 0.1115,
+     "second_much_better": 0.1141,
+     "tie": 0.1605
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.658625,
+    "correctness": 0.665275,
+    "hallucination": 0.675125,
+    "recall": 0.613,
+    "relevancy": 0.6896
+   },
+   "opus": {
+    "completeness": 0.602,
+    "correctness": 0.58715,
+    "hallucination": 0.622,
+    "recall": 0.58065,
+    "relevancy": 0.671625
+   },
+   "sonnet": {
+    "completeness": 0.6532,
+    "correctness": 0.651325,
+    "hallucination": 0.648975,
+    "recall": 0.624175,
+    "relevancy": 0.693925
+   }
+  }
+ },
+ "dbank-0006": {
+  "latency_ms": 3432.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.14960000000000004,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3174,
+     "first_much_better": 0.1854,
+     "second_better": 0.223,
+     "second_much_better": 0.1578,
+     "tie": 0.1164
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.0943,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2375,
+     "first_much_better": 0.1811,
+     "second_better": 0.235,
+     "second_much_better": 0.2295,
+     "tie": 0.117
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65175,
+    "correctness": 0.67985,
+    "hallucination": 0.683275,
+    "recall": 0.627125,
+    "relevancy": 0.698325
+   },
+   "opus": {
+    "completeness": 0.666675,
+    "correctness": 0.6724,
+    "hallucination": 0.682975,
+    "recall": 0.65125,
+    "relevancy": 0.71425
+   },
+   "sonnet": {
+    "completeness": 0.59,
+    "correctness": 0.5344,
+    "hallucination": 0.574525,
+    "recall": 0.56375,
+    "relevancy": 0.64655
+   }
+  }
+ },
+ "dbank-0007": {
+  "latency_ms": 3552.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.316,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3739,
+     "first_much_better": 0.1888,
+     "second_better": 0.1959,
+     "second_much_better": 0.1198,
+     "tie": 0.1215
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.17859999999999998,
+    "cheap_verdict": -1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2142,
+     "first_much_better": 0.1679,
+     "second_better": 0.2894,
+     "second_much_better": 0.2196,
+     "tie": 0.109
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.620575,
+    "correctness": 0.610925,
+    "hallucination": 0.6495,
+    "recall": 0.57405,
+    "relevancy": 0.661825
+   },
+   "opus": {
+    "completeness": 0.5539,
+    "correctness": 0.553425,
+    "hallucination": 0.5724,
+    "recall": 0.5551,
+    "relevancy": 0.653025
+   },
+   "sonnet": {
+    "completeness": 0.6211,
+    "correctness": 0.6014,
+    "hallucination": 0.61975,
+    "recall": 0.604325,
+    "relevancy": 0.6738
+   }
+  }
+ },
+ "dbank-0008": {
+  "latency_ms": 3388.6000000000004,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.3538,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2639,
+     "first_much_better": 0.2486,
+     "second_better": 0.1153,
+     "second_much_better": 0.146,
+     "tie": 0.2261
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.3538,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2639,
+     "first_much_better": 0.2486,
+     "second_better": 0.1153,
+     "second_much_better": 0.146,
+     "tie": 0.2261
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65675,
+    "correctness": 0.662075,
+    "hallucination": 0.6851,
+    "recall": 0.637625,
+    "relevancy": 0.708925
+   },
+   "opus": {
+    "completeness": 0.65675,
+    "correctness": 0.662075,
+    "hallucination": 0.6851,
+    "recall": 0.637625,
+    "relevancy": 0.708925
+   },
+   "sonnet": {
+    "completeness": 0.65675,
+    "correctness": 0.662075,
+    "hallucination": 0.6851,
+    "recall": 0.637625,
+    "relevancy": 0.708925
+   }
+  }
+ },
+ "dbank-0009": {
+  "latency_ms": 3117.2999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.5295,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.4128,
+     "first_much_better": 0.2241,
+     "second_better": 0.1267,
+     "second_much_better": 0.1024,
+     "tie": 0.134
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4678,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2965,
+     "first_much_better": 0.2667,
+     "second_better": 0.1239,
+     "second_much_better": 0.1191,
+     "tie": 0.1938
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.643375,
+    "correctness": 0.629125,
+    "hallucination": 0.67845,
+    "recall": 0.612775,
+    "relevancy": 0.6726
+   },
+   "opus": {
+    "completeness": 0.6251,
+    "correctness": 0.616375,
+    "hallucination": 0.6675,
+    "recall": 0.613975,
+    "relevancy": 0.6799
+   },
+   "sonnet": {
+    "completeness": 0.659325,
+    "correctness": 0.648975,
+    "hallucination": 0.6684,
+    "recall": 0.637375,
+    "relevancy": 0.693675
+   }
+  }
+ },
+ "dbank-0010": {
+  "latency_ms": 3333.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.3495,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3724,
+     "first_much_better": 0.2161,
+     "second_better": 0.1749,
+     "second_much_better": 0.1401,
+     "tie": 0.0964
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.24620000000000009,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2821,
+     "first_much_better": 0.2584,
+     "second_better": 0.1573,
+     "second_much_better": 0.1977,
+     "tie": 0.1045
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.62595,
+    "correctness": 0.595375,
+    "hallucination": 0.63945,
+    "recall": 0.5561,
+    "relevancy": 0.6175
+   },
+   "opus": {
+    "completeness": 0.580375,
+    "correctness": 0.55435,
+    "hallucination": 0.59465,
+    "recall": 0.557225,
+    "relevancy": 0.6345
+   },
+   "sonnet": {
+    "completeness": 0.6199,
+    "correctness": 0.5758,
+    "hallucination": 0.562725,
+    "recall": 0.586375,
+    "relevancy": 0.64025
+   }
+  }
+ },
+ "dbank-0011": {
+  "latency_ms": 3258.7000000000003,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.43450000000000005,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3315,
+     "first_much_better": 0.2431,
+     "second_better": 0.1234,
+     "second_much_better": 0.1299,
+     "tie": 0.1721
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.15020000000000003,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2706,
+     "first_much_better": 0.2223,
+     "second_better": 0.1958,
+     "second_much_better": 0.1846,
+     "tie": 0.1267
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6527,
+    "correctness": 0.671275,
+    "hallucination": 0.682625,
+    "recall": 0.629575,
+    "relevancy": 0.692575
+   },
+   "opus": {
+    "completeness": 0.66405,
+    "correctness": 0.670775,
+    "hallucination": 0.6819,
+    "recall": 0.65205,
+    "relevancy": 0.704925
+   },
+   "sonnet": {
+    "completeness": 0.610225,
+    "correctness": 0.6002,
+    "hallucination": 0.642825,
+    "recall": 0.597825,
+    "relevancy": 0.68755
+   }
+  }
+ },
+ "dbank-0012": {
+  "latency_ms": 3308.5999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -1.1029,
+    "cheap_verdict": -2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.0601,
+     "first_much_better": 0.0849,
+     "second_better": 0.2868,
+     "second_much_better": 0.523,
+     "tie": 0.0452
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -1.2264,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.0453,
+     "first_much_better": 0.0835,
+     "second_better": 0.2273,
+     "second_much_better": 0.6057,
+     "tie": 0.0381
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.5644,
+    "correctness": 0.447275,
+    "hallucination": 0.570175,
+    "recall": 0.484625,
+    "relevancy": 0.586725
+   },
+   "opus": {
+    "completeness": 0.626725,
+    "correctness": 0.6178,
+    "hallucination": 0.60025,
+    "recall": 0.6244,
+    "relevancy": 0.6767
+   },
+   "sonnet": {
+    "completeness": 0.63675,
+    "correctness": 0.61465,
+    "hallucination": 0.628925,
+    "recall": 0.612,
+    "relevancy": 0.67935
+   }
+  }
+ },
+ "dbank-0013": {
+  "latency_ms": 3386.6,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.27590000000000003,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2945,
+     "first_much_better": 0.244,
+     "second_better": 0.1682,
+     "second_much_better": 0.1692,
+     "tie": 0.1242
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5774,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3054,
+     "first_much_better": 0.3205,
+     "second_better": 0.128,
+     "second_much_better": 0.1205,
+     "tie": 0.1255
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6488,
+    "correctness": 0.673425,
+    "hallucination": 0.687775,
+    "recall": 0.627325,
+    "relevancy": 0.69105
+   },
+   "opus": {
+    "completeness": 0.6285,
+    "correctness": 0.619,
+    "hallucination": 0.6484,
+    "recall": 0.60865,
+    "relevancy": 0.679575
+   },
+   "sonnet": {
+    "completeness": 0.63855,
+    "correctness": 0.6259,
+    "hallucination": 0.663425,
+    "recall": 0.617825,
+    "relevancy": 0.6892
+   }
+  }
+ },
+ "dbank-0014": {
+  "latency_ms": 3512.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.10659999999999997,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2607,
+     "first_much_better": 0.2123,
+     "second_better": 0.1921,
+     "second_much_better": 0.1933,
+     "tie": 0.1418
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.28579999999999994,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1842,
+     "first_much_better": 0.1801,
+     "second_better": 0.231,
+     "second_much_better": 0.2996,
+     "tie": 0.105
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.63605,
+    "correctness": 0.66175,
+    "hallucination": 0.6685,
+    "recall": 0.6185,
+    "relevancy": 0.68525
+   },
+   "opus": {
+    "completeness": 0.6243,
+    "correctness": 0.60545,
+    "hallucination": 0.63395,
+    "recall": 0.6181,
+    "relevancy": 0.688275
+   },
+   "sonnet": {
+    "completeness": 0.626425,
+    "correctness": 0.608725,
+    "hallucination": 0.625175,
+    "recall": 0.623725,
+    "relevancy": 0.682775
+   }
+  }
+ },
+ "dbank-0015": {
+  "latency_ms": 3466.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5392,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3146,
+     "first_much_better": 0.2823,
+     "second_better": 0.1082,
+     "second_much_better": 0.1159,
+     "tie": 0.1791
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5363,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2472,
+     "first_much_better": 0.3432,
+     "second_better": 0.1391,
+     "second_much_better": 0.1291,
+     "tie": 0.1414
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6226,
+    "correctness": 0.5864,
+    "hallucination": 0.636825,
+    "recall": 0.58465,
+    "relevancy": 0.632675
+   },
+   "opus": {
+    "completeness": 0.642125,
+    "correctness": 0.6372,
+    "hallucination": 0.659325,
+    "recall": 0.62365,
+    "relevancy": 0.68095
+   },
+   "sonnet": {
+    "completeness": 0.6009,
+    "correctness": 0.556175,
+    "hallucination": 0.56295,
+    "recall": 0.581075,
+    "relevancy": 0.64135
+   }
+  }
+ },
+ "dbank-0016": {
+  "latency_ms": 3378.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.4884,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.348,
+     "first_much_better": 0.2487,
+     "second_better": 0.1188,
+     "second_much_better": 0.1191,
+     "tie": 0.1654
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4951,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3406,
+     "first_much_better": 0.2507,
+     "second_better": 0.1161,
+     "second_much_better": 0.1154,
+     "tie": 0.1771
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.661275,
+    "correctness": 0.6715,
+    "hallucination": 0.679125,
+    "recall": 0.64335,
+    "relevancy": 0.701425
+   },
+   "opus": {
+    "completeness": 0.666725,
+    "correctness": 0.659725,
+    "hallucination": 0.66595,
+    "recall": 0.6437,
+    "relevancy": 0.702475
+   },
+   "sonnet": {
+    "completeness": 0.674825,
+    "correctness": 0.6707,
+    "hallucination": 0.6667,
+    "recall": 0.654525,
+    "relevancy": 0.70755
+   }
+  }
+ },
+ "dbank-0017": {
+  "latency_ms": 3356.7000000000003,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.12190000000000006,
+    "cheap_verdict": -2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2346,
+     "first_much_better": 0.2045,
+     "second_better": 0.1823,
+     "second_much_better": 0.2916,
+     "tie": 0.0871
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.8662,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1067,
+     "first_much_better": 0.1156,
+     "second_better": 0.2359,
+     "second_much_better": 0.4841,
+     "tie": 0.0576
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.643575,
+    "correctness": 0.624725,
+    "hallucination": 0.66325,
+    "recall": 0.611225,
+    "relevancy": 0.674975
+   },
+   "opus": {
+    "completeness": 0.60095,
+    "correctness": 0.5977,
+    "hallucination": 0.624725,
+    "recall": 0.59655,
+    "relevancy": 0.66655
+   },
+   "sonnet": {
+    "completeness": 0.633875,
+    "correctness": 0.599375,
+    "hallucination": 0.6236,
+    "recall": 0.599875,
+    "relevancy": 0.665325
+   }
+  }
+ },
+ "dbank-0018": {
+  "latency_ms": 3182.6,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.1388,
+    "cheap_verdict": -1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.1937,
+     "first_much_better": 0.2035,
+     "second_better": 0.2667,
+     "second_much_better": 0.2364,
+     "tie": 0.0998
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.3071,
+    "cheap_verdict": 2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.254,
+     "first_much_better": 0.2576,
+     "second_better": 0.1395,
+     "second_much_better": 0.1613,
+     "tie": 0.1875
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.647175,
+    "correctness": 0.6781,
+    "hallucination": 0.683325,
+    "recall": 0.64035,
+    "relevancy": 0.7116
+   },
+   "opus": {
+    "completeness": 0.6668,
+    "correctness": 0.686225,
+    "hallucination": 0.691975,
+    "recall": 0.65765,
+    "relevancy": 0.719925
+   },
+   "sonnet": {
+    "completeness": 0.65335,
+    "correctness": 0.6742,
+    "hallucination": 0.677175,
+    "recall": 0.63605,
+    "relevancy": 0.71395
+   }
+  }
+ },
+ "dbank-0019": {
+  "latency_ms": 3219.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.11610000000000004,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.1602,
+     "first_much_better": 0.2761,
+     "second_better": 0.2001,
+     "second_much_better": 0.1981,
+     "tie": 0.1656
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.29519999999999996,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1663,
+     "first_much_better": 0.1911,
+     "second_better": 0.2807,
+     "second_much_better": 0.2815,
+     "tie": 0.0804
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6454,
+    "correctness": 0.67115,
+    "hallucination": 0.670875,
+    "recall": 0.624075,
+    "relevancy": 0.6993
+   },
+   "opus": {
+    "completeness": 0.56605,
+    "correctness": 0.58445,
+    "hallucination": 0.57005,
+    "recall": 0.545075,
+    "relevancy": 0.6609
+   },
+   "sonnet": {
+    "completeness": 0.6713,
+    "correctness": 0.658875,
+    "hallucination": 0.675625,
+    "recall": 0.6551,
+    "relevancy": 0.708925
+   }
+  }
+ },
+ "dbank-0020": {
+  "latency_ms": 3461.2999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6752,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3518,
+     "first_much_better": 0.3103,
+     "second_better": 0.1054,
+     "second_much_better": 0.0959,
+     "tie": 0.1366
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.06889999999999996,
+    "cheap_verdict": -1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2346,
+     "first_much_better": 0.1904,
+     "second_better": 0.2381,
+     "second_much_better": 0.2231,
+     "tie": 0.1139
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.647925,
+    "correctness": 0.679425,
+    "hallucination": 0.6644,
+    "recall": 0.6152,
+    "relevancy": 0.69495
+   },
+   "opus": {
+    "completeness": 0.6461,
+    "correctness": 0.65285,
+    "hallucination": 0.626075,
+    "recall": 0.639575,
+    "relevancy": 0.68915
+   },
+   "sonnet": {
+    "completeness": 0.667175,
+    "correctness": 0.6786,
+    "hallucination": 0.66205,
+    "recall": 0.6576,
+    "relevancy": 0.707625
+   }
+  }
+ },
+ "dbank-0021": {
+  "latency_ms": 3230.6,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.48239999999999994,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2985,
+     "first_much_better": 0.286,
+     "second_better": 0.1229,
+     "second_much_better": 0.1326,
+     "tie": 0.16
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4356,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.294,
+     "first_much_better": 0.2611,
+     "second_better": 0.1272,
+     "second_much_better": 0.1267,
+     "tie": 0.1909
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.647575,
+    "correctness": 0.653825,
+    "hallucination": 0.675225,
+    "recall": 0.599025,
+    "relevancy": 0.688775
+   },
+   "opus": {
+    "completeness": 0.629675,
+    "correctness": 0.6166,
+    "hallucination": 0.596375,
+    "recall": 0.60375,
+    "relevancy": 0.674725
+   },
+   "sonnet": {
+    "completeness": 0.63315,
+    "correctness": 0.61935,
+    "hallucination": 0.61775,
+    "recall": 0.60875,
+    "relevancy": 0.6807
+   }
+  }
+ },
+ "dbank-0022": {
+  "latency_ms": 3155.7999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.3296,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.282,
+     "first_much_better": 0.2431,
+     "second_better": 0.152,
+     "second_much_better": 0.1433,
+     "tie": 0.1795
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.32989999999999997,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2972,
+     "first_much_better": 0.2571,
+     "second_better": 0.1771,
+     "second_much_better": 0.1522,
+     "tie": 0.1164
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64695,
+    "correctness": 0.67655,
+    "hallucination": 0.682925,
+    "recall": 0.62955,
+    "relevancy": 0.706
+   },
+   "opus": {
+    "completeness": 0.628575,
+    "correctness": 0.63145,
+    "hallucination": 0.621875,
+    "recall": 0.636575,
+    "relevancy": 0.69435
+   },
+   "sonnet": {
+    "completeness": 0.636175,
+    "correctness": 0.63655,
+    "hallucination": 0.6464,
+    "recall": 0.6331,
+    "relevancy": 0.69765
+   }
+  }
+ },
+ "dbank-0023": {
+  "latency_ms": 3442.6,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.8979,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3446,
+     "first_much_better": 0.4122,
+     "second_better": 0.0835,
+     "second_much_better": 0.0938,
+     "tie": 0.066
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.3598,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1473,
+     "first_much_better": 0.2071,
+     "second_better": 0.2235,
+     "second_much_better": 0.3489,
+     "tie": 0.0732
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.63405,
+    "correctness": 0.624175,
+    "hallucination": 0.675325,
+    "recall": 0.607975,
+    "relevancy": 0.690825
+   },
+   "opus": {
+    "completeness": 0.64,
+    "correctness": 0.60415,
+    "hallucination": 0.61325,
+    "recall": 0.611775,
+    "relevancy": 0.687375
+   },
+   "sonnet": {
+    "completeness": 0.627375,
+    "correctness": 0.5779,
+    "hallucination": 0.62595,
+    "recall": 0.607325,
+    "relevancy": 0.68215
+   }
+  }
+ },
+ "dbank-0024": {
+  "latency_ms": 3173.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.17679999999999993,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2507,
+     "first_much_better": 0.2224,
+     "second_better": 0.1529,
+     "second_much_better": 0.1829,
+     "tie": 0.1911
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5151,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3295,
+     "first_much_better": 0.2752,
+     "second_better": 0.1188,
+     "second_much_better": 0.123,
+     "tie": 0.1535
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.62465,
+    "correctness": 0.666725,
+    "hallucination": 0.667825,
+    "recall": 0.61325,
+    "relevancy": 0.666925
+   },
+   "opus": {
+    "completeness": 0.638075,
+    "correctness": 0.668875,
+    "hallucination": 0.67115,
+    "recall": 0.610075,
+    "relevancy": 0.670525
+   },
+   "sonnet": {
+    "completeness": 0.638075,
+    "correctness": 0.668875,
+    "hallucination": 0.67115,
+    "recall": 0.610075,
+    "relevancy": 0.670525
+   }
+  }
+ },
+ "dbank-0025": {
+  "latency_ms": 3165.2999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.34809999999999997,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3164,
+     "first_much_better": 0.251,
+     "second_better": 0.1555,
+     "second_much_better": 0.1574,
+     "tie": 0.1198
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.164,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1814,
+     "first_much_better": 0.2156,
+     "second_better": 0.2296,
+     "second_much_better": 0.2735,
+     "tie": 0.1
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.609425,
+    "correctness": 0.62725,
+    "hallucination": 0.6307,
+    "recall": 0.580825,
+    "relevancy": 0.634
+   },
+   "opus": {
+    "completeness": 0.585175,
+    "correctness": 0.600775,
+    "hallucination": 0.6023,
+    "recall": 0.604675,
+    "relevancy": 0.660075
+   },
+   "sonnet": {
+    "completeness": 0.647375,
+    "correctness": 0.650625,
+    "hallucination": 0.658825,
+    "recall": 0.6343,
+    "relevancy": 0.68805
+   }
+  }
+ },
+ "dbank-0026": {
+  "latency_ms": 3406.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.30860000000000004,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2963,
+     "first_much_better": 0.2518,
+     "second_better": 0.1609,
+     "second_much_better": 0.1652,
+     "tie": 0.1259
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4043,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3456,
+     "first_much_better": 0.2395,
+     "second_better": 0.1679,
+     "second_much_better": 0.1262,
+     "tie": 0.1207
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.57605,
+    "correctness": 0.53915,
+    "hallucination": 0.61025,
+    "recall": 0.5272,
+    "relevancy": 0.5431
+   },
+   "opus": {
+    "completeness": 0.54365,
+    "correctness": 0.459725,
+    "hallucination": 0.563625,
+    "recall": 0.50085,
+    "relevancy": 0.504975
+   },
+   "sonnet": {
+    "completeness": 0.57495,
+    "correctness": 0.5187,
+    "hallucination": 0.5552,
+    "recall": 0.532575,
+    "relevancy": 0.549475
+   }
+  }
+ },
+ "dbank-0027": {
+  "latency_ms": 3185.5,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -1.3147,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3247,
+     "first_much_better": 0.5586,
+     "second_better": 0.0308,
+     "second_much_better": 0.0482,
+     "tie": 0.0377
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6484000000000001,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1389,
+     "first_much_better": 0.1485,
+     "second_better": 0.2155,
+     "second_much_better": 0.4344,
+     "tie": 0.0627
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.60005,
+    "correctness": 0.538975,
+    "hallucination": 0.627,
+    "recall": 0.545825,
+    "relevancy": 0.57415
+   },
+   "opus": {
+    "completeness": 0.6623,
+    "correctness": 0.671425,
+    "hallucination": 0.682375,
+    "recall": 0.646075,
+    "relevancy": 0.69505
+   },
+   "sonnet": {
+    "completeness": 0.59625,
+    "correctness": 0.573675,
+    "hallucination": 0.55645,
+    "recall": 0.5884,
+    "relevancy": 0.6471
+   }
+  }
+ },
+ "dbank-0028": {
+  "latency_ms": 3077.0000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.07879999999999998,
+    "cheap_verdict": -2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2196,
+     "first_much_better": 0.2086,
+     "second_better": 0.2226,
+     "second_much_better": 0.2465,
+     "tie": 0.1028
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.07329999999999995,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2135,
+     "first_much_better": 0.2127,
+     "second_better": 0.2108,
+     "second_much_better": 0.2507,
+     "tie": 0.1123
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6443,
+    "correctness": 0.67475,
+    "hallucination": 0.6713,
+    "recall": 0.621375,
+    "relevancy": 0.689825
+   },
+   "opus": {
+    "completeness": 0.65995,
+    "correctness": 0.6784,
+    "hallucination": 0.677425,
+    "recall": 0.651525,
+    "relevancy": 0.70775
+   },
+   "sonnet": {
+    "completeness": 0.6529,
+    "correctness": 0.67135,
+    "hallucination": 0.670675,
+    "recall": 0.6441,
+    "relevancy": 0.7076
+   }
+  }
+ },
+ "dbank-0029": {
+  "latency_ms": 3327.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.22849999999999998,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3336,
+     "first_much_better": 0.1936,
+     "second_better": 0.1895,
+     "second_much_better": 0.1514,
+     "tie": 0.1319
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.11670000000000005,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1896,
+     "first_much_better": 0.2112,
+     "second_better": 0.1847,
+     "second_much_better": 0.272,
+     "tie": 0.1426
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.57315,
+    "correctness": 0.56685,
+    "hallucination": 0.6251,
+    "recall": 0.539575,
+    "relevancy": 0.61655
+   },
+   "opus": {
+    "completeness": 0.5746,
+    "correctness": 0.588025,
+    "hallucination": 0.6036,
+    "recall": 0.57415,
+    "relevancy": 0.6578
+   },
+   "sonnet": {
+    "completeness": 0.643675,
+    "correctness": 0.630975,
+    "hallucination": 0.625,
+    "recall": 0.636675,
+    "relevancy": 0.67845
+   }
+  }
+ },
+ "dbank-0030": {
+  "latency_ms": 3255.7999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.4211,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3631,
+     "first_much_better": 0.2462,
+     "second_better": 0.1652,
+     "second_much_better": 0.1346,
+     "tie": 0.0909
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6523,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3118,
+     "first_much_better": 0.3317,
+     "second_better": 0.1017,
+     "second_much_better": 0.1106,
+     "tie": 0.1443
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.642225,
+    "correctness": 0.626625,
+    "hallucination": 0.6418,
+    "recall": 0.586175,
+    "relevancy": 0.63755
+   },
+   "opus": {
+    "completeness": 0.57715,
+    "correctness": 0.580075,
+    "hallucination": 0.59425,
+    "recall": 0.5578,
+    "relevancy": 0.623375
+   },
+   "sonnet": {
+    "completeness": 0.62485,
+    "correctness": 0.57295,
+    "hallucination": 0.606225,
+    "recall": 0.598625,
+    "relevancy": 0.6458
+   }
+  }
+ },
+ "dbank-0031": {
+  "latency_ms": 3459.2,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.12160000000000001,
+    "cheap_verdict": 1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.1843,
+     "first_much_better": 0.2102,
+     "second_better": 0.2949,
+     "second_much_better": 0.2157,
+     "tie": 0.0948
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.051100000000000034,
+    "cheap_verdict": -1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2511,
+     "first_much_better": 0.1773,
+     "second_better": 0.2612,
+     "second_much_better": 0.1467,
+     "tie": 0.1638
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6364,
+    "correctness": 0.651875,
+    "hallucination": 0.667725,
+    "recall": 0.6264,
+    "relevancy": 0.682425
+   },
+   "opus": {
+    "completeness": 0.545375,
+    "correctness": 0.53935,
+    "hallucination": 0.5958,
+    "recall": 0.544725,
+    "relevancy": 0.6362
+   },
+   "sonnet": {
+    "completeness": 0.6035,
+    "correctness": 0.5443,
+    "hallucination": 0.5564,
+    "recall": 0.57015,
+    "relevancy": 0.648825
+   }
+  }
+ },
+ "dbank-0032": {
+  "latency_ms": 3209.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.6557000000000001,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.4018,
+     "first_much_better": 0.2711,
+     "second_better": 0.1083,
+     "second_much_better": 0.09,
+     "tie": 0.1287
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.39770000000000005,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2755,
+     "first_much_better": 0.2775,
+     "second_better": 0.1568,
+     "second_much_better": 0.138,
+     "tie": 0.1522
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.63835,
+    "correctness": 0.625875,
+    "hallucination": 0.64035,
+    "recall": 0.589075,
+    "relevancy": 0.621275
+   },
+   "opus": {
+    "completeness": 0.605325,
+    "correctness": 0.603575,
+    "hallucination": 0.606,
+    "recall": 0.5767,
+    "relevancy": 0.642175
+   },
+   "sonnet": {
+    "completeness": 0.645225,
+    "correctness": 0.635875,
+    "hallucination": 0.646875,
+    "recall": 0.614675,
+    "relevancy": 0.670425
+   }
+  }
+ },
+ "dbank-0033": {
+  "latency_ms": 3232.5,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.23710000000000003,
+    "cheap_verdict": -2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.1615,
+     "first_much_better": 0.2002,
+     "second_better": 0.2458,
+     "second_much_better": 0.2766,
+     "tie": 0.1159
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.3435,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2705,
+     "first_much_better": 0.2705,
+     "second_better": 0.151,
+     "second_much_better": 0.1585,
+     "tie": 0.1495
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.556,
+    "correctness": 0.47285,
+    "hallucination": 0.591225,
+    "recall": 0.482275,
+    "relevancy": 0.55465
+   },
+   "opus": {
+    "completeness": 0.581175,
+    "correctness": 0.563425,
+    "hallucination": 0.599325,
+    "recall": 0.571775,
+    "relevancy": 0.6323
+   },
+   "sonnet": {
+    "completeness": 0.606025,
+    "correctness": 0.51485,
+    "hallucination": 0.543875,
+    "recall": 0.57125,
+    "relevancy": 0.622725
+   }
+  }
+ },
+ "dbank-0034": {
+  "latency_ms": 3253.7,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6069,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3549,
+     "first_much_better": 0.274,
+     "second_better": 0.1052,
+     "second_much_better": 0.0954,
+     "tie": 0.1705
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6178,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3257,
+     "first_much_better": 0.3055,
+     "second_better": 0.1125,
+     "second_much_better": 0.1032,
+     "tie": 0.1531
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.62825,
+    "correctness": 0.675425,
+    "hallucination": 0.68525,
+    "recall": 0.61085,
+    "relevancy": 0.69735
+   },
+   "opus": {
+    "completeness": 0.64995,
+    "correctness": 0.674675,
+    "hallucination": 0.684175,
+    "recall": 0.644275,
+    "relevancy": 0.709425
+   },
+   "sonnet": {
+    "completeness": 0.635875,
+    "correctness": 0.6448,
+    "hallucination": 0.656075,
+    "recall": 0.62755,
+    "relevancy": 0.7023
+   }
+  }
+ },
+ "dbank-0035": {
+  "latency_ms": 3313.5,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.21489999999999998,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3215,
+     "first_much_better": 0.2014,
+     "second_better": 0.192,
+     "second_much_better": 0.1587,
+     "tie": 0.1264
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.13760000000000003,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2067,
+     "first_much_better": 0.2068,
+     "second_better": 0.2109,
+     "second_much_better": 0.2735,
+     "tie": 0.1021
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6543,
+    "correctness": 0.66915,
+    "hallucination": 0.685675,
+    "recall": 0.6303,
+    "relevancy": 0.710675
+   },
+   "opus": {
+    "completeness": 0.613425,
+    "correctness": 0.61375,
+    "hallucination": 0.63995,
+    "recall": 0.60375,
+    "relevancy": 0.689775
+   },
+   "sonnet": {
+    "completeness": 0.659525,
+    "correctness": 0.640275,
+    "hallucination": 0.669275,
+    "recall": 0.644375,
+    "relevancy": 0.70635
+   }
+  }
+ },
+ "dbank-0036": {
+  "latency_ms": 3103.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.747,
+    "cheap_verdict": -2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.0917,
+     "first_much_better": 0.1266,
+     "second_better": 0.3195,
+     "second_much_better": 0.3862,
+     "tie": 0.076
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -1.2818,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.33,
+     "first_much_better": 0.5425,
+     "second_better": 0.031,
+     "second_much_better": 0.0511,
+     "tie": 0.0454
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6106,
+    "correctness": 0.528475,
+    "hallucination": 0.625325,
+    "recall": 0.57965,
+    "relevancy": 0.661575
+   },
+   "opus": {
+    "completeness": 0.662675,
+    "correctness": 0.660175,
+    "hallucination": 0.68785,
+    "recall": 0.6388,
+    "relevancy": 0.709125
+   },
+   "sonnet": {
+    "completeness": 0.666075,
+    "correctness": 0.65915,
+    "hallucination": 0.673075,
+    "recall": 0.641425,
+    "relevancy": 0.704375
+   }
+  }
+ },
+ "dbank-0037": {
+  "latency_ms": 3241.6000000000004,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5015999999999999,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3188,
+     "first_much_better": 0.2828,
+     "second_better": 0.127,
+     "second_much_better": 0.1279,
+     "tie": 0.1435
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.10850000000000001,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2619,
+     "first_much_better": 0.2164,
+     "second_better": 0.1902,
+     "second_much_better": 0.198,
+     "tie": 0.1336
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.666125,
+    "correctness": 0.66795,
+    "hallucination": 0.671775,
+    "recall": 0.632275,
+    "relevancy": 0.70895
+   },
+   "opus": {
+    "completeness": 0.662625,
+    "correctness": 0.6558,
+    "hallucination": 0.662125,
+    "recall": 0.638,
+    "relevancy": 0.70515
+   },
+   "sonnet": {
+    "completeness": 0.65765,
+    "correctness": 0.6434,
+    "hallucination": 0.588025,
+    "recall": 0.637625,
+    "relevancy": 0.70185
+   }
+  }
+ },
+ "dbank-0038": {
+  "latency_ms": 3287.0999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5367,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3162,
+     "first_much_better": 0.2946,
+     "second_better": 0.1091,
+     "second_much_better": 0.1298,
+     "tie": 0.1504
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.12159999999999996,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1679,
+     "first_much_better": 0.2374,
+     "second_better": 0.2297,
+     "second_much_better": 0.2673,
+     "tie": 0.0977
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.667,
+    "correctness": 0.672475,
+    "hallucination": 0.686225,
+    "recall": 0.65205,
+    "relevancy": 0.70465
+   },
+   "opus": {
+    "completeness": 0.6753,
+    "correctness": 0.679175,
+    "hallucination": 0.68555,
+    "recall": 0.664075,
+    "relevancy": 0.709775
+   },
+   "sonnet": {
+    "completeness": 0.67585,
+    "correctness": 0.65895,
+    "hallucination": 0.666275,
+    "recall": 0.6645,
+    "relevancy": 0.709875
+   }
+  }
+ },
+ "dbank-0039": {
+  "latency_ms": 3137.2,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.4373,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3246,
+     "first_much_better": 0.2546,
+     "second_better": 0.1271,
+     "second_much_better": 0.1347,
+     "tie": 0.159
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.12920000000000006,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1812,
+     "first_much_better": 0.2221,
+     "second_better": 0.2298,
+     "second_much_better": 0.2624,
+     "tie": 0.1045
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6587,
+    "correctness": 0.6615,
+    "hallucination": 0.67565,
+    "recall": 0.6254,
+    "relevancy": 0.666675
+   },
+   "opus": {
+    "completeness": 0.662025,
+    "correctness": 0.66855,
+    "hallucination": 0.682225,
+    "recall": 0.6503,
+    "relevancy": 0.6771
+   },
+   "sonnet": {
+    "completeness": 0.662275,
+    "correctness": 0.63965,
+    "hallucination": 0.66595,
+    "recall": 0.645725,
+    "relevancy": 0.687575
+   }
+  }
+ },
+ "dbank-0040": {
+  "latency_ms": 3601.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.45,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.314,
+     "first_much_better": 0.2701,
+     "second_better": 0.1256,
+     "second_much_better": 0.1393,
+     "tie": 0.151
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4781000000000001,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3042,
+     "first_much_better": 0.3053,
+     "second_better": 0.0985,
+     "second_much_better": 0.1691,
+     "tie": 0.1229
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6625,
+    "correctness": 0.670925,
+    "hallucination": 0.678875,
+    "recall": 0.637225,
+    "relevancy": 0.690825
+   },
+   "opus": {
+    "completeness": 0.669225,
+    "correctness": 0.676475,
+    "hallucination": 0.689,
+    "recall": 0.652775,
+    "relevancy": 0.6983
+   },
+   "sonnet": {
+    "completeness": 0.66335,
+    "correctness": 0.6249,
+    "hallucination": 0.670175,
+    "recall": 0.652,
+    "relevancy": 0.6934
+   }
+  }
+ },
+ "dbank2-0041": {
+  "latency_ms": 3237.9999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6183000000000001,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3164,
+     "first_much_better": 0.3144,
+     "second_better": 0.1009,
+     "second_much_better": 0.113,
+     "tie": 0.1553
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.34929999999999994,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2713,
+     "first_much_better": 0.2577,
+     "second_better": 0.1316,
+     "second_much_better": 0.1529,
+     "tie": 0.1865
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.66075,
+    "correctness": 0.673775,
+    "hallucination": 0.68625,
+    "recall": 0.6374,
+    "relevancy": 0.707725
+   },
+   "opus": {
+    "completeness": 0.668825,
+    "correctness": 0.670375,
+    "hallucination": 0.68465,
+    "recall": 0.638125,
+    "relevancy": 0.710925
+   },
+   "sonnet": {
+    "completeness": 0.668825,
+    "correctness": 0.670375,
+    "hallucination": 0.68465,
+    "recall": 0.638125,
+    "relevancy": 0.710925
+   }
+  }
+ },
+ "dbank2-0042": {
+  "latency_ms": 3904.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.0237,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2321,
+     "first_much_better": 0.2189,
+     "second_better": 0.231,
+     "second_much_better": 0.2076,
+     "tie": 0.1104
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5539,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3123,
+     "first_much_better": 0.2941,
+     "second_better": 0.1088,
+     "second_much_better": 0.1189,
+     "tie": 0.166
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.614175,
+    "correctness": 0.60125,
+    "hallucination": 0.623175,
+    "recall": 0.56865,
+    "relevancy": 0.557325
+   },
+   "opus": {
+    "completeness": 0.637775,
+    "correctness": 0.64505,
+    "hallucination": 0.637775,
+    "recall": 0.619425,
+    "relevancy": 0.650125
+   },
+   "sonnet": {
+    "completeness": 0.6481,
+    "correctness": 0.6482,
+    "hallucination": 0.62885,
+    "recall": 0.62925,
+    "relevancy": 0.66305
+   }
+  }
+ },
+ "dbank2-0043": {
+  "latency_ms": 3945.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.3628,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2766,
+     "first_much_better": 0.2822,
+     "second_better": 0.1452,
+     "second_much_better": 0.1665,
+     "tie": 0.1295
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.7284999999999999,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3614,
+     "first_much_better": 0.3201,
+     "second_better": 0.0953,
+     "second_much_better": 0.0889,
+     "tie": 0.1343
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.639525,
+    "correctness": 0.650875,
+    "hallucination": 0.6769,
+    "recall": 0.62115,
+    "relevancy": 0.69605
+   },
+   "opus": {
+    "completeness": 0.63745,
+    "correctness": 0.610625,
+    "hallucination": 0.602325,
+    "recall": 0.619825,
+    "relevancy": 0.67935
+   },
+   "sonnet": {
+    "completeness": 0.65025,
+    "correctness": 0.638725,
+    "hallucination": 0.6147,
+    "recall": 0.625725,
+    "relevancy": 0.695225
+   }
+  }
+ },
+ "dbank2-0044": {
+  "latency_ms": 3235.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.431,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.305,
+     "first_much_better": 0.2542,
+     "second_better": 0.1226,
+     "second_much_better": 0.1299,
+     "tie": 0.1882
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.08560000000000004,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2989,
+     "first_much_better": 0.1841,
+     "second_better": 0.2029,
+     "second_much_better": 0.1893,
+     "tie": 0.1249
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.66215,
+    "correctness": 0.667075,
+    "hallucination": 0.6759,
+    "recall": 0.617975,
+    "relevancy": 0.69355
+   },
+   "opus": {
+    "completeness": 0.668425,
+    "correctness": 0.678325,
+    "hallucination": 0.661575,
+    "recall": 0.6457,
+    "relevancy": 0.701125
+   },
+   "sonnet": {
+    "completeness": 0.6658,
+    "correctness": 0.67215,
+    "hallucination": 0.671425,
+    "recall": 0.646225,
+    "relevancy": 0.702825
+   }
+  }
+ },
+ "dbank2-0045": {
+  "latency_ms": 3015.2,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.4512,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3223,
+     "first_much_better": 0.2462,
+     "second_better": 0.1207,
+     "second_much_better": 0.1214,
+     "tie": 0.1894
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.4132,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.4132,
+     "first_much_better": 0.1898,
+     "second_better": 0.1408,
+     "second_much_better": 0.1194,
+     "tie": 0.1368
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65815,
+    "correctness": 0.675075,
+    "hallucination": 0.684675,
+    "recall": 0.62535,
+    "relevancy": 0.7009
+   },
+   "opus": {
+    "completeness": 0.666025,
+    "correctness": 0.681075,
+    "hallucination": 0.6887,
+    "recall": 0.651225,
+    "relevancy": 0.7069
+   },
+   "sonnet": {
+    "completeness": 0.6506,
+    "correctness": 0.64745,
+    "hallucination": 0.67035,
+    "recall": 0.639225,
+    "relevancy": 0.69585
+   }
+  }
+ },
+ "dbank2-0046": {
+  "latency_ms": 3341.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5932,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3707,
+     "first_much_better": 0.2611,
+     "second_better": 0.1095,
+     "second_much_better": 0.0951,
+     "tie": 0.1637
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.3408,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3174,
+     "first_much_better": 0.2399,
+     "second_better": 0.1764,
+     "second_much_better": 0.14,
+     "tie": 0.1262
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65435,
+    "correctness": 0.65805,
+    "hallucination": 0.674975,
+    "recall": 0.613725,
+    "relevancy": 0.69675
+   },
+   "opus": {
+    "completeness": 0.650475,
+    "correctness": 0.6427,
+    "hallucination": 0.6676,
+    "recall": 0.608025,
+    "relevancy": 0.68375
+   },
+   "sonnet": {
+    "completeness": 0.612175,
+    "correctness": 0.5612,
+    "hallucination": 0.5506,
+    "recall": 0.584175,
+    "relevancy": 0.65455
+   }
+  }
+ },
+ "dbank2-0047": {
+  "latency_ms": 3765.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.1023,
+    "cheap_verdict": -1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2685,
+     "first_much_better": 0.1452,
+     "second_better": 0.2904,
+     "second_much_better": 0.1854,
+     "tie": 0.1105
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.0030999999999999917,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2763,
+     "first_much_better": 0.1718,
+     "second_better": 0.2516,
+     "second_much_better": 0.1826,
+     "tie": 0.1177
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.62095,
+    "correctness": 0.603975,
+    "hallucination": 0.63015,
+    "recall": 0.570375,
+    "relevancy": 0.613375
+   },
+   "opus": {
+    "completeness": 0.649225,
+    "correctness": 0.64105,
+    "hallucination": 0.65115,
+    "recall": 0.6276,
+    "relevancy": 0.674975
+   },
+   "sonnet": {
+    "completeness": 0.6487,
+    "correctness": 0.645575,
+    "hallucination": 0.64785,
+    "recall": 0.6327,
+    "relevancy": 0.684375
+   }
+  }
+ },
+ "dbank2-0048": {
+  "latency_ms": 3182.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.0338,
+    "cheap_verdict": 1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.1633,
+     "first_much_better": 0.2325,
+     "second_better": 0.2475,
+     "second_much_better": 0.2073,
+     "tie": 0.1494
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.2134,
+    "cheap_verdict": -1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1919,
+     "first_much_better": 0.1858,
+     "second_better": 0.2799,
+     "second_much_better": 0.2485,
+     "tie": 0.0939
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.63855,
+    "correctness": 0.658825,
+    "hallucination": 0.67765,
+    "recall": 0.6014,
+    "relevancy": 0.68365
+   },
+   "opus": {
+    "completeness": 0.586625,
+    "correctness": 0.597,
+    "hallucination": 0.62045,
+    "recall": 0.6042,
+    "relevancy": 0.66755
+   },
+   "sonnet": {
+    "completeness": 0.626225,
+    "correctness": 0.59115,
+    "hallucination": 0.638,
+    "recall": 0.607,
+    "relevancy": 0.6607
+   }
+  }
+ },
+ "dbank2-0049": {
+  "latency_ms": 3142.2999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6588,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3818,
+     "first_much_better": 0.2756,
+     "second_better": 0.093,
+     "second_much_better": 0.0906,
+     "tie": 0.1591
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5720000000000001,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.278,
+     "first_much_better": 0.3378,
+     "second_better": 0.1012,
+     "second_much_better": 0.1402,
+     "tie": 0.1428
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65465,
+    "correctness": 0.6701,
+    "hallucination": 0.675275,
+    "recall": 0.62195,
+    "relevancy": 0.692175
+   },
+   "opus": {
+    "completeness": 0.6403,
+    "correctness": 0.636175,
+    "hallucination": 0.6394,
+    "recall": 0.624075,
+    "relevancy": 0.686925
+   },
+   "sonnet": {
+    "completeness": 0.61145,
+    "correctness": 0.57545,
+    "hallucination": 0.633325,
+    "recall": 0.602175,
+    "relevancy": 0.645525
+   }
+  }
+ },
+ "dbank2-0050": {
+  "latency_ms": 3180.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5442,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3116,
+     "first_much_better": 0.2965,
+     "second_better": 0.1068,
+     "second_much_better": 0.1268,
+     "tie": 0.1584
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5442,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3116,
+     "first_much_better": 0.2965,
+     "second_better": 0.1068,
+     "second_much_better": 0.1268,
+     "tie": 0.1584
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.662875,
+    "correctness": 0.6795,
+    "hallucination": 0.686975,
+    "recall": 0.63175,
+    "relevancy": 0.707025
+   },
+   "opus": {
+    "completeness": 0.663,
+    "correctness": 0.667725,
+    "hallucination": 0.68355,
+    "recall": 0.6301,
+    "relevancy": 0.70865
+   },
+   "sonnet": {
+    "completeness": 0.663,
+    "correctness": 0.667725,
+    "hallucination": 0.68355,
+    "recall": 0.6301,
+    "relevancy": 0.70865
+   }
+  }
+ },
+ "dbank2-0051": {
+  "latency_ms": 3345.7999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6317,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3147,
+     "first_much_better": 0.3426,
+     "second_better": 0.1294,
+     "second_much_better": 0.1194,
+     "tie": 0.094
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.043300000000000005,
+    "cheap_verdict": 2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2211,
+     "first_much_better": 0.228,
+     "second_better": 0.225,
+     "second_much_better": 0.2044,
+     "tie": 0.1215
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64665,
+    "correctness": 0.666775,
+    "hallucination": 0.6911,
+    "recall": 0.6284,
+    "relevancy": 0.703275
+   },
+   "opus": {
+    "completeness": 0.6452,
+    "correctness": 0.602975,
+    "hallucination": 0.65065,
+    "recall": 0.61645,
+    "relevancy": 0.689325
+   },
+   "sonnet": {
+    "completeness": 0.61825,
+    "correctness": 0.568475,
+    "hallucination": 0.5857,
+    "recall": 0.599225,
+    "relevancy": 0.671475
+   }
+  }
+ },
+ "dbank2-0052": {
+  "latency_ms": 3191.7000000000003,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.7341,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3614,
+     "first_much_better": 0.3412,
+     "second_better": 0.1119,
+     "second_much_better": 0.0989,
+     "tie": 0.0866
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6932,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3109,
+     "first_much_better": 0.3501,
+     "second_better": 0.1011,
+     "second_much_better": 0.1084,
+     "tie": 0.1295
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6498,
+    "correctness": 0.67345,
+    "hallucination": 0.696925,
+    "recall": 0.631675,
+    "relevancy": 0.7068
+   },
+   "opus": {
+    "completeness": 0.61795,
+    "correctness": 0.585375,
+    "hallucination": 0.618925,
+    "recall": 0.61675,
+    "relevancy": 0.67425
+   },
+   "sonnet": {
+    "completeness": 0.641225,
+    "correctness": 0.61615,
+    "hallucination": 0.64635,
+    "recall": 0.61345,
+    "relevancy": 0.692325
+   }
+  }
+ },
+ "dbank2-0053": {
+  "latency_ms": 3453.6,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5317000000000001,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3365,
+     "first_much_better": 0.27,
+     "second_better": 0.1172,
+     "second_much_better": 0.1138,
+     "tie": 0.1626
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.03670000000000001,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2712,
+     "first_much_better": 0.1834,
+     "second_better": 0.2147,
+     "second_much_better": 0.1933,
+     "tie": 0.1374
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64285,
+    "correctness": 0.6738,
+    "hallucination": 0.68045,
+    "recall": 0.626,
+    "relevancy": 0.6866
+   },
+   "opus": {
+    "completeness": 0.661625,
+    "correctness": 0.6761,
+    "hallucination": 0.66145,
+    "recall": 0.6494,
+    "relevancy": 0.706375
+   },
+   "sonnet": {
+    "completeness": 0.631675,
+    "correctness": 0.62025,
+    "hallucination": 0.627275,
+    "recall": 0.62125,
+    "relevancy": 0.68625
+   }
+  }
+ },
+ "dbank2-0054": {
+  "latency_ms": 3149.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.2151,
+    "cheap_verdict": -1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.1941,
+     "first_much_better": 0.1651,
+     "second_better": 0.3024,
+     "second_much_better": 0.2185,
+     "tie": 0.1199
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.1773,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1825,
+     "first_much_better": 0.1917,
+     "second_better": 0.2274,
+     "second_much_better": 0.2579,
+     "tie": 0.1405
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.569225,
+    "correctness": 0.50175,
+    "hallucination": 0.545025,
+    "recall": 0.5071,
+    "relevancy": 0.55775
+   },
+   "opus": {
+    "completeness": 0.61845,
+    "correctness": 0.605575,
+    "hallucination": 0.60955,
+    "recall": 0.5857,
+    "relevancy": 0.646575
+   },
+   "sonnet": {
+    "completeness": 0.607975,
+    "correctness": 0.551625,
+    "hallucination": 0.548725,
+    "recall": 0.571675,
+    "relevancy": 0.633475
+   }
+  }
+ },
+ "dbank2-0055": {
+  "latency_ms": 3321.9000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.04050000000000001,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2574,
+     "first_much_better": 0.2002,
+     "second_better": 0.2423,
+     "second_much_better": 0.1875,
+     "tie": 0.1126
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.02429999999999996,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2371,
+     "first_much_better": 0.2219,
+     "second_better": 0.2146,
+     "second_much_better": 0.221,
+     "tie": 0.1053
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.622225,
+    "correctness": 0.66005,
+    "hallucination": 0.659875,
+    "recall": 0.61105,
+    "relevancy": 0.677075
+   },
+   "opus": {
+    "completeness": 0.6526,
+    "correctness": 0.664275,
+    "hallucination": 0.6672,
+    "recall": 0.64455,
+    "relevancy": 0.7021
+   },
+   "sonnet": {
+    "completeness": 0.5949,
+    "correctness": 0.5582,
+    "hallucination": 0.60815,
+    "recall": 0.5843,
+    "relevancy": 0.650325
+   }
+  }
+ },
+ "dbank2-0056": {
+  "latency_ms": 3267.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5134,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3105,
+     "first_much_better": 0.2835,
+     "second_better": 0.1175,
+     "second_much_better": 0.1233,
+     "tie": 0.1652
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.1378,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2676,
+     "first_much_better": 0.2248,
+     "second_better": 0.1828,
+     "second_much_better": 0.1983,
+     "tie": 0.1266
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.655675,
+    "correctness": 0.66335,
+    "hallucination": 0.671275,
+    "recall": 0.633675,
+    "relevancy": 0.70035
+   },
+   "opus": {
+    "completeness": 0.672275,
+    "correctness": 0.6786,
+    "hallucination": 0.681625,
+    "recall": 0.66045,
+    "relevancy": 0.712425
+   },
+   "sonnet": {
+    "completeness": 0.66975,
+    "correctness": 0.67915,
+    "hallucination": 0.6777,
+    "recall": 0.6584,
+    "relevancy": 0.711325
+   }
+  }
+ },
+ "dbank2-0057": {
+  "latency_ms": 3557.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.15430000000000005,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2942,
+     "first_much_better": 0.2028,
+     "second_better": 0.2223,
+     "second_much_better": 0.1616,
+     "tie": 0.119
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.05810000000000004,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2419,
+     "first_much_better": 0.2192,
+     "second_better": 0.2132,
+     "second_much_better": 0.2045,
+     "tie": 0.1212
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.63175,
+    "correctness": 0.624175,
+    "hallucination": 0.65585,
+    "recall": 0.576425,
+    "relevancy": 0.627675
+   },
+   "opus": {
+    "completeness": 0.641775,
+    "correctness": 0.637675,
+    "hallucination": 0.6532,
+    "recall": 0.607525,
+    "relevancy": 0.646975
+   },
+   "sonnet": {
+    "completeness": 0.656375,
+    "correctness": 0.6603,
+    "hallucination": 0.66295,
+    "recall": 0.629525,
+    "relevancy": 0.675125
+   }
+  }
+ },
+ "dbank2-0058": {
+  "latency_ms": 3235.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.507,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3068,
+     "first_much_better": 0.2863,
+     "second_better": 0.1084,
+     "second_much_better": 0.132,
+     "tie": 0.1664
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4965,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2943,
+     "first_much_better": 0.2858,
+     "second_better": 0.1102,
+     "second_much_better": 0.1296,
+     "tie": 0.1802
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6441,
+    "correctness": 0.651475,
+    "hallucination": 0.669775,
+    "recall": 0.599875,
+    "relevancy": 0.6535
+   },
+   "opus": {
+    "completeness": 0.66055,
+    "correctness": 0.6745,
+    "hallucination": 0.688525,
+    "recall": 0.642925,
+    "relevancy": 0.6938
+   },
+   "sonnet": {
+    "completeness": 0.662725,
+    "correctness": 0.662325,
+    "hallucination": 0.6774,
+    "recall": 0.63635,
+    "relevancy": 0.686125
+   }
+  }
+ },
+ "dbank2-0059": {
+  "latency_ms": 3752.7,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6413,
+    "cheap_verdict": -2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.1308,
+     "first_much_better": 0.1233,
+     "second_better": 0.2663,
+     "second_much_better": 0.3762,
+     "tie": 0.1033
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.42010000000000003,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1437,
+     "first_much_better": 0.1756,
+     "second_better": 0.2056,
+     "second_much_better": 0.3547,
+     "tie": 0.1204
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.4709,
+    "correctness": 0.39805,
+    "hallucination": 0.50045,
+    "recall": 0.349525,
+    "relevancy": 0.418525
+   },
+   "opus": {
+    "completeness": 0.5273,
+    "correctness": 0.44985,
+    "hallucination": 0.538625,
+    "recall": 0.45605,
+    "relevancy": 0.5193
+   },
+   "sonnet": {
+    "completeness": 0.528375,
+    "correctness": 0.430675,
+    "hallucination": 0.5268,
+    "recall": 0.48045,
+    "relevancy": 0.495225
+   }
+  }
+ },
+ "dbank2-0060": {
+  "latency_ms": 3783.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.21790000000000004,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2485,
+     "first_much_better": 0.2569,
+     "second_better": 0.1658,
+     "second_much_better": 0.1893,
+     "tie": 0.1394
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.31200000000000006,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2691,
+     "first_much_better": 0.2831,
+     "second_better": 0.1547,
+     "second_much_better": 0.1843,
+     "tie": 0.1089
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.663225,
+    "correctness": 0.664775,
+    "hallucination": 0.68125,
+    "recall": 0.6386,
+    "relevancy": 0.70995
+   },
+   "opus": {
+    "completeness": 0.6072,
+    "correctness": 0.5941,
+    "hallucination": 0.61615,
+    "recall": 0.6103,
+    "relevancy": 0.67835
+   },
+   "sonnet": {
+    "completeness": 0.623875,
+    "correctness": 0.588125,
+    "hallucination": 0.63335,
+    "recall": 0.62095,
+    "relevancy": 0.681
+   }
+  }
+ },
+ "dbank2-0061": {
+  "latency_ms": 3773.9000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5334000000000001,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2338,
+     "first_much_better": 0.3612,
+     "second_better": 0.1296,
+     "second_much_better": 0.1466,
+     "tie": 0.1288
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.0688,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2326,
+     "first_much_better": 0.2275,
+     "second_better": 0.2012,
+     "second_much_better": 0.2088,
+     "tie": 0.1299
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.62895,
+    "correctness": 0.64305,
+    "hallucination": 0.639325,
+    "recall": 0.597425,
+    "relevancy": 0.620325
+   },
+   "opus": {
+    "completeness": 0.6055,
+    "correctness": 0.599425,
+    "hallucination": 0.58205,
+    "recall": 0.589725,
+    "relevancy": 0.635175
+   },
+   "sonnet": {
+    "completeness": 0.638525,
+    "correctness": 0.6407,
+    "hallucination": 0.638375,
+    "recall": 0.614725,
+    "relevancy": 0.663575
+   }
+  }
+ },
+ "dbank2-0062": {
+  "latency_ms": 3364.0000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.4064,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.4082,
+     "first_much_better": 0.1929,
+     "second_better": 0.1714,
+     "second_much_better": 0.1081,
+     "tie": 0.1194
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.3459,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3522,
+     "first_much_better": 0.2118,
+     "second_better": 0.1861,
+     "second_much_better": 0.1219,
+     "tie": 0.128
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.646325,
+    "correctness": 0.6639,
+    "hallucination": 0.6799,
+    "recall": 0.62145,
+    "relevancy": 0.6935
+   },
+   "opus": {
+    "completeness": 0.62425,
+    "correctness": 0.62865,
+    "hallucination": 0.655725,
+    "recall": 0.6184,
+    "relevancy": 0.6885
+   },
+   "sonnet": {
+    "completeness": 0.65515,
+    "correctness": 0.665675,
+    "hallucination": 0.680725,
+    "recall": 0.65075,
+    "relevancy": 0.7051
+   }
+  }
+ },
+ "dbank2-0063": {
+  "latency_ms": 3112.5,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.5927,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3539,
+     "first_much_better": 0.2866,
+     "second_better": 0.0996,
+     "second_much_better": 0.1174,
+     "tie": 0.1425
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6056,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3141,
+     "first_much_better": 0.3144,
+     "second_better": 0.1071,
+     "second_much_better": 0.1151,
+     "tie": 0.1494
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65615,
+    "correctness": 0.6817,
+    "hallucination": 0.692875,
+    "recall": 0.651675,
+    "relevancy": 0.7135
+   },
+   "opus": {
+    "completeness": 0.572225,
+    "correctness": 0.601575,
+    "hallucination": 0.6303,
+    "recall": 0.5812,
+    "relevancy": 0.684225
+   },
+   "sonnet": {
+    "completeness": 0.674425,
+    "correctness": 0.685275,
+    "hallucination": 0.6926,
+    "recall": 0.6666,
+    "relevancy": 0.713675
+   }
+  }
+ },
+ "dbank2-0064": {
+  "latency_ms": 3333.0,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.08659999999999998,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.214,
+     "first_much_better": 0.2413,
+     "second_better": 0.2232,
+     "second_much_better": 0.1934,
+     "tie": 0.1282
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.8209,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3658,
+     "first_much_better": 0.3717,
+     "second_better": 0.0951,
+     "second_much_better": 0.0966,
+     "tie": 0.0708
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6562,
+    "correctness": 0.66985,
+    "hallucination": 0.684375,
+    "recall": 0.6416,
+    "relevancy": 0.714775
+   },
+   "opus": {
+    "completeness": 0.64885,
+    "correctness": 0.653175,
+    "hallucination": 0.665275,
+    "recall": 0.64035,
+    "relevancy": 0.707675
+   },
+   "sonnet": {
+    "completeness": 0.651325,
+    "correctness": 0.62915,
+    "hallucination": 0.645775,
+    "recall": 0.6371,
+    "relevancy": 0.709625
+   }
+  }
+ },
+ "dbank2-0065": {
+  "latency_ms": 3431.5999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.4158,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3264,
+     "first_much_better": 0.2464,
+     "second_better": 0.136,
+     "second_much_better": 0.1337,
+     "tie": 0.1574
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.14779999999999996,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2167,
+     "first_much_better": 0.1922,
+     "second_better": 0.2185,
+     "second_much_better": 0.2652,
+     "tie": 0.1074
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.61935,
+    "correctness": 0.61035,
+    "hallucination": 0.654775,
+    "recall": 0.55865,
+    "relevancy": 0.6331
+   },
+   "opus": {
+    "completeness": 0.60605,
+    "correctness": 0.574575,
+    "hallucination": 0.58895,
+    "recall": 0.55905,
+    "relevancy": 0.642175
+   },
+   "sonnet": {
+    "completeness": 0.608975,
+    "correctness": 0.559975,
+    "hallucination": 0.580725,
+    "recall": 0.56455,
+    "relevancy": 0.638925
+   }
+  }
+ },
+ "dbank2-0066": {
+  "latency_ms": 3466.0,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.07530000000000003,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2634,
+     "first_much_better": 0.1969,
+     "second_better": 0.2253,
+     "second_much_better": 0.1783,
+     "tie": 0.1361
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.20649999999999996,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2412,
+     "first_much_better": 0.2337,
+     "second_better": 0.1423,
+     "second_much_better": 0.1799,
+     "tie": 0.2028
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.66335,
+    "correctness": 0.670325,
+    "hallucination": 0.67715,
+    "recall": 0.650475,
+    "relevancy": 0.716925
+   },
+   "opus": {
+    "completeness": 0.681725,
+    "correctness": 0.6803,
+    "hallucination": 0.690925,
+    "recall": 0.665,
+    "relevancy": 0.72335
+   },
+   "sonnet": {
+    "completeness": 0.6737,
+    "correctness": 0.6662,
+    "hallucination": 0.6787,
+    "recall": 0.64895,
+    "relevancy": 0.7206
+   }
+  }
+ },
+ "dbank2-0067": {
+  "latency_ms": 3226.0,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.25529999999999997,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3208,
+     "first_much_better": 0.233,
+     "second_better": 0.1591,
+     "second_much_better": 0.1862,
+     "tie": 0.101
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.14200000000000007,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.205,
+     "first_much_better": 0.2269,
+     "second_better": 0.1692,
+     "second_much_better": 0.3158,
+     "tie": 0.0832
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6641,
+    "correctness": 0.651575,
+    "hallucination": 0.67465,
+    "recall": 0.64805,
+    "relevancy": 0.7211
+   },
+   "opus": {
+    "completeness": 0.62195,
+    "correctness": 0.6187,
+    "hallucination": 0.62245,
+    "recall": 0.608075,
+    "relevancy": 0.697225
+   },
+   "sonnet": {
+    "completeness": 0.646675,
+    "correctness": 0.624425,
+    "hallucination": 0.59885,
+    "recall": 0.626875,
+    "relevancy": 0.707775
+   }
+  }
+ },
+ "dbank2-0068": {
+  "latency_ms": 3300.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.4054,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2709,
+     "first_much_better": 0.2882,
+     "second_better": 0.1333,
+     "second_much_better": 0.1543,
+     "tie": 0.1533
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4114,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2755,
+     "first_much_better": 0.2742,
+     "second_better": 0.1299,
+     "second_much_better": 0.1413,
+     "tie": 0.179
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.629,
+    "correctness": 0.647775,
+    "hallucination": 0.650025,
+    "recall": 0.593075,
+    "relevancy": 0.65055
+   },
+   "opus": {
+    "completeness": 0.630575,
+    "correctness": 0.6219,
+    "hallucination": 0.615275,
+    "recall": 0.60355,
+    "relevancy": 0.6785
+   },
+   "sonnet": {
+    "completeness": 0.65065,
+    "correctness": 0.65875,
+    "hallucination": 0.659175,
+    "recall": 0.62895,
+    "relevancy": 0.695
+   }
+  }
+ },
+ "dbank2-0069": {
+  "latency_ms": 3289.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6258,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3319,
+     "first_much_better": 0.3009,
+     "second_better": 0.1095,
+     "second_much_better": 0.0992,
+     "tie": 0.1585
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5767,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3094,
+     "first_much_better": 0.3165,
+     "second_better": 0.1281,
+     "second_much_better": 0.1188,
+     "tie": 0.1272
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6392,
+    "correctness": 0.67555,
+    "hallucination": 0.645975,
+    "recall": 0.633775,
+    "relevancy": 0.7088
+   },
+   "opus": {
+    "completeness": 0.6476,
+    "correctness": 0.6556,
+    "hallucination": 0.654675,
+    "recall": 0.649175,
+    "relevancy": 0.713
+   },
+   "sonnet": {
+    "completeness": 0.656075,
+    "correctness": 0.66235,
+    "hallucination": 0.665875,
+    "recall": 0.651525,
+    "relevancy": 0.712725
+   }
+  }
+ },
+ "dbank2-0070": {
+  "latency_ms": 3228.0,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.22050000000000003,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2232,
+     "first_much_better": 0.2574,
+     "second_better": 0.1845,
+     "second_much_better": 0.1665,
+     "tie": 0.1684
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6104,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3129,
+     "first_much_better": 0.3145,
+     "second_better": 0.1173,
+     "second_much_better": 0.1071,
+     "tie": 0.1482
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.638575,
+    "correctness": 0.676575,
+    "hallucination": 0.6861,
+    "recall": 0.625,
+    "relevancy": 0.696025
+   },
+   "opus": {
+    "completeness": 0.62305,
+    "correctness": 0.648325,
+    "hallucination": 0.667375,
+    "recall": 0.62955,
+    "relevancy": 0.7029
+   },
+   "sonnet": {
+    "completeness": 0.6444,
+    "correctness": 0.65605,
+    "hallucination": 0.667975,
+    "recall": 0.630425,
+    "relevancy": 0.70615
+   }
+  }
+ },
+ "dbank2-0071": {
+  "latency_ms": 3467.7000000000003,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.42239999999999994,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3087,
+     "first_much_better": 0.2592,
+     "second_better": 0.1233,
+     "second_much_better": 0.1407,
+     "tie": 0.168
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.1881,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2956,
+     "first_much_better": 0.2061,
+     "second_better": 0.2203,
+     "second_much_better": 0.1497,
+     "tie": 0.1283
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64215,
+    "correctness": 0.664275,
+    "hallucination": 0.671325,
+    "recall": 0.619625,
+    "relevancy": 0.691875
+   },
+   "opus": {
+    "completeness": 0.6551,
+    "correctness": 0.671075,
+    "hallucination": 0.669825,
+    "recall": 0.643125,
+    "relevancy": 0.707275
+   },
+   "sonnet": {
+    "completeness": 0.659225,
+    "correctness": 0.6755,
+    "hallucination": 0.67325,
+    "recall": 0.648,
+    "relevancy": 0.70795
+   }
+  }
+ },
+ "dbank2-0072": {
+  "latency_ms": 3180.9999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.029600000000000015,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.1702,
+     "first_much_better": 0.2432,
+     "second_better": 0.2416,
+     "second_much_better": 0.2223,
+     "tie": 0.1226
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.6244999999999999,
+    "cheap_verdict": 2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2869,
+     "first_much_better": 0.3681,
+     "second_better": 0.1278,
+     "second_much_better": 0.1354,
+     "tie": 0.0818
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.634075,
+    "correctness": 0.623075,
+    "hallucination": 0.64245,
+    "recall": 0.59875,
+    "relevancy": 0.63565
+   },
+   "opus": {
+    "completeness": 0.542725,
+    "correctness": 0.48765,
+    "hallucination": 0.53215,
+    "recall": 0.505425,
+    "relevancy": 0.59265
+   },
+   "sonnet": {
+    "completeness": 0.577975,
+    "correctness": 0.502175,
+    "hallucination": 0.55885,
+    "recall": 0.514575,
+    "relevancy": 0.596475
+   }
+  }
+ },
+ "dbank2-0073": {
+  "latency_ms": 3741.5,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.28390000000000004,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.268,
+     "first_much_better": 0.2127,
+     "second_better": 0.1449,
+     "second_much_better": 0.1323,
+     "tie": 0.2421
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.43090000000000006,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3387,
+     "first_much_better": 0.2146,
+     "second_better": 0.1126,
+     "second_much_better": 0.1122,
+     "tie": 0.2219
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6577,
+    "correctness": 0.68105,
+    "hallucination": 0.690525,
+    "recall": 0.633825,
+    "relevancy": 0.703925
+   },
+   "opus": {
+    "completeness": 0.67265,
+    "correctness": 0.696925,
+    "hallucination": 0.688775,
+    "recall": 0.656775,
+    "relevancy": 0.71515
+   },
+   "sonnet": {
+    "completeness": 0.673,
+    "correctness": 0.68605,
+    "hallucination": 0.6788,
+    "recall": 0.656775,
+    "relevancy": 0.7095
+   }
+  }
+ },
+ "dbank2-0074": {
+  "latency_ms": 2949.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5636000000000001,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.322,
+     "first_much_better": 0.2906,
+     "second_better": 0.1018,
+     "second_much_better": 0.1189,
+     "tie": 0.1666
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5636000000000001,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.322,
+     "first_much_better": 0.2906,
+     "second_better": 0.1018,
+     "second_much_better": 0.1189,
+     "tie": 0.1666
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.655575,
+    "correctness": 0.670625,
+    "hallucination": 0.693525,
+    "recall": 0.639975,
+    "relevancy": 0.714625
+   },
+   "opus": {
+    "completeness": 0.666175,
+    "correctness": 0.666975,
+    "hallucination": 0.689725,
+    "recall": 0.636975,
+    "relevancy": 0.717125
+   },
+   "sonnet": {
+    "completeness": 0.666175,
+    "correctness": 0.666975,
+    "hallucination": 0.689725,
+    "recall": 0.636975,
+    "relevancy": 0.717125
+   }
+  }
+ },
+ "dbank2-0075": {
+  "latency_ms": 3045.1000000000004,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.03439999999999996,
+    "cheap_verdict": -1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2416,
+     "first_much_better": 0.1883,
+     "second_better": 0.2698,
+     "second_much_better": 0.1914,
+     "tie": 0.1089
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.013300000000000006,
+    "cheap_verdict": -1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2421,
+     "first_much_better": 0.2056,
+     "second_better": 0.2434,
+     "second_much_better": 0.1983,
+     "tie": 0.1107
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.62525,
+    "correctness": 0.669125,
+    "hallucination": 0.662775,
+    "recall": 0.62235,
+    "relevancy": 0.6753
+   },
+   "opus": {
+    "completeness": 0.640775,
+    "correctness": 0.64715,
+    "hallucination": 0.65415,
+    "recall": 0.616075,
+    "relevancy": 0.67715
+   },
+   "sonnet": {
+    "completeness": 0.576625,
+    "correctness": 0.593525,
+    "hallucination": 0.624275,
+    "recall": 0.57535,
+    "relevancy": 0.66605
+   }
+  }
+ },
+ "dbank2-0076": {
+  "latency_ms": 3411.6,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.02419999999999997,
+    "cheap_verdict": 2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.1821,
+     "first_much_better": 0.2159,
+     "second_better": 0.1915,
+     "second_much_better": 0.2233,
+     "tie": 0.1873
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.19629999999999995,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2593,
+     "first_much_better": 0.2261,
+     "second_better": 0.147,
+     "second_much_better": 0.1841,
+     "tie": 0.1834
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.60445,
+    "correctness": 0.551125,
+    "hallucination": 0.5954,
+    "recall": 0.54825,
+    "relevancy": 0.605275
+   },
+   "opus": {
+    "completeness": 0.5788,
+    "correctness": 0.555075,
+    "hallucination": 0.587325,
+    "recall": 0.550425,
+    "relevancy": 0.641875
+   },
+   "sonnet": {
+    "completeness": 0.628525,
+    "correctness": 0.609725,
+    "hallucination": 0.616075,
+    "recall": 0.598625,
+    "relevancy": 0.6707
+   }
+  }
+ },
+ "dbank2-0077": {
+  "latency_ms": 3198.0,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.293,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3362,
+     "first_much_better": 0.2023,
+     "second_better": 0.1834,
+     "second_much_better": 0.1322,
+     "tie": 0.146
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.12069999999999997,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.285,
+     "first_much_better": 0.1943,
+     "second_better": 0.2257,
+     "second_much_better": 0.1636,
+     "tie": 0.1313
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.642775,
+    "correctness": 0.678,
+    "hallucination": 0.68675,
+    "recall": 0.624825,
+    "relevancy": 0.711575
+   },
+   "opus": {
+    "completeness": 0.65265,
+    "correctness": 0.665875,
+    "hallucination": 0.684575,
+    "recall": 0.647525,
+    "relevancy": 0.71235
+   },
+   "sonnet": {
+    "completeness": 0.659925,
+    "correctness": 0.681425,
+    "hallucination": 0.686075,
+    "recall": 0.653,
+    "relevancy": 0.71705
+   }
+  }
+ },
+ "dbank2-0078": {
+  "latency_ms": 3223.6,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.2649,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3165,
+     "first_much_better": 0.2183,
+     "second_better": 0.1538,
+     "second_much_better": 0.1672,
+     "tie": 0.1442
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5752999999999999,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3211,
+     "first_much_better": 0.291,
+     "second_better": 0.1036,
+     "second_much_better": 0.1121,
+     "tie": 0.1722
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6492,
+    "correctness": 0.677975,
+    "hallucination": 0.68605,
+    "recall": 0.653,
+    "relevancy": 0.7157
+   },
+   "opus": {
+    "completeness": 0.655025,
+    "correctness": 0.649525,
+    "hallucination": 0.67695,
+    "recall": 0.64915,
+    "relevancy": 0.707575
+   },
+   "sonnet": {
+    "completeness": 0.658,
+    "correctness": 0.67155,
+    "hallucination": 0.68305,
+    "recall": 0.6494,
+    "relevancy": 0.714725
+   }
+  }
+ },
+ "dbank2-0079": {
+  "latency_ms": 3180.7,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5532,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3116,
+     "first_much_better": 0.3028,
+     "second_better": 0.1152,
+     "second_much_better": 0.1244,
+     "tie": 0.146
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.10259999999999997,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2079,
+     "first_much_better": 0.2,
+     "second_better": 0.2347,
+     "second_much_better": 0.2379,
+     "tie": 0.1195
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.66535,
+    "correctness": 0.67195,
+    "hallucination": 0.67965,
+    "recall": 0.630825,
+    "relevancy": 0.70825
+   },
+   "opus": {
+    "completeness": 0.671725,
+    "correctness": 0.671325,
+    "hallucination": 0.6754,
+    "recall": 0.63545,
+    "relevancy": 0.703925
+   },
+   "sonnet": {
+    "completeness": 0.680725,
+    "correctness": 0.679625,
+    "hallucination": 0.682525,
+    "recall": 0.652575,
+    "relevancy": 0.712
+   }
+  }
+ },
+ "dbank2-0080": {
+  "latency_ms": 3456.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.15579999999999994,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2981,
+     "first_much_better": 0.1969,
+     "second_better": 0.2147,
+     "second_much_better": 0.1607,
+     "tie": 0.1296
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.3775,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2566,
+     "first_much_better": 0.2706,
+     "second_better": 0.1355,
+     "second_much_better": 0.1424,
+     "tie": 0.1948
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.651625,
+    "correctness": 0.6678,
+    "hallucination": 0.655575,
+    "recall": 0.603225,
+    "relevancy": 0.678775
+   },
+   "opus": {
+    "completeness": 0.653875,
+    "correctness": 0.669275,
+    "hallucination": 0.662825,
+    "recall": 0.631375,
+    "relevancy": 0.687875
+   },
+   "sonnet": {
+    "completeness": 0.659625,
+    "correctness": 0.655475,
+    "hallucination": 0.65475,
+    "recall": 0.6293,
+    "relevancy": 0.68485
+   }
+  }
+ },
+ "dbank2-0081": {
+  "latency_ms": 3222.2,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.21380000000000002,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2752,
+     "first_much_better": 0.2333,
+     "second_better": 0.218,
+     "second_much_better": 0.155,
+     "tie": 0.1186
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.11080000000000001,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2616,
+     "first_much_better": 0.2134,
+     "second_better": 0.2182,
+     "second_much_better": 0.1797,
+     "tie": 0.1272
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64215,
+    "correctness": 0.6703,
+    "hallucination": 0.6878,
+    "recall": 0.617025,
+    "relevancy": 0.704825
+   },
+   "opus": {
+    "completeness": 0.65075,
+    "correctness": 0.670425,
+    "hallucination": 0.68355,
+    "recall": 0.638325,
+    "relevancy": 0.70875
+   },
+   "sonnet": {
+    "completeness": 0.60295,
+    "correctness": 0.569675,
+    "hallucination": 0.60855,
+    "recall": 0.598625,
+    "relevancy": 0.672775
+   }
+  }
+ },
+ "dbank2-0082": {
+  "latency_ms": 3341.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.42210000000000003,
+    "cheap_verdict": 2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.241,
+     "first_much_better": 0.2974,
+     "second_better": 0.1121,
+     "second_much_better": 0.1508,
+     "tie": 0.1987
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.16280000000000003,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2847,
+     "first_much_better": 0.2141,
+     "second_better": 0.2055,
+     "second_much_better": 0.1723,
+     "tie": 0.1234
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.651825,
+    "correctness": 0.66105,
+    "hallucination": 0.67815,
+    "recall": 0.63165,
+    "relevancy": 0.709575
+   },
+   "opus": {
+    "completeness": 0.651375,
+    "correctness": 0.66335,
+    "hallucination": 0.68135,
+    "recall": 0.631725,
+    "relevancy": 0.70895
+   },
+   "sonnet": {
+    "completeness": 0.6668,
+    "correctness": 0.6691,
+    "hallucination": 0.677325,
+    "recall": 0.6564,
+    "relevancy": 0.7147
+   }
+  }
+ },
+ "dbank2-0083": {
+  "latency_ms": 3460.0,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5382,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3533,
+     "first_much_better": 0.2821,
+     "second_better": 0.1271,
+     "second_much_better": 0.1261,
+     "tie": 0.1114
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5537,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3616,
+     "first_much_better": 0.2794,
+     "second_better": 0.1347,
+     "second_much_better": 0.116,
+     "tie": 0.1083
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.630225,
+    "correctness": 0.62635,
+    "hallucination": 0.670925,
+    "recall": 0.58335,
+    "relevancy": 0.669225
+   },
+   "opus": {
+    "completeness": 0.58675,
+    "correctness": 0.57855,
+    "hallucination": 0.62395,
+    "recall": 0.595575,
+    "relevancy": 0.65165
+   },
+   "sonnet": {
+    "completeness": 0.61625,
+    "correctness": 0.561775,
+    "hallucination": 0.6094,
+    "recall": 0.5846,
+    "relevancy": 0.656125
+   }
+  }
+ },
+ "dbank2-0084": {
+  "latency_ms": 3117.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5466,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3122,
+     "first_much_better": 0.2917,
+     "second_better": 0.108,
+     "second_much_better": 0.1205,
+     "tie": 0.1676
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5529000000000001,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3179,
+     "first_much_better": 0.2937,
+     "second_better": 0.1054,
+     "second_much_better": 0.1235,
+     "tie": 0.1595
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65145,
+    "correctness": 0.68395,
+    "hallucination": 0.686825,
+    "recall": 0.647,
+    "relevancy": 0.715475
+   },
+   "opus": {
+    "completeness": 0.673675,
+    "correctness": 0.6907,
+    "hallucination": 0.69265,
+    "recall": 0.66905,
+    "relevancy": 0.72235
+   },
+   "sonnet": {
+    "completeness": 0.658075,
+    "correctness": 0.679175,
+    "hallucination": 0.68215,
+    "recall": 0.643625,
+    "relevancy": 0.7184
+   }
+  }
+ },
+ "dbank2-0085": {
+  "latency_ms": 3257.2,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.30910000000000004,
+    "cheap_verdict": -2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.1737,
+     "first_much_better": 0.1906,
+     "second_better": 0.2136,
+     "second_much_better": 0.3252,
+     "tie": 0.0969
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.3549,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1758,
+     "first_much_better": 0.1774,
+     "second_better": 0.2081,
+     "second_much_better": 0.3387,
+     "tie": 0.1001
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.584975,
+    "correctness": 0.53,
+    "hallucination": 0.601925,
+    "recall": 0.531575,
+    "relevancy": 0.593525
+   },
+   "opus": {
+    "completeness": 0.5723,
+    "correctness": 0.52475,
+    "hallucination": 0.545675,
+    "recall": 0.55145,
+    "relevancy": 0.626325
+   },
+   "sonnet": {
+    "completeness": 0.6047,
+    "correctness": 0.533275,
+    "hallucination": 0.553725,
+    "recall": 0.55825,
+    "relevancy": 0.624
+   }
+  }
+ },
+ "dbank2-0086": {
+  "latency_ms": 3319.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.21499999999999997,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2098,
+     "first_much_better": 0.2714,
+     "second_better": 0.177,
+     "second_much_better": 0.1803,
+     "tie": 0.1616
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.5019,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.4292,
+     "first_much_better": 0.2044,
+     "second_better": 0.1181,
+     "second_much_better": 0.109,
+     "tie": 0.1393
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.659275,
+    "correctness": 0.6735,
+    "hallucination": 0.674325,
+    "recall": 0.638225,
+    "relevancy": 0.709325
+   },
+   "opus": {
+    "completeness": 0.604375,
+    "correctness": 0.584725,
+    "hallucination": 0.577675,
+    "recall": 0.57755,
+    "relevancy": 0.663525
+   },
+   "sonnet": {
+    "completeness": 0.65035,
+    "correctness": 0.647025,
+    "hallucination": 0.643875,
+    "recall": 0.641475,
+    "relevancy": 0.69985
+   }
+  }
+ },
+ "dbank2-0087": {
+  "latency_ms": 3279.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.16130000000000003,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2849,
+     "first_much_better": 0.2088,
+     "second_better": 0.1978,
+     "second_much_better": 0.1717,
+     "tie": 0.1368
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4260999999999999,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2638,
+     "first_much_better": 0.2965,
+     "second_better": 0.1419,
+     "second_much_better": 0.1444,
+     "tie": 0.1534
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65355,
+    "correctness": 0.666425,
+    "hallucination": 0.6562,
+    "recall": 0.622375,
+    "relevancy": 0.701325
+   },
+   "opus": {
+    "completeness": 0.65345,
+    "correctness": 0.6621,
+    "hallucination": 0.663525,
+    "recall": 0.631475,
+    "relevancy": 0.708425
+   },
+   "sonnet": {
+    "completeness": 0.647075,
+    "correctness": 0.656025,
+    "hallucination": 0.655825,
+    "recall": 0.62025,
+    "relevancy": 0.69945
+   }
+  }
+ },
+ "dbank2-0088": {
+  "latency_ms": 3197.3999999999996,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.356,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2828,
+     "first_much_better": 0.2431,
+     "second_better": 0.1192,
+     "second_much_better": 0.1469,
+     "tie": 0.2079
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6083999999999999,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3313,
+     "first_much_better": 0.2976,
+     "second_better": 0.1033,
+     "second_much_better": 0.1074,
+     "tie": 0.1605
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6559,
+    "correctness": 0.6724,
+    "hallucination": 0.672425,
+    "recall": 0.6367,
+    "relevancy": 0.71005
+   },
+   "opus": {
+    "completeness": 0.6559,
+    "correctness": 0.6724,
+    "hallucination": 0.672425,
+    "recall": 0.6367,
+    "relevancy": 0.71005
+   },
+   "sonnet": {
+    "completeness": 0.66505,
+    "correctness": 0.666375,
+    "hallucination": 0.6694,
+    "recall": 0.64865,
+    "relevancy": 0.71515
+   }
+  }
+ },
+ "dbank2-0089": {
+  "latency_ms": 3326.8999999999996,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.5181,
+    "cheap_verdict": 2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2645,
+     "first_much_better": 0.2956,
+     "second_better": 0.0964,
+     "second_much_better": 0.1206,
+     "tie": 0.223
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.28550000000000003,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3493,
+     "first_much_better": 0.2029,
+     "second_better": 0.1488,
+     "second_much_better": 0.1604,
+     "tie": 0.1386
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65215,
+    "correctness": 0.675075,
+    "hallucination": 0.682,
+    "recall": 0.636925,
+    "relevancy": 0.683625
+   },
+   "opus": {
+    "completeness": 0.65215,
+    "correctness": 0.675075,
+    "hallucination": 0.682,
+    "recall": 0.636925,
+    "relevancy": 0.683625
+   },
+   "sonnet": {
+    "completeness": 0.63565,
+    "correctness": 0.629275,
+    "hallucination": 0.65795,
+    "recall": 0.63245,
+    "relevancy": 0.6713
+   }
+  }
+ },
+ "dbank2-0090": {
+  "latency_ms": 3165.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.28729999999999994,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3566,
+     "first_much_better": 0.1928,
+     "second_better": 0.1647,
+     "second_much_better": 0.1451,
+     "tie": 0.1407
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.357,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3852,
+     "first_much_better": 0.2003,
+     "second_better": 0.14,
+     "second_much_better": 0.1444,
+     "tie": 0.1301
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6645,
+    "correctness": 0.6701,
+    "hallucination": 0.6774,
+    "recall": 0.638975,
+    "relevancy": 0.67865
+   },
+   "opus": {
+    "completeness": 0.660125,
+    "correctness": 0.64505,
+    "hallucination": 0.636025,
+    "recall": 0.638125,
+    "relevancy": 0.676
+   },
+   "sonnet": {
+    "completeness": 0.66485,
+    "correctness": 0.6585,
+    "hallucination": 0.67155,
+    "recall": 0.64725,
+    "relevancy": 0.6864
+   }
+  }
+ },
+ "dbank2-0091": {
+  "latency_ms": 3369.7000000000003,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.33719999999999994,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2161,
+     "first_much_better": 0.2994,
+     "second_better": 0.1461,
+     "second_much_better": 0.1658,
+     "tie": 0.1726
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.03219999999999998,
+    "cheap_verdict": -1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2172,
+     "first_much_better": 0.2054,
+     "second_better": 0.2448,
+     "second_much_better": 0.2077,
+     "tie": 0.1248
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.5735,
+    "correctness": 0.4812,
+    "hallucination": 0.608675,
+    "recall": 0.50785,
+    "relevancy": 0.59455
+   },
+   "opus": {
+    "completeness": 0.596525,
+    "correctness": 0.552625,
+    "hallucination": 0.61145,
+    "recall": 0.57405,
+    "relevancy": 0.642775
+   },
+   "sonnet": {
+    "completeness": 0.5993,
+    "correctness": 0.518825,
+    "hallucination": 0.582725,
+    "recall": 0.556475,
+    "relevancy": 0.6395
+   }
+  }
+ },
+ "dbank2-0092": {
+  "latency_ms": 3020.2,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.33640000000000003,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2328,
+     "first_much_better": 0.2731,
+     "second_better": 0.1196,
+     "second_much_better": 0.1615,
+     "tie": 0.213
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.15000000000000002,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2863,
+     "first_much_better": 0.2041,
+     "second_better": 0.2001,
+     "second_much_better": 0.1722,
+     "tie": 0.1372
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.657575,
+    "correctness": 0.6693,
+    "hallucination": 0.6739,
+    "recall": 0.6293,
+    "relevancy": 0.704825
+   },
+   "opus": {
+    "completeness": 0.650875,
+    "correctness": 0.6756,
+    "hallucination": 0.67565,
+    "recall": 0.634225,
+    "relevancy": 0.704325
+   },
+   "sonnet": {
+    "completeness": 0.66455,
+    "correctness": 0.678025,
+    "hallucination": 0.6816,
+    "recall": 0.644075,
+    "relevancy": 0.70995
+   }
+  }
+ },
+ "dbank2-0093": {
+  "latency_ms": 3218.2,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.04269999999999999,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2951,
+     "first_much_better": 0.1726,
+     "second_better": 0.2392,
+     "second_much_better": 0.1792,
+     "tie": 0.1139
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.2258,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.338,
+     "first_much_better": 0.1929,
+     "second_better": 0.1834,
+     "second_much_better": 0.1573,
+     "tie": 0.1284
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65645,
+    "correctness": 0.656875,
+    "hallucination": 0.672825,
+    "recall": 0.6242,
+    "relevancy": 0.70025
+   },
+   "opus": {
+    "completeness": 0.662175,
+    "correctness": 0.646525,
+    "hallucination": 0.6649,
+    "recall": 0.642625,
+    "relevancy": 0.7033
+   },
+   "sonnet": {
+    "completeness": 0.638525,
+    "correctness": 0.629775,
+    "hallucination": 0.65565,
+    "recall": 0.624075,
+    "relevancy": 0.6933
+   }
+  }
+ },
+ "dbank2-0094": {
+  "latency_ms": 3269.7999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.03720000000000001,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.1897,
+     "first_much_better": 0.2326,
+     "second_better": 0.2159,
+     "second_much_better": 0.2009,
+     "tie": 0.161
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.2723,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3325,
+     "first_much_better": 0.212,
+     "second_better": 0.171,
+     "second_much_better": 0.1566,
+     "tie": 0.1279
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65705,
+    "correctness": 0.667225,
+    "hallucination": 0.673075,
+    "recall": 0.629375,
+    "relevancy": 0.700225
+   },
+   "opus": {
+    "completeness": 0.6276,
+    "correctness": 0.64725,
+    "hallucination": 0.654975,
+    "recall": 0.627425,
+    "relevancy": 0.69995
+   },
+   "sonnet": {
+    "completeness": 0.6473,
+    "correctness": 0.64605,
+    "hallucination": 0.66155,
+    "recall": 0.640125,
+    "relevancy": 0.7036
+   }
+  }
+ },
+ "dbank2-0095": {
+  "latency_ms": 3207.2999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.20890000000000006,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2146,
+     "first_much_better": 0.2795,
+     "second_better": 0.1833,
+     "second_much_better": 0.1907,
+     "tie": 0.1319
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6284,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3314,
+     "first_much_better": 0.3132,
+     "second_better": 0.0986,
+     "second_much_better": 0.1154,
+     "tie": 0.1414
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.643025,
+    "correctness": 0.67805,
+    "hallucination": 0.685,
+    "recall": 0.633925,
+    "relevancy": 0.71
+   },
+   "opus": {
+    "completeness": 0.63675,
+    "correctness": 0.64665,
+    "hallucination": 0.6611,
+    "recall": 0.635275,
+    "relevancy": 0.706625
+   },
+   "sonnet": {
+    "completeness": 0.647575,
+    "correctness": 0.6716,
+    "hallucination": 0.6846,
+    "recall": 0.63435,
+    "relevancy": 0.71285
+   }
+  }
+ },
+ "dbank2-0096": {
+  "latency_ms": 3307.7,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.3708,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3543,
+     "first_much_better": 0.2168,
+     "second_better": 0.1553,
+     "second_much_better": 0.1309,
+     "tie": 0.1426
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.2503,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1824,
+     "first_much_better": 0.1879,
+     "second_better": 0.2525,
+     "second_much_better": 0.278,
+     "tie": 0.0992
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.647025,
+    "correctness": 0.6511,
+    "hallucination": 0.67465,
+    "recall": 0.61975,
+    "relevancy": 0.6989
+   },
+   "opus": {
+    "completeness": 0.557225,
+    "correctness": 0.5475,
+    "hallucination": 0.534525,
+    "recall": 0.549525,
+    "relevancy": 0.6567
+   },
+   "sonnet": {
+    "completeness": 0.635575,
+    "correctness": 0.599875,
+    "hallucination": 0.642075,
+    "recall": 0.62085,
+    "relevancy": 0.693675
+   }
+  }
+ },
+ "dbank2-0097": {
+  "latency_ms": 3251.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.1433,
+    "cheap_verdict": -1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2266,
+     "first_much_better": 0.1713,
+     "second_better": 0.2575,
+     "second_much_better": 0.2275,
+     "tie": 0.1171
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.2636,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1864,
+     "first_much_better": 0.1782,
+     "second_better": 0.241,
+     "second_much_better": 0.2827,
+     "tie": 0.1118
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.613275,
+    "correctness": 0.58435,
+    "hallucination": 0.60515,
+    "recall": 0.595875,
+    "relevancy": 0.66695
+   },
+   "opus": {
+    "completeness": 0.626125,
+    "correctness": 0.62175,
+    "hallucination": 0.6296,
+    "recall": 0.619725,
+    "relevancy": 0.6896
+   },
+   "sonnet": {
+    "completeness": 0.61,
+    "correctness": 0.5858,
+    "hallucination": 0.6017,
+    "recall": 0.588275,
+    "relevancy": 0.670475
+   }
+  }
+ },
+ "dbank2-0098": {
+  "latency_ms": 3304.4999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.3643,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3518,
+     "first_much_better": 0.2177,
+     "second_better": 0.1563,
+     "second_much_better": 0.1333,
+     "tie": 0.141
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.25589999999999996,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2617,
+     "first_much_better": 0.2317,
+     "second_better": 0.1664,
+     "second_much_better": 0.1514,
+     "tie": 0.1887
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.654775,
+    "correctness": 0.6612,
+    "hallucination": 0.65705,
+    "recall": 0.601,
+    "relevancy": 0.6748
+   },
+   "opus": {
+    "completeness": 0.64715,
+    "correctness": 0.650425,
+    "hallucination": 0.658525,
+    "recall": 0.614175,
+    "relevancy": 0.68455
+   },
+   "sonnet": {
+    "completeness": 0.6435,
+    "correctness": 0.65795,
+    "hallucination": 0.663575,
+    "recall": 0.612775,
+    "relevancy": 0.6922
+   }
+  }
+ },
+ "dbank2-0099": {
+  "latency_ms": 3304.8999999999996,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.012699999999999961,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2152,
+     "first_much_better": 0.2052,
+     "second_better": 0.2079,
+     "second_much_better": 0.2025,
+     "tie": 0.1692
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4161,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3161,
+     "first_much_better": 0.2529,
+     "second_better": 0.1322,
+     "second_much_better": 0.1368,
+     "tie": 0.162
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.667375,
+    "correctness": 0.65765,
+    "hallucination": 0.673425,
+    "recall": 0.638125,
+    "relevancy": 0.711975
+   },
+   "opus": {
+    "completeness": 0.620925,
+    "correctness": 0.628875,
+    "hallucination": 0.63705,
+    "recall": 0.615875,
+    "relevancy": 0.6886
+   },
+   "sonnet": {
+    "completeness": 0.669775,
+    "correctness": 0.65345,
+    "hallucination": 0.666875,
+    "recall": 0.65085,
+    "relevancy": 0.708625
+   }
+  }
+ },
+ "dbank2-0100": {
+  "latency_ms": 3119.0000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.2858,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2507,
+     "first_much_better": 0.2654,
+     "second_better": 0.1537,
+     "second_much_better": 0.171,
+     "tie": 0.1592
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.10299999999999995,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2743,
+     "first_much_better": 0.1999,
+     "second_better": 0.1797,
+     "second_much_better": 0.1957,
+     "tie": 0.1504
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.659125,
+    "correctness": 0.664675,
+    "hallucination": 0.67265,
+    "recall": 0.636325,
+    "relevancy": 0.7028
+   },
+   "opus": {
+    "completeness": 0.637825,
+    "correctness": 0.6071,
+    "hallucination": 0.654,
+    "recall": 0.615225,
+    "relevancy": 0.684925
+   },
+   "sonnet": {
+    "completeness": 0.65015,
+    "correctness": 0.622875,
+    "hallucination": 0.6605,
+    "recall": 0.6231,
+    "relevancy": 0.68655
+   }
+  }
+ },
+ "dbank2-0101": {
+  "latency_ms": 3253.5,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.17760000000000004,
+    "cheap_verdict": -2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2278,
+     "first_much_better": 0.19,
+     "second_better": 0.187,
+     "second_much_better": 0.2992,
+     "tie": 0.0959
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.0534,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2265,
+     "first_much_better": 0.2252,
+     "second_better": 0.2063,
+     "second_much_better": 0.2086,
+     "tie": 0.1335
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.63215,
+    "correctness": 0.6578,
+    "hallucination": 0.67095,
+    "recall": 0.62305,
+    "relevancy": 0.675375
+   },
+   "opus": {
+    "completeness": 0.616425,
+    "correctness": 0.59215,
+    "hallucination": 0.60095,
+    "recall": 0.609825,
+    "relevancy": 0.6596
+   },
+   "sonnet": {
+    "completeness": 0.599575,
+    "correctness": 0.562675,
+    "hallucination": 0.55985,
+    "recall": 0.590275,
+    "relevancy": 0.6541
+   }
+  }
+ },
+ "dbank2-0102": {
+  "latency_ms": 3298.4999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.23590000000000003,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2441,
+     "first_much_better": 0.256,
+     "second_better": 0.1748,
+     "second_much_better": 0.1727,
+     "tie": 0.1523
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.38450000000000006,
+    "cheap_verdict": 2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2663,
+     "first_much_better": 0.278,
+     "second_better": 0.1604,
+     "second_much_better": 0.1387,
+     "tie": 0.1566
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.630025,
+    "correctness": 0.6217,
+    "hallucination": 0.649125,
+    "recall": 0.60435,
+    "relevancy": 0.659175
+   },
+   "opus": {
+    "completeness": 0.5742,
+    "correctness": 0.560725,
+    "hallucination": 0.609625,
+    "recall": 0.570725,
+    "relevancy": 0.6329
+   },
+   "sonnet": {
+    "completeness": 0.5811,
+    "correctness": 0.544125,
+    "hallucination": 0.56305,
+    "recall": 0.57775,
+    "relevancy": 0.64065
+   }
+  }
+ },
+ "dbank2-0103": {
+  "latency_ms": 3167.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.3157,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.302,
+     "first_much_better": 0.2417,
+     "second_better": 0.1483,
+     "second_much_better": 0.1607,
+     "tie": 0.1474
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.3869,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2788,
+     "first_much_better": 0.2695,
+     "second_better": 0.1347,
+     "second_much_better": 0.1481,
+     "tie": 0.169
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65265,
+    "correctness": 0.6622,
+    "hallucination": 0.654425,
+    "recall": 0.62185,
+    "relevancy": 0.6898
+   },
+   "opus": {
+    "completeness": 0.637125,
+    "correctness": 0.64625,
+    "hallucination": 0.64455,
+    "recall": 0.6217,
+    "relevancy": 0.690675
+   },
+   "sonnet": {
+    "completeness": 0.667125,
+    "correctness": 0.66875,
+    "hallucination": 0.66045,
+    "recall": 0.6537,
+    "relevancy": 0.7026
+   }
+  }
+ },
+ "dbank2-0104": {
+  "latency_ms": 3207.7000000000003,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6012,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3308,
+     "first_much_better": 0.3114,
+     "second_better": 0.109,
+     "second_much_better": 0.1217,
+     "tie": 0.127
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.17649999999999996,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2188,
+     "first_much_better": 0.1805,
+     "second_better": 0.2407,
+     "second_much_better": 0.2578,
+     "tie": 0.1023
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64705,
+    "correctness": 0.671125,
+    "hallucination": 0.66305,
+    "recall": 0.628125,
+    "relevancy": 0.691
+   },
+   "opus": {
+    "completeness": 0.655325,
+    "correctness": 0.66225,
+    "hallucination": 0.6676,
+    "recall": 0.639325,
+    "relevancy": 0.69845
+   },
+   "sonnet": {
+    "completeness": 0.64895,
+    "correctness": 0.6424,
+    "hallucination": 0.6415,
+    "recall": 0.6242,
+    "relevancy": 0.69395
+   }
+  }
+ },
+ "dbank2-0105": {
+  "latency_ms": 3166.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.00949999999999998,
+    "cheap_verdict": -1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2376,
+     "first_much_better": 0.1926,
+     "second_better": 0.2557,
+     "second_much_better": 0.1883,
+     "tie": 0.1258
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.48369999999999996,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2715,
+     "first_much_better": 0.3122,
+     "second_better": 0.1274,
+     "second_much_better": 0.1424,
+     "tie": 0.1465
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6475,
+    "correctness": 0.6619,
+    "hallucination": 0.6597,
+    "recall": 0.6312,
+    "relevancy": 0.693225
+   },
+   "opus": {
+    "completeness": 0.6667,
+    "correctness": 0.6702,
+    "hallucination": 0.67255,
+    "recall": 0.655225,
+    "relevancy": 0.709275
+   },
+   "sonnet": {
+    "completeness": 0.6353,
+    "correctness": 0.606625,
+    "hallucination": 0.6141,
+    "recall": 0.616925,
+    "relevancy": 0.672425
+   }
+  }
+ },
+ "dbank2-0106": {
+  "latency_ms": 3358.2,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.4569000000000001,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3242,
+     "first_much_better": 0.2639,
+     "second_better": 0.1419,
+     "second_much_better": 0.1266,
+     "tie": 0.1434
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.2847,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1529,
+     "first_much_better": 0.2156,
+     "second_better": 0.225,
+     "second_much_better": 0.3219,
+     "tie": 0.0847
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.63665,
+    "correctness": 0.6559,
+    "hallucination": 0.668175,
+    "recall": 0.6228,
+    "relevancy": 0.688525
+   },
+   "opus": {
+    "completeness": 0.537,
+    "correctness": 0.53885,
+    "hallucination": 0.55395,
+    "recall": 0.5521,
+    "relevancy": 0.650525
+   },
+   "sonnet": {
+    "completeness": 0.62515,
+    "correctness": 0.58915,
+    "hallucination": 0.58755,
+    "recall": 0.61585,
+    "relevancy": 0.673975
+   }
+  }
+ },
+ "dbank2-0107": {
+  "latency_ms": 3134.7000000000003,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.09939999999999996,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2637,
+     "first_much_better": 0.2176,
+     "second_better": 0.1853,
+     "second_much_better": 0.2071,
+     "tie": 0.1264
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6642,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3058,
+     "first_much_better": 0.3414,
+     "second_better": 0.0944,
+     "second_much_better": 0.115,
+     "tie": 0.1434
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.635275,
+    "correctness": 0.67525,
+    "hallucination": 0.67855,
+    "recall": 0.640075,
+    "relevancy": 0.693525
+   },
+   "opus": {
+    "completeness": 0.63825,
+    "correctness": 0.639725,
+    "hallucination": 0.66645,
+    "recall": 0.633175,
+    "relevancy": 0.693275
+   },
+   "sonnet": {
+    "completeness": 0.643525,
+    "correctness": 0.674575,
+    "hallucination": 0.681625,
+    "recall": 0.638075,
+    "relevancy": 0.69985
+   }
+  }
+ },
+ "dbank2-0108": {
+  "latency_ms": 3459.5000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.36950000000000005,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2731,
+     "first_much_better": 0.2791,
+     "second_better": 0.1604,
+     "second_much_better": 0.1507,
+     "tie": 0.1368
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.7422,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3443,
+     "first_much_better": 0.3305,
+     "second_better": 0.0921,
+     "second_much_better": 0.0855,
+     "tie": 0.1476
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6147,
+    "correctness": 0.6296,
+    "hallucination": 0.6428,
+    "recall": 0.583375,
+    "relevancy": 0.63595
+   },
+   "opus": {
+    "completeness": 0.57785,
+    "correctness": 0.58365,
+    "hallucination": 0.6087,
+    "recall": 0.587275,
+    "relevancy": 0.6482
+   },
+   "sonnet": {
+    "completeness": 0.641725,
+    "correctness": 0.641425,
+    "hallucination": 0.66555,
+    "recall": 0.631325,
+    "relevancy": 0.665375
+   }
+  }
+ },
+ "dbank2-0109": {
+  "latency_ms": 3271.1,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.14079999999999998,
+    "cheap_verdict": 2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.195,
+     "first_much_better": 0.193,
+     "second_better": 0.2334,
+     "second_much_better": 0.2442,
+     "tie": 0.1344
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5573,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1387,
+     "first_much_better": 0.149,
+     "second_better": 0.277,
+     "second_much_better": 0.3585,
+     "tie": 0.0768
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.615925,
+    "correctness": 0.6358,
+    "hallucination": 0.6619,
+    "recall": 0.594175,
+    "relevancy": 0.6392
+   },
+   "opus": {
+    "completeness": 0.528225,
+    "correctness": 0.56715,
+    "hallucination": 0.581025,
+    "recall": 0.560975,
+    "relevancy": 0.608925
+   },
+   "sonnet": {
+    "completeness": 0.592825,
+    "correctness": 0.585,
+    "hallucination": 0.61765,
+    "recall": 0.591,
+    "relevancy": 0.638825
+   }
+  }
+ },
+ "dbank2-0110": {
+  "latency_ms": 3189.7999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5489,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2696,
+     "first_much_better": 0.3123,
+     "second_better": 0.0955,
+     "second_much_better": 0.1249,
+     "tie": 0.1977
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4348,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3074,
+     "first_much_better": 0.2612,
+     "second_better": 0.1226,
+     "second_much_better": 0.1362,
+     "tie": 0.1726
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.654425,
+    "correctness": 0.6666,
+    "hallucination": 0.685075,
+    "recall": 0.633675,
+    "relevancy": 0.704825
+   },
+   "opus": {
+    "completeness": 0.654425,
+    "correctness": 0.6666,
+    "hallucination": 0.685075,
+    "recall": 0.633675,
+    "relevancy": 0.704825
+   },
+   "sonnet": {
+    "completeness": 0.66165,
+    "correctness": 0.6719,
+    "hallucination": 0.684675,
+    "recall": 0.653025,
+    "relevancy": 0.708275
+   }
+  }
+ },
+ "dbank2-0111": {
+  "latency_ms": 3181.1,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5875,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3282,
+     "first_much_better": 0.2934,
+     "second_better": 0.1045,
+     "second_much_better": 0.1115,
+     "tie": 0.1624
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5526,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2917,
+     "first_much_better": 0.3099,
+     "second_better": 0.1189,
+     "second_much_better": 0.12,
+     "tie": 0.1594
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6404,
+    "correctness": 0.668975,
+    "hallucination": 0.66135,
+    "recall": 0.62935,
+    "relevancy": 0.674425
+   },
+   "opus": {
+    "completeness": 0.659225,
+    "correctness": 0.67735,
+    "hallucination": 0.6729,
+    "recall": 0.64805,
+    "relevancy": 0.69345
+   },
+   "sonnet": {
+    "completeness": 0.655425,
+    "correctness": 0.668825,
+    "hallucination": 0.66065,
+    "recall": 0.650025,
+    "relevancy": 0.6953
+   }
+  }
+ },
+ "dbank2-0112": {
+  "latency_ms": 3201.8999999999996,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.10539999999999997,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2652,
+     "first_much_better": 0.2185,
+     "second_better": 0.1836,
+     "second_much_better": 0.2066,
+     "tie": 0.1261
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.2173,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3019,
+     "first_much_better": 0.2208,
+     "second_better": 0.1632,
+     "second_much_better": 0.1815,
+     "tie": 0.1326
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.656,
+    "correctness": 0.67015,
+    "hallucination": 0.683325,
+    "recall": 0.627925,
+    "relevancy": 0.7
+   },
+   "opus": {
+    "completeness": 0.6263,
+    "correctness": 0.611475,
+    "hallucination": 0.625925,
+    "recall": 0.61665,
+    "relevancy": 0.67585
+   },
+   "sonnet": {
+    "completeness": 0.65645,
+    "correctness": 0.66015,
+    "hallucination": 0.680575,
+    "recall": 0.6453,
+    "relevancy": 0.700325
+   }
+  }
+ },
+ "dbank2-0113": {
+  "latency_ms": 3174.5000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.3437,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2691,
+     "first_much_better": 0.2537,
+     "second_better": 0.1252,
+     "second_much_better": 0.1538,
+     "tie": 0.1982
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5487000000000001,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3123,
+     "first_much_better": 0.2906,
+     "second_better": 0.103,
+     "second_much_better": 0.1209,
+     "tie": 0.1733
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.654375,
+    "correctness": 0.677625,
+    "hallucination": 0.69095,
+    "recall": 0.636975,
+    "relevancy": 0.705575
+   },
+   "opus": {
+    "completeness": 0.66435,
+    "correctness": 0.67315,
+    "hallucination": 0.68715,
+    "recall": 0.64135,
+    "relevancy": 0.7082
+   },
+   "sonnet": {
+    "completeness": 0.66435,
+    "correctness": 0.67315,
+    "hallucination": 0.68715,
+    "recall": 0.64135,
+    "relevancy": 0.7082
+   }
+  }
+ },
+ "dbank2-0114": {
+  "latency_ms": 3221.2000000000003,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.6717,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3555,
+     "first_much_better": 0.3166,
+     "second_better": 0.1074,
+     "second_much_better": 0.1048,
+     "tie": 0.1156
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.2135,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2982,
+     "first_much_better": 0.2236,
+     "second_better": 0.1667,
+     "second_much_better": 0.1826,
+     "tie": 0.129
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.61655,
+    "correctness": 0.57885,
+    "hallucination": 0.623,
+    "recall": 0.572625,
+    "relevancy": 0.64055
+   },
+   "opus": {
+    "completeness": 0.5621,
+    "correctness": 0.542,
+    "hallucination": 0.5601,
+    "recall": 0.55365,
+    "relevancy": 0.629275
+   },
+   "sonnet": {
+    "completeness": 0.616325,
+    "correctness": 0.570575,
+    "hallucination": 0.55915,
+    "recall": 0.59135,
+    "relevancy": 0.64825
+   }
+  }
+ },
+ "dbank2-0115": {
+  "latency_ms": 3338.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.8169000000000001,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3338,
+     "first_much_better": 0.3945,
+     "second_better": 0.0805,
+     "second_much_better": 0.1127,
+     "tie": 0.0785
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.8283,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1076,
+     "first_much_better": 0.1127,
+     "second_better": 0.2483,
+     "second_much_better": 0.4565,
+     "tie": 0.0748
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.5724,
+    "correctness": 0.45425,
+    "hallucination": 0.59495,
+    "recall": 0.4888,
+    "relevancy": 0.60155
+   },
+   "opus": {
+    "completeness": 0.580375,
+    "correctness": 0.5877,
+    "hallucination": 0.57175,
+    "recall": 0.5729,
+    "relevancy": 0.665825
+   },
+   "sonnet": {
+    "completeness": 0.61475,
+    "correctness": 0.581475,
+    "hallucination": 0.589575,
+    "recall": 0.596225,
+    "relevancy": 0.661375
+   }
+  }
+ },
+ "dbank2-0116": {
+  "latency_ms": 3428.9999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.2749,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2528,
+     "first_much_better": 0.2522,
+     "second_better": 0.1477,
+     "second_much_better": 0.1673,
+     "tie": 0.1799
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6392,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.316,
+     "first_much_better": 0.3236,
+     "second_better": 0.1006,
+     "second_much_better": 0.1117,
+     "tie": 0.1481
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.617925,
+    "correctness": 0.645925,
+    "hallucination": 0.6574,
+    "recall": 0.600025,
+    "relevancy": 0.6713
+   },
+   "opus": {
+    "completeness": 0.6332,
+    "correctness": 0.6546,
+    "hallucination": 0.6682,
+    "recall": 0.604075,
+    "relevancy": 0.681925
+   },
+   "sonnet": {
+    "completeness": 0.6332,
+    "correctness": 0.6546,
+    "hallucination": 0.6682,
+    "recall": 0.604075,
+    "relevancy": 0.681925
+   }
+  }
+ },
+ "dbank2-0117": {
+  "latency_ms": 3250.7,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.25579999999999997,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3049,
+     "first_much_better": 0.2294,
+     "second_better": 0.1991,
+     "second_much_better": 0.1544,
+     "tie": 0.1122
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.3227,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3267,
+     "first_much_better": 0.2211,
+     "second_better": 0.1754,
+     "second_much_better": 0.1354,
+     "tie": 0.1414
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.648075,
+    "correctness": 0.65525,
+    "hallucination": 0.673225,
+    "recall": 0.623625,
+    "relevancy": 0.707
+   },
+   "opus": {
+    "completeness": 0.6552,
+    "correctness": 0.64265,
+    "hallucination": 0.645775,
+    "recall": 0.636775,
+    "relevancy": 0.703975
+   },
+   "sonnet": {
+    "completeness": 0.663575,
+    "correctness": 0.674375,
+    "hallucination": 0.678475,
+    "recall": 0.651075,
+    "relevancy": 0.7142
+   }
+  }
+ },
+ "dbank2-0118": {
+  "latency_ms": 3265.1,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5349,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2635,
+     "first_much_better": 0.3054,
+     "second_better": 0.095,
+     "second_much_better": 0.1222,
+     "tie": 0.2138
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.5349,
+    "cheap_verdict": 2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2635,
+     "first_much_better": 0.3054,
+     "second_better": 0.095,
+     "second_much_better": 0.1222,
+     "tie": 0.2138
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6566,
+    "correctness": 0.6756,
+    "hallucination": 0.684,
+    "recall": 0.639675,
+    "relevancy": 0.713825
+   },
+   "opus": {
+    "completeness": 0.6566,
+    "correctness": 0.6756,
+    "hallucination": 0.684,
+    "recall": 0.639675,
+    "relevancy": 0.713825
+   },
+   "sonnet": {
+    "completeness": 0.6566,
+    "correctness": 0.6756,
+    "hallucination": 0.684,
+    "recall": 0.639675,
+    "relevancy": 0.713825
+   }
+  }
+ },
+ "dbank2-0119": {
+  "latency_ms": 3049.9000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.18980000000000002,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3038,
+     "first_much_better": 0.2093,
+     "second_better": 0.1966,
+     "second_much_better": 0.168,
+     "tie": 0.1224
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5268999999999999,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3438,
+     "first_much_better": 0.2485,
+     "second_better": 0.1003,
+     "second_much_better": 0.1068,
+     "tie": 0.2005
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.672675,
+    "correctness": 0.66775,
+    "hallucination": 0.693125,
+    "recall": 0.64595,
+    "relevancy": 0.72005
+   },
+   "opus": {
+    "completeness": 0.6819,
+    "correctness": 0.676425,
+    "hallucination": 0.69355,
+    "recall": 0.662875,
+    "relevancy": 0.71915
+   },
+   "sonnet": {
+    "completeness": 0.671,
+    "correctness": 0.66545,
+    "hallucination": 0.692875,
+    "recall": 0.644925,
+    "relevancy": 0.720425
+   }
+  }
+ },
+ "dbank2-0120": {
+  "latency_ms": 3380.4000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5721999999999999,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.4089,
+     "first_much_better": 0.2355,
+     "second_better": 0.1149,
+     "second_much_better": 0.0964,
+     "tie": 0.1443
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5978,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3453,
+     "first_much_better": 0.2908,
+     "second_better": 0.1147,
+     "second_much_better": 0.1072,
+     "tie": 0.142
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64255,
+    "correctness": 0.655375,
+    "hallucination": 0.66865,
+    "recall": 0.608025,
+    "relevancy": 0.69365
+   },
+   "opus": {
+    "completeness": 0.64865,
+    "correctness": 0.644475,
+    "hallucination": 0.657175,
+    "recall": 0.627875,
+    "relevancy": 0.69065
+   },
+   "sonnet": {
+    "completeness": 0.652625,
+    "correctness": 0.649675,
+    "hallucination": 0.665025,
+    "recall": 0.632675,
+    "relevancy": 0.691375
+   }
+  }
+ },
+ "dbank2-0121": {
+  "latency_ms": 3360.8000000000006,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.46269999999999994,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3117,
+     "first_much_better": 0.2486,
+     "second_better": 0.123,
+     "second_much_better": 0.1116,
+     "tie": 0.2052
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.6382000000000001,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1265,
+     "first_much_better": 0.1383,
+     "second_better": 0.3057,
+     "second_much_better": 0.3678,
+     "tie": 0.0618
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.619875,
+    "correctness": 0.595225,
+    "hallucination": 0.662325,
+    "recall": 0.565275,
+    "relevancy": 0.6283
+   },
+   "opus": {
+    "completeness": 0.640725,
+    "correctness": 0.638175,
+    "hallucination": 0.665425,
+    "recall": 0.62105,
+    "relevancy": 0.67875
+   },
+   "sonnet": {
+    "completeness": 0.630425,
+    "correctness": 0.617825,
+    "hallucination": 0.6226,
+    "recall": 0.60615,
+    "relevancy": 0.67615
+   }
+  }
+ },
+ "dbank2-0122": {
+  "latency_ms": 3208.1,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5272999999999999,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2578,
+     "first_much_better": 0.3247,
+     "second_better": 0.1307,
+     "second_much_better": 0.1246,
+     "tie": 0.1622
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4541,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2722,
+     "first_much_better": 0.3004,
+     "second_better": 0.1325,
+     "second_much_better": 0.1432,
+     "tie": 0.1517
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64465,
+    "correctness": 0.654275,
+    "hallucination": 0.6471,
+    "recall": 0.6166,
+    "relevancy": 0.65655
+   },
+   "opus": {
+    "completeness": 0.6478,
+    "correctness": 0.653975,
+    "hallucination": 0.658175,
+    "recall": 0.6269,
+    "relevancy": 0.6919
+   },
+   "sonnet": {
+    "completeness": 0.627725,
+    "correctness": 0.628325,
+    "hallucination": 0.6207,
+    "recall": 0.6024,
+    "relevancy": 0.677775
+   }
+  }
+ },
+ "dbank2-0123": {
+  "latency_ms": 3497.8,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.4204,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.4063,
+     "first_much_better": 0.1998,
+     "second_better": 0.1575,
+     "second_much_better": 0.114,
+     "tie": 0.1225
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.568,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.31,
+     "first_much_better": 0.3,
+     "second_better": 0.1028,
+     "second_much_better": 0.1196,
+     "tie": 0.1675
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.617375,
+    "correctness": 0.634125,
+    "hallucination": 0.66465,
+    "recall": 0.601325,
+    "relevancy": 0.6807
+   },
+   "opus": {
+    "completeness": 0.603325,
+    "correctness": 0.6161,
+    "hallucination": 0.619975,
+    "recall": 0.59975,
+    "relevancy": 0.682375
+   },
+   "sonnet": {
+    "completeness": 0.643275,
+    "correctness": 0.616775,
+    "hallucination": 0.6547,
+    "recall": 0.652625,
+    "relevancy": 0.69045
+   }
+  }
+ },
+ "dbank2-0124": {
+  "latency_ms": 3455.0,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.4566,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2886,
+     "first_much_better": 0.2797,
+     "second_better": 0.1258,
+     "second_much_better": 0.1328,
+     "tie": 0.1731
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.48190000000000005,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2818,
+     "first_much_better": 0.2846,
+     "second_better": 0.1231,
+     "second_much_better": 0.123,
+     "tie": 0.1876
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.662375,
+    "correctness": 0.659925,
+    "hallucination": 0.671275,
+    "recall": 0.631325,
+    "relevancy": 0.695025
+   },
+   "opus": {
+    "completeness": 0.663625,
+    "correctness": 0.6518,
+    "hallucination": 0.667825,
+    "recall": 0.64605,
+    "relevancy": 0.7075
+   },
+   "sonnet": {
+    "completeness": 0.63895,
+    "correctness": 0.6336,
+    "hallucination": 0.66435,
+    "recall": 0.626775,
+    "relevancy": 0.6923
+   }
+  }
+ },
+ "dbank2-0125": {
+  "latency_ms": 3240.6000000000004,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.019899999999999973,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2758,
+     "first_much_better": 0.1755,
+     "second_better": 0.2651,
+     "second_much_better": 0.1709,
+     "tie": 0.1127
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.1946,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2492,
+     "first_much_better": 0.2487,
+     "second_better": 0.1962,
+     "second_much_better": 0.1779,
+     "tie": 0.128
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6609,
+    "correctness": 0.66175,
+    "hallucination": 0.6747,
+    "recall": 0.6203,
+    "relevancy": 0.6868
+   },
+   "opus": {
+    "completeness": 0.657975,
+    "correctness": 0.65155,
+    "hallucination": 0.6684,
+    "recall": 0.626725,
+    "relevancy": 0.688425
+   },
+   "sonnet": {
+    "completeness": 0.596,
+    "correctness": 0.541925,
+    "hallucination": 0.579725,
+    "recall": 0.558875,
+    "relevancy": 0.63145
+   }
+  }
+ },
+ "dbank2-0126": {
+  "latency_ms": 3156.6000000000004,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5504,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3295,
+     "first_much_better": 0.2849,
+     "second_better": 0.1103,
+     "second_much_better": 0.1193,
+     "tie": 0.1561
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.004799999999999971,
+    "cheap_verdict": -1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2314,
+     "first_much_better": 0.2042,
+     "second_better": 0.252,
+     "second_much_better": 0.1915,
+     "tie": 0.1209
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.636975,
+    "correctness": 0.66455,
+    "hallucination": 0.668625,
+    "recall": 0.629175,
+    "relevancy": 0.655775
+   },
+   "opus": {
+    "completeness": 0.656925,
+    "correctness": 0.67495,
+    "hallucination": 0.67685,
+    "recall": 0.647525,
+    "relevancy": 0.679225
+   },
+   "sonnet": {
+    "completeness": 0.66135,
+    "correctness": 0.6741,
+    "hallucination": 0.6833,
+    "recall": 0.65185,
+    "relevancy": 0.68015
+   }
+  }
+ },
+ "dbank2-0127": {
+  "latency_ms": 3270.6,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.10230000000000006,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2626,
+     "first_much_better": 0.202,
+     "second_better": 0.1891,
+     "second_much_better": 0.1876,
+     "tie": 0.1586
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.08780000000000004,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2589,
+     "first_much_better": 0.1927,
+     "second_better": 0.1829,
+     "second_much_better": 0.1868,
+     "tie": 0.1786
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.64305,
+    "correctness": 0.653175,
+    "hallucination": 0.6608,
+    "recall": 0.620675,
+    "relevancy": 0.69345
+   },
+   "opus": {
+    "completeness": 0.56695,
+    "correctness": 0.526325,
+    "hallucination": 0.5815,
+    "recall": 0.537075,
+    "relevancy": 0.628175
+   },
+   "sonnet": {
+    "completeness": 0.615875,
+    "correctness": 0.553025,
+    "hallucination": 0.608525,
+    "recall": 0.575725,
+    "relevancy": 0.655575
+   }
+  }
+ },
+ "dbank2-0128": {
+  "latency_ms": 3862.6000000000004,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.12559999999999996,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2236,
+     "first_much_better": 0.2327,
+     "second_better": 0.2076,
+     "second_much_better": 0.1779,
+     "tie": 0.1582
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.0577,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3189,
+     "first_much_better": 0.1653,
+     "second_better": 0.223,
+     "second_much_better": 0.1844,
+     "tie": 0.1084
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.643625,
+    "correctness": 0.621575,
+    "hallucination": 0.65755,
+    "recall": 0.59955,
+    "relevancy": 0.664475
+   },
+   "opus": {
+    "completeness": 0.6215,
+    "correctness": 0.59105,
+    "hallucination": 0.611675,
+    "recall": 0.589375,
+    "relevancy": 0.652925
+   },
+   "sonnet": {
+    "completeness": 0.592425,
+    "correctness": 0.565275,
+    "hallucination": 0.576675,
+    "recall": 0.5646,
+    "relevancy": 0.6422
+   }
+  }
+ },
+ "dbank2-0129": {
+  "latency_ms": 3305.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.44380000000000003,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3255,
+     "first_much_better": 0.2442,
+     "second_better": 0.1249,
+     "second_much_better": 0.1226,
+     "tie": 0.1827
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5062,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3115,
+     "first_much_better": 0.2718,
+     "second_better": 0.1129,
+     "second_much_better": 0.118,
+     "tie": 0.1859
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.655475,
+    "correctness": 0.669225,
+    "hallucination": 0.68535,
+    "recall": 0.63185,
+    "relevancy": 0.70985
+   },
+   "opus": {
+    "completeness": 0.666925,
+    "correctness": 0.671325,
+    "hallucination": 0.68175,
+    "recall": 0.6571,
+    "relevancy": 0.71385
+   },
+   "sonnet": {
+    "completeness": 0.663075,
+    "correctness": 0.67665,
+    "hallucination": 0.688625,
+    "recall": 0.654125,
+    "relevancy": 0.715375
+   }
+  }
+ },
+ "dbank2-0130": {
+  "latency_ms": 3118.0,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6434,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3353,
+     "first_much_better": 0.3145,
+     "second_better": 0.1031,
+     "second_much_better": 0.1089,
+     "tie": 0.1382
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.5336000000000001,
+    "cheap_verdict": 2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2953,
+     "first_much_better": 0.3048,
+     "second_better": 0.1091,
+     "second_much_better": 0.1311,
+     "tie": 0.1597
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.661375,
+    "correctness": 0.672725,
+    "hallucination": 0.6847,
+    "recall": 0.6251,
+    "relevancy": 0.706475
+   },
+   "opus": {
+    "completeness": 0.665275,
+    "correctness": 0.6629,
+    "hallucination": 0.673275,
+    "recall": 0.632125,
+    "relevancy": 0.706025
+   },
+   "sonnet": {
+    "completeness": 0.66845,
+    "correctness": 0.67155,
+    "hallucination": 0.68195,
+    "recall": 0.6261,
+    "relevancy": 0.707275
+   }
+  }
+ },
+ "dbank2-0131": {
+  "latency_ms": 3470.2999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6492,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2558,
+     "first_much_better": 0.3762,
+     "second_better": 0.1084,
+     "second_much_better": 0.1253,
+     "tie": 0.1344
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.2615,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2927,
+     "first_much_better": 0.2448,
+     "second_better": 0.1824,
+     "second_much_better": 0.1692,
+     "tie": 0.1108
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.63545,
+    "correctness": 0.639325,
+    "hallucination": 0.66445,
+    "recall": 0.602675,
+    "relevancy": 0.6517
+   },
+   "opus": {
+    "completeness": 0.62195,
+    "correctness": 0.622125,
+    "hallucination": 0.645025,
+    "recall": 0.5984,
+    "relevancy": 0.6846
+   },
+   "sonnet": {
+    "completeness": 0.645425,
+    "correctness": 0.64905,
+    "hallucination": 0.667525,
+    "recall": 0.62405,
+    "relevancy": 0.6938
+   }
+  }
+ },
+ "dbank2-0132": {
+  "latency_ms": 3235.1000000000004,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.16190000000000002,
+    "cheap_verdict": -1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2008,
+     "first_much_better": 0.1893,
+     "second_better": 0.2651,
+     "second_much_better": 0.2381,
+     "tie": 0.1067
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.49779999999999996,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2851,
+     "first_much_better": 0.3092,
+     "second_better": 0.1347,
+     "second_much_better": 0.1355,
+     "tie": 0.1356
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.610325,
+    "correctness": 0.6108,
+    "hallucination": 0.6188,
+    "recall": 0.598425,
+    "relevancy": 0.6548
+   },
+   "opus": {
+    "completeness": 0.6355,
+    "correctness": 0.628425,
+    "hallucination": 0.63355,
+    "recall": 0.621225,
+    "relevancy": 0.687875
+   },
+   "sonnet": {
+    "completeness": 0.6443,
+    "correctness": 0.6343,
+    "hallucination": 0.643125,
+    "recall": 0.632775,
+    "relevancy": 0.692775
+   }
+  }
+ },
+ "dbank2-0133": {
+  "latency_ms": 3063.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6689,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.328,
+     "first_much_better": 0.3199,
+     "second_better": 0.1097,
+     "second_much_better": 0.0946,
+     "tie": 0.1478
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.8628,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3176,
+     "first_much_better": 0.4046,
+     "second_better": 0.0938,
+     "second_much_better": 0.0851,
+     "tie": 0.0989
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.60555,
+    "correctness": 0.56185,
+    "hallucination": 0.6217,
+    "recall": 0.520175,
+    "relevancy": 0.59285
+   },
+   "opus": {
+    "completeness": 0.62445,
+    "correctness": 0.59635,
+    "hallucination": 0.638525,
+    "recall": 0.5986,
+    "relevancy": 0.6497
+   },
+   "sonnet": {
+    "completeness": 0.6191,
+    "correctness": 0.5848,
+    "hallucination": 0.586875,
+    "recall": 0.57895,
+    "relevancy": 0.64155
+   }
+  }
+ },
+ "dbank2-0134": {
+  "latency_ms": 3336.1000000000004,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.027999999999999997,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2595,
+     "first_much_better": 0.1998,
+     "second_better": 0.2145,
+     "second_much_better": 0.2083,
+     "tie": 0.1178
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4929,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3688,
+     "first_much_better": 0.2594,
+     "second_better": 0.1453,
+     "second_much_better": 0.1247,
+     "tie": 0.1018
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6073,
+    "correctness": 0.59885,
+    "hallucination": 0.6349,
+    "recall": 0.576975,
+    "relevancy": 0.64845
+   },
+   "opus": {
+    "completeness": 0.572825,
+    "correctness": 0.563425,
+    "hallucination": 0.598,
+    "recall": 0.55455,
+    "relevancy": 0.633425
+   },
+   "sonnet": {
+    "completeness": 0.583625,
+    "correctness": 0.524675,
+    "hallucination": 0.57445,
+    "recall": 0.56455,
+    "relevancy": 0.63155
+   }
+  }
+ },
+ "dbank2-0135": {
+  "latency_ms": 3375.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.2235,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2535,
+     "first_much_better": 0.2464,
+     "second_better": 0.1686,
+     "second_much_better": 0.1771,
+     "tie": 0.1544
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.2988,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2755,
+     "first_much_better": 0.2477,
+     "second_better": 0.1573,
+     "second_much_better": 0.1574,
+     "tie": 0.1622
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.656575,
+    "correctness": 0.675225,
+    "hallucination": 0.6805,
+    "recall": 0.643375,
+    "relevancy": 0.716525
+   },
+   "opus": {
+    "completeness": 0.621475,
+    "correctness": 0.583275,
+    "hallucination": 0.611,
+    "recall": 0.5828,
+    "relevancy": 0.676175
+   },
+   "sonnet": {
+    "completeness": 0.6408,
+    "correctness": 0.62525,
+    "hallucination": 0.638725,
+    "recall": 0.615025,
+    "relevancy": 0.690525
+   }
+  }
+ },
+ "dbank2-0136": {
+  "latency_ms": 3024.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.45720000000000005,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3047,
+     "first_much_better": 0.2561,
+     "second_better": 0.1031,
+     "second_much_better": 0.1283,
+     "tie": 0.2077
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.35839999999999994,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.4093,
+     "first_much_better": 0.1851,
+     "second_better": 0.1531,
+     "second_much_better": 0.134,
+     "tie": 0.1184
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.649075,
+    "correctness": 0.667075,
+    "hallucination": 0.6708,
+    "recall": 0.626775,
+    "relevancy": 0.6919
+   },
+   "opus": {
+    "completeness": 0.650325,
+    "correctness": 0.6673,
+    "hallucination": 0.67145,
+    "recall": 0.627475,
+    "relevancy": 0.692475
+   },
+   "sonnet": {
+    "completeness": 0.64955,
+    "correctness": 0.655825,
+    "hallucination": 0.660875,
+    "recall": 0.629225,
+    "relevancy": 0.6981
+   }
+  }
+ },
+ "dbank2-0137": {
+  "latency_ms": 3156.3,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.36119999999999997,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2692,
+     "first_much_better": 0.2799,
+     "second_better": 0.1546,
+     "second_much_better": 0.1566,
+     "tie": 0.1397
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.050600000000000006,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3043,
+     "first_much_better": 0.1719,
+     "second_better": 0.2165,
+     "second_much_better": 0.1905,
+     "tie": 0.1168
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65845,
+    "correctness": 0.667,
+    "hallucination": 0.678725,
+    "recall": 0.63515,
+    "relevancy": 0.7085
+   },
+   "opus": {
+    "completeness": 0.653575,
+    "correctness": 0.6324,
+    "hallucination": 0.66025,
+    "recall": 0.625475,
+    "relevancy": 0.69905
+   },
+   "sonnet": {
+    "completeness": 0.67835,
+    "correctness": 0.670975,
+    "hallucination": 0.6793,
+    "recall": 0.6502,
+    "relevancy": 0.7164
+   }
+  }
+ },
+ "dbank2-0138": {
+  "latency_ms": 3222.2999999999997,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.42390000000000005,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2791,
+     "first_much_better": 0.26,
+     "second_better": 0.1004,
+     "second_much_better": 0.1374,
+     "tie": 0.2232
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.31510000000000005,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2856,
+     "first_much_better": 0.227,
+     "second_better": 0.1385,
+     "second_much_better": 0.143,
+     "tie": 0.2059
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.647575,
+    "correctness": 0.66615,
+    "hallucination": 0.68075,
+    "recall": 0.632675,
+    "relevancy": 0.702825
+   },
+   "opus": {
+    "completeness": 0.647575,
+    "correctness": 0.66615,
+    "hallucination": 0.68075,
+    "recall": 0.632675,
+    "relevancy": 0.702825
+   },
+   "sonnet": {
+    "completeness": 0.666275,
+    "correctness": 0.6801,
+    "hallucination": 0.69175,
+    "recall": 0.654475,
+    "relevancy": 0.71735
+   }
+  }
+ },
+ "dbank2-0139": {
+  "latency_ms": 3210.0000000000005,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.29979999999999996,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3544,
+     "first_much_better": 0.1986,
+     "second_better": 0.1968,
+     "second_much_better": 0.1275,
+     "tie": 0.1227
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.4695,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.3478,
+     "first_much_better": 0.2567,
+     "second_better": 0.1455,
+     "second_much_better": 0.1231,
+     "tie": 0.1269
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.648175,
+    "correctness": 0.652325,
+    "hallucination": 0.6802,
+    "recall": 0.610725,
+    "relevancy": 0.68545
+   },
+   "opus": {
+    "completeness": 0.6506,
+    "correctness": 0.65545,
+    "hallucination": 0.670975,
+    "recall": 0.6293,
+    "relevancy": 0.695925
+   },
+   "sonnet": {
+    "completeness": 0.648875,
+    "correctness": 0.649575,
+    "hallucination": 0.6677,
+    "recall": 0.62285,
+    "relevancy": 0.68645
+   }
+  }
+ },
+ "dbank2-0140": {
+  "latency_ms": 3267.2000000000003,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6973,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3173,
+     "first_much_better": 0.3417,
+     "second_better": 0.0966,
+     "second_much_better": 0.1034,
+     "tie": 0.1411
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.02679999999999999,
+    "cheap_verdict": -1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.1859,
+     "first_much_better": 0.2325,
+     "second_better": 0.2631,
+     "second_much_better": 0.2073,
+     "tie": 0.1112
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6309,
+    "correctness": 0.633775,
+    "hallucination": 0.654475,
+    "recall": 0.595275,
+    "relevancy": 0.663025
+   },
+   "opus": {
+    "completeness": 0.64995,
+    "correctness": 0.65085,
+    "hallucination": 0.66255,
+    "recall": 0.618725,
+    "relevancy": 0.681775
+   },
+   "sonnet": {
+    "completeness": 0.64615,
+    "correctness": 0.623225,
+    "hallucination": 0.626575,
+    "recall": 0.624425,
+    "relevancy": 0.677
+   }
+  }
+ },
+ "dbank2-0141": {
+  "latency_ms": 3250.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.5853999999999999,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.352,
+     "first_much_better": 0.3095,
+     "second_better": 0.1194,
+     "second_much_better": 0.1331,
+     "tie": 0.086
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.2981999999999999,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2248,
+     "first_much_better": 0.2965,
+     "second_better": 0.1584,
+     "second_much_better": 0.1806,
+     "tie": 0.1396
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.635025,
+    "correctness": 0.635275,
+    "hallucination": 0.644075,
+    "recall": 0.595425,
+    "relevancy": 0.63995
+   },
+   "opus": {
+    "completeness": 0.582075,
+    "correctness": 0.54465,
+    "hallucination": 0.5622,
+    "recall": 0.551525,
+    "relevancy": 0.6192
+   },
+   "sonnet": {
+    "completeness": 0.642225,
+    "correctness": 0.6117,
+    "hallucination": 0.632275,
+    "recall": 0.619025,
+    "relevancy": 0.674125
+   }
+  }
+ },
+ "dbank2-0142": {
+  "latency_ms": 3363.5,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.2883,
+    "cheap_verdict": 2,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.2654,
+     "first_much_better": 0.2762,
+     "second_better": 0.1297,
+     "second_much_better": 0.1999,
+     "tie": 0.1287
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5065999999999999,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2694,
+     "first_much_better": 0.3089,
+     "second_better": 0.1264,
+     "second_much_better": 0.1271,
+     "tie": 0.1682
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.650925,
+    "correctness": 0.65285,
+    "hallucination": 0.676275,
+    "recall": 0.63065,
+    "relevancy": 0.701575
+   },
+   "opus": {
+    "completeness": 0.5959,
+    "correctness": 0.593525,
+    "hallucination": 0.597725,
+    "recall": 0.60365,
+    "relevancy": 0.66485
+   },
+   "sonnet": {
+    "completeness": 0.655525,
+    "correctness": 0.6619,
+    "hallucination": 0.6707,
+    "recall": 0.65065,
+    "relevancy": 0.712525
+   }
+  }
+ },
+ "dbank2-0143": {
+  "latency_ms": 3279.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.9010999999999999,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3579,
+     "first_much_better": 0.3984,
+     "second_better": 0.079,
+     "second_much_better": 0.0873,
+     "tie": 0.0774
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.8396,
+    "cheap_verdict": -2,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.087,
+     "first_much_better": 0.1374,
+     "second_better": 0.2116,
+     "second_much_better": 0.4949,
+     "tie": 0.0691
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.5733,
+    "correctness": 0.47765,
+    "hallucination": 0.57095,
+    "recall": 0.4904,
+    "relevancy": 0.543125
+   },
+   "opus": {
+    "completeness": 0.619,
+    "correctness": 0.5741,
+    "hallucination": 0.59805,
+    "recall": 0.604125,
+    "relevancy": 0.636025
+   },
+   "sonnet": {
+    "completeness": 0.605775,
+    "correctness": 0.558625,
+    "hallucination": 0.5703,
+    "recall": 0.589225,
+    "relevancy": 0.6083
+   }
+  }
+ },
+ "dbank2-0144": {
+  "latency_ms": 3525.3999999999996,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.21220000000000003,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3657,
+     "first_much_better": 0.1659,
+     "second_better": 0.2065,
+     "second_much_better": 0.1394,
+     "tie": 0.1225
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.43329999999999996,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3138,
+     "first_much_better": 0.2577,
+     "second_better": 0.1295,
+     "second_much_better": 0.1332,
+     "tie": 0.1659
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65975,
+    "correctness": 0.663,
+    "hallucination": 0.67545,
+    "recall": 0.627775,
+    "relevancy": 0.689675
+   },
+   "opus": {
+    "completeness": 0.6683,
+    "correctness": 0.669175,
+    "hallucination": 0.68425,
+    "recall": 0.65735,
+    "relevancy": 0.703075
+   },
+   "sonnet": {
+    "completeness": 0.6636,
+    "correctness": 0.668175,
+    "hallucination": 0.679725,
+    "recall": 0.647475,
+    "relevancy": 0.6932
+   }
+  }
+ },
+ "dbank2-0145": {
+  "latency_ms": 3448.4,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5555000000000001,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3433,
+     "first_much_better": 0.281,
+     "second_better": 0.1142,
+     "second_much_better": 0.1178,
+     "tie": 0.1437
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.5417000000000001,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3249,
+     "first_much_better": 0.2837,
+     "second_better": 0.1078,
+     "second_much_better": 0.1214,
+     "tie": 0.1622
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.662275,
+    "correctness": 0.669575,
+    "hallucination": 0.687825,
+    "recall": 0.65005,
+    "relevancy": 0.705325
+   },
+   "opus": {
+    "completeness": 0.669,
+    "correctness": 0.6649,
+    "hallucination": 0.677525,
+    "recall": 0.648775,
+    "relevancy": 0.698775
+   },
+   "sonnet": {
+    "completeness": 0.6791,
+    "correctness": 0.677125,
+    "hallucination": 0.6905,
+    "recall": 0.665225,
+    "relevancy": 0.713225
+   }
+  }
+ },
+ "dbank2-0146": {
+  "latency_ms": 3199.2,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.6221000000000001,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2785,
+     "first_much_better": 0.3763,
+     "second_better": 0.1092,
+     "second_much_better": 0.1499,
+     "tie": 0.0861
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": 0.05890000000000001,
+    "cheap_verdict": 1,
+    "order": "luna-sonnet",
+    "probs": {
+     "first_better": 0.2516,
+     "first_much_better": 0.2283,
+     "second_better": 0.2081,
+     "second_much_better": 0.2206,
+     "tie": 0.0915
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.651325,
+    "correctness": 0.650125,
+    "hallucination": 0.6662,
+    "recall": 0.621725,
+    "relevancy": 0.674875
+   },
+   "opus": {
+    "completeness": 0.664325,
+    "correctness": 0.65485,
+    "hallucination": 0.66455,
+    "recall": 0.639925,
+    "relevancy": 0.6949
+   },
+   "sonnet": {
+    "completeness": 0.655575,
+    "correctness": 0.645775,
+    "hallucination": 0.660575,
+    "recall": 0.63825,
+    "relevancy": 0.690525
+   }
+  }
+ },
+ "dbank2-0147": {
+  "latency_ms": 3608.4999999999995,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": 0.20549999999999996,
+    "cheap_verdict": 1,
+    "order": "luna-opus",
+    "probs": {
+     "first_better": 0.3071,
+     "first_much_better": 0.2024,
+     "second_better": 0.2116,
+     "second_much_better": 0.1474,
+     "tie": 0.1315
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.21249999999999997,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2445,
+     "first_much_better": 0.2473,
+     "second_better": 0.1664,
+     "second_much_better": 0.1801,
+     "tie": 0.1618
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6155,
+    "correctness": 0.618,
+    "hallucination": 0.6462,
+    "recall": 0.578725,
+    "relevancy": 0.6282
+   },
+   "opus": {
+    "completeness": 0.610775,
+    "correctness": 0.603925,
+    "hallucination": 0.58915,
+    "recall": 0.596,
+    "relevancy": 0.6512
+   },
+   "sonnet": {
+    "completeness": 0.62185,
+    "correctness": 0.5975,
+    "hallucination": 0.608625,
+    "recall": 0.60435,
+    "relevancy": 0.648825
+   }
+  }
+ },
+ "dbank2-0148": {
+  "latency_ms": 3048.9,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.3524,
+    "cheap_verdict": -2,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2581,
+     "first_much_better": 0.2743,
+     "second_better": 0.1547,
+     "second_much_better": 0.1498,
+     "tie": 0.163
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.4855,
+    "cheap_verdict": -1,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.3245,
+     "first_much_better": 0.2681,
+     "second_better": 0.1204,
+     "second_much_better": 0.1274,
+     "tie": 0.1597
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6539,
+    "correctness": 0.6712,
+    "hallucination": 0.6714,
+    "recall": 0.6457,
+    "relevancy": 0.70925
+   },
+   "opus": {
+    "completeness": 0.623075,
+    "correctness": 0.5901,
+    "hallucination": 0.631025,
+    "recall": 0.61445,
+    "relevancy": 0.67405
+   },
+   "sonnet": {
+    "completeness": 0.6391,
+    "correctness": 0.613125,
+    "hallucination": 0.632575,
+    "recall": 0.640525,
+    "relevancy": 0.69725
+   }
+  }
+ },
+ "dbank2-0149": {
+  "latency_ms": 3405.3999999999996,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.5186000000000001,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.3279,
+     "first_much_better": 0.2691,
+     "second_better": 0.1111,
+     "second_much_better": 0.1182,
+     "tie": 0.1737
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.3985,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2683,
+     "first_much_better": 0.28,
+     "second_better": 0.1538,
+     "second_much_better": 0.138,
+     "tie": 0.1599
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.6555,
+    "correctness": 0.673175,
+    "hallucination": 0.675075,
+    "recall": 0.649175,
+    "relevancy": 0.7128
+   },
+   "opus": {
+    "completeness": 0.668675,
+    "correctness": 0.6704,
+    "hallucination": 0.683475,
+    "recall": 0.66135,
+    "relevancy": 0.718575
+   },
+   "sonnet": {
+    "completeness": 0.63,
+    "correctness": 0.572025,
+    "hallucination": 0.59965,
+    "recall": 0.62935,
+    "relevancy": 0.678025
+   }
+  }
+ },
+ "dbank2-0150": {
+  "latency_ms": 3354.5,
+  "pair": {
+   "luna-opus": {
+    "cheap_margin": -0.222,
+    "cheap_verdict": -1,
+    "order": "opus-luna",
+    "probs": {
+     "first_better": 0.2464,
+     "first_much_better": 0.2414,
+     "second_better": 0.1626,
+     "second_much_better": 0.1723,
+     "tie": 0.1774
+    }
+   },
+   "luna-sonnet": {
+    "cheap_margin": -0.48329999999999995,
+    "cheap_verdict": -2,
+    "order": "sonnet-luna",
+    "probs": {
+     "first_better": 0.2694,
+     "first_much_better": 0.2778,
+     "second_better": 0.0943,
+     "second_much_better": 0.1237,
+     "tie": 0.2348
+    }
+   }
+  },
+  "point": {
+   "luna": {
+    "completeness": 0.65835,
+    "correctness": 0.66495,
+    "hallucination": 0.6705,
+    "recall": 0.64025,
+    "relevancy": 0.689175
+   },
+   "opus": {
+    "completeness": 0.6519,
+    "correctness": 0.6559,
+    "hallucination": 0.670075,
+    "recall": 0.6349,
+    "relevancy": 0.689025
+   },
+   "sonnet": {
+    "completeness": 0.65835,
+    "correctness": 0.66495,
+    "hallucination": 0.6705,
+    "recall": 0.64025,
+    "relevancy": 0.689175
+   }
+  }
+ }
+}

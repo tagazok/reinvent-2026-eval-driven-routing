@@ -1,0 +1,55 @@
+{
+ "by_category_outcomes": {
+  "case_and_format_constraints": {
+   "BOTH_FAIL": 2,
+   "BOTH_PASS": 21,
+   "CHEAP_FAIL_STRONG_PASS": 7
+  },
+  "creative_writing_other": {
+   "BOTH_FAIL": 2,
+   "BOTH_PASS": 64,
+   "CHEAP_FAIL_STRONG_PASS": 4
+  },
+  "factual_qa_and_tasks": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 11,
+   "CHEAP_FAIL_STRONG_PASS": 1
+  },
+  "length_and_placeholders": {
+   "BOTH_PASS": 13,
+   "CHEAP_FAIL_STRONG_PASS": 5
+  },
+  "letter_count_limits": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 10,
+   "CHEAP_FAIL_STRONG_PASS": 7,
+   "CHEAP_PASS_STRONG_FAIL": 1
+  }
+ },
+ "cheap_fail_strong_pass": 24,
+ "cheap_fail_strong_pass_to_opus": 23,
+ "checks_failed": [],
+ "dataset": "ifeval",
+ "dev_luna": 0.8,
+ "dev_opus": 0.9533333333333334,
+ "dev_opus_minus_luna_pp": 15.333333333333332,
+ "dev_routed_fit": 0.9466666666666667,
+ "dev_share_to_opus": 0.9133333333333333,
+ "label_counts": {
+  "case_and_format_constraints": 30,
+  "creative_writing_other": 70,
+  "factual_qa_and_tasks": 13,
+  "length_and_placeholders": 18,
+  "letter_count_limits": 19
+ },
+ "n_dev_scored": 150,
+ "passes_checks": true,
+ "policy": {
+  "case_and_format_constraints": "Opus 28 vs Luna 21 of 30; margin 1 -> strong",
+  "creative_writing_other": "Opus 68 vs Luna 64 of 70; margin 3 -> strong",
+  "factual_qa_and_tasks": "Opus 12 vs Luna 11 of 13; margin 1 -> cheap",
+  "length_and_placeholders": "Opus 18 vs Luna 13 of 18; margin 1 -> strong",
+  "letter_count_limits": "Opus 17 vs Luna 11 of 19; margin 1 -> strong"
+ },
+ "round": 1
+}

@@ -1,5 +1,6 @@
-import generic_matrix as gm
-import opus_judge
+"""opus_judge.py: kappa and verdict views."""
+from routing_demo.harness import generic_matrix as gm
+from routing_demo.harness import opus_judge
 
 
 def test_kappa_perfect_and_chance():

@@ -21,48 +21,54 @@ step() { printf "\n\033[1m== %s\033[0m\n" "$*"; }
 fail() { printf "\033[31mPREFLIGHT FAILED: %s\033[0m\n" "$*"; exit 1; }
 cfg()  { python3 -c "import json; print(json.load(open('config.json'))$1)"; }
 PROFILE="${DEMO_AWS_PROFILE:-$(cfg "['aws_profile']")}"
-ACCOUNT="$(cfg "['aws_account_id']")"
+# default-chain, or a config.json profile that does not exist on this machine: use boto/AWS CLI default credentials
+if [ "$PROFILE" = "default-chain" ] || { [ -z "${DEMO_AWS_PROFILE:-}" ] && ! aws configure list-profiles 2>/dev/null | grep -qx "$PROFILE"; }; then
+  PROFILE=""
+fi
+ACCOUNT="${DEMO_AWS_ACCOUNT_ID:-}"
 REGION="$(cfg "['region']")"
 
-step "1/7 AWS credentials (profile: $PROFILE)"
+step "1/7 AWS credentials (profile: ${PROFILE:-default credential chain})"
 # --region from config.json: a stray AWS_REGION / AWS_DEFAULT_REGION in the shell must not break the check.
-GOT="$(aws sts get-caller-identity --profile "$PROFILE" --region "$REGION" --query Account --output text)" \
-  || fail "AWS credentials don't work. Log in (e.g. 'aws sso login --profile $PROFILE') and re-run"
-[ "$GOT" = "$ACCOUNT" ] || fail "profile $PROFILE is account $GOT, config.json aws_account_id is $ACCOUNT"
+GOT="$(aws sts get-caller-identity ${PROFILE:+--profile "$PROFILE"} --region "$REGION" --query Account --output text)" \
+  || fail "AWS credentials don't work. Run 'aws configure list-profiles', log in (e.g. 'aws sso login --profile <name>') and re-run with DEMO_AWS_PROFILE=<name>"
+if [ -n "$ACCOUNT" ]; then
+  [ "$GOT" = "$ACCOUNT" ] || fail "profile $PROFILE does not match DEMO_AWS_ACCOUNT_ID"
+fi
 echo "credentials OK"
 
 step "2/7 Prices (updated automatically if AWS changed them)"
-uv run python check_prices.py --fix || fail "price check failed"
+uv run python -m routing_demo.tools.check_prices --fix || fail "price check failed"
 
 step "3/7 Decider server"
 ./decider.sh start || fail "the Decider server did not start (see logs/decider.log)"
 
 step "4/7 Router warm-up + smoke test (first call is slow, ~6 s)"
-uv run python router.py "warm-up" > /dev/null || fail "router warm-up failed"
-uv run python router.py "What are your opening hours on Sunday?" || fail "router smoke test failed"
+uv run python -m routing_demo.core.router "warm-up" > /dev/null || fail "router warm-up failed"
+uv run python -m routing_demo.core.router "What are your opening hours on Sunday?" || fail "router smoke test failed"
 
 if [ "$REBENCH" = 1 ]; then
   step "   Benchmark (--rebench)"
-  uv run python benchmark.py
-  uv run python benchmark.py --report
+  uv run python -m routing_demo.harness.benchmark
+  uv run python -m routing_demo.harness.benchmark --report
 fi
 if [ "$RECAL" = 1 ]; then
   step "   Calibrate the confidence threshold (--recalibrate)"
-  uv run python calibrate.py
+  uv run python -m routing_demo.harness.calibrate
 fi
 echo "confidence threshold T = $(cfg "['policy']['confidence_threshold']")"
 
 step "5/7 Act 1 dry run"
-uv run python demo.py act1 || fail "Act 1 failed"
+uv run python -m routing_demo.stage.demo act1 || fail "Act 1 failed"
 
 step "6/7 Act 2 dry run (live Bedrock; records the offline backup)"
 before=$(stat -f %m data/recorded_run.json 2>/dev/null || echo 0)
-uv run python demo.py act2 || fail "Act 2 failed"
+uv run python -m routing_demo.stage.demo act2 || fail "Act 2 failed"
 after=$(stat -f %m data/recorded_run.json 2>/dev/null || echo 0)
 [ "$after" != "$before" ] || fail "Act 2 had failed requests, so no new backup was recorded (the previous one is kept). Check the error above and re-run"
 
 step "7/7 Backup image of the final table"
-uv run python snapshot.py > /dev/null
+uv run python -m routing_demo.stage.snapshot > /dev/null
 echo "data/act2-final.png updated"
 
 cat <<'EOF'
@@ -75,13 +81,13 @@ Before going on stage, by hand:
   - don't close or sleep the laptop: the Decider server must keep running
 
 On stage (from this folder):
-  uv run python router.py warm-up        # during the Part 6 -> 7 handoff
-  uv run python demo.py act1
-  uv run python demo.py act2
+  uv run python -m routing_demo.core.router warm-up        # during the Part 6 -> 7 handoff
+  uv run python -m routing_demo.stage.demo act1
+  uv run python -m routing_demo.stage.demo act2
 
 If something breaks:
-  uv run python demo.py act2 --offline          # no network: replay of this rehearsal
-  uv run python demo.py act2 --router labels    # Decider down: route on known labels, skip Act 1
+  uv run python -m routing_demo.stage.demo act2 --offline          # no network: replay of this rehearsal
+  uv run python -m routing_demo.stage.demo act2 --router labels    # Decider down: route on known labels, skip Act 1
   open data/act2-final.png                      # everything down
 
 After the talk: ./decider.sh stop

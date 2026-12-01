@@ -1,0 +1,12 @@
+{
+ "_label": "Haiku 5.5 addendum (Luca 2026-11-29, re:Invent room: \"Now redo the tests with Haiku and different levels of thinking\"). Hard cap on NEW ledger spend since ledger_start_usd.",
+ "added": "2026-11-29",
+ "ledger_start_usd": 299.1638040100019,
+ "cap_usd": 20.0,
+ "prices_checked": "AWS Price List API 2026-11-29 (hero-main, us-east-1): GPT-5.6 Sol global 4.00 / 20.00 per 1M (effective 2026-09-01, same as config judge); Claude Haiku 5.5 global 0.10 / 0.50 (effective 2026-11-01); Ministral 3 14B 0.20 / 0.20 (effective 2026-11-01).",
+ "_cap_history": [
+  "2026-11-29: $5.00 (Luca, room: estimate ~$1-1.50 per cell, suggested $5 cap).",
+  "2026-11-29 16:47 PT: raised to $15.00 (Luca, room, his words: \"Use both Opus and Sol as judges\"; spending approved while the project total stays below $1,000). Every Haiku 5.5 answer gets Sol AND Opus 5.5 verdicts (opus_judge.py run --addendum).",
+  "2026-11-29 17:34 PT: raised to $20.00 for the effort-high cell (Luca, room: \"go\"); Sol + Opus judges, same latency pass."
+ ]
+}

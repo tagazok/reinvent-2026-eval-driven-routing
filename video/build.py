@@ -191,6 +191,11 @@ def main():
     ap.add_argument("--stills", action="store_true", help="keep a few stills for visual checks")
     args = ap.parse_args()
 
+    storyboard = (config.ROOT / "storyboard-v7.md").read_text(encoding="utf-8")
+    needle = f"video/parts/{args.part}.py"
+    if needle not in storyboard:
+        raise SystemExit(f"{needle} is not named in storyboard-v7.md")
+
     sys.path.insert(0, str(config.ROOT / "parts"))
     part = importlib.import_module(args.part)
     work = config.BUILD / args.part

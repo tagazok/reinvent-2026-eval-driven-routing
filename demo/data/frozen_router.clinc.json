@@ -1,0 +1,214 @@
+{
+ "_label": "FROZEN CLINC150 (plus) router (derived criteria, dev tier map) before any routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T16:24:41+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 4000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 4000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "clinc_v1:derived_criteria+dev_tier_map:luna6none/opus55medium",
+  "decider": {
+   "criteria": {
+    "ambiguous_phrasing": "Vague, terse, indirect, or oddly worded requests where the intent must be inferred from context or partial cues, such as one-word inputs or hypothetical framings.",
+    "direct_command": "Short, unambiguous voice-assistant commands or chit-chat that map directly to one action or reply (set a reminder, flip a coin, change a setting); minimal reasoning needed.",
+    "info_lookup": "Straightforward questions about the user's own accounts, schedules, bookings, or general facts, where the intent is clear from keywords and just needs a lookup or matching.",
+    "out_of_scope": "Requests outside the assistant's supported domains, such as open-ended how-to questions, general knowledge, news, or philosophical musings, requiring judgment that no listed intent fits."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "confidence_threshold": null,
+   "criteria_file": "demo/data/criteria.clinc.json",
+   "criteria_file_sha256": "3e121f38e1d4dca88313fd887e9ddbe1a2a8d5face5344ab4fd34fb6ed7e60a3",
+   "criteria_sha256": "e4f4452e5cfc2b2896905f9a46d271c89919d95c681fbcb6395e1f3ab936ed3e",
+   "dataset": "clinc",
+   "dev_decisions_sha256": "3e8d1efc62f0a0890b65914593eb6671280b97b49a89cd651787dabc496af0d8",
+   "dev_records_sha256": {
+    "luna": "e9ce5f4e7ce0f56ff69ca1851432a6fd1932700c803aab828c0f0afbb1e62f6b",
+    "opus": "31a3dfc25d720511d9f97e0b937fb6a87845b9af96822f62e571ed7d53a468ce"
+   },
+   "heldout_used": false,
+   "plan_d_frozen_file": "demo/data/generic/heldout_v2.headline.frozen.json",
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "tier_rule": "- each category -> always_small (GPT-6 Luna none), unless Opus passed MORE THAN ONE more dev item of that\n    category than always-Luna did (opus_pass - luna_pass > 1) -> always_large (Opus 5.5 medium)\n  - no confidence fallback (no plan D 0.9 cutoff)\n  - a Decider label outside the policy -> strong (plan D type_not_in_policy)"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "ambiguous_phrasing": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dclinc-0002"
+     ],
+     "dev_luna_pass": 1,
+     "dev_n": 1,
+     "dev_opus_pass": 1
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (1 vs 1 of 1) -> cheap",
+    "rule": "Decider pred == ambiguous_phrasing: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "direct_command": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dclinc-0006",
+      "dclinc-0015",
+      "dclinc-0016",
+      "dclinc-0017",
+      "dclinc-0020",
+      "dclinc-0030"
+     ],
+     "dev_luna_pass": 4,
+     "dev_n": 6,
+     "dev_opus_pass": 4
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (4 vs 4 of 6) -> cheap",
+    "rule": "Decider pred == direct_command: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "info_lookup": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dclinc-0005",
+      "dclinc-0008",
+      "dclinc-0011",
+      "dclinc-0012",
+      "dclinc-0019",
+      "dclinc-0021",
+      "dclinc-0022",
+      "dclinc-0024",
+      "dclinc-0029"
+     ],
+     "dev_luna_pass": 9,
+     "dev_n": 9,
+     "dev_opus_pass": 9
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (9 vs 9 of 9) -> cheap",
+    "rule": "Decider pred == info_lookup: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "out_of_scope": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dclinc-0001",
+      "dclinc-0003",
+      "dclinc-0004",
+      "dclinc-0007",
+      "dclinc-0009",
+      "dclinc-0010",
+      "dclinc-0013",
+      "dclinc-0014",
+      "dclinc-0018",
+      "dclinc-0023",
+      "dclinc-0025",
+      "dclinc-0026",
+      "dclinc-0027",
+      "dclinc-0028",
+      "dclinc-0031",
+      "dclinc-0032",
+      "dclinc-0033",
+      "dclinc-0034",
+      "dclinc-0035",
+      "dclinc-0036",
+      "dclinc-0037",
+      "dclinc-0038",
+      "dclinc-0039",
+      "dclinc-0040"
+     ],
+     "dev_luna_pass": 20,
+     "dev_n": 24,
+     "dev_opus_pass": 23
+    },
+    "policy": "always_large",
+    "reason": "Opus beat Luna on dev by 3 > 1 (23 vs 20 of 24) -> strong",
+    "rule": "Decider pred == out_of_scope: strong",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "ee3ef796123fd9bffcb7403b84c6d2671abc082fdbf3401c5d5313964b07027e"
+}

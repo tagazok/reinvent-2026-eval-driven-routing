@@ -1,0 +1,3902 @@
+{
+ "hobank-0001": {
+  "conf": 0.2771,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 366.6,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0171,
+   "card_pin_atm": 0.2147,
+   "fees_rates_policies": 0.4217,
+   "transfer_payment_status": 0.3237,
+   "unexplained_money_movement": 0.0228
+  }
+ },
+ "hobank-0002": {
+  "conf": 0.3203,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 377.4,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0481,
+   "card_pin_atm": 0.4562,
+   "fees_rates_policies": 0.2452,
+   "transfer_payment_status": 0.2246,
+   "unexplained_money_movement": 0.026
+  }
+ },
+ "hobank-0003": {
+  "conf": 0.2283,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 391.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0218,
+   "card_pin_atm": 0.3406,
+   "fees_rates_policies": 0.23,
+   "transfer_payment_status": 0.3826,
+   "unexplained_money_movement": 0.025
+  }
+ },
+ "hobank-0004": {
+  "conf": 0.2903,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 398.3,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0156,
+   "card_pin_atm": 0.4323,
+   "fees_rates_policies": 0.2014,
+   "transfer_payment_status": 0.3348,
+   "unexplained_money_movement": 0.016
+  }
+ },
+ "hobank-0005": {
+  "conf": 0.8607,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 400.5,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0534,
+   "card_pin_atm": 0.8885,
+   "fees_rates_policies": 0.0279,
+   "transfer_payment_status": 0.0172,
+   "unexplained_money_movement": 0.0129
+  }
+ },
+ "hobank-0006": {
+  "conf": 0.4335,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 405.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.2565,
+   "card_pin_atm": 0.5468,
+   "fees_rates_policies": 0.1219,
+   "transfer_payment_status": 0.0533,
+   "unexplained_money_movement": 0.0215
+  }
+ },
+ "hobank-0007": {
+  "conf": 0.4222,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 412.7,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.2434,
+   "card_pin_atm": 0.5377,
+   "fees_rates_policies": 0.0876,
+   "transfer_payment_status": 0.1046,
+   "unexplained_money_movement": 0.0267
+  }
+ },
+ "hobank-0008": {
+  "conf": 0.3686,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 403.3,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.4949,
+   "card_pin_atm": 0.3884,
+   "fees_rates_policies": 0.0717,
+   "transfer_payment_status": 0.0312,
+   "unexplained_money_movement": 0.0139
+  }
+ },
+ "hobank-0009": {
+  "conf": 0.8114,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 384.7,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0162,
+   "card_pin_atm": 0.0144,
+   "fees_rates_policies": 0.8492,
+   "transfer_payment_status": 0.0272,
+   "unexplained_money_movement": 0.0931
+  }
+ },
+ "hobank-0010": {
+  "conf": 0.9011,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 380.4,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0088,
+   "card_pin_atm": 0.0092,
+   "fees_rates_policies": 0.9209,
+   "transfer_payment_status": 0.0173,
+   "unexplained_money_movement": 0.0438
+  }
+ },
+ "hobank-0011": {
+  "conf": 0.8815,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 384.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0122,
+   "card_pin_atm": 0.014,
+   "fees_rates_policies": 0.9052,
+   "transfer_payment_status": 0.0267,
+   "unexplained_money_movement": 0.0419
+  }
+ },
+ "hobank-0012": {
+  "conf": 0.8518,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 391.1,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0098,
+   "card_pin_atm": 0.0119,
+   "fees_rates_policies": 0.8815,
+   "transfer_payment_status": 0.0256,
+   "unexplained_money_movement": 0.0713
+  }
+ },
+ "hobank-0013": {
+  "conf": 0.647,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 418.1,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0112,
+   "card_pin_atm": 0.0154,
+   "fees_rates_policies": 0.7176,
+   "transfer_payment_status": 0.0465,
+   "unexplained_money_movement": 0.2093
+  }
+ },
+ "hobank-0014": {
+  "conf": 0.6861,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 469.7,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0079,
+   "card_pin_atm": 0.0121,
+   "fees_rates_policies": 0.7488,
+   "transfer_payment_status": 0.0417,
+   "unexplained_money_movement": 0.1895
+  }
+ },
+ "hobank-0015": {
+  "conf": 0.5327,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 466.1,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.01,
+   "card_pin_atm": 0.0124,
+   "fees_rates_policies": 0.6261,
+   "transfer_payment_status": 0.0343,
+   "unexplained_money_movement": 0.3173
+  }
+ },
+ "hobank-0016": {
+  "conf": 0.4429,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 472.6,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0146,
+   "card_pin_atm": 0.0192,
+   "fees_rates_policies": 0.5544,
+   "transfer_payment_status": 0.0437,
+   "unexplained_money_movement": 0.3681
+  }
+ },
+ "hobank-0017": {
+  "conf": 0.8148,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 430.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0075,
+   "card_pin_atm": 0.0097,
+   "fees_rates_policies": 0.8518,
+   "transfer_payment_status": 0.0318,
+   "unexplained_money_movement": 0.0992
+  }
+ },
+ "hobank-0018": {
+  "conf": 0.5424,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 428.4,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0116,
+   "card_pin_atm": 0.0133,
+   "fees_rates_policies": 0.2811,
+   "transfer_payment_status": 0.06,
+   "unexplained_money_movement": 0.6339
+  }
+ },
+ "hobank-0019": {
+  "conf": 0.4973,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 406.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0097,
+   "card_pin_atm": 0.015,
+   "fees_rates_policies": 0.5979,
+   "transfer_payment_status": 0.0253,
+   "unexplained_money_movement": 0.3522
+  }
+ },
+ "hobank-0020": {
+  "conf": 0.4286,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 436.2,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0081,
+   "card_pin_atm": 0.0138,
+   "fees_rates_policies": 0.1981,
+   "transfer_payment_status": 0.2372,
+   "unexplained_money_movement": 0.5429
+  }
+ },
+ "hobank-0021": {
+  "conf": 0.9162,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 387.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0032,
+   "card_pin_atm": 0.0107,
+   "fees_rates_policies": 0.0404,
+   "transfer_payment_status": 0.9329,
+   "unexplained_money_movement": 0.0127
+  }
+ },
+ "hobank-0022": {
+  "conf": 0.7559,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 394.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0073,
+   "card_pin_atm": 0.0432,
+   "fees_rates_policies": 0.0235,
+   "transfer_payment_status": 0.8047,
+   "unexplained_money_movement": 0.1213
+  }
+ },
+ "hobank-0023": {
+  "conf": 0.7903,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 397.5,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0066,
+   "card_pin_atm": 0.0272,
+   "fees_rates_policies": 0.0175,
+   "transfer_payment_status": 0.8322,
+   "unexplained_money_movement": 0.1165
+  }
+ },
+ "hobank-0024": {
+  "conf": 0.8829,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 412.1,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0051,
+   "card_pin_atm": 0.0157,
+   "fees_rates_policies": 0.015,
+   "transfer_payment_status": 0.9063,
+   "unexplained_money_movement": 0.0579
+  }
+ },
+ "hobank-0025": {
+  "conf": 0.8676,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 416.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0197,
+   "card_pin_atm": 0.0218,
+   "fees_rates_policies": 0.8941,
+   "transfer_payment_status": 0.0303,
+   "unexplained_money_movement": 0.0342
+  }
+ },
+ "hobank-0026": {
+  "conf": 0.6567,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 394.0,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0125,
+   "card_pin_atm": 0.0754,
+   "fees_rates_policies": 0.0648,
+   "transfer_payment_status": 0.7253,
+   "unexplained_money_movement": 0.122
+  }
+ },
+ "hobank-0027": {
+  "conf": 0.8758,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 384.7,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0139,
+   "card_pin_atm": 0.0138,
+   "fees_rates_policies": 0.9007,
+   "transfer_payment_status": 0.0271,
+   "unexplained_money_movement": 0.0445
+  }
+ },
+ "hobank-0028": {
+  "conf": 0.891,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 389.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0159,
+   "card_pin_atm": 0.0172,
+   "fees_rates_policies": 0.9128,
+   "transfer_payment_status": 0.0236,
+   "unexplained_money_movement": 0.0305
+  }
+ },
+ "hobank-0029": {
+  "conf": 0.576,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 393.3,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0377,
+   "card_pin_atm": 0.6608,
+   "fees_rates_policies": 0.0604,
+   "transfer_payment_status": 0.2209,
+   "unexplained_money_movement": 0.0202
+  }
+ },
+ "hobank-0030": {
+  "conf": 0.295,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 403.7,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0151,
+   "card_pin_atm": 0.436,
+   "fees_rates_policies": 0.2072,
+   "transfer_payment_status": 0.3223,
+   "unexplained_money_movement": 0.0193
+  }
+ },
+ "hobank-0031": {
+  "conf": 0.6415,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 410.1,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0388,
+   "card_pin_atm": 0.7132,
+   "fees_rates_policies": 0.0446,
+   "transfer_payment_status": 0.1878,
+   "unexplained_money_movement": 0.0157
+  }
+ },
+ "hobank-0032": {
+  "conf": 0.4024,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 413.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0206,
+   "card_pin_atm": 0.5219,
+   "fees_rates_policies": 0.0488,
+   "transfer_payment_status": 0.3946,
+   "unexplained_money_movement": 0.0141
+  }
+ },
+ "hobank-0033": {
+  "conf": 0.5381,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 409.8,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0386,
+   "card_pin_atm": 0.0267,
+   "fees_rates_policies": 0.6304,
+   "transfer_payment_status": 0.2098,
+   "unexplained_money_movement": 0.0944
+  }
+ },
+ "hobank-0034": {
+  "conf": 0.5678,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 403.8,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0258,
+   "card_pin_atm": 0.0301,
+   "fees_rates_policies": 0.6543,
+   "transfer_payment_status": 0.234,
+   "unexplained_money_movement": 0.056
+  }
+ },
+ "hobank-0035": {
+  "conf": 0.2012,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 403.7,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.1365,
+   "card_pin_atm": 0.0484,
+   "fees_rates_policies": 0.3559,
+   "transfer_payment_status": 0.361,
+   "unexplained_money_movement": 0.0983
+  }
+ },
+ "hobank-0036": {
+  "conf": 0.4507,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 404.7,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0997,
+   "card_pin_atm": 0.0611,
+   "fees_rates_policies": 0.5605,
+   "transfer_payment_status": 0.2188,
+   "unexplained_money_movement": 0.0599
+  }
+ },
+ "hobank-0037": {
+  "conf": 0.632,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 406.4,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0319,
+   "card_pin_atm": 0.7056,
+   "fees_rates_policies": 0.0946,
+   "transfer_payment_status": 0.0913,
+   "unexplained_money_movement": 0.0765
+  }
+ },
+ "hobank-0038": {
+  "conf": 0.4057,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 412.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0249,
+   "card_pin_atm": 0.5245,
+   "fees_rates_policies": 0.0866,
+   "transfer_payment_status": 0.2996,
+   "unexplained_money_movement": 0.0643
+  }
+ },
+ "hobank-0039": {
+  "conf": 0.5399,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 412.3,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0289,
+   "card_pin_atm": 0.6319,
+   "fees_rates_policies": 0.0865,
+   "transfer_payment_status": 0.1971,
+   "unexplained_money_movement": 0.0556
+  }
+ },
+ "hobank-0040": {
+  "conf": 0.3671,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 406.5,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0309,
+   "card_pin_atm": 0.4937,
+   "fees_rates_policies": 0.2735,
+   "transfer_payment_status": 0.1331,
+   "unexplained_money_movement": 0.0689
+  }
+ },
+ "hobank-0041": {
+  "conf": 0.8765,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 405.6,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0149,
+   "card_pin_atm": 0.0148,
+   "fees_rates_policies": 0.9012,
+   "transfer_payment_status": 0.0303,
+   "unexplained_money_movement": 0.0388
+  }
+ },
+ "hobank-0042": {
+  "conf": 0.8457,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 403.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0181,
+   "card_pin_atm": 0.0231,
+   "fees_rates_policies": 0.8766,
+   "transfer_payment_status": 0.0353,
+   "unexplained_money_movement": 0.047
+  }
+ },
+ "hobank-0043": {
+  "conf": 0.8814,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 411.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0144,
+   "card_pin_atm": 0.0149,
+   "fees_rates_policies": 0.9052,
+   "transfer_payment_status": 0.0264,
+   "unexplained_money_movement": 0.0391
+  }
+ },
+ "hobank-0044": {
+  "conf": 0.8985,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 410.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0149,
+   "card_pin_atm": 0.0146,
+   "fees_rates_policies": 0.9188,
+   "transfer_payment_status": 0.0261,
+   "unexplained_money_movement": 0.0256
+  }
+ },
+ "hobank-0045": {
+  "conf": 0.6536,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 400.0,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0223,
+   "card_pin_atm": 0.7229,
+   "fees_rates_policies": 0.0404,
+   "transfer_payment_status": 0.0614,
+   "unexplained_money_movement": 0.153
+  }
+ },
+ "hobank-0046": {
+  "conf": 0.8072,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 403.5,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0332,
+   "card_pin_atm": 0.8458,
+   "fees_rates_policies": 0.0357,
+   "transfer_payment_status": 0.0419,
+   "unexplained_money_movement": 0.0434
+  }
+ },
+ "hobank-0047": {
+  "conf": 0.8509,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 412.3,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0319,
+   "card_pin_atm": 0.8807,
+   "fees_rates_policies": 0.0323,
+   "transfer_payment_status": 0.0308,
+   "unexplained_money_movement": 0.0243
+  }
+ },
+ "hobank-0048": {
+  "conf": 0.8106,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 401.4,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0378,
+   "card_pin_atm": 0.8485,
+   "fees_rates_policies": 0.0308,
+   "transfer_payment_status": 0.0323,
+   "unexplained_money_movement": 0.0507
+  }
+ },
+ "hobank-0049": {
+  "conf": 0.4971,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 398.9,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.5977,
+   "card_pin_atm": 0.0871,
+   "fees_rates_policies": 0.2563,
+   "transfer_payment_status": 0.0322,
+   "unexplained_money_movement": 0.0267
+  }
+ },
+ "hobank-0050": {
+  "conf": 0.5041,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 402.2,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.6033,
+   "card_pin_atm": 0.0693,
+   "fees_rates_policies": 0.2123,
+   "transfer_payment_status": 0.0625,
+   "unexplained_money_movement": 0.0526
+  }
+ },
+ "hobank-0051": {
+  "conf": 0.3432,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 402.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.3085,
+   "card_pin_atm": 0.0991,
+   "fees_rates_policies": 0.4746,
+   "transfer_payment_status": 0.0624,
+   "unexplained_money_movement": 0.0555
+  }
+ },
+ "hobank-0052": {
+  "conf": 0.4452,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 415.0,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.5562,
+   "card_pin_atm": 0.0816,
+   "fees_rates_policies": 0.3085,
+   "transfer_payment_status": 0.0309,
+   "unexplained_money_movement": 0.0228
+  }
+ },
+ "hobank-0053": {
+  "conf": 0.8525,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 419.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0596,
+   "card_pin_atm": 0.882,
+   "fees_rates_policies": 0.0208,
+   "transfer_payment_status": 0.0192,
+   "unexplained_money_movement": 0.0183
+  }
+ },
+ "hobank-0054": {
+  "conf": 0.8406,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 430.5,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0232,
+   "card_pin_atm": 0.8725,
+   "fees_rates_policies": 0.0453,
+   "transfer_payment_status": 0.0316,
+   "unexplained_money_movement": 0.0276
+  }
+ },
+ "hobank-0055": {
+  "conf": 0.882,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 425.3,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0342,
+   "card_pin_atm": 0.9056,
+   "fees_rates_policies": 0.0215,
+   "transfer_payment_status": 0.0218,
+   "unexplained_money_movement": 0.0168
+  }
+ },
+ "hobank-0056": {
+  "conf": 0.6839,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 413.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0406,
+   "card_pin_atm": 0.7471,
+   "fees_rates_policies": 0.0537,
+   "transfer_payment_status": 0.122,
+   "unexplained_money_movement": 0.0364
+  }
+ },
+ "hobank-0057": {
+  "conf": 0.5142,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 424.1,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0423,
+   "card_pin_atm": 0.6114,
+   "fees_rates_policies": 0.2658,
+   "transfer_payment_status": 0.0503,
+   "unexplained_money_movement": 0.0302
+  }
+ },
+ "hobank-0058": {
+  "conf": 0.4785,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 421.4,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0343,
+   "card_pin_atm": 0.5828,
+   "fees_rates_policies": 0.1432,
+   "transfer_payment_status": 0.1439,
+   "unexplained_money_movement": 0.0958
+  }
+ },
+ "hobank-0059": {
+  "conf": 0.6338,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 414.7,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0306,
+   "card_pin_atm": 0.7071,
+   "fees_rates_policies": 0.1002,
+   "transfer_payment_status": 0.1032,
+   "unexplained_money_movement": 0.0589
+  }
+ },
+ "hobank-0060": {
+  "conf": 0.4427,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 419.5,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0332,
+   "card_pin_atm": 0.5542,
+   "fees_rates_policies": 0.157,
+   "transfer_payment_status": 0.1606,
+   "unexplained_money_movement": 0.0951
+  }
+ },
+ "hobank-0061": {
+  "conf": 0.543,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 423.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0074,
+   "card_pin_atm": 0.0074,
+   "fees_rates_policies": 0.6344,
+   "transfer_payment_status": 0.3161,
+   "unexplained_money_movement": 0.0347
+  }
+ },
+ "hobank-0062": {
+  "conf": 0.8278,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 419.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0066,
+   "card_pin_atm": 0.0076,
+   "fees_rates_policies": 0.8623,
+   "transfer_payment_status": 0.0777,
+   "unexplained_money_movement": 0.0458
+  }
+ },
+ "hobank-0063": {
+  "conf": 0.6256,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 407.4,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0121,
+   "card_pin_atm": 0.0092,
+   "fees_rates_policies": 0.7005,
+   "transfer_payment_status": 0.1892,
+   "unexplained_money_movement": 0.089
+  }
+ },
+ "hobank-0064": {
+  "conf": 0.5913,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 400.5,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0134,
+   "card_pin_atm": 0.0096,
+   "fees_rates_policies": 0.6731,
+   "transfer_payment_status": 0.1942,
+   "unexplained_money_movement": 0.1098
+  }
+ },
+ "hobank-0065": {
+  "conf": 0.9265,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 417.6,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.01,
+   "card_pin_atm": 0.0092,
+   "fees_rates_policies": 0.0189,
+   "transfer_payment_status": 0.9412,
+   "unexplained_money_movement": 0.0208
+  }
+ },
+ "hobank-0066": {
+  "conf": 0.7561,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 422.5,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0094,
+   "card_pin_atm": 0.0107,
+   "fees_rates_policies": 0.1239,
+   "transfer_payment_status": 0.8049,
+   "unexplained_money_movement": 0.0512
+  }
+ },
+ "hobank-0067": {
+  "conf": 0.8584,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 451.0,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0137,
+   "card_pin_atm": 0.0167,
+   "fees_rates_policies": 0.032,
+   "transfer_payment_status": 0.8868,
+   "unexplained_money_movement": 0.0509
+  }
+ },
+ "hobank-0068": {
+  "conf": 0.9198,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 444.6,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0087,
+   "card_pin_atm": 0.0108,
+   "fees_rates_policies": 0.0249,
+   "transfer_payment_status": 0.9359,
+   "unexplained_money_movement": 0.0197
+  }
+ },
+ "hobank-0069": {
+  "conf": 0.7964,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 453.0,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0276,
+   "card_pin_atm": 0.0281,
+   "fees_rates_policies": 0.0666,
+   "transfer_payment_status": 0.8371,
+   "unexplained_money_movement": 0.0406
+  }
+ },
+ "hobank-0070": {
+  "conf": 0.4172,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 458.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0111,
+   "card_pin_atm": 0.0234,
+   "fees_rates_policies": 0.3402,
+   "transfer_payment_status": 0.5338,
+   "unexplained_money_movement": 0.0916
+  }
+ },
+ "hobank-0071": {
+  "conf": 0.8292,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 442.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0134,
+   "card_pin_atm": 0.0151,
+   "fees_rates_policies": 0.0827,
+   "transfer_payment_status": 0.8634,
+   "unexplained_money_movement": 0.0254
+  }
+ },
+ "hobank-0072": {
+  "conf": 0.2243,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 438.5,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0274,
+   "card_pin_atm": 0.1038,
+   "fees_rates_policies": 0.3213,
+   "transfer_payment_status": 0.3795,
+   "unexplained_money_movement": 0.168
+  }
+ },
+ "hobank-0073": {
+  "conf": 0.7529,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 439.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0328,
+   "card_pin_atm": 0.0236,
+   "fees_rates_policies": 0.8023,
+   "transfer_payment_status": 0.1026,
+   "unexplained_money_movement": 0.0386
+  }
+ },
+ "hobank-0074": {
+  "conf": 0.8317,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 434.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0201,
+   "card_pin_atm": 0.0168,
+   "fees_rates_policies": 0.8654,
+   "transfer_payment_status": 0.0768,
+   "unexplained_money_movement": 0.0209
+  }
+ },
+ "hobank-0075": {
+  "conf": 0.8143,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 432.4,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0234,
+   "card_pin_atm": 0.0171,
+   "fees_rates_policies": 0.8514,
+   "transfer_payment_status": 0.0876,
+   "unexplained_money_movement": 0.0204
+  }
+ },
+ "hobank-0076": {
+  "conf": 0.8277,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 434.7,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0231,
+   "card_pin_atm": 0.0192,
+   "fees_rates_policies": 0.8621,
+   "transfer_payment_status": 0.073,
+   "unexplained_money_movement": 0.0225
+  }
+ },
+ "hobank-0077": {
+  "conf": 0.5242,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 409.3,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.007,
+   "card_pin_atm": 0.1017,
+   "fees_rates_policies": 0.1703,
+   "transfer_payment_status": 0.1017,
+   "unexplained_money_movement": 0.6194
+  }
+ },
+ "hobank-0078": {
+  "conf": 0.4017,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 413.1,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0072,
+   "card_pin_atm": 0.0134,
+   "fees_rates_policies": 0.1358,
+   "transfer_payment_status": 0.5214,
+   "unexplained_money_movement": 0.3223
+  }
+ },
+ "hobank-0079": {
+  "conf": 0.5122,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 429.9,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0074,
+   "card_pin_atm": 0.0348,
+   "fees_rates_policies": 0.0763,
+   "transfer_payment_status": 0.2718,
+   "unexplained_money_movement": 0.6098
+  }
+ },
+ "hobank-0080": {
+  "conf": 0.4263,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 415.7,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0092,
+   "card_pin_atm": 0.0192,
+   "fees_rates_policies": 0.541,
+   "transfer_payment_status": 0.0508,
+   "unexplained_money_movement": 0.3798
+  }
+ },
+ "hobank-0081": {
+  "conf": 0.8948,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 420.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0058,
+   "card_pin_atm": 0.0113,
+   "fees_rates_policies": 0.9158,
+   "transfer_payment_status": 0.0211,
+   "unexplained_money_movement": 0.046
+  }
+ },
+ "hobank-0082": {
+  "conf": 0.5496,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 422.1,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0103,
+   "card_pin_atm": 0.0218,
+   "fees_rates_policies": 0.6397,
+   "transfer_payment_status": 0.0646,
+   "unexplained_money_movement": 0.2635
+  }
+ },
+ "hobank-0083": {
+  "conf": 0.6564,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 406.8,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0083,
+   "card_pin_atm": 0.0193,
+   "fees_rates_policies": 0.7251,
+   "transfer_payment_status": 0.0427,
+   "unexplained_money_movement": 0.2046
+  }
+ },
+ "hobank-0084": {
+  "conf": 0.9263,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 411.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0027,
+   "card_pin_atm": 0.0032,
+   "fees_rates_policies": 0.046,
+   "transfer_payment_status": 0.9411,
+   "unexplained_money_movement": 0.007
+  }
+ },
+ "hobank-0085": {
+  "conf": 0.8951,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 412.9,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0055,
+   "card_pin_atm": 0.009,
+   "fees_rates_policies": 0.0209,
+   "transfer_payment_status": 0.9161,
+   "unexplained_money_movement": 0.0485
+  }
+ },
+ "hobank-0086": {
+  "conf": 0.9704,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 424.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0019,
+   "card_pin_atm": 0.0023,
+   "fees_rates_policies": 0.015,
+   "transfer_payment_status": 0.9763,
+   "unexplained_money_movement": 0.0046
+  }
+ },
+ "hobank-0087": {
+  "conf": 0.9726,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 461.9,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.002,
+   "card_pin_atm": 0.0024,
+   "fees_rates_policies": 0.0102,
+   "transfer_payment_status": 0.9781,
+   "unexplained_money_movement": 0.0073
+  }
+ },
+ "hobank-0088": {
+  "conf": 0.8049,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 457.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0341,
+   "card_pin_atm": 0.0478,
+   "fees_rates_policies": 0.8439,
+   "transfer_payment_status": 0.0495,
+   "unexplained_money_movement": 0.0247
+  }
+ },
+ "hobank-0089": {
+  "conf": 0.2756,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 451.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0864,
+   "card_pin_atm": 0.3361,
+   "fees_rates_policies": 0.4205,
+   "transfer_payment_status": 0.1248,
+   "unexplained_money_movement": 0.0322
+  }
+ },
+ "hobank-0090": {
+  "conf": 0.3529,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 457.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0782,
+   "card_pin_atm": 0.1012,
+   "fees_rates_policies": 0.4824,
+   "transfer_payment_status": 0.2472,
+   "unexplained_money_movement": 0.0911
+  }
+ },
+ "hobank-0091": {
+  "conf": 0.8331,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 452.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0337,
+   "card_pin_atm": 0.0293,
+   "fees_rates_policies": 0.8665,
+   "transfer_payment_status": 0.0449,
+   "unexplained_money_movement": 0.0256
+  }
+ },
+ "hobank-0092": {
+  "conf": 0.6824,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 418.0,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0564,
+   "card_pin_atm": 0.7459,
+   "fees_rates_policies": 0.1453,
+   "transfer_payment_status": 0.0335,
+   "unexplained_money_movement": 0.0189
+  }
+ },
+ "hobank-0093": {
+  "conf": 0.6291,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 423.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0549,
+   "card_pin_atm": 0.7033,
+   "fees_rates_policies": 0.1785,
+   "transfer_payment_status": 0.0425,
+   "unexplained_money_movement": 0.0208
+  }
+ },
+ "hobank-0094": {
+  "conf": 0.4218,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 416.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0288,
+   "card_pin_atm": 0.5375,
+   "fees_rates_policies": 0.1199,
+   "transfer_payment_status": 0.2666,
+   "unexplained_money_movement": 0.0472
+  }
+ },
+ "hobank-0095": {
+  "conf": 0.7088,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 429.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0405,
+   "card_pin_atm": 0.7671,
+   "fees_rates_policies": 0.1414,
+   "transfer_payment_status": 0.0339,
+   "unexplained_money_movement": 0.0172
+  }
+ },
+ "hobank-0096": {
+  "conf": 0.5108,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 442.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.03,
+   "card_pin_atm": 0.2612,
+   "fees_rates_policies": 0.6087,
+   "transfer_payment_status": 0.0694,
+   "unexplained_money_movement": 0.0307
+  }
+ },
+ "hobank-0097": {
+  "conf": 0.7564,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 445.1,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0257,
+   "card_pin_atm": 0.0878,
+   "fees_rates_policies": 0.8051,
+   "transfer_payment_status": 0.0529,
+   "unexplained_money_movement": 0.0285
+  }
+ },
+ "hobank-0098": {
+  "conf": 0.4994,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 451.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0242,
+   "card_pin_atm": 0.2979,
+   "fees_rates_policies": 0.5995,
+   "transfer_payment_status": 0.0464,
+   "unexplained_money_movement": 0.032
+  }
+ },
+ "hobank-0099": {
+  "conf": 0.3268,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 445.3,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.027,
+   "card_pin_atm": 0.4614,
+   "fees_rates_policies": 0.429,
+   "transfer_payment_status": 0.0569,
+   "unexplained_money_movement": 0.0257
+  }
+ },
+ "hobank-0100": {
+  "conf": 0.5692,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 450.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0175,
+   "card_pin_atm": 0.028,
+   "fees_rates_policies": 0.1654,
+   "transfer_payment_status": 0.6553,
+   "unexplained_money_movement": 0.1337
+  }
+ },
+ "hobank-0101": {
+  "conf": 0.6359,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 451.1,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0123,
+   "card_pin_atm": 0.0181,
+   "fees_rates_policies": 0.185,
+   "transfer_payment_status": 0.7087,
+   "unexplained_money_movement": 0.0759
+  }
+ },
+ "hobank-0102": {
+  "conf": 0.4802,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 450.2,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0154,
+   "card_pin_atm": 0.0245,
+   "fees_rates_policies": 0.208,
+   "transfer_payment_status": 0.5842,
+   "unexplained_money_movement": 0.1679
+  }
+ },
+ "hobank-0103": {
+  "conf": 0.6096,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 448.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0106,
+   "card_pin_atm": 0.0165,
+   "fees_rates_policies": 0.1313,
+   "transfer_payment_status": 0.6877,
+   "unexplained_money_movement": 0.1539
+  }
+ },
+ "hobank-0104": {
+  "conf": 0.5139,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 442.4,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0042,
+   "card_pin_atm": 0.0148,
+   "fees_rates_policies": 0.0105,
+   "transfer_payment_status": 0.3594,
+   "unexplained_money_movement": 0.6111
+  }
+ },
+ "hobank-0105": {
+  "conf": 0.4525,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 433.5,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0108,
+   "card_pin_atm": 0.0163,
+   "fees_rates_policies": 0.0282,
+   "transfer_payment_status": 0.3826,
+   "unexplained_money_movement": 0.562
+  }
+ },
+ "hobank-0106": {
+  "conf": 0.6218,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 459.2,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0077,
+   "card_pin_atm": 0.0116,
+   "fees_rates_policies": 0.0609,
+   "transfer_payment_status": 0.2223,
+   "unexplained_money_movement": 0.6974
+  }
+ },
+ "hobank-0107": {
+  "conf": 0.5971,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 436.9,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0103,
+   "card_pin_atm": 0.0179,
+   "fees_rates_policies": 0.0333,
+   "transfer_payment_status": 0.2609,
+   "unexplained_money_movement": 0.6776
+  }
+ },
+ "hobank-0108": {
+  "conf": 0.507,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 459.4,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.011,
+   "card_pin_atm": 0.0224,
+   "fees_rates_policies": 0.2048,
+   "transfer_payment_status": 0.1562,
+   "unexplained_money_movement": 0.6056
+  }
+ },
+ "hobank-0109": {
+  "conf": 0.4434,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 444.2,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.013,
+   "card_pin_atm": 0.0595,
+   "fees_rates_policies": 0.1178,
+   "transfer_payment_status": 0.2549,
+   "unexplained_money_movement": 0.5547
+  }
+ },
+ "hobank-0110": {
+  "conf": 0.4581,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 438.8,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0362,
+   "card_pin_atm": 0.3041,
+   "fees_rates_policies": 0.0269,
+   "transfer_payment_status": 0.0663,
+   "unexplained_money_movement": 0.5665
+  }
+ },
+ "hobank-0111": {
+  "conf": 0.402,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 445.4,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0179,
+   "card_pin_atm": 0.0923,
+   "fees_rates_policies": 0.1144,
+   "transfer_payment_status": 0.2538,
+   "unexplained_money_movement": 0.5216
+  }
+ },
+ "hobank-0112": {
+  "conf": 0.8733,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 437.3,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.8986,
+   "card_pin_atm": 0.0688,
+   "fees_rates_policies": 0.0195,
+   "transfer_payment_status": 0.0066,
+   "unexplained_money_movement": 0.0065
+  }
+ },
+ "hobank-0113": {
+  "conf": 0.978,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 450.9,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9824,
+   "card_pin_atm": 0.0102,
+   "fees_rates_policies": 0.0032,
+   "transfer_payment_status": 0.0022,
+   "unexplained_money_movement": 0.002
+  }
+ },
+ "hobank-0114": {
+  "conf": 0.8688,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 447.2,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.8951,
+   "card_pin_atm": 0.0808,
+   "fees_rates_policies": 0.012,
+   "transfer_payment_status": 0.0059,
+   "unexplained_money_movement": 0.0063
+  }
+ },
+ "hobank-0115": {
+  "conf": 0.9338,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 458.8,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.947,
+   "card_pin_atm": 0.0377,
+   "fees_rates_policies": 0.0094,
+   "transfer_payment_status": 0.0031,
+   "unexplained_money_movement": 0.0028
+  }
+ },
+ "hobank-0116": {
+  "conf": 0.8322,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 460.5,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.8657,
+   "card_pin_atm": 0.0461,
+   "fees_rates_policies": 0.0482,
+   "transfer_payment_status": 0.0193,
+   "unexplained_money_movement": 0.0207
+  }
+ },
+ "hobank-0117": {
+  "conf": 0.8766,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 443.4,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9013,
+   "card_pin_atm": 0.0421,
+   "fees_rates_policies": 0.0274,
+   "transfer_payment_status": 0.0142,
+   "unexplained_money_movement": 0.015
+  }
+ },
+ "hobank-0118": {
+  "conf": 0.8803,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 436.7,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9042,
+   "card_pin_atm": 0.0399,
+   "fees_rates_policies": 0.0341,
+   "transfer_payment_status": 0.0124,
+   "unexplained_money_movement": 0.0094
+  }
+ },
+ "hobank-0119": {
+  "conf": 0.8868,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 425.5,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9095,
+   "card_pin_atm": 0.0424,
+   "fees_rates_policies": 0.0192,
+   "transfer_payment_status": 0.015,
+   "unexplained_money_movement": 0.014
+  }
+ },
+ "hobank-0120": {
+  "conf": 0.9166,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 444.0,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9333,
+   "card_pin_atm": 0.0308,
+   "fees_rates_policies": 0.0144,
+   "transfer_payment_status": 0.0116,
+   "unexplained_money_movement": 0.0098
+  }
+ },
+ "hobank-0121": {
+  "conf": 0.8901,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 431.7,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9121,
+   "card_pin_atm": 0.04,
+   "fees_rates_policies": 0.0177,
+   "transfer_payment_status": 0.0152,
+   "unexplained_money_movement": 0.015
+  }
+ },
+ "hobank-0122": {
+  "conf": 0.9199,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 459.8,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9359,
+   "card_pin_atm": 0.028,
+   "fees_rates_policies": 0.0189,
+   "transfer_payment_status": 0.0096,
+   "unexplained_money_movement": 0.0076
+  }
+ },
+ "hobank-0123": {
+  "conf": 0.9157,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 483.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.025,
+   "card_pin_atm": 0.9326,
+   "fees_rates_policies": 0.023,
+   "transfer_payment_status": 0.0109,
+   "unexplained_money_movement": 0.0085
+  }
+ },
+ "hobank-0124": {
+  "conf": 0.8793,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 471.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0357,
+   "card_pin_atm": 0.9034,
+   "fees_rates_policies": 0.0266,
+   "transfer_payment_status": 0.0162,
+   "unexplained_money_movement": 0.0181
+  }
+ },
+ "hobank-0125": {
+  "conf": 0.8717,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 455.3,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0517,
+   "card_pin_atm": 0.8973,
+   "fees_rates_policies": 0.0291,
+   "transfer_payment_status": 0.013,
+   "unexplained_money_movement": 0.0088
+  }
+ },
+ "hobank-0126": {
+  "conf": 0.9086,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 466.5,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0253,
+   "card_pin_atm": 0.9269,
+   "fees_rates_policies": 0.0274,
+   "transfer_payment_status": 0.0116,
+   "unexplained_money_movement": 0.0089
+  }
+ },
+ "hobank-0127": {
+  "conf": 0.3686,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 458.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0728,
+   "card_pin_atm": 0.3558,
+   "fees_rates_policies": 0.4949,
+   "transfer_payment_status": 0.0463,
+   "unexplained_money_movement": 0.0302
+  }
+ },
+ "hobank-0128": {
+  "conf": 0.7108,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 474.5,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0407,
+   "card_pin_atm": 0.1216,
+   "fees_rates_policies": 0.7686,
+   "transfer_payment_status": 0.0434,
+   "unexplained_money_movement": 0.0256
+  }
+ },
+ "hobank-0129": {
+  "conf": 0.8113,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 452.4,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.025,
+   "card_pin_atm": 0.0629,
+   "fees_rates_policies": 0.849,
+   "transfer_payment_status": 0.0406,
+   "unexplained_money_movement": 0.0224
+  }
+ },
+ "hobank-0130": {
+  "conf": 0.1918,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 453.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.1779,
+   "card_pin_atm": 0.1448,
+   "fees_rates_policies": 0.3535,
+   "transfer_payment_status": 0.2621,
+   "unexplained_money_movement": 0.0617
+  }
+ },
+ "hobank-0131": {
+  "conf": 0.3865,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 459.6,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.1183,
+   "card_pin_atm": 0.0727,
+   "fees_rates_policies": 0.1594,
+   "transfer_payment_status": 0.5092,
+   "unexplained_money_movement": 0.1405
+  }
+ },
+ "hobank-0132": {
+  "conf": 0.4438,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 446.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0047,
+   "card_pin_atm": 0.0107,
+   "fees_rates_policies": 0.0128,
+   "transfer_payment_status": 0.555,
+   "unexplained_money_movement": 0.4168
+  }
+ },
+ "hobank-0133": {
+  "conf": 0.4163,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 451.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0153,
+   "card_pin_atm": 0.0203,
+   "fees_rates_policies": 0.2303,
+   "transfer_payment_status": 0.5331,
+   "unexplained_money_movement": 0.201
+  }
+ },
+ "hobank-0134": {
+  "conf": 0.5978,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 465.4,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.034,
+   "card_pin_atm": 0.221,
+   "fees_rates_policies": 0.6782,
+   "transfer_payment_status": 0.0385,
+   "unexplained_money_movement": 0.0283
+  }
+ },
+ "hobank-0135": {
+  "conf": 0.7675,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 490.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0226,
+   "card_pin_atm": 0.1085,
+   "fees_rates_policies": 0.814,
+   "transfer_payment_status": 0.0314,
+   "unexplained_money_movement": 0.0235
+  }
+ },
+ "hobank-0136": {
+  "conf": 0.5024,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 525.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0318,
+   "card_pin_atm": 0.3085,
+   "fees_rates_policies": 0.6019,
+   "transfer_payment_status": 0.0328,
+   "unexplained_money_movement": 0.025
+  }
+ },
+ "hobank-0137": {
+  "conf": 0.3287,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 554.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0317,
+   "card_pin_atm": 0.4443,
+   "fees_rates_policies": 0.463,
+   "transfer_payment_status": 0.0331,
+   "unexplained_money_movement": 0.028
+  }
+ },
+ "hobank-0138": {
+  "conf": 0.6919,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 503.4,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0367,
+   "card_pin_atm": 0.1057,
+   "fees_rates_policies": 0.0287,
+   "transfer_payment_status": 0.0753,
+   "unexplained_money_movement": 0.7535
+  }
+ },
+ "hobank-0139": {
+  "conf": 0.3371,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 470.5,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0417,
+   "card_pin_atm": 0.4697,
+   "fees_rates_policies": 0.1138,
+   "transfer_payment_status": 0.0542,
+   "unexplained_money_movement": 0.3205
+  }
+ },
+ "hobank-0140": {
+  "conf": 0.3771,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 499.6,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.1816,
+   "card_pin_atm": 0.2427,
+   "fees_rates_policies": 0.0333,
+   "transfer_payment_status": 0.0407,
+   "unexplained_money_movement": 0.5017
+  }
+ },
+ "hobank-0141": {
+  "conf": 0.5655,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 488.8,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0301,
+   "card_pin_atm": 0.2543,
+   "fees_rates_policies": 0.0243,
+   "transfer_payment_status": 0.0389,
+   "unexplained_money_movement": 0.6524
+  }
+ },
+ "hobank-0142": {
+  "conf": 0.3978,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 475.9,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0184,
+   "card_pin_atm": 0.5182,
+   "fees_rates_policies": 0.3829,
+   "transfer_payment_status": 0.0546,
+   "unexplained_money_movement": 0.0259
+  }
+ },
+ "hobank-0143": {
+  "conf": 0.3484,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 479.0,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0229,
+   "card_pin_atm": 0.4787,
+   "fees_rates_policies": 0.2794,
+   "transfer_payment_status": 0.1305,
+   "unexplained_money_movement": 0.0885
+  }
+ },
+ "hobank-0144": {
+  "conf": 0.6166,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 452.0,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0218,
+   "card_pin_atm": 0.6933,
+   "fees_rates_policies": 0.195,
+   "transfer_payment_status": 0.0487,
+   "unexplained_money_movement": 0.0412
+  }
+ },
+ "hobank-0145": {
+  "conf": 0.2673,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 486.0,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0169,
+   "card_pin_atm": 0.4138,
+   "fees_rates_policies": 0.3478,
+   "transfer_payment_status": 0.1206,
+   "unexplained_money_movement": 0.1008
+  }
+ },
+ "hobank-0146": {
+  "conf": 0.909,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 478.1,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0042,
+   "card_pin_atm": 0.0046,
+   "fees_rates_policies": 0.016,
+   "transfer_payment_status": 0.048,
+   "unexplained_money_movement": 0.9272
+  }
+ },
+ "hobank-0147": {
+  "conf": 0.8341,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 529.1,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0444,
+   "card_pin_atm": 0.0126,
+   "fees_rates_policies": 0.0243,
+   "transfer_payment_status": 0.0514,
+   "unexplained_money_movement": 0.8673
+  }
+ },
+ "hobank-0148": {
+  "conf": 0.449,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 479.8,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.011,
+   "card_pin_atm": 0.0179,
+   "fees_rates_policies": 0.1837,
+   "transfer_payment_status": 0.2283,
+   "unexplained_money_movement": 0.5592
+  }
+ },
+ "hobank-0149": {
+  "conf": 0.4986,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 481.8,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0119,
+   "card_pin_atm": 0.0126,
+   "fees_rates_policies": 0.1835,
+   "transfer_payment_status": 0.1931,
+   "unexplained_money_movement": 0.5988
+  }
+ },
+ "hobank-0150": {
+  "conf": 0.4642,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 467.4,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.3334,
+   "card_pin_atm": 0.5714,
+   "fees_rates_policies": 0.028,
+   "transfer_payment_status": 0.0301,
+   "unexplained_money_movement": 0.0371
+  }
+ },
+ "hobank-0151": {
+  "conf": 0.5842,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 492.7,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.2622,
+   "card_pin_atm": 0.6673,
+   "fees_rates_policies": 0.0272,
+   "transfer_payment_status": 0.024,
+   "unexplained_money_movement": 0.0192
+  }
+ },
+ "hobank-0152": {
+  "conf": 0.3537,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 483.8,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.483,
+   "card_pin_atm": 0.4005,
+   "fees_rates_policies": 0.0382,
+   "transfer_payment_status": 0.0432,
+   "unexplained_money_movement": 0.0352
+  }
+ },
+ "hobank-0153": {
+  "conf": 0.5424,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 457.6,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.2779,
+   "card_pin_atm": 0.6339,
+   "fees_rates_policies": 0.0405,
+   "transfer_payment_status": 0.0283,
+   "unexplained_money_movement": 0.0194
+  }
+ },
+ "hobank-0154": {
+  "conf": 0.4272,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 481.1,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0098,
+   "card_pin_atm": 0.1562,
+   "fees_rates_policies": 0.0599,
+   "transfer_payment_status": 0.5417,
+   "unexplained_money_movement": 0.2323
+  }
+ },
+ "hobank-0155": {
+  "conf": 0.5094,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 481.5,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0115,
+   "card_pin_atm": 0.2299,
+   "fees_rates_policies": 0.036,
+   "transfer_payment_status": 0.6075,
+   "unexplained_money_movement": 0.1151
+  }
+ },
+ "hobank-0156": {
+  "conf": 0.6405,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 486.7,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0089,
+   "card_pin_atm": 0.127,
+   "fees_rates_policies": 0.0278,
+   "transfer_payment_status": 0.7124,
+   "unexplained_money_movement": 0.1238
+  }
+ },
+ "hobank-0157": {
+  "conf": 0.2832,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 506.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0224,
+   "card_pin_atm": 0.4265,
+   "fees_rates_policies": 0.086,
+   "transfer_payment_status": 0.2354,
+   "unexplained_money_movement": 0.2297
+  }
+ },
+ "hobank-0158": {
+  "conf": 0.8657,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 512.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0089,
+   "card_pin_atm": 0.0122,
+   "fees_rates_policies": 0.047,
+   "transfer_payment_status": 0.8926,
+   "unexplained_money_movement": 0.0393
+  }
+ },
+ "hobank-0159": {
+  "conf": 0.873,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 522.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0093,
+   "card_pin_atm": 0.0154,
+   "fees_rates_policies": 0.0336,
+   "transfer_payment_status": 0.8984,
+   "unexplained_money_movement": 0.0432
+  }
+ },
+ "hobank-0160": {
+  "conf": 0.8312,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 528.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.012,
+   "card_pin_atm": 0.0162,
+   "fees_rates_policies": 0.0585,
+   "transfer_payment_status": 0.865,
+   "unexplained_money_movement": 0.0484
+  }
+ },
+ "hobank-0161": {
+  "conf": 0.4568,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 508.6,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0085,
+   "card_pin_atm": 0.0184,
+   "fees_rates_policies": 0.3844,
+   "transfer_payment_status": 0.5654,
+   "unexplained_money_movement": 0.0233
+  }
+ },
+ "hobank-0162": {
+  "conf": 0.6815,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 497.9,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0826,
+   "card_pin_atm": 0.7452,
+   "fees_rates_policies": 0.0447,
+   "transfer_payment_status": 0.0602,
+   "unexplained_money_movement": 0.0672
+  }
+ },
+ "hobank-0163": {
+  "conf": 0.4864,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 475.4,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.3065,
+   "card_pin_atm": 0.5891,
+   "fees_rates_policies": 0.0228,
+   "transfer_payment_status": 0.0336,
+   "unexplained_money_movement": 0.0479
+  }
+ },
+ "hobank-0164": {
+  "conf": 0.2712,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 487.7,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0725,
+   "card_pin_atm": 0.417,
+   "fees_rates_policies": 0.0646,
+   "transfer_payment_status": 0.1003,
+   "unexplained_money_movement": 0.3456
+  }
+ },
+ "hobank-0165": {
+  "conf": 0.3368,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 476.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.2953,
+   "card_pin_atm": 0.4694,
+   "fees_rates_policies": 0.0529,
+   "transfer_payment_status": 0.1276,
+   "unexplained_money_movement": 0.0548
+  }
+ },
+ "hobank-0166": {
+  "conf": 0.4033,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 476.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0113,
+   "card_pin_atm": 0.0158,
+   "fees_rates_policies": 0.5226,
+   "transfer_payment_status": 0.0443,
+   "unexplained_money_movement": 0.4059
+  }
+ },
+ "hobank-0167": {
+  "conf": 0.8484,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 480.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0087,
+   "card_pin_atm": 0.0107,
+   "fees_rates_policies": 0.8787,
+   "transfer_payment_status": 0.0738,
+   "unexplained_money_movement": 0.0282
+  }
+ },
+ "hobank-0168": {
+  "conf": 0.8665,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 490.4,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0098,
+   "card_pin_atm": 0.0144,
+   "fees_rates_policies": 0.8932,
+   "transfer_payment_status": 0.0345,
+   "unexplained_money_movement": 0.0481
+  }
+ },
+ "hobank-0169": {
+  "conf": 0.7102,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 489.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0077,
+   "card_pin_atm": 0.0106,
+   "fees_rates_policies": 0.7681,
+   "transfer_payment_status": 0.0368,
+   "unexplained_money_movement": 0.1769
+  }
+ },
+ "hobank-0170": {
+  "conf": 0.9365,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 509.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0045,
+   "card_pin_atm": 0.008,
+   "fees_rates_policies": 0.0119,
+   "transfer_payment_status": 0.9492,
+   "unexplained_money_movement": 0.0263
+  }
+ },
+ "hobank-0171": {
+  "conf": 0.8593,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 497.1,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0072,
+   "card_pin_atm": 0.0132,
+   "fees_rates_policies": 0.0457,
+   "transfer_payment_status": 0.8874,
+   "unexplained_money_movement": 0.0465
+  }
+ },
+ "hobank-0172": {
+  "conf": 0.6519,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 498.2,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0221,
+   "card_pin_atm": 0.0685,
+   "fees_rates_policies": 0.092,
+   "transfer_payment_status": 0.7215,
+   "unexplained_money_movement": 0.0959
+  }
+ },
+ "hobank-0173": {
+  "conf": 0.5509,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 497.7,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0153,
+   "card_pin_atm": 0.0816,
+   "fees_rates_policies": 0.0976,
+   "transfer_payment_status": 0.6407,
+   "unexplained_money_movement": 0.1649
+  }
+ },
+ "hobank-0174": {
+  "conf": 0.6146,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 504.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0076,
+   "card_pin_atm": 0.0123,
+   "fees_rates_policies": 0.6917,
+   "transfer_payment_status": 0.2573,
+   "unexplained_money_movement": 0.0311
+  }
+ },
+ "hobank-0175": {
+  "conf": 0.3527,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 501.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0079,
+   "card_pin_atm": 0.0127,
+   "fees_rates_policies": 0.4822,
+   "transfer_payment_status": 0.176,
+   "unexplained_money_movement": 0.3213
+  }
+ },
+ "hobank-0176": {
+  "conf": 0.6171,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 512.5,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0101,
+   "card_pin_atm": 0.0184,
+   "fees_rates_policies": 0.6936,
+   "transfer_payment_status": 0.1544,
+   "unexplained_money_movement": 0.1234
+  }
+ },
+ "hobank-0177": {
+  "conf": 0.4995,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 595.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0115,
+   "card_pin_atm": 0.0157,
+   "fees_rates_policies": 0.5996,
+   "transfer_payment_status": 0.3159,
+   "unexplained_money_movement": 0.0573
+  }
+ },
+ "hobank-0178": {
+  "conf": 0.4745,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 568.7,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0219,
+   "card_pin_atm": 0.2275,
+   "fees_rates_policies": 0.0942,
+   "transfer_payment_status": 0.5796,
+   "unexplained_money_movement": 0.0768
+  }
+ },
+ "hobank-0179": {
+  "conf": 0.6431,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 513.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0175,
+   "card_pin_atm": 0.0807,
+   "fees_rates_policies": 0.1033,
+   "transfer_payment_status": 0.7145,
+   "unexplained_money_movement": 0.084
+  }
+ },
+ "hobank-0180": {
+  "conf": 0.3764,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 494.7,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0158,
+   "card_pin_atm": 0.2894,
+   "fees_rates_policies": 0.1197,
+   "transfer_payment_status": 0.5011,
+   "unexplained_money_movement": 0.0739
+  }
+ },
+ "hobank-0181": {
+  "conf": 0.5851,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 515.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0139,
+   "card_pin_atm": 0.1543,
+   "fees_rates_policies": 0.0867,
+   "transfer_payment_status": 0.6681,
+   "unexplained_money_movement": 0.077
+  }
+ },
+ "hobank-0182": {
+  "conf": 0.9631,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 518.9,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.002,
+   "card_pin_atm": 0.0024,
+   "fees_rates_policies": 0.0193,
+   "transfer_payment_status": 0.9705,
+   "unexplained_money_movement": 0.0058
+  }
+ },
+ "hobank-0183": {
+  "conf": 0.9568,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 523.6,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0054,
+   "card_pin_atm": 0.0057,
+   "fees_rates_policies": 0.0092,
+   "transfer_payment_status": 0.9655,
+   "unexplained_money_movement": 0.0143
+  }
+ },
+ "hobank-0184": {
+  "conf": 0.9227,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 539.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0069,
+   "card_pin_atm": 0.0073,
+   "fees_rates_policies": 0.0227,
+   "transfer_payment_status": 0.9382,
+   "unexplained_money_movement": 0.0249
+  }
+ },
+ "hobank-0185": {
+  "conf": 0.8098,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 507.9,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0056,
+   "card_pin_atm": 0.008,
+   "fees_rates_policies": 0.0134,
+   "transfer_payment_status": 0.8478,
+   "unexplained_money_movement": 0.1252
+  }
+ },
+ "hobank-0186": {
+  "conf": 0.6433,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 505.2,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.7147,
+   "card_pin_atm": 0.0845,
+   "fees_rates_policies": 0.1332,
+   "transfer_payment_status": 0.0452,
+   "unexplained_money_movement": 0.0224
+  }
+ },
+ "hobank-0187": {
+  "conf": 0.6692,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 508.5,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.7354,
+   "card_pin_atm": 0.0958,
+   "fees_rates_policies": 0.095,
+   "transfer_payment_status": 0.0375,
+   "unexplained_money_movement": 0.0363
+  }
+ },
+ "hobank-0188": {
+  "conf": 0.533,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 546.6,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.6264,
+   "card_pin_atm": 0.1156,
+   "fees_rates_policies": 0.1415,
+   "transfer_payment_status": 0.0613,
+   "unexplained_money_movement": 0.0552
+  }
+ },
+ "hobank-0189": {
+  "conf": 0.6811,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 561.3,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.7449,
+   "card_pin_atm": 0.117,
+   "fees_rates_policies": 0.063,
+   "transfer_payment_status": 0.0397,
+   "unexplained_money_movement": 0.0355
+  }
+ },
+ "hobank-0190": {
+  "conf": 0.572,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 552.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0271,
+   "card_pin_atm": 0.6576,
+   "fees_rates_policies": 0.0739,
+   "transfer_payment_status": 0.0978,
+   "unexplained_money_movement": 0.1436
+  }
+ },
+ "hobank-0191": {
+  "conf": 0.6097,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 534.0,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0329,
+   "card_pin_atm": 0.6877,
+   "fees_rates_policies": 0.0776,
+   "transfer_payment_status": 0.118,
+   "unexplained_money_movement": 0.0838
+  }
+ },
+ "hobank-0192": {
+  "conf": 0.708,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 525.9,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0305,
+   "card_pin_atm": 0.7664,
+   "fees_rates_policies": 0.0616,
+   "transfer_payment_status": 0.079,
+   "unexplained_money_movement": 0.0625
+  }
+ },
+ "hobank-0193": {
+  "conf": 0.6664,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 538.0,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0268,
+   "card_pin_atm": 0.7331,
+   "fees_rates_policies": 0.0735,
+   "transfer_payment_status": 0.0993,
+   "unexplained_money_movement": 0.0673
+  }
+ },
+ "hobank-0194": {
+  "conf": 0.5076,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 567.3,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0109,
+   "card_pin_atm": 0.0154,
+   "fees_rates_policies": 0.2502,
+   "transfer_payment_status": 0.1174,
+   "unexplained_money_movement": 0.6061
+  }
+ },
+ "hobank-0195": {
+  "conf": 0.2676,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 613.5,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0154,
+   "card_pin_atm": 0.0269,
+   "fees_rates_policies": 0.3123,
+   "transfer_payment_status": 0.2314,
+   "unexplained_money_movement": 0.4141
+  }
+ },
+ "hobank-0196": {
+  "conf": 0.4438,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 671.2,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0107,
+   "card_pin_atm": 0.0168,
+   "fees_rates_policies": 0.2031,
+   "transfer_payment_status": 0.2143,
+   "unexplained_money_movement": 0.5551
+  }
+ },
+ "hobank-0197": {
+  "conf": 0.5447,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 602.3,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0108,
+   "card_pin_atm": 0.0173,
+   "fees_rates_policies": 0.205,
+   "transfer_payment_status": 0.1311,
+   "unexplained_money_movement": 0.6358
+  }
+ },
+ "hobank-0198": {
+  "conf": 0.2737,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 588.9,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.419,
+   "card_pin_atm": 0.0334,
+   "fees_rates_policies": 0.1457,
+   "transfer_payment_status": 0.0832,
+   "unexplained_money_movement": 0.3187
+  }
+ },
+ "hobank-0199": {
+  "conf": 0.1029,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 570.4,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0885,
+   "card_pin_atm": 0.094,
+   "fees_rates_policies": 0.271,
+   "transfer_payment_status": 0.2642,
+   "unexplained_money_movement": 0.2823
+  }
+ },
+ "hobank-0200": {
+  "conf": 0.1771,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 563.6,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.1966,
+   "card_pin_atm": 0.0686,
+   "fees_rates_policies": 0.242,
+   "transfer_payment_status": 0.151,
+   "unexplained_money_movement": 0.3417
+  }
+ },
+ "hobank-0201": {
+  "conf": 0.8936,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 532.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0036,
+   "card_pin_atm": 0.0046,
+   "fees_rates_policies": 0.0555,
+   "transfer_payment_status": 0.9148,
+   "unexplained_money_movement": 0.0215
+  }
+ },
+ "hobank-0202": {
+  "conf": 0.9155,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 541.9,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0026,
+   "card_pin_atm": 0.0027,
+   "fees_rates_policies": 0.0556,
+   "transfer_payment_status": 0.9324,
+   "unexplained_money_movement": 0.0067
+  }
+ },
+ "hobank-0203": {
+  "conf": 0.8832,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 529.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0025,
+   "card_pin_atm": 0.0028,
+   "fees_rates_policies": 0.0802,
+   "transfer_payment_status": 0.9065,
+   "unexplained_money_movement": 0.008
+  }
+ },
+ "hobank-0204": {
+  "conf": 0.969,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 525.6,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0017,
+   "card_pin_atm": 0.0027,
+   "fees_rates_policies": 0.0154,
+   "transfer_payment_status": 0.9752,
+   "unexplained_money_movement": 0.0051
+  }
+ },
+ "hobank-0205": {
+  "conf": 0.399,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 547.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0214,
+   "card_pin_atm": 0.2395,
+   "fees_rates_policies": 0.1007,
+   "transfer_payment_status": 0.5192,
+   "unexplained_money_movement": 0.1192
+  }
+ },
+ "hobank-0206": {
+  "conf": 0.5393,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 555.6,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0163,
+   "card_pin_atm": 0.0347,
+   "fees_rates_policies": 0.228,
+   "transfer_payment_status": 0.6315,
+   "unexplained_money_movement": 0.0896
+  }
+ },
+ "hobank-0207": {
+  "conf": 0.3813,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 524.5,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0484,
+   "card_pin_atm": 0.5051,
+   "fees_rates_policies": 0.1514,
+   "transfer_payment_status": 0.2296,
+   "unexplained_money_movement": 0.0655
+  }
+ },
+ "hobank-0208": {
+  "conf": 0.563,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 512.1,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0116,
+   "card_pin_atm": 0.0348,
+   "fees_rates_policies": 0.208,
+   "transfer_payment_status": 0.6504,
+   "unexplained_money_movement": 0.0953
+  }
+ },
+ "hobank-0209": {
+  "conf": 0.8622,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 537.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0252,
+   "card_pin_atm": 0.8898,
+   "fees_rates_policies": 0.0514,
+   "transfer_payment_status": 0.0157,
+   "unexplained_money_movement": 0.0179
+  }
+ },
+ "hobank-0210": {
+  "conf": 0.8179,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 642.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0938,
+   "card_pin_atm": 0.8544,
+   "fees_rates_policies": 0.0216,
+   "transfer_payment_status": 0.0174,
+   "unexplained_money_movement": 0.0128
+  }
+ },
+ "hobank-0211": {
+  "conf": 0.7699,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 625.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.1339,
+   "card_pin_atm": 0.8159,
+   "fees_rates_policies": 0.0192,
+   "transfer_payment_status": 0.0191,
+   "unexplained_money_movement": 0.012
+  }
+ },
+ "hobank-0212": {
+  "conf": 0.8679,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 627.9,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0363,
+   "card_pin_atm": 0.8943,
+   "fees_rates_policies": 0.0361,
+   "transfer_payment_status": 0.0174,
+   "unexplained_money_movement": 0.0158
+  }
+ },
+ "hobank-0213": {
+  "conf": 0.9541,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 580.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0039,
+   "card_pin_atm": 0.0053,
+   "fees_rates_policies": 0.01,
+   "transfer_payment_status": 0.9633,
+   "unexplained_money_movement": 0.0174
+  }
+ },
+ "hobank-0214": {
+  "conf": 0.8674,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 655.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0082,
+   "card_pin_atm": 0.0107,
+   "fees_rates_policies": 0.035,
+   "transfer_payment_status": 0.894,
+   "unexplained_money_movement": 0.0521
+  }
+ },
+ "hobank-0215": {
+  "conf": 0.9539,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 647.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.004,
+   "card_pin_atm": 0.005,
+   "fees_rates_policies": 0.011,
+   "transfer_payment_status": 0.9631,
+   "unexplained_money_movement": 0.0169
+  }
+ },
+ "hobank-0216": {
+  "conf": 0.9105,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 600.0,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0085,
+   "card_pin_atm": 0.0096,
+   "fees_rates_policies": 0.0234,
+   "transfer_payment_status": 0.9284,
+   "unexplained_money_movement": 0.0301
+  }
+ },
+ "hobank-0217": {
+  "conf": 0.1777,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 581.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.006,
+   "card_pin_atm": 0.0089,
+   "fees_rates_policies": 0.3076,
+   "transfer_payment_status": 0.3421,
+   "unexplained_money_movement": 0.3353
+  }
+ },
+ "hobank-0218": {
+  "conf": 0.746,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 603.7,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0118,
+   "card_pin_atm": 0.013,
+   "fees_rates_policies": 0.7968,
+   "transfer_payment_status": 0.0336,
+   "unexplained_money_movement": 0.1447
+  }
+ },
+ "hobank-0219": {
+  "conf": 0.2913,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 553.0,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.006,
+   "card_pin_atm": 0.0073,
+   "fees_rates_policies": 0.433,
+   "transfer_payment_status": 0.3544,
+   "unexplained_money_movement": 0.1993
+  }
+ },
+ "hobank-0220": {
+  "conf": 0.5971,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 601.4,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0073,
+   "card_pin_atm": 0.0095,
+   "fees_rates_policies": 0.6777,
+   "transfer_payment_status": 0.0862,
+   "unexplained_money_movement": 0.2193
+  }
+ },
+ "hobank-0221": {
+  "conf": 0.5157,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 556.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0469,
+   "card_pin_atm": 0.0169,
+   "fees_rates_policies": 0.6126,
+   "transfer_payment_status": 0.1558,
+   "unexplained_money_movement": 0.1677
+  }
+ },
+ "hobank-0222": {
+  "conf": 0.4255,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 553.1,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.123,
+   "card_pin_atm": 0.0172,
+   "fees_rates_policies": 0.5404,
+   "transfer_payment_status": 0.2484,
+   "unexplained_money_movement": 0.071
+  }
+ },
+ "hobank-0223": {
+  "conf": 0.6616,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 616.8,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0393,
+   "card_pin_atm": 0.0314,
+   "fees_rates_policies": 0.1117,
+   "transfer_payment_status": 0.7293,
+   "unexplained_money_movement": 0.0883
+  }
+ },
+ "hobank-0224": {
+  "conf": 0.7748,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 594.8,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0459,
+   "card_pin_atm": 0.0153,
+   "fees_rates_policies": 0.8198,
+   "transfer_payment_status": 0.0398,
+   "unexplained_money_movement": 0.0793
+  }
+ },
+ "hobank-0225": {
+  "conf": 0.8287,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 614.1,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0156,
+   "card_pin_atm": 0.0152,
+   "fees_rates_policies": 0.0511,
+   "transfer_payment_status": 0.863,
+   "unexplained_money_movement": 0.0551
+  }
+ },
+ "hobank-0226": {
+  "conf": 0.9489,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 564.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0056,
+   "card_pin_atm": 0.0065,
+   "fees_rates_policies": 0.0106,
+   "transfer_payment_status": 0.9591,
+   "unexplained_money_movement": 0.0183
+  }
+ },
+ "hobank-0227": {
+  "conf": 0.9217,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 584.5,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0055,
+   "card_pin_atm": 0.0083,
+   "fees_rates_policies": 0.0169,
+   "transfer_payment_status": 0.9373,
+   "unexplained_money_movement": 0.032
+  }
+ },
+ "hobank-0228": {
+  "conf": 0.901,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 561.2,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.007,
+   "card_pin_atm": 0.0095,
+   "fees_rates_policies": 0.0291,
+   "transfer_payment_status": 0.9208,
+   "unexplained_money_movement": 0.0336
+  }
+ },
+ "hobank-0229": {
+  "conf": 0.8106,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 579.6,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0298,
+   "card_pin_atm": 0.0188,
+   "fees_rates_policies": 0.0591,
+   "transfer_payment_status": 0.8485,
+   "unexplained_money_movement": 0.0439
+  }
+ },
+ "hobank-0230": {
+  "conf": 0.6538,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 591.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0352,
+   "card_pin_atm": 0.0123,
+   "fees_rates_policies": 0.1811,
+   "transfer_payment_status": 0.723,
+   "unexplained_money_movement": 0.0483
+  }
+ },
+ "hobank-0231": {
+  "conf": 0.3288,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 586.3,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0237,
+   "card_pin_atm": 0.0179,
+   "fees_rates_policies": 0.4495,
+   "transfer_payment_status": 0.4631,
+   "unexplained_money_movement": 0.0458
+  }
+ },
+ "hobank-0232": {
+  "conf": 0.7021,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 603.7,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0237,
+   "card_pin_atm": 0.0324,
+   "fees_rates_policies": 0.1399,
+   "transfer_payment_status": 0.7617,
+   "unexplained_money_movement": 0.0422
+  }
+ },
+ "hobank-0233": {
+  "conf": 0.4156,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 561.5,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.5325,
+   "card_pin_atm": 0.0654,
+   "fees_rates_policies": 0.1554,
+   "transfer_payment_status": 0.2162,
+   "unexplained_money_movement": 0.0306
+  }
+ },
+ "hobank-0234": {
+  "conf": 0.2305,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 562.4,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.3844,
+   "card_pin_atm": 0.1364,
+   "fees_rates_policies": 0.272,
+   "transfer_payment_status": 0.1555,
+   "unexplained_money_movement": 0.0517
+  }
+ },
+ "hobank-0235": {
+  "conf": 0.4442,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 536.1,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.5554,
+   "card_pin_atm": 0.0874,
+   "fees_rates_policies": 0.1318,
+   "transfer_payment_status": 0.1941,
+   "unexplained_money_movement": 0.0313
+  }
+ },
+ "hobank-0236": {
+  "conf": 0.4958,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 556.9,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0472,
+   "card_pin_atm": 0.5966,
+   "fees_rates_policies": 0.2157,
+   "transfer_payment_status": 0.1094,
+   "unexplained_money_movement": 0.031
+  }
+ },
+ "hobank-0237": {
+  "conf": 0.5397,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 561.7,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0665,
+   "card_pin_atm": 0.6317,
+   "fees_rates_policies": 0.2533,
+   "transfer_payment_status": 0.0314,
+   "unexplained_money_movement": 0.0171
+  }
+ },
+ "hobank-0238": {
+  "conf": 0.5173,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 607.9,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.1404,
+   "card_pin_atm": 0.6139,
+   "fees_rates_policies": 0.1805,
+   "transfer_payment_status": 0.0471,
+   "unexplained_money_movement": 0.0182
+  }
+ },
+ "hobank-0239": {
+  "conf": 0.4722,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 590.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.1457,
+   "card_pin_atm": 0.5777,
+   "fees_rates_policies": 0.1975,
+   "transfer_payment_status": 0.0602,
+   "unexplained_money_movement": 0.0189
+  }
+ },
+ "hobank-0240": {
+  "conf": 0.4164,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 572.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0662,
+   "card_pin_atm": 0.0602,
+   "fees_rates_policies": 0.5331,
+   "transfer_payment_status": 0.1408,
+   "unexplained_money_movement": 0.1997
+  }
+ },
+ "hobank-0241": {
+  "conf": 0.5849,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 576.5,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0477,
+   "card_pin_atm": 0.1035,
+   "fees_rates_policies": 0.6679,
+   "transfer_payment_status": 0.1072,
+   "unexplained_money_movement": 0.0737
+  }
+ },
+ "hobank-0242": {
+  "conf": 0.3655,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 559.6,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0771,
+   "card_pin_atm": 0.0639,
+   "fees_rates_policies": 0.4924,
+   "transfer_payment_status": 0.1516,
+   "unexplained_money_movement": 0.215
+  }
+ },
+ "hobank-0243": {
+  "conf": 0.1258,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 527.7,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.2863,
+   "card_pin_atm": 0.1255,
+   "fees_rates_policies": 0.3006,
+   "transfer_payment_status": 0.2294,
+   "unexplained_money_movement": 0.0582
+  }
+ },
+ "hobank-0244": {
+  "conf": 0.6324,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 588.0,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0595,
+   "card_pin_atm": 0.7059,
+   "fees_rates_policies": 0.1714,
+   "transfer_payment_status": 0.0439,
+   "unexplained_money_movement": 0.0194
+  }
+ },
+ "hobank-0245": {
+  "conf": 0.9558,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 580.5,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0034,
+   "card_pin_atm": 0.0162,
+   "fees_rates_policies": 0.9646,
+   "transfer_payment_status": 0.0055,
+   "unexplained_money_movement": 0.0103
+  }
+ },
+ "hobank-0246": {
+  "conf": 0.6501,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 581.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0437,
+   "card_pin_atm": 0.7201,
+   "fees_rates_policies": 0.2009,
+   "transfer_payment_status": 0.0217,
+   "unexplained_money_movement": 0.0137
+  }
+ },
+ "hobank-0247": {
+  "conf": 0.9594,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 680.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0034,
+   "card_pin_atm": 0.0161,
+   "fees_rates_policies": 0.9676,
+   "transfer_payment_status": 0.0053,
+   "unexplained_money_movement": 0.0076
+  }
+ },
+ "hobank-0248": {
+  "conf": 0.3464,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 733.0,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0169,
+   "card_pin_atm": 0.2461,
+   "fees_rates_policies": 0.1697,
+   "transfer_payment_status": 0.4771,
+   "unexplained_money_movement": 0.0902
+  }
+ },
+ "hobank-0249": {
+  "conf": 0.2318,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 654.5,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0175,
+   "card_pin_atm": 0.1931,
+   "fees_rates_policies": 0.2453,
+   "transfer_payment_status": 0.3854,
+   "unexplained_money_movement": 0.1587
+  }
+ },
+ "hobank-0250": {
+  "conf": 0.5272,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 603.7,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0327,
+   "card_pin_atm": 0.6217,
+   "fees_rates_policies": 0.1795,
+   "transfer_payment_status": 0.1072,
+   "unexplained_money_movement": 0.0588
+  }
+ },
+ "hobank-0251": {
+  "conf": 0.5372,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 560.6,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0096,
+   "card_pin_atm": 0.0215,
+   "fees_rates_policies": 0.6298,
+   "transfer_payment_status": 0.0504,
+   "unexplained_money_movement": 0.2887
+  }
+ },
+ "hobank-0252": {
+  "conf": 0.3225,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 540.6,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.013,
+   "card_pin_atm": 0.107,
+   "fees_rates_policies": 0.3513,
+   "transfer_payment_status": 0.0708,
+   "unexplained_money_movement": 0.458
+  }
+ },
+ "hobank-0253": {
+  "conf": 0.3631,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 528.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0122,
+   "card_pin_atm": 0.0247,
+   "fees_rates_policies": 0.4905,
+   "transfer_payment_status": 0.0723,
+   "unexplained_money_movement": 0.4003
+  }
+ },
+ "hobank-0254": {
+  "conf": 0.4959,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 559.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0517,
+   "card_pin_atm": 0.5967,
+   "fees_rates_policies": 0.2881,
+   "transfer_payment_status": 0.036,
+   "unexplained_money_movement": 0.0275
+  }
+ },
+ "hobank-0255": {
+  "conf": 0.6191,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 651.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0604,
+   "card_pin_atm": 0.6953,
+   "fees_rates_policies": 0.1653,
+   "transfer_payment_status": 0.0475,
+   "unexplained_money_movement": 0.0315
+  }
+ },
+ "hobank-0256": {
+  "conf": 0.6072,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 681.3,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0449,
+   "card_pin_atm": 0.6857,
+   "fees_rates_policies": 0.1641,
+   "transfer_payment_status": 0.0646,
+   "unexplained_money_movement": 0.0406
+  }
+ },
+ "hobank-0257": {
+  "conf": 0.3807,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 640.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0462,
+   "card_pin_atm": 0.3782,
+   "fees_rates_policies": 0.5046,
+   "transfer_payment_status": 0.0344,
+   "unexplained_money_movement": 0.0366
+  }
+ },
+ "hobank-0258": {
+  "conf": 0.7866,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 571.2,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0102,
+   "card_pin_atm": 0.0156,
+   "fees_rates_policies": 0.0527,
+   "transfer_payment_status": 0.8293,
+   "unexplained_money_movement": 0.0923
+  }
+ },
+ "hobank-0259": {
+  "conf": 0.8103,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 577.2,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0151,
+   "card_pin_atm": 0.0206,
+   "fees_rates_policies": 0.04,
+   "transfer_payment_status": 0.8482,
+   "unexplained_money_movement": 0.076
+  }
+ },
+ "hobank-0260": {
+  "conf": 0.6437,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 551.5,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0187,
+   "card_pin_atm": 0.026,
+   "fees_rates_policies": 0.0881,
+   "transfer_payment_status": 0.7149,
+   "unexplained_money_movement": 0.1522
+  }
+ },
+ "hobank-0261": {
+  "conf": 0.627,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 531.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0308,
+   "card_pin_atm": 0.0579,
+   "fees_rates_policies": 0.151,
+   "transfer_payment_status": 0.7016,
+   "unexplained_money_movement": 0.0587
+  }
+ },
+ "hobank-0262": {
+  "conf": 0.7119,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 521.4,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0083,
+   "card_pin_atm": 0.0092,
+   "fees_rates_policies": 0.0369,
+   "transfer_payment_status": 0.7696,
+   "unexplained_money_movement": 0.176
+  }
+ },
+ "hobank-0263": {
+  "conf": 0.9106,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 565.5,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0039,
+   "card_pin_atm": 0.0042,
+   "fees_rates_policies": 0.0432,
+   "transfer_payment_status": 0.9285,
+   "unexplained_money_movement": 0.0203
+  }
+ },
+ "hobank-0264": {
+  "conf": 0.9844,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 658.9,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0013,
+   "card_pin_atm": 0.0017,
+   "fees_rates_policies": 0.0066,
+   "transfer_payment_status": 0.9875,
+   "unexplained_money_movement": 0.0029
+  }
+ },
+ "hobank-0265": {
+  "conf": 0.8236,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 869.9,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0054,
+   "card_pin_atm": 0.0074,
+   "fees_rates_policies": 0.0132,
+   "transfer_payment_status": 0.8588,
+   "unexplained_money_movement": 0.1151
+  }
+ },
+ "hobank-0266": {
+  "conf": 0.7,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 840.4,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0064,
+   "card_pin_atm": 0.0224,
+   "fees_rates_policies": 0.0498,
+   "transfer_payment_status": 0.1613,
+   "unexplained_money_movement": 0.76
+  }
+ },
+ "hobank-0267": {
+  "conf": 0.902,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 651.3,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0055,
+   "card_pin_atm": 0.0312,
+   "fees_rates_policies": 0.0119,
+   "transfer_payment_status": 0.0299,
+   "unexplained_money_movement": 0.9216
+  }
+ },
+ "hobank-0268": {
+  "conf": 0.3945,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 556.6,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0248,
+   "card_pin_atm": 0.3612,
+   "fees_rates_policies": 0.0236,
+   "transfer_payment_status": 0.0748,
+   "unexplained_money_movement": 0.5156
+  }
+ },
+ "hobank-0269": {
+  "conf": 0.7524,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 556.3,
+  "pred": "unexplained_money_movement",
+  "probs": {
+   "account_identity_admin": 0.0126,
+   "card_pin_atm": 0.049,
+   "fees_rates_policies": 0.0704,
+   "transfer_payment_status": 0.0661,
+   "unexplained_money_movement": 0.8019
+  }
+ },
+ "hobank-0270": {
+  "conf": 0.8952,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 591.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0089,
+   "card_pin_atm": 0.0095,
+   "fees_rates_policies": 0.9162,
+   "transfer_payment_status": 0.0186,
+   "unexplained_money_movement": 0.0469
+  }
+ },
+ "hobank-0271": {
+  "conf": 0.8865,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 556.1,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0073,
+   "card_pin_atm": 0.0089,
+   "fees_rates_policies": 0.9092,
+   "transfer_payment_status": 0.0182,
+   "unexplained_money_movement": 0.0564
+  }
+ },
+ "hobank-0272": {
+  "conf": 0.8884,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 557.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0096,
+   "card_pin_atm": 0.0107,
+   "fees_rates_policies": 0.9107,
+   "transfer_payment_status": 0.0196,
+   "unexplained_money_movement": 0.0494
+  }
+ },
+ "hobank-0273": {
+  "conf": 0.8746,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 544.8,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0125,
+   "card_pin_atm": 0.0123,
+   "fees_rates_policies": 0.8996,
+   "transfer_payment_status": 0.0253,
+   "unexplained_money_movement": 0.0503
+  }
+ },
+ "hobank-0274": {
+  "conf": 0.8627,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 567.8,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0137,
+   "card_pin_atm": 0.0136,
+   "fees_rates_policies": 0.8901,
+   "transfer_payment_status": 0.032,
+   "unexplained_money_movement": 0.0506
+  }
+ },
+ "hobank-0275": {
+  "conf": 0.8384,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 579.9,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0147,
+   "card_pin_atm": 0.0151,
+   "fees_rates_policies": 0.8708,
+   "transfer_payment_status": 0.0413,
+   "unexplained_money_movement": 0.0581
+  }
+ },
+ "hobank-0276": {
+  "conf": 0.8933,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 567.4,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0159,
+   "card_pin_atm": 0.0141,
+   "fees_rates_policies": 0.9146,
+   "transfer_payment_status": 0.0304,
+   "unexplained_money_movement": 0.025
+  }
+ },
+ "hobank-0277": {
+  "conf": 0.8872,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 561.6,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0093,
+   "card_pin_atm": 0.0095,
+   "fees_rates_policies": 0.9097,
+   "transfer_payment_status": 0.024,
+   "unexplained_money_movement": 0.0475
+  }
+ },
+ "hobank-0278": {
+  "conf": 0.7448,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 589.3,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0848,
+   "card_pin_atm": 0.7958,
+   "fees_rates_policies": 0.0573,
+   "transfer_payment_status": 0.0436,
+   "unexplained_money_movement": 0.0185
+  }
+ },
+ "hobank-0279": {
+  "conf": 0.7175,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 606.7,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0872,
+   "card_pin_atm": 0.774,
+   "fees_rates_policies": 0.0938,
+   "transfer_payment_status": 0.0292,
+   "unexplained_money_movement": 0.0157
+  }
+ },
+ "hobank-0280": {
+  "conf": 0.7391,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 602.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.1115,
+   "card_pin_atm": 0.7913,
+   "fees_rates_policies": 0.039,
+   "transfer_payment_status": 0.0405,
+   "unexplained_money_movement": 0.0177
+  }
+ },
+ "hobank-0281": {
+  "conf": 0.7947,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 572.8,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0585,
+   "card_pin_atm": 0.8357,
+   "fees_rates_policies": 0.0414,
+   "transfer_payment_status": 0.0451,
+   "unexplained_money_movement": 0.0192
+  }
+ },
+ "hobank-0282": {
+  "conf": 0.5158,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 546.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.007,
+   "card_pin_atm": 0.0153,
+   "fees_rates_policies": 0.6126,
+   "transfer_payment_status": 0.0244,
+   "unexplained_money_movement": 0.3407
+  }
+ },
+ "hobank-0283": {
+  "conf": 0.3663,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 518.8,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0083,
+   "card_pin_atm": 0.0655,
+   "fees_rates_policies": 0.4931,
+   "transfer_payment_status": 0.0538,
+   "unexplained_money_movement": 0.3793
+  }
+ },
+ "hobank-0284": {
+  "conf": 0.6942,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 523.6,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.005,
+   "card_pin_atm": 0.0149,
+   "fees_rates_policies": 0.7553,
+   "transfer_payment_status": 0.0236,
+   "unexplained_money_movement": 0.2011
+  }
+ },
+ "hobank-0285": {
+  "conf": 0.3476,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 544.2,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0079,
+   "card_pin_atm": 0.0594,
+   "fees_rates_policies": 0.4781,
+   "transfer_payment_status": 0.0587,
+   "unexplained_money_movement": 0.3959
+  }
+ },
+ "hobank-0286": {
+  "conf": 0.6438,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 551.6,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0295,
+   "card_pin_atm": 0.715,
+   "fees_rates_policies": 0.1504,
+   "transfer_payment_status": 0.0754,
+   "unexplained_money_movement": 0.0297
+  }
+ },
+ "hobank-0287": {
+  "conf": 0.5437,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 559.9,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0391,
+   "card_pin_atm": 0.6349,
+   "fees_rates_policies": 0.2467,
+   "transfer_payment_status": 0.0556,
+   "unexplained_money_movement": 0.0236
+  }
+ },
+ "hobank-0288": {
+  "conf": 0.7491,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 565.7,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.0721,
+   "card_pin_atm": 0.7993,
+   "fees_rates_policies": 0.0701,
+   "transfer_payment_status": 0.0382,
+   "unexplained_money_movement": 0.0203
+  }
+ },
+ "hobank-0289": {
+  "conf": 0.3515,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 536.2,
+  "pred": "card_pin_atm",
+  "probs": {
+   "account_identity_admin": 0.018,
+   "card_pin_atm": 0.4812,
+   "fees_rates_policies": 0.4259,
+   "transfer_payment_status": 0.0571,
+   "unexplained_money_movement": 0.0179
+  }
+ },
+ "hobank-0290": {
+  "conf": 0.4321,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 545.7,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0838,
+   "card_pin_atm": 0.129,
+   "fees_rates_policies": 0.5457,
+   "transfer_payment_status": 0.1751,
+   "unexplained_money_movement": 0.0664
+  }
+ },
+ "hobank-0291": {
+  "conf": 0.6949,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 551.2,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0266,
+   "card_pin_atm": 0.0602,
+   "fees_rates_policies": 0.0675,
+   "transfer_payment_status": 0.7559,
+   "unexplained_money_movement": 0.0898
+  }
+ },
+ "hobank-0292": {
+  "conf": 0.4132,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 561.5,
+  "pred": "transfer_payment_status",
+  "probs": {
+   "account_identity_admin": 0.0389,
+   "card_pin_atm": 0.1169,
+   "fees_rates_policies": 0.2007,
+   "transfer_payment_status": 0.5306,
+   "unexplained_money_movement": 0.1129
+  }
+ },
+ "hobank-0293": {
+  "conf": 0.2887,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 582.5,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0918,
+   "card_pin_atm": 0.1444,
+   "fees_rates_policies": 0.431,
+   "transfer_payment_status": 0.2578,
+   "unexplained_money_movement": 0.0751
+  }
+ },
+ "hobank-0294": {
+  "conf": 0.916,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 561.9,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9328,
+   "card_pin_atm": 0.0302,
+   "fees_rates_policies": 0.018,
+   "transfer_payment_status": 0.0108,
+   "unexplained_money_movement": 0.0082
+  }
+ },
+ "hobank-0295": {
+  "conf": 0.8901,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 572.6,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9121,
+   "card_pin_atm": 0.0312,
+   "fees_rates_policies": 0.0358,
+   "transfer_payment_status": 0.0117,
+   "unexplained_money_movement": 0.0093
+  }
+ },
+ "hobank-0296": {
+  "conf": 0.9217,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 560.4,
+  "pred": "account_identity_admin",
+  "probs": {
+   "account_identity_admin": 0.9373,
+   "card_pin_atm": 0.0249,
+   "fees_rates_policies": 0.021,
+   "transfer_payment_status": 0.0098,
+   "unexplained_money_movement": 0.007
+  }
+ },
+ "hobank-0297": {
+  "conf": 0.3143,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 587.5,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.4086,
+   "card_pin_atm": 0.0622,
+   "fees_rates_policies": 0.4514,
+   "transfer_payment_status": 0.0477,
+   "unexplained_money_movement": 0.0301
+  }
+ },
+ "hobank-0298": {
+  "conf": 0.6587,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 668.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0915,
+   "card_pin_atm": 0.0805,
+   "fees_rates_policies": 0.727,
+   "transfer_payment_status": 0.054,
+   "unexplained_money_movement": 0.047
+  }
+ },
+ "hobank-0299": {
+  "conf": 0.8597,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 735.4,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.04,
+   "card_pin_atm": 0.0198,
+   "fees_rates_policies": 0.8878,
+   "transfer_payment_status": 0.0286,
+   "unexplained_money_movement": 0.0238
+  }
+ },
+ "hobank-0300": {
+  "conf": 0.8589,
+  "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+  "latency_ms": 659.3,
+  "pred": "fees_rates_policies",
+  "probs": {
+   "account_identity_admin": 0.0347,
+   "card_pin_atm": 0.0225,
+   "fees_rates_policies": 0.8871,
+   "transfer_payment_status": 0.0308,
+   "unexplained_money_movement": 0.0249
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "offline": true,
+ "bedrock_calls": 0,
+ "dataset": "clinc",
+ "n_dev": 40,
+ "n_heldout": 300,
+ "gold": {
+  "checked": 340,
+  "failed": []
+ },
+ "sample_request_model_ids": {
+  "luna": "global.openai.gpt-6-luna",
+  "opus": "us.anthropic.claude-opus-5-5",
+  "sonnet": "global.anthropic.claude-sonnet-5-5"
+ },
+ "sample_request_shapes": {
+  "luna": [
+   {
+    "maxTokens": 1500
+   },
+   {
+    "reasoning": {
+     "effort": "none"
+    }
+   }
+  ],
+  "opus": [
+   {
+    "maxTokens": 4000
+   },
+   {
+    "output_config": {
+     "effort": "medium"
+    }
+   }
+  ],
+  "sonnet": [
+   {
+    "maxTokens": 4000
+   },
+   {
+    "output_config": {
+     "effort": "medium"
+    }
+   }
+  ]
+ },
+ "system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+ "estimate_total": {
+  "low": {
+   "luna_opus_routed": 3.2958844775299228,
+   "with_sonnet": 4.550441245459505
+  },
+  "expected": {
+   "luna_opus_routed": 5.716240887930205,
+   "with_sonnet": 7.148097655859788
+  },
+  "high": {
+   "luna_opus_routed": 10.981083298330486,
+   "with_sonnet": 12.804260066260069
+  },
+  "worst": {
+   "luna_opus_routed": 66.77419184753468,
+   "with_sonnet": 81.85544861546427
+  }
+ },
+ "ledger_spent_usd": 253.54088050999857
+}

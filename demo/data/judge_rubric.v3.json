@@ -1,0 +1,102 @@
+{
+ "_label": "FROZEN router v3 judge rubric, written before any judge score. Do not edit.",
+ "rubric": {
+  "pointwise_questions": {
+   "correctness": {
+    "type": "score",
+    "instructions": "Is the assistant's final answer correct for the task?",
+    "criteria": [
+     "wrong",
+     "mostly wrong",
+     "partly correct",
+     "mostly correct",
+     "fully correct"
+    ]
+   },
+   "completeness": {
+    "type": "score",
+    "instructions": "Does the answer address every part of the task, including all requested items and constraints?",
+    "criteria": [
+     "addresses almost nothing",
+     "misses most parts",
+     "misses some parts",
+     "misses a minor detail",
+     "addresses every part"
+    ]
+   },
+   "relevancy": {
+    "type": "score",
+    "instructions": "Is the answer on-topic and responsive to exactly what the task asked?",
+    "criteria": [
+     "off-topic",
+     "mostly off-topic",
+     "partly relevant",
+     "mostly relevant",
+     "fully relevant"
+    ]
+   },
+   "recall": {
+    "type": "score",
+    "instructions": "Does the answer contain the key information or facts the task needs?",
+    "criteria": [
+     "none of the key information",
+     "little of it",
+     "about half of it",
+     "most of it",
+     "all of it"
+    ]
+   },
+   "hallucination": {
+    "type": "score",
+    "instructions": "How free is the answer of invented, unsupported or false claims?",
+    "criteria": [
+     "mostly invented or false",
+     "several unsupported claims",
+     "some unsupported claims",
+     "one minor unsupported claim",
+     "no unsupported or false claims"
+    ]
+   }
+  },
+  "pairwise_questions": {
+   "pairwise": {
+    "type": "choice",
+    "instructions": "Compare the two answers to the same task. Which answer is better (more correct and complete, without invented claims), and by how much?",
+    "criteria": {
+     "first_much_better": "The first answer is clearly better: it is correct where the second is wrong, or far more complete.",
+     "first_better": "The first answer is somewhat better.",
+     "tie": "Both answers are about equally good, or equally bad.",
+     "second_better": "The second answer is somewhat better.",
+     "second_much_better": "The second answer is clearly better: it is correct where the first is wrong, or far more complete."
+    }
+   }
+  },
+  "state_format": {
+   "pointwise": "TASK:\n<prompt>\n\nASSISTANT ANSWER:\n<answer>",
+   "pairwise": "TASK:\n<prompt>\n\nFIRST ANSWER:\n<a>\n\nSECOND ANSWER:\n<b>",
+   "prompt_cut_chars": [
+    2500,
+    3500
+   ],
+   "answer_cut_chars": [
+    1000,
+    2500
+   ],
+   "pair_order": "first/second swapped when sha256(item_id|pair) is odd (position-bias control)",
+   "gold_shown": false
+  },
+  "pairs": [
+   [
+    "luna",
+    "opus"
+   ],
+   [
+    "luna",
+    "sonnet"
+   ]
+  ],
+  "score_readout": "expected level index 0..4 (Decider score answer), normalised to 0..1 by /4",
+  "judge_model": "StrandsAgents/strands-decider-2B (local, Luca's Mac, MPS), endpoint /v1/systemone"
+ },
+ "rubric_sha256": "a1587573e2ee26b091ecb0d2c29f931f3770eb668a96231425dc3a34610ce8c3"
+}

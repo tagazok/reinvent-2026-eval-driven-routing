@@ -1,0 +1,482 @@
+{
+ "dbank-0001": {
+  "conf": 0.7399,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 345.6,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.1019,
+   "charge_or_fraud_dispute": 0.023,
+   "general_info_query": 0.0702,
+   "transaction_status_issue": 0.805
+  }
+ },
+ "dbank-0002": {
+  "conf": 0.8778,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 399.0,
+  "pred": "account_action_request",
+  "probs": {
+   "account_action_request": 0.9084,
+   "charge_or_fraud_dispute": 0.0113,
+   "general_info_query": 0.0448,
+   "transaction_status_issue": 0.0356
+  }
+ },
+ "dbank-0003": {
+  "conf": 0.6901,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 380.7,
+  "pred": "account_action_request",
+  "probs": {
+   "account_action_request": 0.7676,
+   "charge_or_fraud_dispute": 0.0067,
+   "general_info_query": 0.2103,
+   "transaction_status_issue": 0.0154
+  }
+ },
+ "dbank-0004": {
+  "conf": 0.8417,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 388.3,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.0369,
+   "charge_or_fraud_dispute": 0.0532,
+   "general_info_query": 0.8813,
+   "transaction_status_issue": 0.0286
+  }
+ },
+ "dbank-0005": {
+  "conf": 0.7971,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 428.7,
+  "pred": "charge_or_fraud_dispute",
+  "probs": {
+   "account_action_request": 0.0107,
+   "charge_or_fraud_dispute": 0.8478,
+   "general_info_query": 0.0766,
+   "transaction_status_issue": 0.0648
+  }
+ },
+ "dbank-0006": {
+  "conf": 0.8198,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 427.9,
+  "pred": "charge_or_fraud_dispute",
+  "probs": {
+   "account_action_request": 0.0093,
+   "charge_or_fraud_dispute": 0.8648,
+   "general_info_query": 0.0534,
+   "transaction_status_issue": 0.0725
+  }
+ },
+ "dbank-0007": {
+  "conf": 0.8666,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 445.8,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0331,
+   "charge_or_fraud_dispute": 0.0254,
+   "general_info_query": 0.0416,
+   "transaction_status_issue": 0.9
+  }
+ },
+ "dbank-0008": {
+  "conf": 0.9304,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 436.4,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0154,
+   "charge_or_fraud_dispute": 0.0156,
+   "general_info_query": 0.0212,
+   "transaction_status_issue": 0.9478
+  }
+ },
+ "dbank-0009": {
+  "conf": 0.284,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 430.0,
+  "pred": "charge_or_fraud_dispute",
+  "probs": {
+   "account_action_request": 0.0245,
+   "charge_or_fraud_dispute": 0.463,
+   "general_info_query": 0.4161,
+   "transaction_status_issue": 0.0964
+  }
+ },
+ "dbank-0010": {
+  "conf": 0.6072,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 453.3,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.0738,
+   "charge_or_fraud_dispute": 0.0269,
+   "general_info_query": 0.7054,
+   "transaction_status_issue": 0.1939
+  }
+ },
+ "dbank-0011": {
+  "conf": 0.4919,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 429.3,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0313,
+   "charge_or_fraud_dispute": 0.253,
+   "general_info_query": 0.0968,
+   "transaction_status_issue": 0.6189
+  }
+ },
+ "dbank-0012": {
+  "conf": 0.8573,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 471.1,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0213,
+   "charge_or_fraud_dispute": 0.0575,
+   "general_info_query": 0.0283,
+   "transaction_status_issue": 0.8929
+  }
+ },
+ "dbank-0013": {
+  "conf": 0.8784,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 442.2,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0311,
+   "charge_or_fraud_dispute": 0.0239,
+   "general_info_query": 0.0363,
+   "transaction_status_issue": 0.9088
+  }
+ },
+ "dbank-0014": {
+  "conf": 0.7579,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 440.4,
+  "pred": "charge_or_fraud_dispute",
+  "probs": {
+   "account_action_request": 0.0127,
+   "charge_or_fraud_dispute": 0.8184,
+   "general_info_query": 0.0136,
+   "transaction_status_issue": 0.1553
+  }
+ },
+ "dbank-0015": {
+  "conf": 0.6694,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 433.7,
+  "pred": "charge_or_fraud_dispute",
+  "probs": {
+   "account_action_request": 0.0468,
+   "charge_or_fraud_dispute": 0.752,
+   "general_info_query": 0.0732,
+   "transaction_status_issue": 0.1279
+  }
+ },
+ "dbank-0016": {
+  "conf": 0.7701,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 442.4,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.1454,
+   "charge_or_fraud_dispute": 0.0125,
+   "general_info_query": 0.8276,
+   "transaction_status_issue": 0.0145
+  }
+ },
+ "dbank-0017": {
+  "conf": 0.4721,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 433.6,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.0295,
+   "charge_or_fraud_dispute": 0.0308,
+   "general_info_query": 0.6041,
+   "transaction_status_issue": 0.3357
+  }
+ },
+ "dbank-0018": {
+  "conf": 0.904,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 437.0,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0207,
+   "charge_or_fraud_dispute": 0.0217,
+   "general_info_query": 0.0295,
+   "transaction_status_issue": 0.928
+  }
+ },
+ "dbank-0019": {
+  "conf": 0.8934,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 436.4,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0209,
+   "charge_or_fraud_dispute": 0.0234,
+   "general_info_query": 0.0357,
+   "transaction_status_issue": 0.9201
+  }
+ },
+ "dbank-0020": {
+  "conf": 0.8209,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 461.0,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0359,
+   "charge_or_fraud_dispute": 0.0673,
+   "general_info_query": 0.0311,
+   "transaction_status_issue": 0.8657
+  }
+ },
+ "dbank-0021": {
+  "conf": 0.7671,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 448.7,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0218,
+   "charge_or_fraud_dispute": 0.1206,
+   "general_info_query": 0.0323,
+   "transaction_status_issue": 0.8253
+  }
+ },
+ "dbank-0022": {
+  "conf": 0.6997,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 452.2,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0335,
+   "charge_or_fraud_dispute": 0.158,
+   "general_info_query": 0.0338,
+   "transaction_status_issue": 0.7748
+  }
+ },
+ "dbank-0023": {
+  "conf": 0.9349,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 450.1,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0139,
+   "charge_or_fraud_dispute": 0.0145,
+   "general_info_query": 0.0204,
+   "transaction_status_issue": 0.9512
+  }
+ },
+ "dbank-0024": {
+  "conf": 0.8534,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 439.5,
+  "pred": "account_action_request",
+  "probs": {
+   "account_action_request": 0.89,
+   "charge_or_fraud_dispute": 0.0167,
+   "general_info_query": 0.0475,
+   "transaction_status_issue": 0.0458
+  }
+ },
+ "dbank-0025": {
+  "conf": 0.6224,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 438.4,
+  "pred": "account_action_request",
+  "probs": {
+   "account_action_request": 0.7168,
+   "charge_or_fraud_dispute": 0.0207,
+   "general_info_query": 0.1739,
+   "transaction_status_issue": 0.0887
+  }
+ },
+ "dbank-0026": {
+  "conf": 0.6321,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 401.4,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.0616,
+   "charge_or_fraud_dispute": 0.1595,
+   "general_info_query": 0.7241,
+   "transaction_status_issue": 0.0548
+  }
+ },
+ "dbank-0027": {
+  "conf": 0.4382,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 382.5,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.0647,
+   "charge_or_fraud_dispute": 0.1342,
+   "general_info_query": 0.5787,
+   "transaction_status_issue": 0.2224
+  }
+ },
+ "dbank-0028": {
+  "conf": 0.7566,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 418.0,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0228,
+   "charge_or_fraud_dispute": 0.0171,
+   "general_info_query": 0.1427,
+   "transaction_status_issue": 0.8174
+  }
+ },
+ "dbank-0029": {
+  "conf": 0.7107,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 477.2,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0158,
+   "charge_or_fraud_dispute": 0.1862,
+   "general_info_query": 0.015,
+   "transaction_status_issue": 0.783
+  }
+ },
+ "dbank-0030": {
+  "conf": 0.2949,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 476.5,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.1903,
+   "charge_or_fraud_dispute": 0.0206,
+   "general_info_query": 0.3179,
+   "transaction_status_issue": 0.4712
+  }
+ },
+ "dbank-0031": {
+  "conf": 0.2544,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 477.1,
+  "pred": "account_action_request",
+  "probs": {
+   "account_action_request": 0.4408,
+   "charge_or_fraud_dispute": 0.0261,
+   "general_info_query": 0.344,
+   "transaction_status_issue": 0.1892
+  }
+ },
+ "dbank-0032": {
+  "conf": 0.466,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 494.6,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.2877,
+   "charge_or_fraud_dispute": 0.0295,
+   "general_info_query": 0.5995,
+   "transaction_status_issue": 0.0833
+  }
+ },
+ "dbank-0033": {
+  "conf": 0.4962,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 493.4,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.0366,
+   "charge_or_fraud_dispute": 0.3247,
+   "general_info_query": 0.6221,
+   "transaction_status_issue": 0.0166
+  }
+ },
+ "dbank-0034": {
+  "conf": 0.691,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 550.0,
+  "pred": "charge_or_fraud_dispute",
+  "probs": {
+   "account_action_request": 0.0108,
+   "charge_or_fraud_dispute": 0.7682,
+   "general_info_query": 0.0509,
+   "transaction_status_issue": 0.1701
+  }
+ },
+ "dbank-0035": {
+  "conf": 0.8259,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 501.0,
+  "pred": "transaction_status_issue",
+  "probs": {
+   "account_action_request": 0.0298,
+   "charge_or_fraud_dispute": 0.0779,
+   "general_info_query": 0.0229,
+   "transaction_status_issue": 0.8694
+  }
+ },
+ "dbank-0036": {
+  "conf": 0.5599,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 445.5,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.0323,
+   "charge_or_fraud_dispute": 0.2688,
+   "general_info_query": 0.67,
+   "transaction_status_issue": 0.029
+  }
+ },
+ "dbank-0037": {
+  "conf": 0.3262,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 427.7,
+  "pred": "account_action_request",
+  "probs": {
+   "account_action_request": 0.4947,
+   "charge_or_fraud_dispute": 0.0117,
+   "general_info_query": 0.44,
+   "transaction_status_issue": 0.0536
+  }
+ },
+ "dbank-0038": {
+  "conf": 0.5528,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 404.7,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.2848,
+   "charge_or_fraud_dispute": 0.023,
+   "general_info_query": 0.6646,
+   "transaction_status_issue": 0.0277
+  }
+ },
+ "dbank-0039": {
+  "conf": 0.6273,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 424.4,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.2145,
+   "charge_or_fraud_dispute": 0.0292,
+   "general_info_query": 0.7205,
+   "transaction_status_issue": 0.0358
+  }
+ },
+ "dbank-0040": {
+  "conf": 0.3204,
+  "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+  "latency_ms": 399.9,
+  "pred": "general_info_query",
+  "probs": {
+   "account_action_request": 0.3918,
+   "charge_or_fraud_dispute": 0.0496,
+   "general_info_query": 0.4903,
+   "transaction_status_issue": 0.0684
+  }
+ }
+}

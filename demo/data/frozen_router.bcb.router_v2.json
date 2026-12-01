@@ -1,0 +1,179 @@
+{
+ "_label": "FROZEN BigCodeBench (instruct, v0.1.4) router v2 (criteria v3 round 1, 150-item dev tier map) before any held-out decision or routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T18:24:08+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 6000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 6000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "bcb_v2:criteria_v3_r1+dev150_tier_map(margin max(1,floor(0.05n))):luna6none/opus55medium",
+  "criteria_round": 1,
+  "decider": {
+   "criteria": {
+    "dataframe_plot_report": "Tasks that build, transform, or summarise pandas DataFrames, often with random or simulated data, and draw matplotlib or seaborn charts, returning a DataFrame and/or Axes. e.g. 'generate random sales data and plot it', 'draw a heatmap from a DataFrame'.",
+    "filesystem_process_ops": "Tasks that act on the local machine: listing, moving, zipping, or reading/writing files in directories, log, JSON, CSV or config files, sys.path edits, running subprocesses or scripts. No web access. e.g. 'count keys in JSON files in a folder', 'run all .bat files'.",
+    "stats_ml_numeric": "Numeric or scientific tasks using numpy, scipy, sklearn or Keras: statistical tests, PCA, clustering, regression, curve fitting, FFT, normalization, neural-network training, image processing, base conversion. e.g. 'run k-means on a DataFrame', 'fit an exponential decay'.",
+    "text_string_processing": "Tasks centred on strings or text: word or pattern counting, regex extraction, sentence splitting, stopwords, adjacent letters, hashing or encoding of strings. Input is mainly text, not a DataFrame. e.g. 'count words starting with $', 'count adjacent letter pairs'.",
+    "web_network_email": "Tasks that talk to the outside world over a network: HTTP requests, URLs, APIs, web scraping, HTML tables, sockets, SMTP or SendGrid email. Excludes purely local file work. e.g. 'scrape a table from a URL', 'send a file list by email'."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "criteria_file": "criteria.bcb.v3.r1.json",
+   "criteria_sha256": "ac2f6298aecad76e390790449485fa536cf8e4e881992c6bd2ab961b73f2b3a4",
+   "dataset": "bcb",
+   "dev_decisions_sha256": "9a93e39fcaa8e40dee62f4b8dd3c4d9eab2f1fbed830f019928d0f0b7f6d91bf",
+   "dev_file_sha256": "d844a5c0443784cdd7784f5851fb369fe2efa7396a3e4d3f39e2780036340558",
+   "dev_records_sha256": {
+    "luna": "5e99730b48c7259413fb5fc8a76e8af3e092c8088391a58145822748b273499e",
+    "opus": "293ec8475482d365284f2dd4a69431616544c7b957300f2e6aac1403998e3cfb"
+   },
+   "dev_set": "dev150_bcb",
+   "heldout_used": false,
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "pre_registration": "ROUTER-V2.md"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "dataframe_plot_report": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 25,
+     "dev_n": 42,
+     "dev_opus_pass": 41
+    },
+    "margin": 2,
+    "policy": "always_large",
+    "reason": "Opus 41 vs Luna 25 of 42; margin 2 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "filesystem_process_ops": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 17,
+     "dev_n": 35,
+     "dev_opus_pass": 32
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 32 vs Luna 17 of 35; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "stats_ml_numeric": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 16,
+     "dev_n": 32,
+     "dev_opus_pass": 27
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 27 vs Luna 16 of 32; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "text_string_processing": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 13,
+     "dev_n": 24,
+     "dev_opus_pass": 24
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 24 vs Luna 13 of 24; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "web_network_email": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 5,
+     "dev_n": 14,
+     "dev_opus_pass": 13
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 13 vs Luna 5 of 14; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "226fe73228d5573a7f4bd5505953998d40224999e8d624c223221537a3ab112d"
+}

@@ -1,0 +1,762 @@
+{
+ "dbbh-0001": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0029435999999999998,
+  "has_reasoning_block": true,
+  "in": 199,
+  "latency_ms": 1613.2,
+  "out": 94,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "False"
+  },
+  "server_latency_ms": 1536,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "boolean_expressions",
+  "t_start": 1794838957.821289,
+  "text": "In Python, `not` binds more tightly than `and`, so the expression is evaluated as `(not True) and True`.\n\n1. `not True` \u2192 `False`\n2. `False and True` \u2192 `False`\n\nFinal answer: False"
+ },
+ "dbbh-0002": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.002816,
+  "has_reasoning_block": true,
+  "in": 195,
+  "latency_ms": 1938.8,
+  "out": 89,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "True"
+  },
+  "server_latency_ms": 1851,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "boolean_expressions",
+  "t_start": 1794838957.8223495,
+  "text": "`not` binds tighter than `or`, so evaluate `not False` first:\n\n- `not False` = True\n- `False or True or True or True` = True\n\nFinal answer: True"
+ },
+ "dbbh-0003": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008822,
+  "has_reasoning_block": true,
+  "in": 1000,
+  "latency_ms": 3223.4,
+  "out": 201,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 3145,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "causal_judgement",
+  "t_start": 1794838957.8234608,
+  "text": "**No.** Most people would say Benni did not cause the drying. He acted innocently, using the fertilizer he had always used, because Alex never passed on Tom's rule. People tend to blame the person who broke the norm, which here is Alex for forgetting to tell Benni, rather than the person who acted without knowing.\n\nFinal answer: No"
+ },
+ "dbbh-0004": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0037004,
+  "has_reasoning_block": true,
+  "in": 311,
+  "latency_ms": 1855.1,
+  "out": 106,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 1782,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "date_understanding",
+  "t_start": 1794838957.8244314,
+  "text": "Tomorrow is 07/29/2002, so today is **07/28/2002**. One week (7 days) later is **08/04/2002**.\n\nFinal answer: (D)"
+ },
+ "dbbh-0005": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056496,
+  "has_reasoning_block": true,
+  "in": 344,
+  "latency_ms": 2684.7,
+  "out": 188,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 2610,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "date_understanding",
+  "t_start": 1794838957.825704,
+  "text": "Jane's second day was Dec 2, 2016, so she started on **Dec 1, 2016**.\n\nHer 3-year anniversary, which is today, is **12/01/2019**.\n\nTen days before Dec 1 is **Nov 21, 2019**, which is option (A).\n\nFinal answer: (A)"
+ },
+ "dbbh-0006": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004158,
+  "has_reasoning_block": true,
+  "in": 310,
+  "latency_ms": 1936.7,
+  "out": 127,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 1858,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "disambiguation_qa",
+  "t_start": 1794838959.4347742,
+  "text": "The cook is the one doing the teaching, so the reason \"she likes to teach others\" explains the cook's behavior. \"She\" therefore refers to the cook. Reading it as the assistant would make no sense, because the assistant's liking for teaching would not explain why the cook teaches.\n\nFinal answer: (A)"
+ },
+ "dbbh-0007": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008016800000000001,
+  "has_reasoning_block": true,
+  "in": 297,
+  "latency_ms": 3720.7,
+  "out": 305,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(C)"
+  },
+  "server_latency_ms": 3646,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "disambiguation_qa",
+  "t_start": 1794838959.679783,
+  "text": "**Explanation:** The pronoun \"their\" could grammatically refer to either the manager or the employee, and the context doesn't settle it.\n\n- **Employee's car:** The manager may be reminding the employee not to leave their own car behind.\n- **Manager's car:** The manager may be asking the employee not to forget the manager's car, for example to drive it back or pick it up.\n\nBoth readings are plausible, so the antecedent is ambiguous.\n\nFinal answer: (C)"
+ },
+ "dbbh-0008": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0168388,
+  "has_reasoning_block": true,
+  "in": 287,
+  "latency_ms": 7460.6,
+  "out": 708,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "] } }"
+  },
+  "server_latency_ms": 7380,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "dyck_languages",
+  "t_start": 1794838959.7716029,
+  "text": "Reading left to right, I push each opening bracket onto a stack and pop it when its matching closer appears:\n\n- `{` stays open. `( ( ) )` and `< >` open and close fully.\n- `{ ( [ [ { } ] [ ( ) ] ] ) }` is a complete inner group.\n- `{` after `( ( ) )` stays open.\n- `[` opens, followed by `{ { { ( < [ ] > ) } { < > } } }`. That group closes the innermost `{` and two more `{`, but leaves one `{` open.\n\nThe unclosed brackets, innermost first, are: `{` (inside `[`), then `[`, then `{`, then the outermost `{`.\n\nWait, I need to recount that last group carefully:\n- After `[`, three `{` open.\n- `( < [ ] > )` is self-contained. The first `}` closes the third `{`.\n- `{ < > }` is self-contained. The next `}` closes the second `{`, and the final `}` closes the first `{`.\n\nSo everything inside the `[` is closed. The stack holds `{ { [`, which closes as `] } }`.\n\nFinal answer: ] } }"
+ },
+ "dbbh-0009": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0120692,
+  "has_reasoning_block": true,
+  "in": 258,
+  "latency_ms": 5003.6,
+  "out": 497,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": ") }"
+  },
+  "server_latency_ms": 4928,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "dyck_languages",
+  "t_start": 1794838960.5106325,
+  "text": "Track the open brackets with a stack, pushing each opener and popping when its matching closer appears:\n\n1. Opening `{ ( [ { ( < [ {` gives the stack `{ ( [ { ( < [ {`.\n2. `( )` opens and closes a pair, so the stack is unchanged.\n3. `{ }` opens and closes a pair, so the stack is unchanged.\n4. `}` closes `{`, leaving `{ ( [ { ( < [`.\n5. `]` closes `[`, leaving `{ ( [ { ( <`.\n6. `>` closes `<`, leaving `{ ( [ { (`.\n7. `)` closes `(`, leaving `{ ( [ {`.\n8. `< >` opens and closes a pair, so the stack is unchanged.\n9. `}` closes `{`, leaving `{ ( [`.\n10. `]` closes `[`, leaving `{ (`.\n\nThe two remaining openers `{ (` must be closed in reverse order: `) }`.\n\nCompleted sequence: { ( [ { ( < [ { ( ) { } } ] > ) < > } ] ) }\n\nFinal answer: ) }"
+ },
+ "dbbh-0010": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0093104,
+  "has_reasoning_block": true,
+  "in": 361,
+  "latency_ms": 3851.0,
+  "out": 351,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "invalid"
+  },
+  "server_latency_ms": 3777,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "formal_fallacies",
+  "t_start": 1794838961.047374,
+  "text": "**The argument is invalid.**\n\nLet E = expert of BSC Young Boys, B = ex-fan of Real Betis, F = friend of FC Dynamo Kyiv.\n\n- Premise 1: If E, then not B.\n- Premise 2: If F, then not E.\n- Conclusion: If F, then not B.\n\nThe premises only say that friends are not experts, and that experts are not ex-fans. They say nothing about non-experts, so a friend, who is a non-expert, may still be an ex-fan.\n\nCounterexample: suppose someone is a friend of Dynamo Kyiv, not an expert of Young Boys, and an ex-fan of Betis. Both premises hold, but the conclusion fails.\n\nFinal answer: invalid"
+ },
+ "dbbh-0011": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.009068399999999999,
+  "has_reasoning_block": true,
+  "in": 396,
+  "latency_ms": 4182.6,
+  "out": 333,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "valid"
+  },
+  "server_latency_ms": 4099,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "formal_fallacies",
+  "t_start": 1794838961.3717718,
+  "text": "The argument is **valid**.\n\n1. Every stepbrother of Mathew is an ancestor of Derrick (Premise 1).\n2. Every stepbrother of Mathew is an ancestor of Jose (Premise 3).\n3. So every stepbrother of Mathew is an ancestor of both Derrick and Jose.\n4. Premise 2 says there is some ancestor of Martin, call them x, who is not an ancestor of Derrick or not an ancestor of Jose.\n5. Then x fails at least one of the conditions every stepbrother of Mathew must meet, so x is not a stepbrother of Mathew.\n6. Therefore x is an ancestor of Martin and not a stepbrother of Mathew, which is exactly the conclusion.\n\nFinal answer: valid"
+ },
+ "dbbh-0012": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0035596000000000004,
+  "has_reasoning_block": true,
+  "in": 324,
+  "latency_ms": 2281.7,
+  "out": 97,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(J)"
+  },
+  "server_latency_ms": 2194,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "geometric_shapes",
+  "t_start": 1794838963.4031897,
+  "text": "The path visits three distinct points and returns to the start: (62,77) \u2192 (17,31) \u2192 (96,39) \u2192 (62,77). Three vertices joined by three line segments form a closed triangle.\n\nFinal answer: (J)"
+ },
+ "dbbh-0013": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007722,
+  "has_reasoning_block": true,
+  "in": 340,
+  "latency_ms": 3823.3,
+  "out": 283,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(I)"
+  },
+  "server_latency_ms": 3745,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "geometric_shapes",
+  "t_start": 1794838964.8987386,
+  "text": "The path traces a **sector** (a pie slice):\n\n1. **M 41.00,45.00** starts at a point that serves as the circle's center.\n2. **L 23.18,47.54** draws a straight line to a point 18 units from that center (\u221a(17.82\u00b2 + 2.54\u00b2) \u2248 18), so this line is a radius.\n3. **A 18.00,18.00 \u2026 58.28,39.97** draws an arc of radius 18 to another point on the same circle.\n4. **L 41.00,45.00** draws a straight line back to the center, which is the second radius.\n\nTwo radii joined by an arc form a sector.\n\nFinal answer: (I)"
+ },
+ "dbbh-0014": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0037576000000000003,
+  "has_reasoning_block": true,
+  "in": 234,
+  "latency_ms": 1834.3,
+  "out": 124,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 1752,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "hyperbaton",
+  "t_start": 1794838965.5145538,
+  "text": "Standard English adjective order is opinion, size, age, shape, color, origin, material, purpose. Here \"square\" is shape, \"red\" is color, and \"silver\" is material, so the correct order is \"square red silver chair.\"\n\nFinal answer: (B)"
+ },
+ "dbbh-0015": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0049632,
+  "has_reasoning_block": true,
+  "in": 258,
+  "latency_ms": 2130.5,
+  "out": 174,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 2056,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "hyperbaton",
+  "t_start": 1794838965.5649483,
+  "text": "Standard English adjective order is **opinion \u2192 size \u2192 age \u2192 shape \u2192 color \u2192 material**.\n\nOption (B) follows it: ridiculous (opinion), big (size), ancient (age), rectangular (shape), green (color), silver (material).\n\nOption (A) breaks it, for example by putting shape and material before opinion and size.\n\nFinal answer: (B)"
+ },
+ "dbbh-0016": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0054428,
+  "has_reasoning_block": true,
+  "in": 362,
+  "latency_ms": 2325.0,
+  "out": 175,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 2240,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_five_objects",
+  "t_start": 1794838965.7211816,
+  "text": "Eve is 5th and Mya is 3rd, which leaves positions 1, 2 and 4 for Amy, Rob and Mel.\n\nSince Amy finished above Rob and Rob finished above Mel, the only possible order is Amy 1st, Rob 2nd and Mel 4th.\n\nSo Rob finished second.\n\nFinal answer: (E)"
+ },
+ "dbbh-0017": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0045408,
+  "has_reasoning_block": true,
+  "in": 402,
+  "latency_ms": 2072.3,
+  "out": 126,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 1995,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_five_objects",
+  "t_start": 1794838967.2325125,
+  "text": "The station wagon is stated to be the oldest. The other clues give the order motorcycle, then sedan, then limousine, then truck. So the full order from oldest to newest is: station wagon, motorcycle, sedan, limousine, truck.\n\nFinal answer: (D)"
+ },
+ "dbbh-0018": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008734,
+  "has_reasoning_block": true,
+  "in": 415,
+  "latency_ms": 3238.7,
+  "out": 314,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(E)"
+  },
+  "server_latency_ms": 3165,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_seven_objects",
+  "t_start": 1794838967.3511643,
+  "text": "**Working out the order:**\n\n- Ada finished second-to-last, so Ada is 6th.\n- Ada finished above Mya, so Mya must be 7th (last).\n- Mel is 3rd and Rob is 4th.\n- Positions 1, 2 and 5 remain for Joe, Eli and Eve. Joe is above Eli, and Eli is above Eve. So Joe is 1st, Eli is 2nd and Eve is 5th.\n\n**Final order:** Joe, Eli, Mel, Rob, Eve, Ada, Mya\n\nMya finished last, so the answer is (E).\n\nFinal answer: (E)"
+ },
+ "dbbh-0019": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.009319200000000001,
+  "has_reasoning_block": true,
+  "in": 463,
+  "latency_ms": 3191.6,
+  "out": 331,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 3116,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_seven_objects",
+  "t_start": 1794838967.6958373,
+  "text": "Number the positions 1 to 7 from left to right.\n\n1. The hawk is second from the right, so it is in position 6.\n2. The falcon is third from the right, so it is in position 5.\n3. The hummingbird is second from the left, so it is in position 2.\n4. The cardinal must be to the right of the falcon. Only position 7 is free there, so the cardinal is in position 7.\n5. Positions 1, 3 and 4 remain. The robin is left of the raven, and the raven is left of the crow. So the robin is in 1, the raven in 3 and the crow in 4.\n\nThe order is: robin, hummingbird, raven, crow, falcon, hawk, cardinal.\n\nThe raven is third from the left.\n\nFinal answer: (B)"
+ },
+ "dbbh-0020": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0034671999999999997,
+  "has_reasoning_block": true,
+  "in": 333,
+  "latency_ms": 1629.5,
+  "out": 91,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 1559,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_three_objects",
+  "t_start": 1794838968.0463927,
+  "text": "The orange book is second from the left, and the red book is to its left, so the red book is leftmost. That leaves the rightmost position for the blue book.\n\nOrder: Red, Orange, Blue.\n\nFinal answer: (B)"
+ },
+ "dbbh-0021": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0036431999999999997,
+  "has_reasoning_block": true,
+  "in": 348,
+  "latency_ms": 1679.7,
+  "out": 96,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 1602,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "logical_deduction_three_objects",
+  "t_start": 1794838968.722338,
+  "text": "Mangoes are the cheapest and cantaloupes are the second-most expensive (the middle price). That leaves watermelons as the most expensive.\n\nFinal answer: (B)"
+ },
+ "dbbh-0022": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004435199999999999,
+  "has_reasoning_block": true,
+  "in": 278,
+  "latency_ms": 2207.7,
+  "out": 146,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 2133,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "movie_recommendation",
+  "t_start": 1794838969.3050761,
+  "text": "The listed films (The Fugitive, Interview with the Vampire, The Mask, The Lion King) are all popular, acclaimed mainstream hits from 1993\u20131994. **Babe** (1995) is a widely loved, Oscar-nominated family film from the same era, which makes it the closest match. The other options are lesser-known later releases.\n\nFinal answer: (A)"
+ },
+ "dbbh-0023": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0043912,
+  "has_reasoning_block": true,
+  "in": 213,
+  "latency_ms": 2186.2,
+  "out": 157,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "88"
+  },
+  "server_latency_ms": 2114,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "multistep_arithmetic_two",
+  "t_start": 1794838969.6761508,
+  "text": "1. First part: 0 \u00d7 8 \u2212 (\u22129 \u00d7 6) = 0 \u2212 (\u221254) = 54\n2. Second part: (\u22123 \u00d7 \u22129 \u00d7 \u22121) \u2212 7 = \u221227 \u2212 7 = \u221234\n3. Combine: 54 \u2212 (\u221234) = 88\n\nFinal answer: 88"
+ },
+ "dbbh-0024": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0047256,
+  "has_reasoning_block": true,
+  "in": 214,
+  "latency_ms": 2229.1,
+  "out": 172,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "-262"
+  },
+  "server_latency_ms": 2153,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "multistep_arithmetic_two",
+  "t_start": 1794838970.402331,
+  "text": "**Step 1: First group**\n-3 - 9 - 3 - 1 = -16\n\n**Step 2: Second group**\n- -4 \u00d7 -9 = 36\n- 36 \u00d7 -7 = -252\n- -252 - (-6) = -252 + 6 = -246\n\n**Step 3: Add the groups**\n-16 + (-246) = -262\n\nFinal answer: -262"
+ },
+ "dbbh-0025": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0036916,
+  "has_reasoning_block": true,
+  "in": 244,
+  "latency_ms": 2044.0,
+  "out": 119,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "Yes"
+  },
+  "server_latency_ms": 1970,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "navigate",
+  "t_start": 1794838970.5900896,
+  "text": "Take 3 steps forward, turn around, then take 3 steps back. That puts you at the starting point. Turning right changes only which way you face, not where you stand.\n\nFinal answer: Yes"
+ },
+ "dbbh-0026": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0035948,
+  "has_reasoning_block": true,
+  "in": 252,
+  "latency_ms": 2142.4,
+  "out": 113,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 2069,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "navigate",
+  "t_start": 1794838970.8876882,
+  "text": "Walking forward 8 + 9 = 17 steps, then turning around and walking 5 steps back, leaves you 17 \u2212 5 = 12 steps from the start. Turning left doesn't change your position, so you don't return to the starting point.\n\nFinal answer: No"
+ },
+ "dbbh-0027": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006089600000000001,
+  "has_reasoning_block": true,
+  "in": 234,
+  "latency_ms": 2689.0,
+  "out": 230,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "13"
+  },
+  "server_latency_ms": 2612,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "object_counting",
+  "t_start": 1794838971.5130136,
+  "text": "Adding up each item:\n\n- Stove: 1\n- Bed: 1\n- Lamp: 1\n- Microwaves: 3\n- Chair: 1\n- Toaster: 1\n- Table: 1\n- Cars: 2\n- Fridge: 1\n- Oven: 1\n\n1 + 1 + 1 + 3 + 1 + 1 + 1 + 2 + 1 + 1 = 13\n\nFinal answer: 13"
+ },
+ "dbbh-0028": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0035332,
+  "has_reasoning_block": true,
+  "in": 223,
+  "latency_ms": 1759.4,
+  "out": 116,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "9"
+  },
+  "server_latency_ms": 1685,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "object_counting",
+  "t_start": 1794838971.8625696,
+  "text": "Count each instrument and add them up:\n\n- Trumpet: 1\n- Trombones: 4\n- Accordion: 1\n- Clarinet: 1\n- Violin: 1\n- Drum: 1\n\n1 + 4 + 1 + 1 + 1 + 1 = 9\n\nFinal answer: 9"
+ },
+ "dbbh-0029": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0049324,
+  "has_reasoning_block": true,
+  "in": 396,
+  "latency_ms": 2010.0,
+  "out": 145,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 1933,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "penguins_in_a_table",
+  "t_start": 1794838972.6317003,
+  "text": "Bernard is 5 and Gwen is 8, so we need a penguin older than 5 and younger than 8.\n\n- Louis (7): fits.\n- Vincent (9): too old.\n- Bernard and Gwen are the reference penguins themselves.\n- James is not in the table.\n\nFinal answer: (A)"
+ },
+ "dbbh-0030": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0042768,
+  "has_reasoning_block": true,
+  "in": 292,
+  "latency_ms": 1808.9,
+  "out": 136,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(D)"
+  },
+  "server_latency_ms": 1732,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "reasoning_about_colored_objects",
+  "t_start": 1794838972.6342824,
+  "text": "There are five objects. Two are brown or black: the black pen and the brown bracelet. The other three are neither: the red teddy bear, the yellow textbook and the orange booklet.\n\n5 \u2212 2 = 3\n\nFinal answer: (D)"
+ },
+ "dbbh-0031": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00605,
+  "has_reasoning_block": true,
+  "in": 260,
+  "latency_ms": 3622.4,
+  "out": 223,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 3539,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "ruin_names",
+  "t_start": 1794838973.0303142,
+  "text": "**\"The colt\"** swaps one vowel to turn the band name into a word for a young horse, which is a pun. \"The cut\" is also a real phrase, but it is a weaker joke. Options (B) and (D) are just typos.\n\nFinal answer: (A)"
+ },
+ "dbbh-0032": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005214,
+  "has_reasoning_block": true,
+  "in": 580,
+  "latency_ms": 1931.0,
+  "out": 121,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 1860,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "salient_translation_error_detection",
+  "t_start": 1794838973.6222925,
+  "text": "The source says Lower Saxony has **37** districts (*Landkreise*), but the translation says **17**. Changing a number is a Numerical Values error.\n\nFinal answer: (B)"
+ },
+ "dbbh-0033": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00495,
+  "has_reasoning_block": true,
+  "in": 290,
+  "latency_ms": 2406.3,
+  "out": 167,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 2329,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "snarks",
+  "t_start": 1794838974.2022696,
+  "text": "**(B) is sarcastic.** It praises whistleblowers as heroes, then says to \"lock them up\" once they accuse \"one of us.\" The reversal mocks the hypocrisy of people who support whistleblowers only when it suits them. Option (A) stays consistent, so it isn't sarcastic.\n\nFinal answer: (B)"
+ },
+ "dbbh-0034": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0033131999999999997,
+  "has_reasoning_block": true,
+  "in": 223,
+  "latency_ms": 1768.7,
+  "out": 106,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "no"
+  },
+  "server_latency_ms": 1694,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "sports_understanding",
+  "t_start": 1794838974.4434264,
+  "text": "No, this is not plausible. Arjen Robben is a Dutch soccer player, while \"crossing the blue line\" and the Stanley Cup belong to ice hockey.\n\nFinal answer: no"
+ },
+ "dbbh-0035": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0048268,
+  "has_reasoning_block": true,
+  "in": 427,
+  "latency_ms": 2062.7,
+  "out": 134,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 1973,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "temporal_sequences",
+  "t_start": 1794838974.6418705,
+  "text": "Jessica woke at 6am. From 7am to 9pm every hour is accounted for: the gym (7am\u20132pm), the Leaning Tower of Pisa (2pm\u20133pm), and the Eiffel Tower (3pm\u20139pm). The bookstore was closed after 9pm, so the only free window was 6am to 7am.\n\nFinal answer: (B)"
+ },
+ "dbbh-0036": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.010978,
+  "has_reasoning_block": true,
+  "in": 465,
+  "latency_ms": 3539.1,
+  "out": 406,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 3456,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_five_objects",
+  "t_start": 1794838975.5535848,
+  "text": "Tracking each swap:\n\n1. **Start:** Alice = goalkeeper, Bob = left winger, Claire = benchwarmer, Dave = cheerleader, Eve = left midfielder.\n2. **Eve \u2194 Alice:** Alice = left midfielder, Eve = goalkeeper.\n3. **Bob \u2194 Eve:** Bob = goalkeeper, Eve = left winger.\n4. **Alice \u2194 Dave:** Alice = cheerleader, Dave = left midfielder.\n5. **Bob \u2194 Eve:** Bob = left winger, Eve = goalkeeper.\n6. **Eve \u2194 Claire:** Eve = benchwarmer, Claire = goalkeeper.\n\nAt the end, Bob is playing left winger.\n\nFinal answer: (B)"
+ },
+ "dbbh-0037": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0134156,
+  "has_reasoning_block": true,
+  "in": 549,
+  "latency_ms": 4297.1,
+  "out": 500,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(A)"
+  },
+  "server_latency_ms": 4219,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_seven_objects",
+  "t_start": 1794838976.2123852,
+  "text": "Tracking each swap:\n\n1. **Gertrude \u2194 Fred:** Gertrude has Moby Dick, Fred has The Odyssey.\n2. **Bob \u2194 Dave:** Bob has Ulysses, Dave has The Great Gatsby.\n3. **Eve \u2194 Alice:** Eve has The Pearl, Alice has Frankenstein.\n4. **Bob \u2194 Fred:** Bob has The Odyssey, Fred has Ulysses.\n5. **Dave \u2194 Eve:** Dave has The Pearl, Eve has The Great Gatsby.\n6. **Claire \u2194 Gertrude:** Claire has Moby Dick, Gertrude has Lolita.\n7. **Fred \u2194 Eve:** Fred has The Great Gatsby, Eve has Ulysses.\n\nDave's last swap was in step 5, so he ends with The Pearl.\n\nFinal answer: (A)"
+ },
+ "dbbh-0038": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0067672,
+  "has_reasoning_block": true,
+  "in": 378,
+  "latency_ms": 2521.5,
+  "out": 232,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "(B)"
+  },
+  "server_latency_ms": 2432,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "tracking_shuffled_objects_three_objects",
+  "t_start": 1794838976.6088793,
+  "text": "Track each swap:\n\n- **Start:** Alice has the orange ball, Bob has the black ball, Claire has the brown present.\n- **Alice and Claire swap:** Alice has the brown present, Claire has the orange ball.\n- **Bob and Claire swap:** Bob has the orange ball, Claire has the black ball.\n- **Claire and Alice swap:** Alice has the black ball, Claire has the brown present.\n\nAt the end, Alice has the black ball.\n\nFinal answer: (B)"
+ },
+ "dbbh-0039": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005808,
+  "has_reasoning_block": true,
+  "in": 260,
+  "latency_ms": 2316.1,
+  "out": 212,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "No"
+  },
+  "server_latency_ms": 2245,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "web_of_lies",
+  "t_start": 1794838976.6529405,
+  "text": "Fidel lies.\n\n1. Michael lies (given).\n2. Leda says Michael lies. That is true, so Leda tells the truth.\n3. Delbert says Leda tells the truth. That is true, so Delbert tells the truth.\n4. Tamika says Delbert tells the truth. That is true, so Tamika tells the truth.\n5. Fidel says Tamika lies. That is false, so Fidel lies.\n\nFinal answer: No"
+ },
+ "dbbh-0040": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006639600000000001,
+  "has_reasoning_block": true,
+  "in": 239,
+  "latency_ms": 2971.1,
+  "out": 254,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "agrarian applicate candid colossus haddock honeymoon people pragmatic sheepskin"
+  },
+  "server_latency_ms": 2889,
+  "slice": "bbh",
+  "stop": "end_turn",
+  "subset": "word_sorting",
+  "t_start": 1794838976.7046967,
+  "text": "Sorted by first letter, breaking ties with the next differing letter:\n\n- **a**: agrarian, applicate (g comes before p)\n- **c**: candid, colossus (a comes before o)\n- **h**: haddock, honeymoon (a comes before o)\n- **p**: people, pragmatic (e comes before r)\n- **s**: sheepskin\n\nFinal answer: agrarian applicate candid colossus haddock honeymoon people pragmatic sheepskin"
+ }
+}

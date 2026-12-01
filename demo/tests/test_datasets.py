@@ -5,11 +5,9 @@ import sys
 
 import pytest
 
-import evalsets
+from routing_demo.core import evalsets
 
-sys.path.insert(0, str(evalsets.DATA_DIR))
-import build_heldout as bh  # noqa: E402
-
+import build_heldout as bh
 HELD = evalsets.load("heldout")
 DEV = evalsets.load("dev")
 LIVE = evalsets.load("live50")
@@ -77,7 +75,7 @@ def test_synthetic_option_is_deterministic_and_disjoint():
 
 
 def test_calibrate_refuses_heldout(monkeypatch):
-    import calibrate
+    from routing_demo.harness import calibrate
     monkeypatch.setattr(sys, "argv", ["calibrate.py", "--set", "heldout"])
     monkeypatch.setattr(calibrate, "run_router", lambda rows: pytest.fail("router must not run on held-out"))
     with pytest.raises(SystemExit, match="refused"):

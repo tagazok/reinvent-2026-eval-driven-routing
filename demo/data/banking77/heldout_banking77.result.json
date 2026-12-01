@@ -1,0 +1,1881 @@
+{
+ "_label": "heldout_banking77: arms ['luna', 'opus', 'sonnet', 'routed'], metric intent_exact_match, no judge",
+ "n": 300,
+ "n_items_total": 300,
+ "scorable_mask": false,
+ "router_config_sha256": "ab3654ed5754eedfd2e52559b2e668c7e71edfb431086a02b87a4d0ca904db60",
+ "arms": {
+  "luna": {
+   "pass_rate": 0.7633333333333333,
+   "pass": 229,
+   "wilson95": [
+    0.712095744869948,
+    0.8079120486645778
+   ],
+   "answers_usd": 0.0187392,
+   "p50_ms": 462.05,
+   "p95_ms": 936.8900000000001,
+   "truncated": 0,
+   "cells": {
+    "gpt-6-luna:none": 300
+   }
+  },
+  "opus": {
+   "pass_rate": 0.86,
+   "pass": 258,
+   "wilson95": [
+    0.8161675002526941,
+    0.8947292301489361
+   ],
+   "answers_usd": 2.1228856,
+   "p50_ms": 2040.4,
+   "p95_ms": 4133.615,
+   "truncated": 0,
+   "cells": {
+    "opus-5.5:medium": 300
+   }
+  },
+  "sonnet": {
+   "pass_rate": 0.81,
+   "pass": 243,
+   "wilson95": [
+    0.7617952561979654,
+    0.8503658172034386
+   ],
+   "answers_usd": 0.786718,
+   "p50_ms": 1063.7,
+   "p95_ms": 2188.785000000001,
+   "truncated": 0,
+   "cells": {
+    "sonnet-5.5:medium": 300
+   }
+  },
+  "routed": {
+   "pass_rate": 0.82,
+   "pass": 246,
+   "wilson95": [
+    0.7725658602716683,
+    0.8593423445297808
+   ],
+   "answers_usd": 0.643163,
+   "p50_ms": 617.25,
+   "p95_ms": 3080.495000000001,
+   "truncated": 0,
+   "cells": {
+    "opus-5.5:medium": 90,
+    "gpt-6-luna:none": 210
+   }
+  }
+ },
+ "paired": {
+  "routed_vs_luna": {
+   "dquality_pct": 7.423580786026198,
+   "dquality_pp": 5.666666666666664,
+   "dcost_pct": 3332.1796021174864,
+   "dp50_pct": 33.589438372470504,
+   "dp95_pct": 228.80007258055912,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": 2.0000000000000018,
+     "hi95": 9.333333333333337
+    },
+    "dcost_pct": {
+     "lo95": 2723.6803993138133,
+     "hi95": 3977.893809091395
+    },
+    "dp50_pct": {
+     "lo95": 18.823273990447227,
+     "hi95": 52.288280581693755
+    },
+    "dp95_pct": {
+     "lo95": 155.85792406108135,
+     "hi95": 276.4394966013574
+    }
+   }
+  },
+  "routed_vs_opus": {
+   "dquality_pct": -4.651162790697678,
+   "dquality_pp": -4.0000000000000036,
+   "dcost_pct": -69.70336036948953,
+   "dp50_pct": -69.74857871005685,
+   "dp95_pct": -25.47697354494792,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -7.666666666666666,
+     "hi95": -0.33333333333332993
+    },
+    "dcost_pct": {
+     "lo95": -75.02395991379326,
+     "hi95": -64.21200651731847
+    },
+    "dp50_pct": {
+     "lo95": -73.36839362281762,
+     "hi95": -65.25834852023922
+    },
+    "dp95_pct": {
+     "lo95": -45.40940753685968,
+     "hi95": -12.024977698483518
+    }
+   }
+  },
+  "routed_vs_sonnet": {
+   "dquality_pct": 1.2345679012345552,
+   "dquality_pp": 0.9999999999999898,
+   "dcost_pct": -18.24732623379659,
+   "dp50_pct": -41.971420513302625,
+   "dp95_pct": 40.739953901365325,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -2.3333333333333317,
+     "hi95": 4.333333333333334
+    },
+    "dcost_pct": {
+     "lo95": -32.40462620497951,
+     "hi95": -3.00456969733629
+    },
+    "dp50_pct": {
+     "lo95": -48.70351093025457,
+     "hi95": -34.0002858367872
+    },
+    "dp95_pct": {
+     "lo95": -94.41506269824087,
+     "hi95": 61.13178738429238
+    }
+   }
+  },
+  "luna_vs_opus": {
+   "dquality_pct": -11.240310077519382,
+   "dquality_pp": -9.666666666666668,
+   "dcost_pct": -99.11727697432211,
+   "dp50_pct": -77.35493040580278,
+   "dp95_pct": -77.33485097184908,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -13.666666666666671,
+     "hi95": -5.666666666666664
+    },
+    "dcost_pct": {
+     "lo95": -99.1477198677772,
+     "hi95": -99.08474356636455
+    },
+    "dp50_pct": {
+     "lo95": -78.66371702242829,
+     "hi95": -76.29236255419585
+    },
+    "dp95_pct": {
+     "lo95": -81.0395389896589,
+     "hi95": -74.51726163831695
+    }
+   }
+  }
+ },
+ "by_subset": {
+  "Refund_not_showing_up": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002563
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0263956
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.009838
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.00025830000000000004
+   }
+  },
+  "activate_my_card": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00024370000000000001
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0191224
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.008722
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002457
+   }
+  },
+  "age_limit": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002454
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.020530400000000004
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009112
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.020310400000000003
+   }
+  },
+  "apple_pay_or_google_pay": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.00025810000000000004
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0371492
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.011976
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0179862
+   }
+  },
+  "atm_support": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002488
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.022976800000000002
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009544
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0235488
+   }
+  },
+  "automatic_top_up": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00024280000000000002
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.020680000000000004
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00941
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.015594300000000002
+   }
+  },
+  "balance_not_updated_after_bank_transfer": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002548
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.03762
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.01213
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002528
+   }
+  },
+  "balance_not_updated_after_cheque_or_cash_deposit": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002672
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.025938000000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010960000000000001
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002672
+   }
+  },
+  "beneficiary_not_allowed": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0002486
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0358512
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.010735999999999999
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.00024660000000000003
+   }
+  },
+  "cancel_transfer": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.00024190000000000003
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0245212
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010356
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002414
+   }
+  },
+  "card_about_to_expire": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002505
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0219648
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009444000000000001
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002565
+   }
+  },
+  "card_acceptance": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00024900000000000004
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.024354
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0103
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.025300000000000003
+   }
+  },
+  "card_arrival": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.0,
+    "answers_usd": 0.000246
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0313808
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.010734
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0224209
+   }
+  },
+  "card_delivery_estimate": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.000246
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0364364
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.012772
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0077486000000000005
+   }
+  },
+  "card_linking": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00024700000000000004
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0256608
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.011363999999999999
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00024700000000000004
+   }
+  },
+  "card_not_working": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002511
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.024085600000000002
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010388
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002486
+   }
+  },
+  "card_payment_fee_charged": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00025540000000000003
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0242528
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009944
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00025890000000000006
+   }
+  },
+  "card_payment_not_recognised": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002508
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.031900000000000005
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.01072
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002533
+   }
+  },
+  "card_payment_wrong_exchange_rate": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002564
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.03102
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.01115
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002494
+   }
+  },
+  "card_swallowed": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002413
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0214324
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.008722
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002453
+   }
+  },
+  "cash_withdrawal_charge": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00025540000000000003
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0238964
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009812
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00025540000000000003
+   }
+  },
+  "cash_withdrawal_not_recognised": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.00025610000000000005
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.030223600000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.010558
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.00026060000000000005
+   }
+  },
+  "change_pin": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002398
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.023346400000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.010182
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.007769700000000001
+   }
+  },
+  "compromised_card": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002523
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.032388400000000005
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010982
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002473
+   }
+  },
+  "contactless_not_working": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002464
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0261976
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010258
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.008768000000000001
+   }
+  },
+  "country_support": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002434
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0209616
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009167999999999999
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0208736
+   }
+  },
+  "declined_card_payment": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002488
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.028842000000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.01093
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002538
+   }
+  },
+  "declined_cash_withdrawal": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002525
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.033475200000000004
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010886
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.000249
+   }
+  },
+  "declined_transfer": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002414
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0244508
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.010334
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002464
+   }
+  },
+  "direct_debit_payment_not_recognised": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.00026250000000000004
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0310508
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.010204
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002695
+   }
+  },
+  "disposable_card_limits": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002482
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0298012
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010466
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0289212
+   }
+  },
+  "edit_personal_details": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002479
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0197428
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.008914
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002454
+   }
+  },
+  "exchange_charge": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002459
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.026963200000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010386
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0205386
+   }
+  },
+  "exchange_rate": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002452
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0233288
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010114
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0231308
+   }
+  },
+  "exchange_via_app": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002521
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0339328
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.011384
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.03175480000000001
+   }
+  },
+  "extra_charge_on_statement": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0002562
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0390764
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.012012
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0002562
+   }
+  },
+  "failed_transfer": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002509
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0415844
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010291999999999999
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002504
+   }
+  },
+  "fiat_currency_support": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002522
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.035706
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.01015
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0318623
+   }
+  },
+  "get_disposable_virtual_card": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002524
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0319264
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.011882
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.020468100000000003
+   }
+  },
+  "get_physical_card": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.0,
+    "answers_usd": 0.00024400000000000002
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0382228
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.0,
+    "answers_usd": 0.012314
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0388388
+   }
+  },
+  "getting_spare_card": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002479
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.027482400000000004
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010012
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002454
+   }
+  },
+  "getting_virtual_card": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002422
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0278828
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.011814
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0067004000000000005
+   }
+  },
+  "lost_or_stolen_card": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002462
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0206624
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009632
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002462
+   }
+  },
+  "lost_or_stolen_phone": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002507
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0244112
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010146
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002567
+   }
+  },
+  "order_physical_card": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0002461
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0416592
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.011916
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.009651499999999999
+   }
+  },
+  "passcode_forgotten": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002541
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.024816
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00901
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00025410000000000005
+   }
+  },
+  "pending_card_payment": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002485
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.024059200000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010356
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.007195200000000001
+   }
+  },
+  "pending_cash_withdrawal": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002548
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.025251600000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009328
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.00025780000000000003
+   }
+  },
+  "pending_top_up": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002529
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.022690800000000004
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009584
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002509
+   }
+  },
+  "pending_transfer": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002462
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.028410800000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.010943999999999999
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002442
+   }
+  },
+  "pin_blocked": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.00024870000000000003
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0284284
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.010592
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0064338
+   }
+  },
+  "receiving_money": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002485
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.030703200000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.010496
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0313412
+   }
+  },
+  "request_refund": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002486
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0311696
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.011468
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002546
+   }
+  },
+  "reverted_card_payment?": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0002473
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.040559200000000004
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.011586
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0002463
+   }
+  },
+  "supported_cards_and_currencies": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002498
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.028613200000000002
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.010536
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0212635
+   }
+  },
+  "terminate_account": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002425
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.020882400000000002
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009021999999999999
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00024400000000000002
+   }
+  },
+  "top_up_by_bank_transfer_charge": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002603
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.028758400000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.009972
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.020274200000000003
+   }
+  },
+  "top_up_by_card_charge": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002599
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.027706800000000004
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.009874
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.007085500000000001
+   }
+  },
+  "top_up_by_cash_or_cheque": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002558
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.025753200000000004
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.009686
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0156103
+   }
+  },
+  "top_up_failed": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002442
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0285252
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.010286
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002422
+   }
+  },
+  "top_up_limits": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00024400000000000002
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0197604
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009192
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0214984
+   }
+  },
+  "top_up_reverted": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00025130000000000004
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0256344
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.010412000000000001
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00024880000000000003
+   }
+  },
+  "topping_up_by_card": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0002504
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0331892
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.011335999999999999
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.00788
+   }
+  },
+  "transaction_charged_twice": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.000255
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0204996
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009598
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.000248
+   }
+  },
+  "transfer_fee_charged": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0002551
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.035442
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.011699999999999999
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002586
+   }
+  },
+  "transfer_into_account": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.00024680000000000004
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0393536
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.012497999999999999
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.017543800000000002
+   }
+  },
+  "transfer_not_received_by_recipient": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0002503
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.027178800000000003
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.010664
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.25,
+    "answers_usd": 0.0002503
+   }
+  },
+  "transfer_timing": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002483
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0406692
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 1.0,
+    "answers_usd": 0.009896
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0002463
+   }
+  },
+  "unable_to_verify_identity": {
+   "luna": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.000247
+   },
+   "opus": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.024094400000000002
+   },
+   "sonnet": {
+    "n": 4,
+    "pass_rate": 0.75,
+    "answers_usd": 0.010642
+   },
+   "routed": {
+    "n": 4,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0066757
+   }
+  },
+  "verify_my_identity": {
+   "luna": {
+    "n": 3,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.0001833
+   },
+   "opus": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0168916
+   },
+   "sonnet": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.008218
+   },
+   "routed": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0166056
+   }
+  },
+  "verify_source_of_funds": {
+   "luna": {
+    "n": 3,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.0001831
+   },
+   "opus": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0188012
+   },
+   "sonnet": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.007646
+   },
+   "routed": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0195052
+   }
+  },
+  "verify_top_up": {
+   "luna": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0001833
+   },
+   "opus": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0162536
+   },
+   "sonnet": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.007008
+   },
+   "routed": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0175516
+   }
+  },
+  "virtual_card_not_working": {
+   "luna": {
+    "n": 3,
+    "pass_rate": 0.0,
+    "answers_usd": 0.00018500000000000002
+   },
+   "opus": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.031481999999999996
+   },
+   "sonnet": {
+    "n": 3,
+    "pass_rate": 0.3333333333333333,
+    "answers_usd": 0.00992
+   },
+   "routed": {
+    "n": 3,
+    "pass_rate": 0.3333333333333333,
+    "answers_usd": 0.000189
+   }
+  },
+  "visa_or_mastercard": {
+   "luna": {
+    "n": 3,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.0001867
+   },
+   "opus": {
+    "n": 3,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.0197428
+   },
+   "sonnet": {
+    "n": 3,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.008634
+   },
+   "routed": {
+    "n": 3,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.015419
+   }
+  },
+  "why_verify_identity": {
+   "luna": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0001853
+   },
+   "opus": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.019285200000000002
+   },
+   "sonnet": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0075060000000000005
+   },
+   "routed": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.018713200000000003
+   }
+  },
+  "wrong_amount_of_cash_received": {
+   "luna": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00019140000000000002
+   },
+   "opus": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0195448
+   },
+   "sonnet": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.007684
+   },
+   "routed": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00018840000000000003
+   }
+  },
+  "wrong_exchange_rate_for_cash_withdrawal": {
+   "luna": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.000203
+   },
+   "opus": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0182468
+   },
+   "sonnet": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.008354
+   },
+   "routed": {
+    "n": 3,
+    "pass_rate": 1.0,
+    "answers_usd": 0.000203
+   }
+  }
+ },
+ "routing_split": {
+  "pred": {
+   "general_info_query": 90,
+   "transaction_status_issue": 100,
+   "account_action_request": 56,
+   "charge_or_fraud_dispute": 54
+  },
+  "cell": {
+   "opus-5.5:medium": 90,
+   "gpt-6-luna:none": 210
+  }
+ },
+ "ledger_spent_usd": 285.13354001000073
+}

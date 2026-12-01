@@ -1,0 +1,15 @@
+---
+description: Shell scripts for demo setup and launch
+globs: "**/*.sh"
+alwaysApply: false
+---
+
+# Shell
+
+New scripts start with `set -euo pipefail`.
+
+Paths are relative to the script (`cd "$(dirname "$0")"`) or the repo root. Do not add a home-directory or workspace-root default.
+
+`demo/launch-stage-offline.sh` (and its old name `launch-offline.sh`) is the offline demo. It must not call `aws`, Bedrock, or the Decider server. `demo/run` is the one bootstrap; the paid launchers (`app`, `launch-stage-live.sh`) print a cost warning first.
+
+Echo environment variable names only. Never echo credential values.

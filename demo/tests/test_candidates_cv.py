@@ -1,9 +1,9 @@
 """Small candidates (matrix math, refusals, family flags) and policy-selection CV (folds, bootstrap). No model calls."""
 import pytest
 
-import candidates as cd
-import models
-import select_policy as sp
+from routing_demo.harness import candidates as cd
+from routing_demo.core import models
+from routing_demo.routers.per_type import select_policy as sp
 
 TOK = {s: {t: {"n": 1, "in": 100, "out": 50, "j_in": 200, "j_out": 40, "lj_in": 300, "lj_out": 10}
            for t in ("small", "large")} for s in cd.DEV_N}

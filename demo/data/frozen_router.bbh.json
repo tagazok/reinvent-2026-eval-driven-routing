@@ -1,0 +1,229 @@
+{
+ "_label": "FROZEN BIG-Bench Hard router (derived criteria, dev tier map) before any routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T16:24:41+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 4000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 4000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "bbh_v1:derived_criteria+dev_tier_map:luna6none/opus55medium",
+  "decider": {
+   "criteria": {
+    "constraint_deduction": "Combine several stated facts or premises to infer an ordering, a truth value, a time slot, or an argument's validity; needs multi-step logical reasoning.",
+    "mechanical_computation": "Deterministic procedural tasks with one exact answer, such as evaluating boolean or arithmetic expressions, counting items, sorting words, closing brackets, or doing date arithmetic.",
+    "quick_lookup_judgment": "Short commonsense or linguistic judgment answered mostly by intuition or a single check, such as plausibility, sarcasm, humorous edits, pronoun reference, adjective order, or movie similarity.",
+    "state_tracking": "Follow a sequence of swaps, moves, or steps from an initial configuration and report the final state or position, requiring careful step-by-step simulation.",
+    "table_geometry_analysis": "Interpret structured input such as a table, SVG path, translation error, or causal story, and pick the right answer by analyzing details of the given data or text."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "confidence_threshold": null,
+   "criteria_file": "demo/data/criteria.bbh.json",
+   "criteria_file_sha256": "4b3793023faf3f3938b8b9d93ce408e4adeaa877fb50e3047ca7e1985cffaa4f",
+   "criteria_sha256": "ad13e6f3eeb64a9b19c546ec5153c726aeac917ec3f2cc872229e21af18792f4",
+   "dataset": "bbh",
+   "dev_decisions_sha256": "d27b6fe948f3f56c3be8b77c81387f1c328a4aab11f3bafd494b3d22d0c9984e",
+   "dev_records_sha256": {
+    "luna": "ce2aa2ffb5f51d0a884737ac5f28089dc84159acce88667d8058b1ec14f65391",
+    "opus": "100a7e18f36b1f6a4c774a54d112f8e9a3d967b70d07432647b3694ad25b4d54"
+   },
+   "heldout_used": false,
+   "plan_d_frozen_file": "demo/data/generic/heldout_v2.headline.frozen.json",
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "tier_rule": "- each category -> always_small (GPT-6 Luna none), unless Opus passed MORE THAN ONE more dev item of that\n    category than always-Luna did (opus_pass - luna_pass > 1) -> always_large (Opus 5.5 medium)\n  - no confidence fallback (no plan D 0.9 cutoff)\n  - a Decider label outside the policy -> strong (plan D type_not_in_policy)"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "constraint_deduction": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dbbh-0003",
+      "dbbh-0010",
+      "dbbh-0011",
+      "dbbh-0016",
+      "dbbh-0017",
+      "dbbh-0018",
+      "dbbh-0019",
+      "dbbh-0020",
+      "dbbh-0021",
+      "dbbh-0029",
+      "dbbh-0035",
+      "dbbh-0039"
+     ],
+     "dev_luna_pass": 8,
+     "dev_n": 12,
+     "dev_opus_pass": 12
+    },
+    "policy": "always_large",
+    "reason": "Opus beat Luna on dev by 4 > 1 (12 vs 8 of 12) -> strong",
+    "rule": "Decider pred == constraint_deduction: strong",
+    "strong": "opus-5.5:medium"
+   },
+   "mechanical_computation": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dbbh-0001",
+      "dbbh-0002",
+      "dbbh-0004",
+      "dbbh-0005",
+      "dbbh-0008",
+      "dbbh-0009",
+      "dbbh-0023",
+      "dbbh-0024",
+      "dbbh-0027",
+      "dbbh-0028",
+      "dbbh-0030",
+      "dbbh-0040"
+     ],
+     "dev_luna_pass": 8,
+     "dev_n": 12,
+     "dev_opus_pass": 12
+    },
+    "policy": "always_large",
+    "reason": "Opus beat Luna on dev by 4 > 1 (12 vs 8 of 12) -> strong",
+    "rule": "Decider pred == mechanical_computation: strong",
+    "strong": "opus-5.5:medium"
+   },
+   "quick_lookup_judgment": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dbbh-0006",
+      "dbbh-0007",
+      "dbbh-0014",
+      "dbbh-0015",
+      "dbbh-0022",
+      "dbbh-0031",
+      "dbbh-0033",
+      "dbbh-0034"
+     ],
+     "dev_luna_pass": 7,
+     "dev_n": 8,
+     "dev_opus_pass": 8
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (8 vs 7 of 8) -> cheap",
+    "rule": "Decider pred == quick_lookup_judgment: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "state_tracking": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dbbh-0025",
+      "dbbh-0026",
+      "dbbh-0036",
+      "dbbh-0037",
+      "dbbh-0038"
+     ],
+     "dev_luna_pass": 4,
+     "dev_n": 5,
+     "dev_opus_pass": 5
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (5 vs 4 of 5) -> cheap",
+    "rule": "Decider pred == state_tracking: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "table_geometry_analysis": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dbbh-0012",
+      "dbbh-0013",
+      "dbbh-0032"
+     ],
+     "dev_luna_pass": 3,
+     "dev_n": 3,
+     "dev_opus_pass": 3
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (3 vs 3 of 3) -> cheap",
+    "rule": "Decider pred == table_geometry_analysis: cheap",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "9c11991e4aa5b216c7c420a8c722a0acf40505badf8beb55bdf1bad209ff24b7"
+}

@@ -28,7 +28,7 @@ against the v1 manifest).
 | CUAD → extraction | 300 | 300 → **300** | 3,882 QA rows (1,004 with a clause) before the excerpt-overlap filter | 240 with clause / 60 without, 41 categories, ≤ 5 per contract (82 contracts) |
 | **Total** | 1,350 | **1,350**, no shortfall | | 759 clusters |
 
-IDs are `ho2-<src>-NNNN`, `set = "heldout_v2"`, `split = "test"`. The set is registered in `demo/evalsets.py` as
+IDs are `ho2-<src>-NNNN`, `set = "heldout_v2"`, `split = "test"`. The set is registered in `demo/src/routing_demo/core/evalsets.py` as
 `heldout_v2` (with its own `benchmark.heldout_v2.json` / `router_decisions.heldout_v2.json` outputs, not created).
 
 ## What is excluded and how it is checked
@@ -61,7 +61,7 @@ used. The GSM8K contamination caveat in `demo/DATASETS.md` still applies.
 
 ## Cost estimate for one run ($0, no API calls)
 
-`uv run python demo/heldout_plan.py estimate-fresh` → `demo/data/generic/heldout_v2.estimate.json`.
+`uv run python -m routing_demo.harness.heldout_plan estimate-fresh` → `demo/data/generic/heldout_v2.estimate.json`.
 
 Config: **`routed:sonnet-5.5:medium@0.98`** (RESULTS.md §5 out-of-fold, Opus-only rule; pick from
 `demo/data/generic/frontier.dev.no_nova.opus_only.json`): Sonnet 5.5 medium for faq / reasoning / out_of_scope

@@ -1,0 +1,38 @@
+{
+ "_label": "ESTIMATE from 1 smoke call per cell: output tokens per answer = max(smoke output on a reasoning item, recorded visible output for the slice); judges from recorded dev means.",
+ "rows": [
+  {
+   "cell": "haiku-5.5:off",
+   "ok": true,
+   "smoke_out": 86,
+   "est_usd": 1.0633238000000003
+  },
+  {
+   "cell": "haiku-5.5:low",
+   "ok": true,
+   "smoke_out": 93,
+   "est_usd": 1.0746918
+  },
+  {
+   "cell": "haiku-5.5:medium",
+   "ok": true,
+   "smoke_out": 114,
+   "est_usd": 1.1087117999999998
+  },
+  {
+   "cell": "haiku-5.5:high",
+   "ok": true,
+   "smoke_out": 112,
+   "est_usd": 1.1054718000000001
+  }
+ ],
+ "total": 4.3521992,
+ "total_with_margin_25pct": 5.440249000000001,
+ "spent": 310.6863720100039,
+ "cap": 700.0,
+ "remaining": 389.3136279899961,
+ "fits": true,
+ "addendum_cap": 20.0,
+ "addendum_spent": 11.522568000001968,
+ "addendum_remaining": 8.477431999998032
+}

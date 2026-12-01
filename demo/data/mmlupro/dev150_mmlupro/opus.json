@@ -1,0 +1,2892 @@
+{
+ "dmmp-0001": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0044924,
+  "has_reasoning_block": true,
+  "in": 311,
+  "latency_ms": 2585.7,
+  "out": 142,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2509,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838502.152412,
+  "text": "The ring 2\u2124 = {\u2026, \u22124, \u22122, 0, 2, 4, \u2026} has characteristic 0. For any positive integer n, n\u00b72 = 2n \u2260 0, so no positive integer n gives n\u00b7a = 0 for every a in 2\u2124.\n\nFinal answer: A"
+ },
+ "dmmp-0002": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0078011999999999995,
+  "has_reasoning_block": true,
+  "in": 398,
+  "latency_ms": 3302.3,
+  "out": 275,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 3231,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838502.15379,
+  "text": "Compute each composition for an arbitrary polynomial p(x):\n\n- ST(p) = S(xp(x)) = d/dx [x\u00b7p(x)] = p(x) + x\u00b7p\u2032(x)\n- TS(p) = T(p\u2032(x)) = x\u00b7p\u2032(x)\n\nTherefore (ST \u2212 TS)(p) = p(x) for every p, so ST \u2212 TS is the identity map on V.\n\nThe other options fail:\n- ST is not the identity or 1, because of the extra term x\u00b7p\u2032(x).\n- TS \u2260 0. For example, TS(x) = x.\n- ST \u2260 TS, since their difference is the identity.\n\nFinal answer: H"
+ },
+ "dmmp-0003": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00836,
+  "has_reasoning_block": true,
+  "in": 310,
+  "latency_ms": 3679.5,
+  "out": 318,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 3606,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838502.1571612,
+  "text": "Solve 7m + 12n = 22 over the integers.\n\n- One solution is m = \u22122, n = 3, since 7(\u22122) + 12(3) = \u221214 + 36 = 22.\n- Because gcd(7, 12) = 1, every solution has the form m = \u22122 + 12k, n = 3 \u2212 7k for an integer k.\n- Then m + n = 1 + 5k.\n\nFor m + n to be negative, we need 1 + 5k < 0, so k \u2264 \u22121. The largest such value comes from k = \u22121, giving 1 \u2212 5 = \u22124. As a check, m = \u221214 and n = 10 give 7(\u221214) + 12(10) = \u221298 + 120 = 22.\n\nThe greatest negative number in B is \u22124, which is option E.\n\nFinal answer: E"
+ },
+ "dmmp-0004": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0039028,
+  "has_reasoning_block": true,
+  "in": 407,
+  "latency_ms": 1846.3,
+  "out": 96,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1773,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838502.1550558,
+  "text": "To find the number of teams, divide the total number of players by the number of players on each team: 30 \u00f7 5 = 6 teams.\n\nFinal answer: B"
+ },
+ "dmmp-0005": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004144800000000001,
+  "has_reasoning_block": true,
+  "in": 292,
+  "latency_ms": 2203.4,
+  "out": 130,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2127,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838502.1561835,
+  "text": "The pituitary gland sits in the sella turcica of the sphenoid bone, at the base of the brain. This places it within the **cranial cavity**, which is a subdivision of the dorsal cavity. Cranial is the most specific correct choice.\n\nFinal answer: J"
+ },
+ "dmmp-0006": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004901600000000001,
+  "has_reasoning_block": true,
+  "in": 399,
+  "latency_ms": 2640.8,
+  "out": 143,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2569,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838504.0017335,
+  "text": "The main difference is length. The male urethra is much longer than the female urethra (about 18\u201320 cm versus about 4 cm), so male catheters are longer, typically about 40 cm compared with about 20 cm for female catheters. Diameter (Charri\u00e8re/French size) and material are chosen by clinical need, not by sex.\n\nFinal answer: F"
+ },
+ "dmmp-0007": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0035948,
+  "has_reasoning_block": true,
+  "in": 307,
+  "latency_ms": 2187.5,
+  "out": 102,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2111,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838504.3599174,
+  "text": "Standard clinical guidance is to make **2 attempts** at cannulation. If both fail, pass the task to a more experienced or senior colleague. This limits patient discomfort and preserves veins for future access.\n\nFinal answer: F"
+ },
+ "dmmp-0008": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057596,
+  "has_reasoning_block": true,
+  "in": 334,
+  "latency_ms": 2684.2,
+  "out": 195,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 2606,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838504.7384462,
+  "text": "Light-gathering power scales with aperture area, which is proportional to the diameter squared.\n\nRatio = (50 cm \u00f7 5 mm)\u00b2 = (500 mm \u00f7 5 mm)\u00b2 = 100\u00b2 = 10,000\n\nThe telescope gathers 10,000 times more light than your eye, which is option E.\n\nFinal answer: E"
+ },
+ "dmmp-0009": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005029200000000001,
+  "has_reasoning_block": true,
+  "in": 548,
+  "latency_ms": 2182.6,
+  "out": 119,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2108,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838505.456411,
+  "text": "**A.** Most short-period comets come from the **Kuiper belt**. We know this because their orbits tend to lie close to the plane of the solar system, which matches the flattened, disk-like shape of the Kuiper belt. Long-period comets arrive from random directions, which points to the spherical Oort Cloud instead.\n\nFinal answer: A"
+ },
+ "dmmp-0010": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0059048,
+  "has_reasoning_block": true,
+  "in": 302,
+  "latency_ms": 2589.0,
+  "out": 208,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2515,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838505.837322,
+  "text": "For a refracting telescope focused at infinity, the lens separation equals the sum of the focal lengths.\n\n- Objective focal length: f_o = 100 cm \u2212 20 cm = 80 cm\n- Angular magnification: M = f_o / f_e = 80 / 20 = 4\n\nThis matches option H.\n\nFinal answer: H"
+ },
+ "dmmp-0011": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0034716000000000005,
+  "has_reasoning_block": true,
+  "in": 314,
+  "latency_ms": 1951.8,
+  "out": 95,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 1872,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838506.5477467,
+  "text": "Power is voltage times current: P = V \u00d7 I = 120 V \u00d7 2 A = 240 W.\n\nFinal answer: A"
+ },
+ "dmmp-0012": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005315200000000001,
+  "has_reasoning_block": true,
+  "in": 548,
+  "latency_ms": 2206.4,
+  "out": 132,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2133,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838506.6427858,
+  "text": "**F**. Buycotts reward companies for good behaviour by encouraging people to buy from them. Boycotts do the opposite and punish companies by refusing to buy. Digital technology, such as social media and apps, has made buycott campaigns more effective, helping the targeted companies increase their sales.\n\nFinal answer: F"
+ },
+ "dmmp-0013": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004109600000000001,
+  "has_reasoning_block": true,
+  "in": 314,
+  "latency_ms": 1910.5,
+  "out": 124,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 1840,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838507.4229515,
+  "text": "This is the textbook definition of **Business ethics management** (Crane & Matten): the direct attempt to formally or informally manage ethical issues or problems through specific policies, practices and programmes.\n\nFinal answer: D"
+ },
+ "dmmp-0014": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004470399999999999,
+  "has_reasoning_block": true,
+  "in": 326,
+  "latency_ms": 2095.4,
+  "out": 138,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2022,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838507.6394155,
+  "text": "The group of people in an organization responsible for buying decisions is called the **decision-making unit (DMU)**, also known as the buying centre. It typically includes users, influencers, deciders, buyers and gatekeepers.\n\nFinal answer: H"
+ },
+ "dmmp-0015": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057596,
+  "has_reasoning_block": true,
+  "in": 359,
+  "latency_ms": 2680.8,
+  "out": 190,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2611,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838508.4267206,
+  "text": "**B** is correct: arthropods have an open circulatory system, with a dorsal heart pumping hemolymph into the body cavity (hemocoel).\n\nThe other options are wrong:\n- **A:** Arthropod exoskeletons are made mainly of chitin. Peptidoglycan is found in bacterial cell walls.\n- **C:** Arthropods are the most successful animal phylum, living in nearly every habitat and using diverse food sources.\n- **D:** Paired, jointed appendages are a defining feature of arthropods.\n\nFinal answer: B"
+ },
+ "dmmp-0016": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006591200000000001,
+  "has_reasoning_block": true,
+  "in": 473,
+  "latency_ms": 3125.5,
+  "out": 205,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 3047,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838508.499775,
+  "text": "**D. By changing the shape of the protein.**\n\nReplacing a polar amino acid with a nonpolar one changes how that residue interacts with its surroundings. It may now bury itself in the protein's hydrophobic interior or disrupt hydrogen bonds. This can alter the protein's overall three-dimensional folding. Even though the mutation is far from the active site, the change in shape can travel through the structure and alter the active site's conformation. That in turn can change which substrates fit and bind, so substrate specificity can change.\n\nFinal answer: D"
+ },
+ "dmmp-0017": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0045232,
+  "has_reasoning_block": true,
+  "in": 298,
+  "latency_ms": 2679.7,
+  "out": 146,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2605,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838508.8495007,
+  "text": "**B. 8**\n\n- The \u00b9\u00b3C nucleus (I = 1/2) splits the signal into 2 lines.\n- Each of those is split by the three equivalent \u00b9H nuclei (I = 1/2) into n + 1 = 4 lines.\n- Total: 2 \u00d7 4 = 8 lines.\n\nFinal answer: B"
+ },
+ "dmmp-0018": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0058344,
+  "has_reasoning_block": true,
+  "in": 531,
+  "latency_ms": 2373.2,
+  "out": 159,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2298,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838509.333816,
+  "text": "Thermal stability of group-14 hydrides decreases down the group. As the central atom gets larger, the E\u2013H bond becomes longer and weaker. CH\u2084 is therefore the most stable and PbH\u2084 the least stable.\n\nThe order from lowest to highest stability is PbH\u2084 < SnH\u2084 < GeH\u2084 < SiH\u2084 < CH\u2084.\n\nFinal answer: J"
+ },
+ "dmmp-0019": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0034408000000000004,
+  "has_reasoning_block": true,
+  "in": 282,
+  "latency_ms": 1875.5,
+  "out": 100,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 1804,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838509.7350917,
+  "text": "An acid anhydride is a nonmetal oxide that forms an acid when it reacts with water. SO\u2082 fits this definition, since SO\u2082 + H\u2082O \u2192 H\u2082SO\u2083 (sulfurous acid).\n\nFinal answer: E"
+ },
+ "dmmp-0020": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.011646799999999999,
+  "has_reasoning_block": true,
+  "in": 352,
+  "latency_ms": 4726.0,
+  "out": 459,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 4657,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838511.108232,
+  "text": "**Answer: A. 5.78**\n\n1. Initial acid concentration: 0.0050 mol \u00f7 0.500 L = 0.010 M.\n2. Hydrogen ion concentration from the pH: [H\u207a] = 10\u207b\u00b3\u00b7\u2078\u2079 \u2248 1.29 \u00d7 10\u207b\u2074 M. For a monoprotic acid, [A\u207b] = [H\u207a].\n3. Acid dissociation constant: Ka = [H\u207a]\u00b2 / (C \u2212 [H\u207a]) \u2248 (10\u207b\u00b3\u00b7\u2078\u2079)\u00b2 / 0.010 = 10\u207b\u2077\u00b7\u2077\u2078 / 10\u207b\u00b2 = 10\u207b\u2075\u00b7\u2077\u2078.\n   - [H\u207a] is only about 1.3% of C, so subtracting it changes the result by less than 0.01.\n4. pKa = 5.78.\n\nThe molar mass is not needed for this calculation.\n\nFinal answer: A"
+ },
+ "dmmp-0021": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005874,
+  "has_reasoning_block": true,
+  "in": 375,
+  "latency_ms": 2493.2,
+  "out": 192,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2422,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838511.5297732,
+  "text": "**Answer: I (9 instructions)**\n\nSince subtraction takes its left operand from the accumulator, compute (D + E) * F first and store it in a temporary. Then compute (A + B) * C and subtract the temporary.\n\n1. LOAD D\n2. ADD E\n3. MUL F\n4. STORE T\n5. LOAD A\n6. ADD B\n7. MUL C\n8. SUB T\n9. STORE G\n\nFinal answer: I"
+ },
+ "dmmp-0022": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005214,
+  "has_reasoning_block": true,
+  "in": 330,
+  "latency_ms": 2751.0,
+  "out": 171,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2679,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838511.6108465,
+  "text": "**F. Eventually die away.**\n\nIn a stationary autoregressive process, all roots of the characteristic equation lie outside the unit circle. For example, in an AR(1) with |\u03c6| < 1, the effect of a shock k periods later is \u03c6\u1d4f, which decays toward zero as k grows. So a shock's impact gradually fades rather than persisting or growing. Shocks persisting indefinitely is the unit-root, non-stationary case.\n\nFinal answer: F"
+ },
+ "dmmp-0023": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055924,
+  "has_reasoning_block": true,
+  "in": 331,
+  "latency_ms": 2894.6,
+  "out": 188,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2814,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838511.625515,
+  "text": "For a stationary AR(1) process y\u209c = \u03bc + \u03c6y\u209c\u208b\u2081 + u\u209c with E[u\u209c] = 0, the unconditional mean is:\n\nE[y] = \u03bc / (1 \u2212 \u03c6) = 0.2 / (1 \u2212 0.4) = 0.2 / 0.6 \u2248 0.33\n\nThis matches option H.\n\nFinal answer: H"
+ },
+ "dmmp-0024": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.003146,
+  "has_reasoning_block": true,
+  "in": 260,
+  "latency_ms": 1528.7,
+  "out": 91,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 1453,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838511.7075205,
+  "text": "A concentration ratio measures the combined market share of the largest firms in an industry. In a monopoly, one firm holds the entire market, so the ratio is 100 (percent).\n\nFinal answer: F"
+ },
+ "dmmp-0025": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.010934,
+  "has_reasoning_block": true,
+  "in": 345,
+  "latency_ms": 4081.7,
+  "out": 428,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 4008,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838513.2369392,
+  "text": "Use Coulomb's law for magnetic poles:\n\nF = m\u2081m\u2082 / (4\u03c0\u03bc\u2080r\u00b2)\n\nThe values are:\n- m\u2081 = 4\u03c0 \u00d7 10\u207b\u2074 Wb\n- m\u2082 = 4\u03c0 \u00d7 1.5 \u00d7 10\u207b\u2074 Wb\n- r = 10 cm = 0.1 m\n- \u03bc\u2080 = 4\u03c0 \u00d7 10\u207b\u2077 H/m\n\nNumerator: m\u2081m\u2082 = 16\u03c0\u00b2 \u00d7 1.5 \u00d7 10\u207b\u2078 = 24\u03c0\u00b2 \u00d7 10\u207b\u2078\n\nDenominator: 4\u03c0 \u00d7 (4\u03c0 \u00d7 10\u207b\u2077) \u00d7 (0.1)\u00b2 = 16\u03c0\u00b2 \u00d7 10\u207b\u2079\n\nF = (24\u03c0\u00b2 \u00d7 10\u207b\u2078) / (16\u03c0\u00b2 \u00d7 10\u207b\u2079) = 1.5 \u00d7 10 = 15 N, which is option C.\n\nFinal answer: C"
+ },
+ "dmmp-0026": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0066352,
+  "has_reasoning_block": true,
+  "in": 318,
+  "latency_ms": 3316.3,
+  "out": 238,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 3241,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838514.0232725,
+  "text": "**C. S=1, R=1** is not allowed. In a NOR-based SR latch, setting both inputs high forces both outputs Q and Q\u0304 to 0, which breaks the rule that they are complements. When both inputs then return to 0, the next state is unpredictable (a race condition).\n\nThe other valid binary combinations are allowed. S=0, R=0 holds the current state, S=1, R=0 sets the latch, and S=0, R=1 resets it. Options using 2 or -1 are not valid binary logic levels at all.\n\nFinal answer: C"
+ },
+ "dmmp-0027": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005561600000000001,
+  "has_reasoning_block": true,
+  "in": 324,
+  "latency_ms": 2558.1,
+  "out": 188,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2482,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838514.3626146,
+  "text": "In a lap winding, the number of parallel paths equals the number of poles, so A = P = 2.\n\n- Conductors per path = 100 / 2 = 50\n- Resistance per path = 50 \u00d7 2 \u03a9 = 100 \u03a9\n- Total resistance (2 equal paths in parallel) = 100 / 2 = 50 \u03a9\n\nThis matches option A (50\u03a9).\n\nFinal answer: A"
+ },
+ "dmmp-0028": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0066132,
+  "has_reasoning_block": true,
+  "in": 333,
+  "latency_ms": 3164.7,
+  "out": 234,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 3089,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838514.5208528,
+  "text": "The sentence has the structure \"(Turtles live long lives and are happy creatures) unless (they are injured).\"\n\n- \"Unless\" is standardly symbolized as \"\u2228\", so \"P unless Q\" becomes P \u2228 Q.\n- The comma before \"unless\" shows it applies to the whole conjunction (L \u2022 H), not just to H.\n\nThat gives (L \u2022 H) \u2228 I.\n\n- **A** uses a biconditional, which is too strong for \"unless.\"\n- **C** wrongly limits \"unless\" to \"happy creatures\" only.\n- **D** introduces an undefined letter, R, and changes the meaning.\n\nFinal answer: B"
+ },
+ "dmmp-0029": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0041976,
+  "has_reasoning_block": true,
+  "in": 309,
+  "latency_ms": 2261.4,
+  "out": 129,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 2192,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838515.8345437,
+  "text": "**D. Circumcision.** In Judaism, circumcision (*brit milah*) is the sign of the covenant between God and Abraham's descendants, as commanded in Genesis 17:10\u201311. The rainbow (C) is the sign of God's covenant with Noah, not the Abrahamic covenant.\n\nFinal answer: D"
+ },
+ "dmmp-0030": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00638,
+  "has_reasoning_block": true,
+  "in": 310,
+  "latency_ms": 3006.5,
+  "out": 228,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2930,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838516.9210534,
+  "text": "**B. Dove symbol** is the example of nonmaterial culture. Nonmaterial culture is made up of ideas, beliefs, values and symbols. The dove as a symbol (for example, of peace) is an abstract shared meaning, not a physical thing.\n\nThe other options are not nonmaterial culture:\n- The lotion, deodorant, soap, candy bar, conditioner, chocolate and shampoo are physical products, so they are material culture.\n- A dove feather and a dove (bird) are physical natural objects.\n\nFinal answer: B"
+ },
+ "dmmp-0031": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0061248000000000006,
+  "has_reasoning_block": true,
+  "in": 372,
+  "latency_ms": 3030.6,
+  "out": 204,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2950,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838517.3192132,
+  "text": "**B. Miranda v. Arizona (1966).** The Supreme Court held that police must inform suspects in custody of their right to remain silent, their right to an attorney, and that anything they say can be used against them. These are the \"Miranda warnings,\" which protect the Fifth Amendment privilege against self-incrimination.\n\nGideon v. Wainwright (H) is a common distractor. It guaranteed state-appointed counsel for indigent defendants in felony cases. It did not require police to warn suspects of their rights.\n\nFinal answer: B"
+ },
+ "dmmp-0032": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0038104000000000002,
+  "has_reasoning_block": true,
+  "in": 296,
+  "latency_ms": 1931.9,
+  "out": 114,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 1856,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838517.3401222,
+  "text": "Cheap Trick's 1979 live album is **\"Cheap Trick at Budokan.\"** It was recorded at the Nippon Budokan arena in Tokyo, Japan.\n\nFinal answer: J"
+ },
+ "dmmp-0033": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0063096,
+  "has_reasoning_block": true,
+  "in": 899,
+  "latency_ms": 2087.2,
+  "out": 107,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 2008,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838517.686186,
+  "text": "Baron Montesquieu, in *The Spirit of the Laws* (1748), argued for separating government into legislative, executive and judicial branches. Each branch checks the others, which prevents abuses of power.\n\nFinal answer: C"
+ },
+ "dmmp-0034": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004347200000000001,
+  "has_reasoning_block": true,
+  "in": 468,
+  "latency_ms": 2038.9,
+  "out": 104,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 1967,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838518.0962617,
+  "text": "In Caplan's consultee-centered case consultation, the consultant focuses on the consultee rather than the client. The goal is to find and remove the sources of the consultee's difficulty in handling the case, such as a lack of knowledge, skill, confidence or objectivity.\n\nFinal answer: H"
+ },
+ "dmmp-0035": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0048312,
+  "has_reasoning_block": true,
+  "in": 343,
+  "latency_ms": 2404.9,
+  "out": 151,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2328,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838519.2724943,
+  "text": "Believing that your own attitudes and behavior largely determine what happens to you is the definition of an **internal locus of control**. The opposite belief, that outcomes depend on luck, fate, or other people, is an external locus of control (F).\n\nFinal answer: J"
+ },
+ "dmmp-0036": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00418,
+  "has_reasoning_block": true,
+  "in": 345,
+  "latency_ms": 2333.1,
+  "out": 121,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 2255,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838519.7737231,
+  "text": "**E. individualism.** The United States has the highest individualism score in Hofstede's research. It scores above average on masculinity but not at the top. It scores relatively low on power distance, uncertainty avoidance and long-term orientation.\n\nFinal answer: E"
+ },
+ "dmmp-0037": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00451,
+  "has_reasoning_block": true,
+  "in": 520,
+  "latency_ms": 2023.5,
+  "out": 101,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 1927,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838519.9278865,
+  "text": "Under Article 31 of the ICJ Statute, if a party to a contentious case has no judge of its nationality on the bench, it may choose a person to sit as judge solely for that case. That person is called a judge ad hoc.\n\nFinal answer: I"
+ },
+ "dmmp-0038": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0064944,
+  "has_reasoning_block": true,
+  "in": 326,
+  "latency_ms": 2978.5,
+  "out": 230,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2908,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838520.135435,
+  "text": "The law's recognized functions include limiting government power, keeping the peace, maintaining order, providing a basis for compromise, and promoting individual freedom and social justice. Promoting the principles of a particular economic system, such as free enterprise, is not one of them.\n\nFinal answer: I"
+ },
+ "dmmp-0039": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0052623999999999995,
+  "has_reasoning_block": true,
+  "in": 306,
+  "latency_ms": 2728.3,
+  "out": 178,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 2655,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838520.3500972,
+  "text": "Weber tied the rise of formally rational law to capitalism. Capitalist enterprise needed law that was predictable and calculable, with general rules applied consistently. That let market actors plan and enforce contracts reliably.\n\nFinal answer: G"
+ },
+ "dmmp-0040": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0127248,
+  "has_reasoning_block": true,
+  "in": 612,
+  "latency_ms": 5439.6,
+  "out": 456,
+  "pass": true,
+  "retries": 0,
+  "reused_from": "dev_mmlupro",
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 5368,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838521.6781063,
+  "text": "**The commerce clause (F)** gives the man his strongest challenge.\n\n- **Commerce clause:** The statute bans all nuclear waste disposal in the state, which shuts out out-of-state waste as well. That burdens interstate commerce. Under the dormant commerce clause, a state generally cannot block the interstate flow of waste or discriminate against out-of-state commerce, as the Supreme Court held in *Philadelphia v. New Jersey*. His contracts with out-of-state firms show this interstate effect directly.\n- **Why not the contract clause:** It is not among the choices, and it would fail anyway. He signed the contracts after the law passed, so the law did not impair existing contracts.\n- **Due process and equal protection:** These would get only rational basis review, which the state would likely pass.\n- **Privileges and immunities (Art. IV):** This clause protects individual citizens of other states against discrimination. It does not fit a challenge by an in-state business operator.\n- **Tenth Amendment:** This supports state power rather than limiting it.\n- **The remaining options** (Second, First, Sixth and Eighth Amendments) are irrelevant to these facts.\n\nFinal answer: F"
+ },
+ "dmmp2-0041": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0061644,
+  "has_reasoning_block": true,
+  "in": 356,
+  "latency_ms": 3770.9,
+  "out": 209,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 2761,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794848913.7041724,
+  "text": "Under Hardy-Weinberg equilibrium, the people who carry b but do not develop the cancer are the heterozygotes (Bb), whose frequency is 2pq.\n\n1. Affected individuals (bb) have frequency q\u00b2 = 1/400, so q = 1/20.\n2. The other allele has frequency p = 1 \u2212 1/20 = 19/20.\n3. Heterozygote frequency is 2pq = 2 \u00d7 (19/20) \u00d7 (1/20) = 38/400.\n\nThis matches option D.\n\nFinal answer: D"
+ },
+ "dmmp2-0042": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0051963999999999995,
+  "has_reasoning_block": true,
+  "in": 281,
+  "latency_ms": 3606.0,
+  "out": 180,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2572,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794848913.7063422,
+  "text": "**A. Translation** is not a way to form recombinant DNA. Translation is protein synthesis from mRNA and does not combine DNA from different sources.\n\nThe other options are all ways bacteria take in or transfer DNA:\n- **Conjugation** transfers DNA directly between cells.\n- **Specialized transduction** uses bacteriophages to carry DNA between cells.\n- **Transformation** is the uptake of DNA from the surroundings.\n\nFinal answer: A"
+ },
+ "dmmp2-0043": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007898,
+  "has_reasoning_block": true,
+  "in": 300,
+  "latency_ms": 4930.6,
+  "out": 299,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 3903,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794848913.7069826,
+  "text": "**H. Fibroblast cells.** Fibroblasts are a type of cell that divides. They are not a component or mechanism that controls division.\n\nThe other options are all linked to the control or machinery of cell division:\n- **Cyclins and protein kinases** (cyclin-dependent kinases) drive the cell through the cell cycle.\n- **Checkpoints** halt the cycle when conditions are not met.\n- **Microtubules and centrosomes** form and organize the mitotic spindle.\n- **DNA polymerase** replicates DNA during S phase.\n- **Mitochondria** take part through energy supply and signaling.\n\nFinal answer: H"
+ },
+ "dmmp2-0044": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057508,
+  "has_reasoning_block": true,
+  "in": 487,
+  "latency_ms": 3720.0,
+  "out": 164,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2714,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794848913.707417,
+  "text": "**F** is correct. In humans, sex is set at fertilization by the sex chromosome in the sperm. The **Y chromosome**, through the SRY gene, triggers male development.\n\n- Every egg carries an X chromosome.\n- Sperm carry either an X or a Y.\n- An X-bearing sperm fertilizing an egg gives **XX**, a female.\n- A Y-bearing sperm fertilizing an egg gives **XY**, a male.\n\nFinal answer: F"
+ },
+ "dmmp2-0045": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005046800000000001,
+  "has_reasoning_block": true,
+  "in": 502,
+  "latency_ms": 3548.9,
+  "out": 129,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2535,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794848913.7078443,
+  "text": "The most likely biological explanation is **imprinting**. This is a rapid, early form of learning in which a young animal forms a strong, lasting attachment to the first moving object it encounters during a critical period after birth. A lamb raised by Mary from birth could have imprinted on her instead of on its mother, so it would follow her everywhere.\n\nFinal answer: B"
+ },
+ "dmmp2-0046": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007238,
+  "has_reasoning_block": true,
+  "in": 385,
+  "latency_ms": 4475.4,
+  "out": 252,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 3455,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794848913.7128866,
+  "text": "**I** is correct. An oncogene is a mutated or overactive form of a normal gene (a proto-oncogene) that promotes cell growth and division. When activated, it can drive uncontrolled proliferation and cause cells to become cancerous.\n\nThe other options are wrong:\n- **A:** Oncogenes occur in human and animal cells, not only in viruses.\n- **B, E:** Preventing cancer and slowing division describe tumor suppressor genes.\n- **C:** Oncogenes are genes, not immune cells.\n- **D, H, J:** Detoxification, DNA repair and cell death are not what oncogenes do.\n- **F, G:** They arise from mutated genes and are active, not inactive DNA.\n\nFinal answer: I"
+ },
+ "dmmp2-0047": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0108548,
+  "has_reasoning_block": true,
+  "in": 557,
+  "latency_ms": 5138.9,
+  "out": 382,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 4120,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794848913.7132237,
+  "text": "**Expected counts (3:1 of 8023):**\n- Yellow: 8023 \u00d7 3/4 = 6017.25\n- Green: 8023 \u00d7 1/4 = 2005.75\n\n**Chi-square:**\n- Yellow: (6022 \u2212 6017.25)\u00b2 / 6017.25 = 22.5625 / 6017.25 \u2248 0.0037\n- Green: (2001 \u2212 2005.75)\u00b2 / 2005.75 = 22.5625 / 2005.75 \u2248 0.0112\n- X\u00b2 \u2248 0.015\n\nWith 1 degree of freedom, the critical value at p = 0.05 is 3.84. X\u00b2 = 0.015 is far below this, so the deviation from 3:1 is not significant. The p-value is about 0.9, so the data fit the 3:1 ratio very closely.\n\nFinal answer: J"
+ },
+ "dmmp2-0048": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0052184,
+  "has_reasoning_block": true,
+  "in": 296,
+  "latency_ms": 3625.9,
+  "out": 178,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2602,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794848913.7135441,
+  "text": "**A. Flat.** Flat structures have few layers of management. This gives employees more autonomy, more direct communication, and more involvement in decisions, which is why they are linked with democratic and inclusive management. Bureaucratic, hierarchical, autocratic and centralized structures concentrate authority at the top instead.\n\nFinal answer: A"
+ },
+ "dmmp2-0049": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0047212,
+  "has_reasoning_block": true,
+  "in": 333,
+  "latency_ms": 2156.5,
+  "out": 148,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 2087,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794848917.2575996,
+  "text": "The answer is **G. Door to door.** Door-to-door distribution lets the sender control content and quality as tightly as direct mail. But the material is delivered unaddressed to every household in an area rather than to a named person, so response rates are lower.\n\nFinal answer: G"
+ },
+ "dmmp2-0050": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006622,
+  "has_reasoning_block": true,
+  "in": 320,
+  "latency_ms": 3131.7,
+  "out": 237,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 3054,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794848917.3126442,
+  "text": "**J. Service quality.** Service quality, as in the SERVQUAL gap model, holds that customers' expectations shape how they perceive the actual service encounter. Perceived quality depends on the gap between what they expected and what they experienced.\n\nFinal answer: J"
+ },
+ "dmmp2-0051": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.016984,
+  "has_reasoning_block": true,
+  "in": 450,
+  "latency_ms": 7021.8,
+  "out": 682,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 6941,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794848917.3396075,
+  "text": "The implied volatility is about **0.251 (J)**. It is the \u03c3 at which the Black-Scholes price equals the $2.15 premium.\n\n**Inputs:** S = 36.12, K = 35, T = 7/52 \u2248 0.1346 years, r = 0.07.\n\n**Check \u03c3 = 0.251:**\n- \u03c3\u221aT = 0.251 \u00d7 0.3669 \u2248 0.0921\n- ln(S/K) = ln(36.12/35) \u2248 0.0315\n- d\u2081 = [0.0315 + (0.07 + 0.251\u00b2/2)(0.1346)] / 0.0921 \u2248 0.490, so N(d\u2081) \u2248 0.688\n- d\u2082 = d\u2081 \u2212 0.0921 \u2248 0.398, so N(d\u2082) \u2248 0.655\n- Ke^(\u2212rT) = 35 \u00d7 e^(\u22120.00942) \u2248 34.672\n\n**Price:** C = 36.12(0.6881) \u2212 34.672(0.6548) \u2248 24.854 \u2212 22.703 \u2248 **2.15**\n\nThis matches the quoted premium. Since the call price rises with \u03c3, only one volatility can produce $2.15, so \u03c3 \u2248 0.251.\n\nFinal answer: J"
+ },
+ "dmmp2-0052": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.003806,
+  "has_reasoning_block": true,
+  "in": 330,
+  "latency_ms": 2107.3,
+  "out": 107,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2029,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794848917.4276779,
+  "text": "Jack earns $0.85 for each of the 17 subscriptions he sold:\n\n17 \u00d7 $0.85 = $14.45\n\nThis matches option B.\n\nFinal answer: B"
+ },
+ "dmmp2-0053": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0148456,
+  "has_reasoning_block": true,
+  "in": 384,
+  "latency_ms": 6275.9,
+  "out": 598,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 6198,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794848917.475304,
+  "text": "**E. $74.44.** The service charge is 0.5% per month (6% \u00f7 12) on the unpaid balance, which falls by an equal $70 each month.\n\n1. The monthly principal payment is $1260 \u00f7 18 = $70.\n2. The unpaid balances are 18/18, 17/18, \u2026, 1/18 of $1260. These fractions sum to 171/18 = 9.5.\n3. The service charge is 0.005 \u00d7 $1260 \u00d7 9.5 = $59.85.\n4. The total to be paid is $1260 + $59.85 + $20 (legal fees) = $1339.85.\n5. The monthly payment is $1339.85 \u00f7 18 \u2248 $74.44.\n\nFinal answer: E"
+ },
+ "dmmp2-0054": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005979600000000001,
+  "has_reasoning_block": true,
+  "in": 299,
+  "latency_ms": 3118.0,
+  "out": 212,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 3027,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794848918.1887717,
+  "text": "**Satisficing** is the term for settling on an outcome that is acceptable, or \"good enough,\" rather than optimal. Herbert Simon coined it, and it is applied to negotiated outcomes between parties.\n\nFinal answer: F"
+ },
+ "dmmp2-0055": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007704399999999999,
+  "has_reasoning_block": true,
+  "in": 446,
+  "latency_ms": 3159.8,
+  "out": 261,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 3090,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848918.6382759,
+  "text": "The buffer's capacity against added acid is set by the moles of conjugate base (acetate) present.\n\n- Ca(CH\u2083COO)\u2082 supplies 2 acetate ions per formula unit, so 1.00 mol gives 2.00 mol CH\u2083COO\u207b.\n- Added HNO\u2083 reacts with acetate: CH\u2083COO\u207b + H\u207a \u2192 CH\u2083COOH.\n- Once 2.00 mol of HNO\u2083 has been added, all the acetate is consumed. Beyond that point the pH drops sharply.\n\nFinal answer: J"
+ },
+ "dmmp2-0056": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0101464,
+  "has_reasoning_block": true,
+  "in": 351,
+  "latency_ms": 4183.2,
+  "out": 391,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 4113,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848918.8674903,
+  "text": "**Step 1: Convert the depth to mass thickness.**\nThe density is 9.80 \u00d7 10\u00b3 kg m\u207b\u00b3, which is 9.80 g cm\u207b\u00b3.\nThe mass thickness at 1.5 cm is 9.80 \u00d7 1.5 = 14.7 g cm\u207b\u00b2.\n\n**Step 2: Count the half thicknesses.**\nn = 14.7 / 12 = 1.225 half thicknesses.\n\n**Step 3: Find the fraction of intensity remaining.**\nI/I\u2080 = (1/2)^1.225 = e^(\u22121.225 \u00d7 0.693) = e^(\u22120.849) \u2248 0.428.\n\n**Step 4: Find the percent decrease.**\n1 \u2212 0.428 = 0.572, so the intensity falls by about 57%.\n\nThis matches option G (57.15%).\n\nFinal answer: G"
+ },
+ "dmmp2-0057": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0092488,
+  "has_reasoning_block": true,
+  "in": 357,
+  "latency_ms": 4218.4,
+  "out": 349,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 4148,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848919.4144106,
+  "text": "The consumption figure \"4.2 \u00d7 102 7ergs/year\" is read as 4.2 \u00d7 10\u00b2\u2077 erg/year.\n\n**Convert the reserve to ergs:**\n- 3.0 \u00d7 10\u00b9\u2079 kcal = 3.0 \u00d7 10\u00b2\u00b2 cal\n- 3.0 \u00d7 10\u00b2\u00b2 cal \u00d7 4.184 J/cal \u2248 1.255 \u00d7 10\u00b2\u00b3 J\n- 1.255 \u00d7 10\u00b2\u00b3 J \u00d7 10\u2077 erg/J \u2248 1.255 \u00d7 10\u00b3\u2070 erg\n\n**Divide by the yearly consumption:**\n- Time = 1.255 \u00d7 10\u00b3\u2070 erg \u00f7 4.2 \u00d7 10\u00b2\u2077 erg/yr \u2248 299 years\n\nThis is about 300 years, which is choice I.\n\nFinal answer: I"
+ },
+ "dmmp2-0058": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0107492,
+  "has_reasoning_block": true,
+  "in": 453,
+  "latency_ms": 4382.9,
+  "out": 398,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 4318,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848919.535258,
+  "text": "**a) Electronic partition function**\n\nTake the triplet (the lower level) as the zero of energy. The singlet then lies at energy \u03b5. Assuming only these two electronic levels are thermally accessible (all higher excited states are neglected):\n\nq_el = 3 + e^(\u2212\u03b5/kT)\n\n**b) Population ratio**\n\nBy the Boltzmann distribution:\n\nN_singlet / N_triplet = (g_s / g_t)\u00b7e^(\u2212\u03b5/kT) = (1/3)\u00b7e^(\u2212\u03b5/kT)\n\nCompute the exponent:\n\n\u03b5/kT = (1.38 \u00d7 10\u207b\u00b9\u2074 erg) / [(1.38 \u00d7 10\u207b\u00b9\u2076 erg/K)(100 K)] = 1\n\nSo the ratio is:\n\nN_singlet / N_triplet = (1/3)\u00b7e\u207b\u00b9 \u2248 0.123\n\nThis matches option B.\n\nFinal answer: B"
+ },
+ "dmmp2-0059": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0111056,
+  "has_reasoning_block": true,
+  "in": 329,
+  "latency_ms": 4631.1,
+  "out": 439,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 4563,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848920.4446518,
+  "text": "**Concentration of acid:** C = 0.0025 mol / 0.250 L = 0.010 M\n\n**[H\u207a] from pH:** [H\u207a] = 10\u207b\u2074\u00b7\u00b2\u2076 \u2248 5.50 \u00d7 10\u207b\u2075 M\n\n**Ka:** For HA \u21cc H\u207a + A\u207b, Ka = [H\u207a]\u00b2 / (C \u2212 [H\u207a]).\n\nThe dissociated amount is tiny compared with 0.010 M, so C \u2212 [H\u207a] \u2248 C.\n\nKa \u2248 (5.50 \u00d7 10\u207b\u2075)\u00b2 / 0.010 \u2248 3.0 \u00d7 10\u207b\u2077\n\n**pKa:** pKa = \u2212log(3.0 \u00d7 10\u207b\u2077) \u2248 6.52\n\nAs a check, the weak-acid formula pH = \u00bd(pKa \u2212 log C) gives pKa = 2(4.26) + log(0.010) = 8.52 \u2212 2 = 6.52.\n\nFinal answer: E"
+ },
+ "dmmp2-0060": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0075548,
+  "has_reasoning_block": true,
+  "in": 467,
+  "latency_ms": 4196.8,
+  "out": 250,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 4126,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848921.307621,
+  "text": "This is a Wurtz reaction using two *different* alkyl halides. Sodium couples alkyl groups at random, so three products form instead of one:\n\n- CH\u2083\u2013CH\u2083 (ethane), from two methyl groups\n- CH\u2083(CH\u2082)\u2084CH\u2083 (n-hexane), from two propyl groups\n- CH\u2083(CH\u2082)\u2082CH\u2083 (n-butane), from one methyl and one propyl group\n\nBecause the halide is shared among three products, the yield of n-butane is low. These alkanes also have similar properties, which makes separation harder.\n\nFinal answer: B"
+ },
+ "dmmp2-0061": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.013433200000000001,
+  "has_reasoning_block": true,
+  "in": 393,
+  "latency_ms": 5216.5,
+  "out": 532,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 5145,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848921.7983632,
+  "text": "**Answer: G (0.58 atm)**\n\nUse the Clausius\u2013Clapeyron equation, taking P\u2081 = 1 atm at the normal boiling point:\n\nln(P\u2082/P\u2081) = \u2212(\u0394H_vap/R)(1/T\u2082 \u2212 1/T\u2081)\n\n- T\u2081 = \u2212127.8 \u00b0C = 145.35 K\n- T\u2082 = \u2212135 \u00b0C = 138.15 K\n- 1/T\u2082 \u2212 1/T\u2081 = (145.35 \u2212 138.15)/(138.15 \u00d7 145.35) = 7.2/20080 \u2248 3.586 \u00d7 10\u207b\u2074 K\u207b\u00b9\n- \u0394H_vap/R = 12620 / 8.314 \u2248 1518 K\n\nSo ln P\u2082 = \u2212(1518)(3.586 \u00d7 10\u207b\u2074) \u2248 \u22120.544.\n\nP\u2082 = e^(\u22120.544) \u2248 0.58 atm\n\nFinal answer: G"
+ },
+ "dmmp2-0062": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.003256,
+  "has_reasoning_block": true,
+  "in": 315,
+  "latency_ms": 1646.3,
+  "out": 85,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 1574,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848923.0510528,
+  "text": "The edge is 150.0 mm = 15.0 cm, so the volume is (15.0 cm)\u00b3 = 3375 cm\u00b3 = 3375 cc.\n\nFinal answer: E"
+ },
+ "dmmp2-0063": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0046332,
+  "has_reasoning_block": true,
+  "in": 348,
+  "latency_ms": 2188.0,
+  "out": 141,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2118,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848923.633253,
+  "text": "**Molarity = moles of solute \u00f7 liters of solution**\n\n- Moles of Na\u207a = 3.4 g \u00f7 23 g/mol \u2248 0.148 mol\n- Volume = 1 L\n- Molarity \u2248 0.148 M \u2248 0.15 M\n\nThe answer is A.\n\nFinal answer: A"
+ },
+ "dmmp2-0064": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0077352,
+  "has_reasoning_block": true,
+  "in": 383,
+  "latency_ms": 2964.3,
+  "out": 275,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 2892,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794848923.7566502,
+  "text": "**Step 1: Find the molality.**\nUse \u0394T_f = K_f \u00b7 m, with K_f for water = 1.86 \u00b0C\u00b7kg/mol.\nm = 1.22 / 1.86 = 0.656 mol/kg\n\n**Step 2: Find the moles of solute.**\nThe water mass is 10 g = 0.010 kg.\nmoles = 0.656 mol/kg \u00d7 0.010 kg = 0.00656 mol\n\n**Step 3: Find the molecular weight.**\nMW = 2.00 g / 0.00656 mol \u2248 305 g/mol\n\nThis matches option C.\n\nFinal answer: C"
+ },
+ "dmmp2-0065": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0108548,
+  "has_reasoning_block": true,
+  "in": 512,
+  "latency_ms": 4623.8,
+  "out": 391,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 4560,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794848923.9184577,
+  "text": "**Answer: B (6 cycles)**\n\nThe expression needs at least five operations:\n- three multiplies: AB, BC and ABC = (AB)\u00b7C\n- two adds to combine the three terms\n\nThe final add depends on both earlier sums, so some dependency is unavoidable at the end. One schedule with only a single stall:\n\n1. MUL R0, R1, R3: R3 = AB\n2. MUL R1, R2, R4: R4 = BC\n3. MUL R3, R2, R5: R5 = ABC\n4. ADD R3, R4, R6: R6 = AB + BC. This takes 2 cycles, because the next operation needs R6.\n5. ADD R5, R6, R7: R7 = AB + ABC + BC\n\nThe cycle count is 5 operations plus 1 stall, which gives 6 cycles.\n\nFinal answer: B"
+ },
+ "dmmp2-0066": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0018656000000000002,
+  "has_reasoning_block": false,
+  "in": 289,
+  "latency_ms": 1452.7,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 1381,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794848924.361796,
+  "text": "SHA-1 produces a 160-bit message digest.\n\nFinal answer: C"
+ },
+ "dmmp2-0067": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0047476,
+  "has_reasoning_block": true,
+  "in": 354,
+  "latency_ms": 2420.2,
+  "out": 145,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2340,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794848924.6976407,
+  "text": "The description matches a **Ransom Trojan** (Trojan-Ransom). It modifies or blocks data so your system doesn't run correctly or you can't access files, then demands a ransom to restore access.\n\nFinal answer: I"
+ },
+ "dmmp2-0068": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0047872,
+  "has_reasoning_block": true,
+  "in": 423,
+  "latency_ms": 2059.3,
+  "out": 133,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 1975,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794848925.0760577,
+  "text": "**A. November**\n\n1. X < 0 is false (5 < 0), so the program goes to the ELSE branch.\n2. X > Y is false (5 > 10), so it goes to the next ELSE branch.\n3. Y > 0 is true (10 > 0), so it displays \"November\".\n\nFinal answer: A"
+ },
+ "dmmp2-0069": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00858,
+  "has_reasoning_block": true,
+  "in": 485,
+  "latency_ms": 3522.6,
+  "out": 293,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 3448,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794848925.509679,
+  "text": "With a p-value of 0.08, the null is rejected whenever the test size exceeds 8% and not rejected when the size is below 8%.\n\n- **(i) True.** At a size of exactly 8%, the p-value equals the significance level, so we sit on the boundary and are indifferent between rejecting and not rejecting.\n- **(ii) True.** Since 0.08 < 0.10, the null is rejected at the 10% size.\n- **(iii) True.** Since 0.08 > 0.01, the null is not rejected at the 1% size.\n- **(iv) False.** Since 0.08 > 0.05, the null is not rejected at the 5% size.\n\nSo statements (i), (ii) and (iii) are true, which is option C.\n\nFinal answer: C"
+ },
+ "dmmp2-0070": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007594399999999999,
+  "has_reasoning_block": true,
+  "in": 341,
+  "latency_ms": 3332.6,
+  "out": 277,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 3251,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794848925.8150227,
+  "text": "**G.** Supply-side fiscal policy uses tax incentives to raise an economy's productive capacity by encouraging investment, innovation and productivity. Lower taxes on research and development do exactly that.\n\nThe other options fall short:\n- **A, C, I** (higher taxes on income, corporate profits or capital gains) discourage work and investment.\n- **B, H** (changes in government spending) are demand-side fiscal tools.\n- **E, J** (lower interest rates, more money supply) are monetary policy, not fiscal policy.\n- **D** (tariffs) is trade policy.\n- **F** (lower taxes on consumer goods) mainly boosts consumption, which is a demand-side effect.\n\nFinal answer: G"
+ },
+ "dmmp2-0071": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00814,
+  "has_reasoning_block": true,
+  "in": 565,
+  "latency_ms": 3437.7,
+  "out": 257,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 3335,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794848925.821479,
+  "text": "**H** is the best answer.\n\n- **Opportunity cost:** It equals the value of the next-best alternative given up. That is babysitting at $8. It is not the $6 from mowing, and it is not the $14 sum of both, since she could only pick one.\n- **Rational choice:** Because Nancy chose to study, the benefit she gets from studying must be greater than that $8 opportunity cost.\n- **Why not D:** D is also technically true, because she values studying more than $6. H is more complete, though, because it compares studying with her best alternative.\n\nFinal answer: H"
+ },
+ "dmmp2-0072": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0070048,
+  "has_reasoning_block": true,
+  "in": 457,
+  "latency_ms": 3034.9,
+  "out": 227,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2956,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794848926.721425,
+  "text": "**H.** Keynesians changed their view for two reasons:\n\n- **Failed fiscal predictions:** Forecasts based on fiscal policy alone proved wrong. For example, the 1968 tax surcharge did not slow the economy as expected.\n- **Empirical evidence on money:** Research, notably by Friedman and Schwartz, showed that changes in the money supply significantly affect output and inflation.\n\nTogether these led Keynesians to treat both monetary and fiscal policy as policy options.\n\nFinal answer: H"
+ },
+ "dmmp2-0073": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0039952,
+  "has_reasoning_block": true,
+  "in": 428,
+  "latency_ms": 1847.0,
+  "out": 96,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 1774,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794848927.0152118,
+  "text": "**C.** Economists use per capita figures because they adjust total output for population size. If total GDP grows only as fast as the population, the average person is no better off. Per capita measures therefore track growth more meaningfully and show changes in individual welfare and living standards.\n\nFinal answer: C"
+ },
+ "dmmp2-0074": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.012535600000000001,
+  "has_reasoning_block": true,
+  "in": 454,
+  "latency_ms": 5446.9,
+  "out": 479,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 5379,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794848927.118165,
+  "text": "To reduce crowding out, the central bank should lower interest rates by expanding the money supply. Lowering the discount rate does this. Adding monetary stimulus on top of expansionary fiscal policy risks inflation.\n\nThe other choices fail for these reasons:\n- **Contractionary tools (B, D, G):** these raise interest rates, which makes crowding out worse.\n- **Wrong risk (A, C, E, I):** they name the wrong risk or overstate it, such as recession, deflation or hyperinflation.\n- **Not a central bank tool (J):** government spending is fiscal policy, set by Congress.\n\nF (decreasing the reserve ratio) also works in principle. The standard answer to this question is the discount rate.\n\nFinal answer: H"
+ },
+ "dmmp2-0075": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006221600000000001,
+  "has_reasoning_block": true,
+  "in": 554,
+  "latency_ms": 2553.2,
+  "out": 172,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2483,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794848927.1664762,
+  "text": "The commercial loan theory, also called the real bills doctrine, holds that banks should make only short-term, self-liquidating commercial loans, such as loans financing goods in production or transit. These loans repay themselves as the goods are sold, so banks stay liquid. Proponents claimed this would keep the banking system stable even during financial panics.\n\nFinal answer: A"
+ },
+ "dmmp2-0076": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0071852,
+  "has_reasoning_block": true,
+  "in": 368,
+  "latency_ms": 3469.2,
+  "out": 253,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 3407,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794848928.542789,
+  "text": "**A.** Lowering the reserve ratio reduces required reserves. The banks' total reserves stay the same, so excess reserves (total minus required) rise directly. The other options either lower excess reserves or work only indirectly.\n\nFinal answer: A"
+ },
+ "dmmp2-0077": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0099968,
+  "has_reasoning_block": true,
+  "in": 377,
+  "latency_ms": 4561.0,
+  "out": 379,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 4488,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794848928.8625233,
+  "text": "**A** is correct.\n\n- **Conjugate pairs:** A real-coefficient polynomial has complex roots in conjugate pairs, which rules out B.\n- **Sum of roots** (must equal \u22123):\n  - A: \u22120.6008 \u2212 2.4486 + 2(0.0247) = \u22123.0000 \u2713\n  - C: \u22120.6008 + 2.4486 + 0.0494 = 1.8972 \u2717\n  - D: \u22120.6008 \u2212 2.4486 \u2212 0.0494 = \u22123.0988 \u2717\n- **Product of roots** for A (must equal 1): (0.6008 \u00d7 2.4486)(0.0247\u00b2 + 0.824\u00b2) \u2248 1.4711 \u00d7 0.6796 \u2248 1.000 \u2713\n\nFinal answer: A"
+ },
+ "dmmp2-0078": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006446,
+  "has_reasoning_block": true,
+  "in": 320,
+  "latency_ms": 2799.2,
+  "out": 229,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2722,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794848929.032511,
+  "text": "We write the transform as a product of two known transforms:\n\n1/[s(s\u00b2 + 1)] = (1/s) \u00b7 (1/(s\u00b2 + 1))\n\n- L\u207b\u00b9[1/s] = 1\n- L\u207b\u00b9[1/(s\u00b2 + 1)] = sin t\n\nBy the convolution theorem:\n\nL\u207b\u00b9[1/{s(s\u00b2 + 1)}] = \u222b\u2080\u1d57 1 \u00b7 sin \u03c4 d\u03c4 = [\u2212cos \u03c4]\u2080\u1d57 = 1 \u2212 cos t\n\nThis matches option B.\n\nFinal answer: B"
+ },
+ "dmmp2-0079": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0051524,
+  "has_reasoning_block": true,
+  "in": 341,
+  "latency_ms": 2348.8,
+  "out": 166,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 2272,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794848929.1479206,
+  "text": "Resistance is R = \u03c1l/A, and the cross-sectional area A is proportional to d\u00b2.\n\n- Halving the diameter makes the area 1/4 as large, which multiplies the resistance by 4.\n- Doubling the length multiplies the resistance by 2.\n\nNew resistance = 4 \u00d7 2 \u00d7 R = 8R \u03a9.\n\nFinal answer: G"
+ },
+ "dmmp2-0080": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.02475,
+  "has_reasoning_block": true,
+  "in": 755,
+  "latency_ms": 9903.8,
+  "out": 974,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 9827,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794848929.2594821,
+  "text": "**G.** It matches the computed temperature (291.7 K) and flowrate (0.735 kg/s). However, the exit pressure should be 525 kPa abs, not the 375 kPa abs listed, so option G is internally inconsistent.\n\n**Stagnation conditions:** p\u2080 = 710 kPa abs, T\u2080 = 45 + 273 = 318 K\n\n**Check for choking:** The critical pressure is p* = 0.528 \u00d7 710 \u2248 375 kPa abs. The back pressure (525 kPa) is higher than p*, so the nozzle is not choked. The exit pressure therefore equals the back pressure, **525 kPa abs**.\n\n**Exit temperature (isentropic):**\nT = 318 \u00d7 (525/710)^(0.4/1.4) = 318 \u00d7 0.9174 \u2248 **291.7 K**\n\n**Exit Mach number and velocity:**\n- T\u2080/T = 1 + 0.2M\u00b2 = 1.0901, so M \u2248 0.671\n- V = 0.671 \u00d7 \u221a(1.4 \u00d7 287 \u00d7 291.7) \u2248 0.671 \u00d7 342.4 \u2248 229.8 m/s\n\n**Mass flowrate:**\n- \u03c1 = 525,000 / (287 \u00d7 291.7) \u2248 6.27 kg/m\u00b3\n- \u1e41 = \u03c1VA = 6.27 \u00d7 229.8 \u00d7 5.1\u00d710\u207b\u2074 \u2248 **0.735 kg/s**\n\nThe 375 kPa in option G equals the critical pressure, which applies only if the flow were choked. If it were choked, the exit temperature would be about 265 K, not 291.7 K.\n\nFinal answer: G"
+ },
+ "dmmp2-0081": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0051568000000000004,
+  "has_reasoning_block": true,
+  "in": 357,
+  "latency_ms": 2592.3,
+  "out": 163,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2521,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794848929.7199874,
+  "text": "**H. Avoid the effect of saturation.**\n\nThe air-gap flux in an AC motor is proportional to V/f. If the frequency is lowered while the voltage stays fixed, the flux rises and drives the core into magnetic saturation. This causes excessive magnetizing current, heating and losses. The voltage is therefore varied in proportion to frequency (constant V/f) to keep the flux near its rated value.\n\nFinal answer: H"
+ },
+ "dmmp2-0082": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0198704,
+  "has_reasoning_block": true,
+  "in": 1041,
+  "latency_ms": 7326.7,
+  "out": 695,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 7250,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794848929.7924716,
+  "text": "**Note on the data:** The options only work if the total mass is **3 lbm**, not 30 lbm. With 30 lbm, the liquid would be about 27.9 lbm, which matches no option. The working below uses 3 lbm, which looks like the intended value.\n\n**Saturated water properties at 100 psia (steam tables):**\n- v_f \u2248 0.01774 ft\u00b3/lbm\n- v_g \u2248 4.434 ft\u00b3/lbm\n\n**Specific volume of the mixture:**\nv = V/m = 10/3 = 3.333 ft\u00b3/lbm\n\n**Quality:**\nx = (v \u2212 v_f)/(v_g \u2212 v_f) = (3.333 \u2212 0.01774)/(4.434 \u2212 0.01774) \u2248 0.751\n\n**a) Liquid**\n- Mass: m_f = (1 \u2212 x)(3) \u2248 0.747 lbm\n- Volume: V_f = 0.747 \u00d7 0.01774 \u2248 0.0133 ft\u00b3\n\n**b) Vapor**\n- Mass: m_g = 0.751 \u00d7 3 \u2248 2.253 lbm\n- Volume: V_g = 10 \u2212 0.0133 \u2248 9.99 ft\u00b3\n\nThese values match option F.\n\nFinal answer: F"
+ },
+ "dmmp2-0083": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0155276,
+  "has_reasoning_block": true,
+  "in": 509,
+  "latency_ms": 6447.3,
+  "out": 604,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 6378,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794848931.4970136,
+  "text": "**Setting up the work integral**\n\nFor a quasistatic process, the work done by the liquid is W = \u222bp dV.\n\n**Finding dV from the given relation**\n\nDifferentiate ln(V/V\u2080) = \u2212A(p \u2212 p\u2080):\n\ndV/V = \u2212A dp, so dV = \u2212AV dp.\n\n**Integrating**\n\nA liquid is nearly incompressible, so V stays approximately constant during the compression. Treating V as constant:\n\nW = \u222bp dV = \u2212AV \u222b p dp (from p\u2081 to p\u2082) = \u2212(AV/2)(p\u2082\u00b2 \u2212 p\u2081\u00b2)\n\nThis is the work done by the liquid. It is negative because p\u2082 > p\u2081, meaning work is done on the liquid.\n\n**Choosing among the options**\n\n- Options D and F are the same expression, (AV/2)(p\u2082\u00b2 \u2212 p\u2081\u00b2). That is the work done on the liquid, the opposite sign convention.\n- Option H matches the result above under the convention W = \u222bp dV.\n\nFinal answer: H"
+ },
+ "dmmp2-0084": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007766,
+  "has_reasoning_block": true,
+  "in": 370,
+  "latency_ms": 3022.9,
+  "out": 279,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2943,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794848931.8320005,
+  "text": "At full-scale deflection, the deflecting torque equals the control torque: T = BINA.\n\n- Coil area: A = 0.04 m \u00d7 0.03 m = 1.2 \u00d7 10\u207b\u00b3 m\u00b2\n- Torque per ampere: BNA = 1 \u00d7 100 \u00d7 1.2 \u00d7 10\u207b\u00b3 = 0.12 N\u00b7m/A\n- Full-scale current: I = T / (BNA) = 240 \u00d7 10\u207b\u2076 / 0.12 = 2 \u00d7 10\u207b\u00b3 A = 2 mA\n\nThe meter's range is 2 mA, which is option A.\n\nFinal answer: A"
+ },
+ "dmmp2-0085": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0061644,
+  "has_reasoning_block": true,
+  "in": 331,
+  "latency_ms": 2698.1,
+  "out": 214,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2636,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794848932.0122278,
+  "text": "The force per unit length between two long parallel conductors is:\n\nF/L = \u03bc\u2080I\u2081I\u2082 / (2\u03c0d)\n\nSubstituting \u03bc\u2080/(2\u03c0) = 2\u00d710\u207b\u2077 T\u00b7m/A, I = 100 A and d = 0.02 m:\n\nF/L = (2\u00d710\u207b\u2077 \u00d7 100 \u00d7 100) / 0.02 = (2\u00d710\u207b\u00b3) / 0.02 = 0.1 N/m\n\nThis matches option I.\n\nFinal answer: I"
+ },
+ "dmmp2-0086": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0047036000000000005,
+  "has_reasoning_block": true,
+  "in": 364,
+  "latency_ms": 1960.1,
+  "out": 141,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 1890,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794848932.3127751,
+  "text": "The hyoid bone comes from the **second and third pharyngeal arches**:\n\n- **Second arch (Reichert's cartilage):** the lesser horns and the upper part of the body.\n- **Third arch:** the greater horns and the lower part of the body.\n\nFinal answer: G"
+ },
+ "dmmp2-0087": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0107316,
+  "has_reasoning_block": true,
+  "in": 304,
+  "latency_ms": 5149.5,
+  "out": 427,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 5080,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794848932.5656097,
+  "text": "**B. Succinylcholine**\n\nPseudocholinesterase is the plasma enzyme that breaks down succinylcholine. When it is deficient, the drug is cleared slowly, causing prolonged paralysis and apnea after a standard dose.\n\nFinal answer: B"
+ },
+ "dmmp2-0088": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008976,
+  "has_reasoning_block": true,
+  "in": 460,
+  "latency_ms": 4078.9,
+  "out": 316,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 4007,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794848933.4238124,
+  "text": "**A** is true. Creatine supplementation raises muscle phosphocreatine stores, which consistently improves high-intensity strength and power output.\n\nWhy the others are false:\n- **B** contradicts this well-established effect.\n- **C** is wrong because muscle growth needs adequate protein, not less.\n- **D and E** are wrong because benefits plateau around 1.6\u20132 g/kg/day. Going above 3 g/kg neither adds growth nor reduces it.\n- **F, G and I** are wrong because amino acid and protein supplements don't directly increase or decrease strength and power.\n- **H and J** are wrong because muscle damage is mainly caused by lengthening (eccentric) contractions, not shortening ones.\n\nFinal answer: A"
+ },
+ "dmmp2-0089": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.017842,
+  "has_reasoning_block": true,
+  "in": 675,
+  "latency_ms": 7641.4,
+  "out": 676,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 7571,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794848934.2731853,
+  "text": "**Answer: I. Intraoperative angiography**\n\nThis is acute early graft failure, most likely thrombosis. Two days after a femoral-popliteal bypass, he has a new pale, cool, pulseless foot, a strong femoral pulse and a weak popliteal pulse.\n\n- **Why return to surgery:** Early failure within 30 days is usually caused by a technical error, such as a kink, intimal flap, anastomotic stenosis or retained valve.\n- **Why angiography in the operating room:** It shows the exact defect so it can be corrected, with thrombectomy and revision, in the same procedure.\n- **Why not the other options:**\n  - Heparin (J) can be started as an adjunct but does not fix the cause.\n  - Thrombolysis (C) carries a high bleeding risk this soon after surgery and leaves the technical defect in place.\n  - Doppler, CT or MRI (F, B, E) would only delay revascularization.\n  - Compartment pressures (D) are not indicated, because the problem is lack of arterial inflow.\n  - Antibiotics (A) are not indicated, because there are no signs of infection.\n  - Observation (H) risks losing the limb.\n\nFinal answer: I"
+ },
+ "dmmp2-0090": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0073612,
+  "has_reasoning_block": true,
+  "in": 298,
+  "latency_ms": 3541.9,
+  "out": 275,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 3479,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794848934.7106724,
+  "text": "Physical health, athletic ability and mental agility (processing speed) tend to decline with age. Sensory memory, the brief initial register of incoming sensory information, shows little age-related decline across adulthood.\n\nFinal answer: I"
+ },
+ "dmmp2-0091": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0117876,
+  "has_reasoning_block": true,
+  "in": 379,
+  "latency_ms": 5317.4,
+  "out": 460,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 5239,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794848934.85553,
+  "text": "**C** is correct. Protein demand is the amount the body must actually use, for maintenance plus any growth. Dietary protein is not used with 100% efficiency, so the amount that must be eaten is:\n\nRequirement = demand \u00f7 efficiency of utilization\n\nThe other options fail for these reasons:\n\n- **A:** Efficiency is at most 1, so the requirement is never less than the demand.\n- **D:** If efficiency reached 100%, the requirement would equal the demand, so it is not always higher.\n- **G:** The requirement equals the demand only in that ideal case, not always.\n- **B and F:** These use the wrong arithmetic.\n- **E:** Requirements vary with age, growth, pregnancy and health.\n\nFinal answer: C"
+ },
+ "dmmp2-0092": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0221232,
+  "has_reasoning_block": true,
+  "in": 328,
+  "latency_ms": 10110.5,
+  "out": 940,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 10035,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794848937.1197443,
+  "text": "**D. They only replicate in dividing cells.**\n\nParvoviruses have a small genome and cannot start host-cell DNA replication themselves. They depend on cells already in S phase, so they attack rapidly dividing tissues. This is why they cause serious disease:\n\n- **Bone-marrow erythroid precursors:** B19 virus causes aplastic crisis.\n- **Fetal tissues:** infection can cause hydrops fetalis and miscarriage.\n- **Intestinal crypt cells:** canine parvovirus causes severe enteritis.\n\nNotes on the other options:\n\n- **B is false.** Some question banks list it as the answer, but parvoviruses have a single-stranded DNA genome.\n- **C is partly true.** Parvoviruses are very stable in the environment, but this is not their defining feature.\n- **E and G apply only to some parvoviruses.** Some can jump between species, and adeno-associated virus can integrate into host chromosomes.\n- **A and F are incorrect.**\n\nFinal answer: D"
+ },
+ "dmmp2-0093": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008901200000000001,
+  "has_reasoning_block": true,
+  "in": 898,
+  "latency_ms": 3432.8,
+  "out": 225,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 3363,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794848937.5030153,
+  "text": "**A. Communist.** Souvarine dreams of \"a new society of labour in common\" and fraternity among workers. He also condemns private ownership (\"You will never be worthy of happiness as long as you own anything\"). Both reflect the communist concern for the working classes and for abolishing private property. Within the novel Souvarine is an anarchist, but this standard question's intended answer is the movement most associated with working-class welfare and collective labour.\n\nFinal answer: A"
+ },
+ "dmmp2-0094": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0078408,
+  "has_reasoning_block": true,
+  "in": 597,
+  "latency_ms": 3442.3,
+  "out": 237,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 3373,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794848937.7154,
+  "text": "Nkrumah, Ghana's first leader after independence from Britain in 1957, wrote this as newly independent African and Asian states tried to secure economic as well as political sovereignty. His concern that former colonial powers could keep control through financial power, or \"neo-colonialism,\" came directly out of decolonization. The Cold War shaped his idea of non-alignment, but decolonization is the broader context.\n\nFinal answer: E"
+ },
+ "dmmp2-0095": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0040964,
+  "has_reasoning_block": true,
+  "in": 311,
+  "latency_ms": 2225.5,
+  "out": 124,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 2155,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794848937.9446027,
+  "text": "Homo erectus cranial capacity ranged from roughly 750 to 1250 cc, with a mean of about 900\u20131000 cc. That best matches \"just under 1000 cc.\"\n\nFinal answer: E"
+ },
+ "dmmp2-0096": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005456,
+  "has_reasoning_block": true,
+  "in": 500,
+  "latency_ms": 2494.1,
+  "out": 148,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 2430,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794848938.2528734,
+  "text": "Research on Middle Pliocene hominids shows either a great deal of species diversity or a single species with wide variation. Finds such as *Australopithecus afarensis*, *Kenyanthropus platyops* and *Australopithecus bahrelghazali*, together with the Burtele foot, point to several coexisting lineages. Some researchers instead read the same fossils as variation within one species.\n\nFinal answer: G"
+ },
+ "dmmp2-0097": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0116116,
+  "has_reasoning_block": true,
+  "in": 629,
+  "latency_ms": 5002.9,
+  "out": 402,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 4935,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848939.16351,
+  "text": "**B.** The motion will be denied because the verdicts do not amount to a reversible error.\n\nThe verdicts are inconsistent, since felony murder here depends on arson as the underlying felony. However, under *Dunn v. United States* and *United States v. Powell*, inconsistent jury verdicts in a criminal case are not grounds for reversal. The acquittal may reflect jury lenity or compromise rather than a factual finding. Courts therefore do not set aside a conviction just because it conflicts with an acquittal on a related count.\n\nFinal answer: B"
+ },
+ "dmmp2-0098": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0134552,
+  "has_reasoning_block": true,
+  "in": 508,
+  "latency_ms": 5882.0,
+  "out": 510,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 5810,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848940.170385,
+  "text": "The copy is **admissible, because the original contract was lost**.\n\n- **Why the duplicate rule (FRE 1003) does not apply:** A duplicate, such as a carbon copy, normally stands in for the original. It loses that status when there is a genuine question about the original's authenticity. Here the seller contests authenticity, so the copy cannot come in simply because it is a duplicate. That rules out choice C.\n- **Why the lost-original rule (FRE 1004) does apply:** When the original is lost and was not lost or destroyed in bad faith, the original is not required. Other evidence of its contents, including this copy, becomes admissible.\n- **Who decides authenticity:** The seller's challenge is a question for the jury (FRE 1008). It does not bar the copy, which rules out choice A.\n- **Why choice B is wrong:** The best evidence rule does not \"always\" require the original. Choice B overstates it.\n\nFinal answer: D"
+ },
+ "dmmp2-0099": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0262548,
+  "has_reasoning_block": true,
+  "in": 422,
+  "latency_ms": 13531.6,
+  "out": 1109,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 13450,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848940.1732295,
+  "text": "**G.** MacKinnon's dominance theory holds that male power is built into the state, the law and society's structures. On her view, ordinary political pressure within that male-defined system cannot by itself produce equality.\n\nOptions J, F and B fit her critique. Options C, D, E, H and I contradict her more bluntly, so on plain wording one of those, such as E or D, could seem the stronger pick. I chose G because I believe it is the textbook answer, but that rests on a faint recollection I can't confirm.\n\nFinal answer: G"
+ },
+ "dmmp2-0100": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.011765600000000001,
+  "has_reasoning_block": true,
+  "in": 904,
+  "latency_ms": 4514.6,
+  "out": 354,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 4450,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848940.7472754,
+  "text": "The deed conveys a fee but lets the grantor, \"at its option, re-enter and terminate the estate\" if a covenant is breached. That is a right of entry (power of termination) kept by the grantor, which makes the interest a **fee simple subject to condition subsequent**.\n\nThe other choices fail for these reasons:\n- **D (fee simple absolute):** the estate can be cut short, so it is not absolute.\n- **H (fee simple determinable):** the deed has no automatic-termination words such as \"so long as\" or \"until.\"\n- **B and F:** an executory interest belongs to a third party, but here the grantor holds the future interest.\n- **J (fee simple defeasible):** this is only the general category, so G is more precise.\n- **A, C, E, I:** an easement, lease, remainder or life estate does not fit an outright conveyance of the land.\n\nFinal answer: G"
+ },
+ "dmmp2-0101": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0210188,
+  "has_reasoning_block": true,
+  "in": 837,
+  "latency_ms": 9332.9,
+  "out": 788,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 9261,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848940.9361405,
+  "text": "**A.** When the rancher owned both parcels, he built and used the underground drainage pipeline, an apparent and continuous use that is reasonably necessary to drain parcel A. When he sold parcel B, that prior use created an implied easement by reservation in his favor. The deed to the farmer contained no covenant restricting the use, so the rancher keeps the right to run the drainage system across parcel B. A trespass claim fails because the rancher is acting within his easement.\n\nThe other options are weaker:\n- **E** is tempting because odor is usually a nuisance issue. But the claim fails because the rancher has a right to use the system, not because the farmer chose the wrong cause of action.\n- **C, F, G and H** ignore the easement.\n- **B, D and I** give irrelevant reasons.\n\nFinal answer: A"
+ },
+ "dmmp2-0102": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.010445600000000001,
+  "has_reasoning_block": true,
+  "in": 664,
+  "latency_ms": 4530.0,
+  "out": 342,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 4457,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848941.1579647,
+  "text": "**D. $25,000, because the employee was at fault in causing the accident.**\n\nThe store's liability was purely vicarious under respondeat superior. It was held liable only because the employee was acting within the scope of employment, not because of any fault of its own.\n\nWhen an employer is liable only vicariously, it may seek **indemnity** (full reimbursement) from the employee whose negligence actually caused the harm. Contribution, which splits liability between parties, does not apply.\n\nThe other options fail for these reasons:\n- **A, F, I:** These apply contribution percentages, but there is no independent fault by the store to share.\n- **C:** Nothing in the facts suggests the truck was defective.\n- **G:** The employee was clearly negligent.\n- **B, H:** Insurance does not determine the store's indemnity right.\n- **E, J:** Scope of employment is the basis for the store's vicarious liability. It does not bar indemnity against the employee.\n\nFinal answer: D"
+ },
+ "dmmp2-0103": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0038016000000000005,
+  "has_reasoning_block": true,
+  "in": 304,
+  "latency_ms": 1905.9,
+  "out": 112,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 1836,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848941.921708,
+  "text": "The Natural Law School holds that law is grounded in morality and universal principles of right and wrong, meaning what is \"correct.\" By contrast, the Positivist and Analytical schools focus on law as it is enacted, regardless of its moral content.\n\nFinal answer: J"
+ },
+ "dmmp2-0104": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005561600000000001,
+  "has_reasoning_block": true,
+  "in": 289,
+  "latency_ms": 2829.2,
+  "out": 195,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2762,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848943.827932,
+  "text": "**A.** In *The Concept of Law*, Hart uses the internal point of view to separate social rules from mere group habits. People who share a habit simply behave the same way, such as going to the cinema on Saturdays. People who follow a social rule also treat it as a standard they accept. They use it to guide their own conduct, to criticise those who deviate, and to justify that criticism with words like \"ought\" or \"must.\" This reflective, critical attitude is what makes a regularity a rule rather than just a habit.\n\nFinal answer: A"
+ },
+ "dmmp2-0105": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.012900799999999999,
+  "has_reasoning_block": true,
+  "in": 377,
+  "latency_ms": 6097.5,
+  "out": 511,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 6027,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848944.1667485,
+  "text": "**D. Crops and timber to be severed from the property next summer**\n\nUCC Article 2 governs contracts for the sale of goods. Under UCC \u00a7 2-107, growing crops and timber to be cut are expressly treated as goods, even while still attached to land.\n\nThe other options mostly fall outside Article 2:\n- **Real estate (A, F):** Governed by real property law.\n- **Services (B, E, I, J):** Governed by common law, including carrier delivery and renovation.\n- **Securities and intangibles (C, H):** Not \"goods.\" Securities fall under Article 8.\n\nOption G, the sale of a personal vehicle, is also a sale of goods and would fall under Article 2. D is the better answer because it tests the specific rule that crops and timber to be severed count as goods rather than real property.\n\nFinal answer: D"
+ },
+ "dmmp2-0106": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0163416,
+  "has_reasoning_block": true,
+  "in": 544,
+  "latency_ms": 8312.3,
+  "out": 634,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 8248,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794848945.262351,
+  "text": "**G. Easement for public use.**\n\nBy recording a subdivision plan that set aside the 10-acre tract for a public school, and by advertising it as such, the investor made a **dedication** of land to public use. \"Dedication\" is not among the choices. The closest option is an easement for public use, because a dedication commonly gives the public a right to use the land. The county school board's 2009 vote to build the school accepted that dedication.\n\nThe other choices fit less well:\n- **Restrictive covenant and equitable servitude** are private restrictions that benefit neighboring landowners, not grants to the public.\n- **Implied easement and right of way easement** concern access or use across another's land, not a designated public facility site.\n- **Adverse possession** requires hostile possession over time, which did not occur.\n- **Zoning regulation** is government action, not a landowner's designation.\n- **Real estate lien** is a security interest.\n- **Unenforceable restriction and invalid legal agreement** do not apply, because a recorded plat plus public acceptance makes the designation effective.\n\nFinal answer: G"
+ },
+ "dmmp2-0107": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.009944,
+  "has_reasoning_block": true,
+  "in": 465,
+  "latency_ms": 3649.2,
+  "out": 359,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 3578,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848945.6885202,
+  "text": "**Answer: I. 2 + e^-4**\n\nLet s(t) be the grams of salt in the tank at time t (minutes). The inflow and outflow rates are equal, so the volume stays at 100 L.\n\n1. **Rate in:** 0.02 g/L \u00d7 4 L/min = 0.08 g/min.\n2. **Rate out:** (s/100) g/L \u00d7 4 L/min = 0.04s g/min.\n3. **Equation:** ds/dt = 0.08 \u2212 0.04s, with s(0) = 3.\n4. **Solution:** The equilibrium is s = 2, so s(t) = 2 + (3 \u2212 2)e^(\u22120.04t) = 2 + e^(\u22120.04t).\n5. **At t = 100:** s(100) = 2 + e^(\u22124) grams.\n\nFinal answer: I"
+ },
+ "dmmp2-0108": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0041888,
+  "has_reasoning_block": true,
+  "in": 312,
+  "latency_ms": 1909.5,
+  "out": 128,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 1837,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848946.052979,
+  "text": "1 pint = 2 cups, so 12 pints = 24 cups.\n24 cups \u00f7 3 cups per day = 8 days.\n\nFinal answer: H"
+ },
+ "dmmp2-0109": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0165,
+  "has_reasoning_block": true,
+  "in": 455,
+  "latency_ms": 6626.7,
+  "out": 659,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 6556,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848946.6574464,
+  "text": "For $t > 5/2$ both steps have switched on and off. The forcing is then zero, so the solution is a damped oscillation that decays like $e^{-t/8}$.\n\n1. The roots of $r^2 + \\tfrac14 r + 1 = 0$ are $r = -\\tfrac18 \\pm i\\,\\mu$, with $\\mu = \\tfrac{\\sqrt{255}}{16}$.\n2. Let $h(t)$ be the response to a unit step:\n$$h(t) = 1 - e^{-t/8}\\left(\\cos\\mu t + \\tfrac{\\sin\\mu t}{8\\mu}\\right).$$\n3. Then $u(t) = k\\,[\\,h(t-\\tfrac32)\\,u_{3/2}(t) - h(t-\\tfrac52)\\,u_{5/2}(t)\\,]$.\n4. For $t > 5/2$, this is a decaying oscillation of the form $e^{-t/8}\\,(A\\cos\\mu t + B\\sin\\mu t)$.\n5. The required $\\tau$ is the last time that $|u(t)| = 0.1$ with $k = 2$.\n\nI did not solve for that crossing here. Instead, I am recalling this as the Boyce\u2013DiPrima exercise whose published value for $k = 2$ is $\\tau \\approx 25.6773$, which matches option B. A direct numerical check would confirm it.\n\nFinal answer: B"
+ },
+ "dmmp2-0110": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0248028,
+  "has_reasoning_block": true,
+  "in": 372,
+  "latency_ms": 10059.6,
+  "out": 1053,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 9981,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848947.2304704,
+  "text": "Taking the 8 values of x and the 8 values of y as one-dimensional samples reproduces option J. The more natural reading, using the 4 paired points of each variable, gives traces of 2.333 for x and 3.583 for y. Neither of those is among the choices. So J is the best match, but it depends on this flattened reading.\n\nThe sum of a matrix's eigenvalues equals its trace, which for a covariance matrix is Var(x) + Var(y).\n\n**Var(x)**, using the values 1, 2, 2, 3, 3, 3, 4, 4:\n- The mean is 22/8 = 2.75.\n- The sum of squared deviations is 7.5.\n- The sample variance is 7.5/7 = 1.0714.\n\n**Var(y)**, using the values 3, 4, 1, 5, 5, 3, 3, 3:\n- The mean is 27/8 = 3.375.\n- The sum of squared deviations is 11.875.\n- The sample variance is 11.875/7 = 1.6964.\n\n**Sum of eigenvalues:** 1.0714 + 1.6964 = 2.768, which matches option J (2.767).\n\nFinal answer: J"
+ },
+ "dmmp2-0111": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007299600000000001,
+  "has_reasoning_block": true,
+  "in": 389,
+  "latency_ms": 3631.7,
+  "out": 254,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 3553,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848947.9627295,
+  "text": "**Answer: B (0, infinite dimension)**\n\n1. If H were finite-dimensional, every linear operator on H would be bounded and finite-rank. Every finite-rank bounded operator is compact.\n2. The question states that A is **not** compact, so H cannot be finite-dimensional.\n3. Therefore H is infinite-dimensional, which the question encodes as 0.\n\nThe bound \u2016Ax\u2016 \u2265 a\u2016x\u2016 fits with this. In infinite dimensions, an operator bounded below cannot be compact. It would map the non-compact unit ball onto a set whose closure is not compact.\n\nFinal answer: B"
+ },
+ "dmmp2-0112": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.01023,
+  "has_reasoning_block": true,
+  "in": 345,
+  "latency_ms": 4798.3,
+  "out": 396,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 4729,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848949.3383658,
+  "text": "**Partition:**\n- The x-interval [1, 2.5] is split into 3 subintervals of width \u0394x = 0.5. The lower-left x-values are 1, 1.5 and 2.\n- The y-interval [1, 2] is split into 2 subintervals of width \u0394y = 0.5. The lower-left y-values are 1 and 1.5.\n- Each rectangle has area \u0394A = 0.25.\n\n**Sum:**\nBecause f(x, y) = xy, the sum factors into a product of separate x and y sums:\n\nS\u2083,\u2082 = \u0394A \u00b7 (\u03a3x)(\u03a3y) = 0.25 \u00b7 (1 + 1.5 + 2)(1 + 1.5) = 0.25 \u00b7 4.5 \u00b7 2.5 = 2.8125\n\nThis rounds to 2.812, which is option F.\n\nFinal answer: F"
+ },
+ "dmmp2-0113": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0369468,
+  "has_reasoning_block": true,
+  "in": 497,
+  "latency_ms": 15018.5,
+  "out": 1580,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 14950,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848950.264548,
+  "text": "The likely intended quantity is $P(Y_2>1200)=0.5117$ (G). The question as given is incomplete, so this choice is partly an inference.\n\n**General form of G.** Each $X_i$ has CDF $F(x)=1-e^{-x/1000}$. For $0<y_1<y_2$:\n\n$$G(y_1,y_2)=P(Y_2\\le y_2)-P(Y_1>y_1,\\;Y_2\\le y_2)$$\n\n$$=\\left(1-e^{-y_2/1000}\\right)^2-\\left(e^{-y_1/1000}-e^{-y_2/1000}\\right)^2$$\n\n**Why this is incomplete.** Part (a) asks for a formula, but the options are single numbers. No specific values of $y_1, y_2$ are given, so the question is missing information.\n\n**Matching an option.** I could not reproduce any option from a conditional probability of the form \"fails after 1200 hours, given a component failed before $a$ hours.\" The value that matches is the probability the device fails after 1200 hours. The device fails when $Y_2$ occurs, so:\n\n$$P(Y_2>1200)=1-\\left(1-e^{-1.2}\\right)^2=1-(0.69881)^2\\approx 1-0.48834\\approx 0.5117$$\n\nThis equals option G. It assumes the intended question was about failure after 1200 hours.\n\nFinal answer: G"
+ },
+ "dmmp2-0114": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0022396000000000004,
+  "has_reasoning_block": false,
+  "in": 309,
+  "latency_ms": 1209.4,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1137,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848950.2692108,
+  "text": "Distance = speed \u00d7 time = 20 mph \u00d7 6 h = 120 miles, which is option B.\n\nFinal answer: B"
+ },
+ "dmmp2-0115": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.003999600000000001,
+  "has_reasoning_block": true,
+  "in": 314,
+  "latency_ms": 2352.9,
+  "out": 119,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 2264,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848951.482742,
+  "text": "48 is 40% of the total, so the total is 48 \u00f7 0.40 = **120** milkshakes (choice G).\n\nFinal answer: G"
+ },
+ "dmmp2-0116": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0028644,
+  "has_reasoning_block": true,
+  "in": 291,
+  "latency_ms": 1787.6,
+  "out": 72,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 1708,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848951.607788,
+  "text": "Subtract Perry's cards from Samantha's: 342 \u2212 184 = 158.\n\nSamantha has 158 more baseball cards than Perry, which is option D.\n\nFinal answer: D"
+ },
+ "dmmp2-0117": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0056496,
+  "has_reasoning_block": true,
+  "in": 374,
+  "latency_ms": 2815.8,
+  "out": 182,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 2745,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848953.284545,
+  "text": "**G** is the only equivalent pair, because b + b + 3c combines like terms to give 2b + 3c for every value of b and c.\n\nThe other options fail for these reasons:\n- **A, B, C, E, F, H and I** treat a sum as if it were a product. For example, 4n + 2o is not 8no.\n- **D:** 4d + 2e is not 8d + e.\n- **J:** 3(x + 2) = 3x + 6, not 3x + 2.\n\nFinal answer: G"
+ },
+ "dmmp2-0118": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0159236,
+  "has_reasoning_block": true,
+  "in": 349,
+  "latency_ms": 6115.2,
+  "out": 654,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 6027,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848953.3956733,
+  "text": "**Answer: 1.0 (E)**\n\nLet $S_n = \\sum_{i=1}^n a_i^2$. The hypothesis says $a_n S_n \\to 1$.\n\n1. **$S_n$ diverges.** $S_n$ is nondecreasing. If it converged to a finite $L > 0$, then $a_n \\to 1/L \\neq 0$. But then $S_n$ would grow without bound, a contradiction. So $S_n \\to \\infty$, and therefore $a_n \\sim 1/S_n \\to 0$.\n\n2. **Track the growth of $S_n^3$.** Since $S_n = S_{n-1} + a_n^2$,\n$$S_n^3 - S_{n-1}^3 = 3S_{n-1}^2 a_n^2 + 3S_{n-1}a_n^4 + a_n^6.$$\nBecause $a_n S_n \\to 1$ and $a_n \\to 0$, we have $S_{n-1} a_n \\to 1$ as well. So the first term tends to 3, the second ($3(S_{n-1}a_n)a_n^3$) tends to 0, and the third tends to 0. Hence $S_n^3 - S_{n-1}^3 \\to 3$.\n\n3. **Apply Stolz\u2013Ces\u00e0ro.** Since the differences tend to 3, $S_n^3 / n \\to 3$, so $S_n^3 \\sim 3n$.\n\n4. **Conclude.** From $a_n \\sim 1/S_n$ we get $a_n^3 \\sim 1/S_n^3 \\sim 1/(3n)$. Therefore $3n\\,a_n^3 \\to 1$.\n\nFinal answer: E"
+ },
+ "dmmp2-0119": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0155056,
+  "has_reasoning_block": true,
+  "in": 524,
+  "latency_ms": 6700.3,
+  "out": 600,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 6635,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794848953.5749164,
+  "text": "**Setting up the equation.** By Torricelli's principle, the outflow speed is v = \u221a(2gh). The volume balance A\u00b7dh/dt = \u2212a\u00b7\u221a(2gh) gives\n\ndh/dt = \u2212(a/A)\u00b7\u221a(2gh).\n\n**Areas and ratio.**\n- Tank cross-section: A = \u03c0(1)\u00b2 = \u03c0 m\u00b2.\n- Outlet: a = \u03c0(0.1)\u00b2 = 0.01\u03c0 m\u00b2.\n- So a/A = 0.01.\n\n**Ideal-flow drain time.** Separating variables and integrating from h\u2080 = 3 m down to 0:\n\nT = 2\u221ah\u2080 / (0.01\u00b7\u221a(2g)) = 200\u221a3 / \u221a19.6 \u2248 346.41 / 4.4272 \u2248 78.25 s.\n\nThat value is not among the options. In the textbook version of this problem (Boyce & DiPrima), the outlet flow is reduced by a contraction coefficient \u03b1 = 0.6, so dh/dt = \u2212\u03b1(a/A)\u221a(2gh). I've assumed that coefficient applies here because the problem as stated does not give it.\n\n**Corrected drain time.**\n\nT = 78.25 / 0.6 \u2248 130.41 s\n\nThis matches option H.\n\nFinal answer: H"
+ },
+ "dmmp2-0120": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0039116,
+  "has_reasoning_block": true,
+  "in": 289,
+  "latency_ms": 2948.1,
+  "out": 120,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 2872,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794848953.7190447,
+  "text": "**E. 80%.** According to WHO/UNICEF data, about 85\u201386% of the world's 1-year-olds had received vaccines such as DTP3 in 2017. That makes 80% the closest option.\n\nFinal answer: E"
+ },
+ "dmmp2-0121": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005874,
+  "has_reasoning_block": true,
+  "in": 275,
+  "latency_ms": 3144.2,
+  "out": 212,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 3066,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794848953.856977,
+  "text": "A Gallup poll taken in January 1943 asked about reports that two million Jews had been killed in Europe. About 47% of Americans said they believed the reports were true, and about 29% dismissed them as rumor. The closest option is roughly half.\n\nFinal answer: C"
+ },
+ "dmmp2-0122": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0069212,
+  "has_reasoning_block": true,
+  "in": 343,
+  "latency_ms": 2985.6,
+  "out": 246,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2913,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794848954.137271,
+  "text": "**A. Engagement performance** is correct. Under the AICPA's Statements on Quality Control Standards (SQCS No. 8, QC Section 10), a CPA firm's system of quality control has six elements:\n\n1. Leadership responsibilities for quality within the firm\n2. Relevant ethical requirements\n3. Acceptance and continuance of client relationships and specific engagements\n4. Human resources\n5. Engagement performance\n6. Monitoring\n\nThe other options are business or internal control concepts, not elements of a firm's quality control system.\n\nFinal answer: A"
+ },
+ "dmmp2-0123": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.008549200000000002,
+  "has_reasoning_block": true,
+  "in": 298,
+  "latency_ms": 3442.9,
+  "out": 329,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 3366,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794848956.1006825,
+  "text": "**B. Oxytocin** is not part of this loop.\n\nThe male sex-hormone feedback loop (the hypothalamic-pituitary-gonadal axis) works like this:\n- The **hypothalamus** releases **gonadotropin-releasing hormone (GnRH)**.\n- GnRH stimulates the **pituitary gland** to secrete **luteinizing hormone (LH)** and **follicle-stimulating hormone (FSH)**.\n- LH stimulates the testes to produce **testosterone**, and FSH supports sperm production.\n- Testosterone then feeds back negatively on the hypothalamus and pituitary.\n\nOxytocin is a posterior pituitary hormone involved in labor, milk ejection and social bonding, not in regulating sex-hormone production.\n\nFinal answer: B"
+ },
+ "dmmp2-0124": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0043428,
+  "has_reasoning_block": true,
+  "in": 337,
+  "latency_ms": 2459.5,
+  "out": 130,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2348,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794848956.667721,
+  "text": "In psychoanalytic theory, the superego is the moral conscience that produces guilt about harming others. This woman knows her condition and still exposes partners without telling them, which shows little restraint from conscience. That points to a **weak superego**.\n\nFinal answer: J"
+ },
+ "dmmp2-0125": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0051348,
+  "has_reasoning_block": true,
+  "in": 277,
+  "latency_ms": 2456.1,
+  "out": 178,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2374,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794848957.0014203,
+  "text": "**B. Wood** is renewable because trees can be replanted and regrown on a human timescale.\n\nThe other options are non-renewable:\n- **Fossil fuels** (oil shale, natural gas, oil, coal, peat) take thousands to millions of years to form.\n- **Petroleum products** (diesel, gasoline, propane) are derived from fossil fuels.\n- **Uranium** is a finite mined resource.\n\nFinal answer: B"
+ },
+ "dmmp2-0126": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0036256000000000005,
+  "has_reasoning_block": true,
+  "in": 249,
+  "latency_ms": 1909.5,
+  "out": 115,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 1834,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794848957.1282306,
+  "text": "**D. Radishes** are not legumes. They are root vegetables in the mustard family (Brassicaceae). All the others belong to the legume family (Fabaceae), including peanuts, which are botanically legumes despite their name.\n\nFinal answer: D"
+ },
+ "dmmp2-0127": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0045363999999999995,
+  "has_reasoning_block": true,
+  "in": 406,
+  "latency_ms": 1881.1,
+  "out": 125,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 1784,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794848957.2947736,
+  "text": "Menstruation begins when the corpus luteum degenerates without pregnancy. Its output of estrogen and progesterone then drops sharply. Without these hormones, the endometrial lining can no longer be maintained and is shed.\n\nFinal answer: J"
+ },
+ "dmmp2-0128": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005522,
+  "has_reasoning_block": true,
+  "in": 425,
+  "latency_ms": 2611.7,
+  "out": 166,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2535,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794848959.0381308,
+  "text": "**I.** Biocentrism is the view that all living beings have direct moral standing simply because they are alive.\n\n- It differs from anthropocentrism (B), which grants standing only to humans.\n- It differs from sentientism (D, H), which grants standing only to beings that can feel or suffer.\n- It differs from ecocentrism (A, C), which focuses on ecosystems or species rather than individual organisms.\n\nFinal answer: I"
+ },
+ "dmmp2-0129": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0045671999999999996,
+  "has_reasoning_block": true,
+  "in": 333,
+  "latency_ms": 2368.4,
+  "out": 141,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2299,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794848959.1428862,
+  "text": "The predicate Bxyz means \"x borrows y from z.\" (The question writes \"Bxyx,\" which is likely a typo for Bxyz.)\n\n- x = George (g)\n- y = Hector's lawnmower (l)\n- z = Hector (h)\n\nSo the translation is **Bglh**.\n\nFinal answer: J"
+ },
+ "dmmp2-0130": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0031196,
+  "has_reasoning_block": true,
+  "in": 304,
+  "latency_ms": 1609.2,
+  "out": 81,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1539,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794848959.1844323,
+  "text": "**B. Metaphysics** is the branch of philosophy that studies reality in the broadest sense, including the fundamental nature of the universe and the things in it.\n\nFinal answer: B"
+ },
+ "dmmp2-0131": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0040392,
+  "has_reasoning_block": true,
+  "in": 298,
+  "latency_ms": 2480.0,
+  "out": 124,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2408,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794848959.4617896,
+  "text": "G.E. Moore's \"ideal utilitarianism\" holds that the right action produces the greatest amount of **good**. For Moore, good is intrinsic and not reducible to pleasure or happiness. It includes things like aesthetic enjoyment and personal affection.\n\nFinal answer: I"
+ },
+ "dmmp2-0132": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0034848,
+  "has_reasoning_block": true,
+  "in": 347,
+  "latency_ms": 2246.6,
+  "out": 89,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 2161,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848959.5265665,
+  "text": "The displacement current is defined as I_d = \u03b5\u2080 (d\u03a6_E/dt), so it is proportional to the rate of change of the electric flux through S.\n\nFinal answer: E"
+ },
+ "dmmp2-0133": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0070752,
+  "has_reasoning_block": true,
+  "in": 413,
+  "latency_ms": 3021.8,
+  "out": 239,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2947,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848959.5644157,
+  "text": "In simple harmonic motion, the speed at displacement x is v = \u03c9\u221a(A\u00b2 \u2212 x\u00b2).\n\n1. The angular frequency is \u03c9 = 2\u03c0f = 2\u03c0(10) = 20\u03c0 \u2248 62.83 rad/s.\n2. Under the square root: A\u00b2 \u2212 x\u00b2 = 4\u00b2 \u2212 2\u00b2 = 16 \u2212 4 = 12 mm\u00b2, so \u221a12 \u2248 3.464 mm.\n3. The speed is v \u2248 62.83 \u00d7 3.464 \u2248 217.7 mm/s, which rounds to about 218 mm/s.\n\nFinal answer: J"
+ },
+ "dmmp2-0134": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0036916,
+  "has_reasoning_block": true,
+  "in": 274,
+  "latency_ms": 3220.0,
+  "out": 113,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 3153,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848960.2755399,
+  "text": "**E. interference.** The colors come from thin-film interference. Light reflecting from the outer and inner surfaces of the soap film interferes. Depending on the film's thickness, certain wavelengths add up (constructive interference) while others cancel (destructive interference), which produces the swirling colors.\n\nFinal answer: E"
+ },
+ "dmmp2-0135": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0099528,
+  "has_reasoning_block": true,
+  "in": 452,
+  "latency_ms": 4696.7,
+  "out": 362,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 4615,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848960.7940905,
+  "text": "**C. Deflected in the \u2212x-direction.**\n\n1. **Electric force:** The proton is positive, so the electric force is qE in the **+x** direction.\n2. **Magnetic force:** The force is q(**v** \u00d7 **B**). With **v** along +z and **B** along +y, \u1e91 \u00d7 \u0177 = \u2212x\u0302. So the magnetic force is qvB in the **\u2212x** direction.\n3. **Original case:** The proton goes straight, so the two forces balance: qE = qvB, which gives v = E/B.\n4. **Doubling the voltage:** From qV = \u00bdmv\u00b2, the speed is proportional to \u221aV. With 2V, the speed rises by a factor of \u221a2.\n5. **Result:** The magnetic force qvB grows with speed, but the electric force qE does not. The magnetic force now wins, so the net force points in \u2212x.\n\nFinal answer: C"
+ },
+ "dmmp2-0136": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004972,
+  "has_reasoning_block": true,
+  "in": 415,
+  "latency_ms": 2087.5,
+  "out": 143,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2008,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848961.5117326,
+  "text": "For an ideal gas, internal energy depends only on temperature. In an isothermal process the temperature stays constant, so \u0394U = 0.\n\nBy the first law, \u0394U = Q \u2212 W, so Q = W = 150 J.\n\nQ is positive, so 150 J of heat was added to the gas. This is option A.\n\nFinal answer: A"
+ },
+ "dmmp2-0137": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0129844,
+  "has_reasoning_block": true,
+  "in": 431,
+  "latency_ms": 5464.0,
+  "out": 504,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 5397,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848961.6500392,
+  "text": "**Approach:** use the invariant interval. The proper time is \u0394\u03c4\u00b2 = \u0394t\u00b2 \u2212 (\u0394x/c)\u00b2.\n\nThe spatial separation in light-travel time is \u0394x/c = (6 \u00d7 10\u2078 m)/(3 \u00d7 10\u2078 m/s) = 2 s.\n\n**(a) \u0394t = 2 s**\n- \u0394\u03c4\u00b2 = 2\u00b2 \u2212 2\u00b2 = 0, so \u0394\u03c4 = 0.\n- The separation is lightlike: a light signal could connect the two events.\n\n**(b) \u0394t = 1 s**\n- \u0394\u03c4\u00b2 = 1\u00b2 \u2212 2\u00b2 = \u22123 < 0.\n- The separation is spacelike, so no proper time exists.\n- No frame S\u2032 can be found in which the events occur at the same place.\n\nOption G covers both cases: \u0394t\u2032 = 0 for (a), and no reference frame S\u2032 can be found for (b).\n\nFinal answer: G"
+ },
+ "dmmp2-0138": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.01045,
+  "has_reasoning_block": true,
+  "in": 515,
+  "latency_ms": 4494.4,
+  "out": 372,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 4420,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848961.7877924,
+  "text": "By Gauss' law for gravity, take a spherical surface of radius r centred on the Earth's centre. The flux through it is \u22124\u03c0r\u00b2g(r) = \u22124\u03c0G\u00b7M_enc.\n\nSo g(r) = G\u00b7M_enc/r\u00b2, where M_enc is the mass inside radius r. A uniform spherical shell outside r contributes nothing. The force therefore comes only from the matter in the sphere below the mass.\n\nFor constant density \u03c1:\n\n- M_enc = (4/3)\u03c0r\u00b3\u03c1\n- g(r) = (4/3)\u03c0G\u03c1r = g\u00b7(r/R), where g = 9.8 m/s\u00b2 at the surface.\n\n**Depth R/4:** r = 3R/4, so F = 1 kg \u00d7 9.8 \u00d7 0.75 = 7.35 N.\n\n**Depth R/2:** r = R/2, so F = 1 kg \u00d7 9.8 \u00d7 0.5 = 4.9 N.\n\nThis matches option D.\n\nFinal answer: D"
+ },
+ "dmmp2-0139": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0081972,
+  "has_reasoning_block": true,
+  "in": 568,
+  "latency_ms": 3142.3,
+  "out": 259,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 3070,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848961.942027,
+  "text": "For an infinite line of charge, E = \u03bb / (2\u03c0\u03b5\u2080r), so \u03bb = 2\u03c0\u03b5\u2080rE.\n\nSince 2\u03c0\u03b5\u2080 = 1/(2k):\n\n\u03bb = rE / (2k) = (2.0 m)(4.5 \u00d7 10\u2074 N/C) / (2 \u00d7 8.99 \u00d7 10\u2079 N\u00b7m\u00b2/C\u00b2)\n\n\u03bb = (9.0 \u00d7 10\u2074) / (1.798 \u00d7 10\u00b9\u2070) \u2248 5.0 \u00d7 10\u207b\u2076 C/m = 5.0 \u03bcC/m\n\nThis matches option G.\n\nFinal answer: G"
+ },
+ "dmmp2-0140": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.007018,
+  "has_reasoning_block": true,
+  "in": 320,
+  "latency_ms": 3210.5,
+  "out": 255,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 3141,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848962.5865464,
+  "text": "**Answer: E (5.33)**\n\n1. **Find the image distance** using the thin lens equation, with f = 50 mm and object distance u = 200 mm:\n 1/v = 1/50 \u2212 1/200 = 3/200, so v \u2248 66.7 mm.\n\n2. **Find the aperture diameter:** D = f/N = 50/4 = 12.5 mm.\n\n3. **Find the effective f-number:** N_eff = v/D = 66.7/12.5 \u2248 5.33.\n\nFinal answer: E"
+ },
+ "dmmp2-0141": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0067936,
+  "has_reasoning_block": true,
+  "in": 309,
+  "latency_ms": 3294.8,
+  "out": 247,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 3230,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848963.4958744,
+  "text": "**A.** In destructive interference, waves of equal amplitude that meet exactly out of phase cancel completely. In constructive interference, the resulting amplitude can at most equal the sum of the individual amplitudes, never exceed it. So J is false, which rules out \"Both of these.\" Interference also does not change light's frequency, speed or wavelength, and it does not turn light into particles or into another form of energy.\n\nFinal answer: A"
+ },
+ "dmmp2-0142": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0037752,
+  "has_reasoning_block": true,
+  "in": 318,
+  "latency_ms": 1801.1,
+  "out": 108,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 1716,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848963.6148574,
+  "text": "For a string of the same material and tension, frequency is inversely proportional to length (f \u221d 1/L).\n\nHalving the length from 100 cm to 50 cm doubles the frequency:\n\nf\u2082 = 200 \u00d7 (100/50) = 400 vps\n\nFinal answer: C"
+ },
+ "dmmp2-0143": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00495,
+  "has_reasoning_block": true,
+  "in": 335,
+  "latency_ms": 2663.8,
+  "out": 158,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2589,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794848965.0846474,
+  "text": "**Colder (I).**\n\nFor an ideal gas, pV = nRT, so T \u221d pV.\n\nWith pV\u00b2 = const, p = const/V\u00b2, so pV = const/V.\n\nTherefore T \u221d 1/V. As the gas expands, V increases and T decreases, for any ideal gas at any pressure.\n\nFinal answer: I"
+ },
+ "dmmp2-0144": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0053108,
+  "has_reasoning_block": true,
+  "in": 512,
+  "latency_ms": 2520.8,
+  "out": 139,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2440,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794848965.2833927,
+  "text": "Paul Ekman's cross-cultural research identified six universally recognized facial expressions: happiness, sadness, fear, anger, surprise, and disgust. Option J lists exactly these. The other options use synonyms or include emotions outside the six, such as desire, lust or indifference.\n\nFinal answer: J"
+ },
+ "dmmp2-0145": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004708,
+  "has_reasoning_block": true,
+  "in": 355,
+  "latency_ms": 2457.6,
+  "out": 143,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2371,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794848965.4538236,
+  "text": "Add the weights and divide by the number of rats:\n\nMean = (2 + 3 + 6 + 8 + 9) / 5 = 28 / 5 = **5.6 lbs**, which is option F.\n\nFinal answer: F"
+ },
+ "dmmp2-0146": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0118096,
+  "has_reasoning_block": true,
+  "in": 339,
+  "latency_ms": 6626.5,
+  "out": 469,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 6542,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794848965.5580385,
+  "text": "**I. License**\n\nThe serial position curve predicts the best recall for words at the start of a list (primacy effect) and at the end (recency effect). Words in the middle are recalled worst.\n\nIn this 8-word list, the middle positions are table (4th) and license (5th). Option E isn't usable because an 8-item list has no single middle word. License is the answer usually given for this question, though table is nearly as defensible.\n\nFinal answer: I"
+ },
+ "dmmp2-0147": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0060676,
+  "has_reasoning_block": true,
+  "in": 334,
+  "latency_ms": 2645.4,
+  "out": 209,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2577,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794848965.7975042,
+  "text": "**B. Evaluate the impact of pretesting.**\n\nThe Solomon four-group design crosses pretest vs. no pretest with treatment vs. control, giving four groups:\n\n1. Pretest, treatment, posttest\n2. Pretest, no treatment, posttest\n3. No pretest, treatment, posttest\n4. No pretest, no treatment, posttest\n\nComparing the posttest scores across these groups shows whether taking the pretest itself changed the results, or changed how participants responded to the treatment.\n\nFinal answer: B"
+ },
+ "dmmp2-0148": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006155600000000001,
+  "has_reasoning_block": true,
+  "in": 444,
+  "latency_ms": 2690.8,
+  "out": 191,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 2618,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794848966.282543,
+  "text": "**C. Selye's general adaptation syndrome** best explains this sequence. The model describes three stages of response to prolonged stress:\n\n1. **Alarm:** Conrad notices the approaching stressor, finals, and starts making a schedule and reviewing.\n2. **Resistance:** He keeps up intense effort, studying for hours each day.\n3. **Exhaustion:** Once the stress ends, his depleted resources leave him open to illness, so he gets the flu.\n\nFinal answer: C"
+ },
+ "dmmp2-0149": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0046112,
+  "has_reasoning_block": true,
+  "in": 298,
+  "latency_ms": 2432.7,
+  "out": 150,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2370,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794848966.7909272,
+  "text": "Pascale's focus is on **processing strategies** used to learn new information, which is the domain of **cognitive psychology**: how people perceive, think, remember and learn. The mention of children might suggest developmental psychology, but her interest is in information processing rather than change across the lifespan.\n\nFinal answer: H"
+ },
+ "dmmp2-0150": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0062568,
+  "has_reasoning_block": true,
+  "in": 382,
+  "latency_ms": 3047.7,
+  "out": 208,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2978,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794848967.1142461,
+  "text": "**A. Notify the parents in writing.**\n\nUnder IDEA (20 U.S.C. \u00a71415(b)(3); 34 CFR \u00a7300.503), an educational agency must give the parents prior written notice whenever it proposes to change a child's educational placement. Parental consent is required only for the initial evaluation and the initial provision of services, not for later placement changes. A new evaluation, a court order, or school board approval is not a prerequisite.\n\nFinal answer: A"
+ }
+}

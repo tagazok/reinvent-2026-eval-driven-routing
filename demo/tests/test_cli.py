@@ -1,8 +1,9 @@
+"""cli.py: config listing, replay, router flags and the live-mode refusals."""
 import json
 
 import pytest
 
-import cli
+from routing_demo import cli
 
 
 def _args(*extra):
@@ -12,7 +13,7 @@ def _args(*extra):
 def test_list_configs_runs(capsys):
     cli.main(["list"])
     out = capsys.readouterr().out
-    assert "no-nova" in out and "old-nova" in out
+    assert "no-nova" in out and "old-nova" in out and "router v3" in out
 
 
 def test_replay_matches_no_nova_numbers_on_full_dev():
@@ -32,8 +33,8 @@ def test_no_nova_never_routes_to_nova_and_misroutes_go_to_luna():
 
 
 def test_replay_is_deterministic_and_stratified():
-    a = cli.run(_args("--limit", "8", "--seed", "7"))
-    b = cli.run(_args("--limit", "8", "--seed", "7"))
+    a = cli.run(_args("--config", "no-nova", "--limit", "8", "--seed", "7"))
+    b = cli.run(_args("--config", "no-nova", "--limit", "8", "--seed", "7"))
     assert [x["id"] for x in a["items"]] == [x["id"] for x in b["items"]]
     assert sorted(x["slice"] for x in a["items"]) == sorted(list(cli.TYPES) * 2)
 
@@ -42,7 +43,7 @@ def test_replay_is_deterministic_and_stratified():
 def test_live_refuses_without_both_flags(extra, monkeypatch):
     monkeypatch.setattr(cli, "live_answer", lambda *a, **k: pytest.fail("paid call attempted"))
     with pytest.raises(SystemExit):
-        cli.run(_args("--live", *extra))
+        cli.run(_args("--config", "no-nova", "--live", *extra))
 
 
 def test_heldout_guard():
@@ -52,7 +53,7 @@ def test_heldout_guard():
 
 def test_export_writes_svg_html_cast(tmp_path):
     stem = tmp_path / "demo"
-    cli.run(_args("--limit", "4", "--export", str(stem)))
+    cli.run(_args("--config", "no-nova", "--limit", "4", "--export", str(stem)))
     assert stem.with_suffix(".svg").read_text().startswith("<svg")
     assert "<html" in stem.with_suffix(".html").read_text().lower()
     lines = stem.with_suffix(".cast").read_text().splitlines()
@@ -114,5 +115,28 @@ def test_headline_panel_quotes_frontier_file(capsys):
         assert s in out, s
 
 
-def test_default_config_unchanged():
-    assert _args().config == "no-nova"
+def test_config_and_router_are_exclusive():
+    with pytest.raises(SystemExit):
+        cli.main(["run", "--config", "no-nova", "--router", "v2"])
+
+
+def test_router_v2_flag(capsys):
+    cli.main(["run", "--router", "v2", "--no-color"])
+    out = capsys.readouterr().out
+    assert out.startswith("router=v2") and "cost_usd=0" in out and "no Bedrock call" in out
+
+
+def test_default_run_is_router_v3():
+    args = _args()
+    assert args.config is None and args.router is None and args.point is None and args.source is None
+
+
+def test_default_run_prints_v3_and_refuses_live(capsys, monkeypatch):
+    monkeypatch.setattr(cli, "live_answer", lambda *a, **k: pytest.fail("paid call attempted"))
+    cli.main(["run", "--no-color"])
+    out = capsys.readouterr().out
+    assert "router=v3" in out and "source=gold" in out and "cost_usd=0" in out
+    assert "point=L50" in out and "point=L80" in out
+    assert "no Bedrock call" in out
+    with pytest.raises(SystemExit):
+        cli.main(["run", "--live", "--confirm-paid", "--max-spend", "1"])

@@ -1,0 +1,5702 @@
+{
+ "hommp-0001": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.6299999999999995e-05,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 505.5,
+  "out": 24,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 429,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838730.6497645,
+  "text": "Pine and Gilmore\u2019s dimensions are customer participation and connection to the environment.\n\nFinal answer: D"
+ },
+ "hommp-0002": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.43e-05,
+  "has_reasoning_block": false,
+  "in": 238,
+  "latency_ms": 1203.9,
+  "out": 121,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 1132,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838730.650973,
+  "text": "Using \\(p=(500-x)/10\\), we get \\(x=500-10p\\). The price elasticity of demand is\n\\[\n\\frac{dx}{dp}\\frac{p}{x}=-10\\frac{p}{x}.\n\\]\nAt the midpoint, \\(p=25\\) and \\(x=250\\), so elasticity is \\(-1\\), which is not among the choices. The question does not specify a price or quantity, so elasticity is not constant and cannot be determined from the demand curve alone.\n\nFinal answer: No listed option"
+ },
+ "hommp-0003": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.48e-05,
+  "has_reasoning_block": false,
+  "in": 268,
+  "latency_ms": 1708.7,
+  "out": 76,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 1612,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838730.652269,
+  "text": "Profit is \\(20q-(0.1q^2+10q+50)=10q-0.1q^2-50\\). It is maximized where \\(10-0.2q=0\\), so \\(q=50\\). Maximum profit is \\(500-250-50=\\$200\\).\n\nFinal answer: A"
+ },
+ "hommp-0004": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.91e-05,
+  "has_reasoning_block": false,
+  "in": 226,
+  "latency_ms": 1058.8,
+  "out": 33,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 983,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838730.6532116,
+  "text": "Sales = $275.08 \u00f7 0.065 = $4,232, closest to $4,230.\n\nFinal answer: F"
+ },
+ "hommp-0005": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.07e-05,
+  "has_reasoning_block": false,
+  "in": 202,
+  "latency_ms": 443.9,
+  "out": 21,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 372,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838730.6540291,
+  "text": "The obligations of workers towards their employer are **employee duties**.\n\nFinal answer: G"
+ },
+ "hommp-0006": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.72e-05,
+  "has_reasoning_block": false,
+  "in": 317,
+  "latency_ms": 982.1,
+  "out": 91,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 907,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838731.0988135,
+  "text": "Tax-inclusive cash price: $1,250 \u00d7 1.045 = $1,306.25. The down payment is $130.625, leaving $1,175.625 unpaid. Adding 12% service charge gives $1,316.70, or about $73.15 per month for 18 months. The total cost is about $1,447.33, closest to H.\n\nFinal answer: H"
+ },
+ "hommp-0007": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.77e-05,
+  "has_reasoning_block": false,
+  "in": 322,
+  "latency_ms": 1065.2,
+  "out": 51,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 992,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838731.155852,
+  "text": "678 cm \u2248 22.24 ft; 316 liters \u2248 575.12 U.S. dry pints; 50 kg \u2248 110.23 lb. The closest choice is B.\n\nFinal answer: B"
+ },
+ "hommp-0008": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.3799999999999995e-05,
+  "has_reasoning_block": false,
+  "in": 223,
+  "latency_ms": 775.3,
+  "out": 23,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 700,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838731.7123353,
+  "text": "Conflict between members at different levels of a distribution network is called vertical conflict.\n\nFinal answer: D"
+ },
+ "hommp-0009": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.21e-05,
+  "has_reasoning_block": false,
+  "in": 281,
+  "latency_ms": 634.6,
+  "out": 48,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 562,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838731.855366,
+  "text": "Her earnings are $80 + 5% of $1,200 ($60) + 2.5% of the $300 above quota ($7.50) = $147.50.\n\nFinal answer: J"
+ },
+ "hommp-0010": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.99e-05,
+  "has_reasoning_block": false,
+  "in": 364,
+  "latency_ms": 952.1,
+  "out": 87,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 878,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838732.083596,
+  "text": "For a bid \\(k\\) between \\(3c/4\\) and \\(2c\\), the probability of winning is \\((2c-k)/(5c/4)\\), and the profit if successful is \\(k-c\\). Thus expected profit is proportional to \\((k-c)(2c-k)\\), maximized at the midpoint \\(k=3c/2\\).\n\nFinal answer: B"
+ },
+ "hommp-0011": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.86e-05,
+  "has_reasoning_block": false,
+  "in": 251,
+  "latency_ms": 537.5,
+  "out": 27,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 464,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838732.2213616,
+  "text": "The production period generally ended around the early 1900s, when the sales period began.\n\nFinal answer: E"
+ },
+ "hommp-0012": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.35e-05,
+  "has_reasoning_block": false,
+  "in": 260,
+  "latency_ms": 517.8,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 449,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838732.3615174,
+  "text": "Ethical absolutism holds that objective moral principles can be rationally determined, while ethical relativism treats morality as context-dependent and subjective.\n\nFinal answer: D"
+ },
+ "hommp-0013": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.7200000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 212,
+  "latency_ms": 373.8,
+  "out": 12,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 295,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838732.4878445,
+  "text": "A. Broadcast. Final answer: A"
+ },
+ "hommp-0014": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.52e-05,
+  "has_reasoning_block": false,
+  "in": 262,
+  "latency_ms": 800.3,
+  "out": 78,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 727,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838732.490163,
+  "text": "Revenue is \\(xp=20x-0.03x^2\\), and cost is \\(3+0.02x\\). Thus profit is \\(-0.03x^2+19.98x-3\\), maximized at its vertex, \\(x=\\frac{19.98}{0.06}=333\\).\n\nFinal answer: F"
+ },
+ "hommp-0015": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.32e-05,
+  "has_reasoning_block": false,
+  "in": 232,
+  "latency_ms": 940.3,
+  "out": 100,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 868,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838732.7590837,
+  "text": "The down payment is $9.80, leaving $88.20 financed. The 24 weekly payments total $96, so the finance charge is $7.80. Using the average outstanding balance (approximately half the amount financed), the annual rate is\n\\[\n\\frac{7.80}{88.20/2}\\times\\frac{52}{24}\\approx 38.2\\%.\n\\]\nThe closest option is **E**.\n\nFinal answer: E"
+ },
+ "hommp-0016": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.7e-05,
+  "has_reasoning_block": false,
+  "in": 215,
+  "latency_ms": 579.9,
+  "out": 31,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 504,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838732.861918,
+  "text": "All the options can be useful bases for segmenting organizational characteristics. There is no clearly incorrect choice.\n\nFinal answer: None of the above"
+ },
+ "hommp-0017": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.49e-05,
+  "has_reasoning_block": false,
+  "in": 254,
+  "latency_ms": 916.9,
+  "out": 79,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 848,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838732.8794909,
+  "text": "The bond pays $50 annually, so its coupon rate is 5%. Since the market rate is 4%, it should sell above face value. Discounting the 30 semiannual payments of $25 at 2% per period, plus the $1,000 principal, gives approximately $1,130.45. The closest choice is G.\n\nFinal answer: G"
+ },
+ "hommp-0018": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.3700000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 242,
+  "latency_ms": 491.6,
+  "out": 19,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 415,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838733.035927,
+  "text": "H. The best outcome for the majority of people.\n\nFinal answer: H"
+ },
+ "hommp-0019": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.5400000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 249,
+  "latency_ms": 671.3,
+  "out": 41,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 598,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838733.29109,
+  "text": "Using monthly amortization, the payment is approximately $377.55 per month, which is not among the choices. None of the options is correct.\n\nFinal answer: None of the above"
+ },
+ "hommp-0020": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.8299999999999995e-05,
+  "has_reasoning_block": false,
+  "in": 263,
+  "latency_ms": 814.4,
+  "out": 44,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 739,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838733.4420938,
+  "text": "The information given doesn\u2019t specify the premium-rating table needed to calculate the accident surcharge, so the savings can\u2019t be determined from the question alone. Please provide the table.\n\nFinal answer: cannot be determined"
+ },
+ "hommp-0021": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.69e-05,
+  "has_reasoning_block": false,
+  "in": 524,
+  "latency_ms": 705.8,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 632,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838733.5277457,
+  "text": "A tenant\u2019s assignment transfers the leasehold estate, but does not release the original tenant from contractual liability under the lease unless the landlord agrees to a novation. The tenant remains liable for the unpaid rent.\n\nFinal answer: B"
+ },
+ "hommp-0022": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.83e-05,
+  "has_reasoning_block": false,
+  "in": 328,
+  "latency_ms": 611.1,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 538,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838733.6996639,
+  "text": "The federal government has broad authority over the District of Columbia, so rent regulation there is most clearly constitutional. **Final answer: D**"
+ },
+ "hommp-0023": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.709999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 336,
+  "latency_ms": 860.0,
+  "out": 67,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 792,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838733.796625,
+  "text": "Under Federal Rule of Civil Procedure 38, a jury demand must be served within 14 days after the last pleading directed to the issue is served. A patent infringement defendant\u2019s answer is typically the last such pleading, so the listed option that reflects the 14-day deadline is **H**.\n\nFinal answer: H"
+ },
+ "hommp-0024": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.659999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 461,
+  "latency_ms": 894.5,
+  "out": 81,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 812,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838733.9625833,
+  "text": "The friend\u2019s out-of-court translation is hearsay if offered to prove the contract\u2019s terms. It is not automatically admissible merely because the friend is deceased or served as a translator; the gardener must establish that the homeowner authorized the friend to communicate the terms as the homeowner\u2019s agent. The Dead Man\u2019s Statute does not itself resolve that hearsay issue.\n\nFinal answer: H"
+ },
+ "hommp-0025": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.209999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 621,
+  "latency_ms": 820.8,
+  "out": 60,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 747,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838734.2338014,
+  "text": "The easement was extinguished by merger when the farmer acquired both the benefited orchard and the burdened farm. Its earlier nonuse did not itself abandon it; merger did. When the farmer later sold the orchard, the extinguished easement did not revive.\n\nFinal answer: C"
+ },
+ "hommp-0026": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.6800000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 343,
+  "latency_ms": 631.7,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 557,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838734.2570858,
+  "text": "The defendant formed the intent to kill before becoming intoxicated and carried a loaded gun. The killing was premeditated and deliberate; voluntary intoxication does not negate that preexisting intent.\n\nFinal answer: B"
+ },
+ "hommp-0027": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.9e-05,
+  "has_reasoning_block": false,
+  "in": 305,
+  "latency_ms": 541.1,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 471,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838734.3112416,
+  "text": "Evidentiary rulings, including whether prior-accident testimony is relevant or unduly prejudicial, are reviewed for abuse of discretion.\n\nFinal answer: A"
+ },
+ "hommp-0028": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.09e-05,
+  "has_reasoning_block": false,
+  "in": 404,
+  "latency_ms": 663.0,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 595,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838734.6569655,
+  "text": "A confession is involuntary for constitutional purposes when police coercion or overreaching causes it. Hallucinations alone do not make it involuntary absent police misconduct.\n\nFinal answer: B"
+ },
+ "hommp-0029": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8799999999999994e-05,
+  "has_reasoning_block": false,
+  "in": 203,
+  "latency_ms": 667.3,
+  "out": 37,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 591,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838734.8528664,
+  "text": "C. The ICJ has recognized that terrorist attacks can constitute an \u201carmed attack\u201d for purposes of Article 51, depending on the circumstances.\n\nFinal answer: C"
+ },
+ "hommp-0030": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.000114,
+  "has_reasoning_block": false,
+  "in": 845,
+  "latency_ms": 955.8,
+  "out": 59,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 882,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838734.8573155,
+  "text": "The promise to hire the student as an associate depends on the lawyer\u2019s personal judgment of that student\u2019s work. Assigning the right to employment would materially change the lawyer\u2019s expected performance and is therefore ineffective; the roommate cannot compel the lawyer to hire him.\n\nFinal answer: B"
+ },
+ "hommp-0031": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.06e-05,
+  "has_reasoning_block": false,
+  "in": 476,
+  "latency_ms": 725.7,
+  "out": 46,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 650,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838734.889043,
+  "text": "Under the alternative liability doctrine, when multiple defendants acted negligently and the injured plaintiff cannot identify which one caused the harm, the burden shifts to each defendant to prove he did not cause it.\n\nFinal answer: A"
+ },
+ "hommp-0032": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.42e-05,
+  "has_reasoning_block": false,
+  "in": 587,
+  "latency_ms": 832.6,
+  "out": 71,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 758,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838735.0549996,
+  "text": "The team\u2019s damages counterclaim seeks legal relief, so it is entitled to a jury trial. Because the injunction claim and counterclaim share factual issues, the court should preserve the jury\u2019s role by trying the counterclaim first; its findings bind the court in the later nonjury proceeding on the injunction. **B**\n\nFinal answer: B"
+ },
+ "hommp-0033": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.7e-05,
+  "has_reasoning_block": false,
+  "in": 365,
+  "latency_ms": 831.3,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 764,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838735.3203506,
+  "text": "In a lien-theory state, a mortgage creates a lien rather than transferring title, so it does not sever the joint tenancy under the majority view. When he dies, survivorship extinguishes his interest, leaving the bank unable to enforce the mortgage against the property.\n\nFinal answer: A"
+ },
+ "hommp-0034": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.259999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 621,
+  "latency_ms": 788.8,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 717,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838735.5203784,
+  "text": "A mortgage secures the promised loan, and the agreement is a written memorandum sufficient to satisfy the Statute of Frauds. But specific performance generally is not available to compel payment of money when damages provide an adequate remedy. Thus, the developer\u2019s remedy is damages.\n\nFinal answer: C"
+ },
+ "hommp-0035": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.47e-05,
+  "has_reasoning_block": false,
+  "in": 227,
+  "latency_ms": 516.1,
+  "out": 24,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 441,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838735.6149678,
+  "text": "G. A contract to sell an illegal substance is void and unenforceable.\n\nFinal answer: G"
+ },
+ "hommp-0036": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.26e-05,
+  "has_reasoning_block": false,
+  "in": 396,
+  "latency_ms": 618.6,
+  "out": 46,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 547,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838735.8134725,
+  "text": "A statement made by the taxpayer to the accountant may be introduced as an opposing-party admission. The accountant is not covered by attorney-client privilege, and there is generally no federal accountant-client privilege.\n\nFinal answer: G"
+ },
+ "hommp-0037": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.32e-05,
+  "has_reasoning_block": false,
+  "in": 407,
+  "latency_ms": 734.6,
+  "out": 45,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 660,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838735.8878586,
+  "text": "The defendant\u2019s intent to kill the friend can transfer to the daughter when the bullet misses its intended target. His strongest defense is that the gun discharged accidentally, negating an intentional killing.\n\nFinal answer: A"
+ },
+ "hommp-0038": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.480000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 448,
+  "latency_ms": 701.5,
+  "out": 60,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 629,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838736.131614,
+  "text": "Under the traditional agency theory of felony murder, a co-felon\u2019s death caused by a victim resisting the felony is not felony murder. The clerk\u2019s shooting was not an act of the felons, so the defendant is not guilty of his friend\u2019s death.\n\nFinal answer: B"
+ },
+ "hommp-0039": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.790000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 474,
+  "latency_ms": 703.5,
+  "out": 41,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 634,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838736.1523619,
+  "text": "Before accepting rent after the lease expired, the retiree could treat the artist as a holdover tenant and seek double rent for the period of wrongful possession. **Final answer: A**"
+ },
+ "hommp-0040": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.59e-05,
+  "has_reasoning_block": false,
+  "in": 704,
+  "latency_ms": 624.4,
+  "out": 51,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 551,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838736.3095489,
+  "text": "The commission was expressly payable only after consummation of the sale and transfer of title. The developer\u2019s repudiation did not fulfill that condition, and the nephew had no duty under the brokerage agreement to sue the developer.\n\nFinal answer: I"
+ },
+ "hommp-0041": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.4e-05,
+  "has_reasoning_block": false,
+  "in": 515,
+  "latency_ms": 1150.5,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 1076,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838736.4323568,
+  "text": "The wife is competent to testify about what she personally heard and saw, though she cannot testify to the shooting itself. Her financial interest affects the weight of her testimony, not her competence.\n\nFinal answer: E"
+ },
+ "hommp-0042": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.9800000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 443,
+  "latency_ms": 947.6,
+  "out": 31,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 872,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838736.6229188,
+  "text": "I. If the defendant fired the gun unknowingly while asleep, the killing would not be knowing or willful.\n\nFinal answer: I"
+ },
+ "hommp-0043": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.51e-05,
+  "has_reasoning_block": false,
+  "in": 506,
+  "latency_ms": 751.3,
+  "out": 49,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 676,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838736.833389,
+  "text": "The First Amendment\u2019s Free Exercise Clause is the best argument because the prisoner claims his vegetarian diet is required by his religious beliefs. Prison officials may impose reasonable restrictions, but the claim is grounded in religious freedom.\n\nFinal answer: F"
+ },
+ "hommp-0044": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.690000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 624,
+  "latency_ms": 746.7,
+  "out": 49,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 679,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838736.85611,
+  "text": "The strongest argument is that Article I, Section 5 gives each House the authority to judge the qualifications of its members. Courts generally cannot review the House\u2019s decision on whether a member-elect meets those qualifications.\n\nFinal answer: F"
+ },
+ "hommp-0045": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.930000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 563,
+  "latency_ms": 633.7,
+  "out": 26,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 561,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838736.9341624,
+  "text": "I is the weakest argument: the ordinance contains no exception for football games or special occasions.\n\nFinal answer: I"
+ },
+ "hommp-0046": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.32e-05,
+  "has_reasoning_block": false,
+  "in": 587,
+  "latency_ms": 653.1,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 579,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838737.5685413,
+  "text": "The landowner took a reasonable precaution by checking the forecast, and the wind shift was unexpected. The driver\u2019s speeding alone does not necessarily bar recovery, but the landowner is not liable absent unreasonable conduct.\n\nFinal answer: J"
+ },
+ "hommp-0047": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.45e-05,
+  "has_reasoning_block": false,
+  "in": 585,
+  "latency_ms": 678.8,
+  "out": 52,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 604,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838737.5709307,
+  "text": "At a \u201cwithout reserve\u201d auction, the auctioneer may withdraw an item only before bidding begins. Once the auctioneer calls for bids, the highest bidder is entitled to buy the item. The woman therefore prevails.\n\nFinal answer: H"
+ },
+ "hommp-0048": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.9e-05,
+  "has_reasoning_block": false,
+  "in": 500,
+  "latency_ms": 868.1,
+  "out": 58,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 792,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838737.5831842,
+  "text": "D. Under Federal Rule of Civil Procedure 50, a party generally must move for judgment as a matter of law before the case is submitted to the jury to preserve a sufficiency challenge on appeal. A post-verdict motion cannot cure that failure.\n\nFinal answer: D"
+ },
+ "hommp-0049": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.61e-05,
+  "has_reasoning_block": false,
+  "in": 236,
+  "latency_ms": 526.5,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 452,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838737.5848339,
+  "text": "The dogs respond to stimuli similar to the conditioned bell, which is stimulus generalization.\n\nFinal answer: B"
+ },
+ "hommp-0050": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.4e-05,
+  "has_reasoning_block": false,
+  "in": 215,
+  "latency_ms": 475.6,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 410,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838737.60322,
+  "text": "The cell body contains the nucleus and organelles that direct protein and neurotransmitter synthesis.\n\nFinal answer: G"
+ },
+ "hommp-0051": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.97e-05,
+  "has_reasoning_block": false,
+  "in": 357,
+  "latency_ms": 701.3,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 620,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838738.0793073,
+  "text": "Final answer: B"
+ },
+ "hommp-0052": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.440000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 289,
+  "latency_ms": 1075.9,
+  "out": 31,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 1001,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838738.1116977,
+  "text": "The pseudoindependent stage involves recognizing racism and beginning to grapple with the moral implications of one\u2019s role in it.\n\nFinal answer: G"
+ },
+ "hommp-0053": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.28e-05,
+  "has_reasoning_block": false,
+  "in": 343,
+  "latency_ms": 1354.7,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 1280,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838738.2219172,
+  "text": "T-scores have a mean of 50 and standard deviation of 10, and are used on many psychological tests, including the MMPI.\n\nFinal answer: H"
+ },
+ "hommp-0054": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.17e-05,
+  "has_reasoning_block": false,
+  "in": 357,
+  "latency_ms": 605.8,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 531,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838738.250291,
+  "text": "Visual perception combines information gathered across eye movements, along with memory and motion cues, to construct a coherent impression of objects.\n\nFinal answer: J"
+ },
+ "hommp-0055": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.5e-05,
+  "has_reasoning_block": false,
+  "in": 210,
+  "latency_ms": 426.4,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 351,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838738.452672,
+  "text": "Final answer: C"
+ },
+ "hommp-0056": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.98e-05,
+  "has_reasoning_block": false,
+  "in": 233,
+  "latency_ms": 614.0,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 546,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838738.7810764,
+  "text": "Women generally ask more questions than men in conversation-style research; the other differences listed are not consistently supported as broad gender differences.\n\nFinal answer: B"
+ },
+ "hommp-0057": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.97e-05,
+  "has_reasoning_block": false,
+  "in": 237,
+  "latency_ms": 766.7,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 692,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838738.8563294,
+  "text": "XXY is associated with Klinefelter syndrome; affected individuals are typically male and may have reduced fertility as adults.\n\nFinal answer: A"
+ },
+ "hommp-0058": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.1e-05,
+  "has_reasoning_block": false,
+  "in": 355,
+  "latency_ms": 563.9,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 491,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838738.8792374,
+  "text": "Each eye sees the world from a slightly different angle, and the brain uses this binocular disparity as a depth cue.\n\nFinal answer: E"
+ },
+ "hommp-0059": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.3700000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 397,
+  "latency_ms": 374.6,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 298,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838739.1879613,
+  "text": "Final answer: B"
+ },
+ "hommp-0060": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.57e-05,
+  "has_reasoning_block": false,
+  "in": 312,
+  "latency_ms": 585.1,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 515,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838739.3953645,
+  "text": "Allport emphasized studying individuals as unique cases and preferred the ideographic method over the nomothetic approach.\n\nFinal answer: G"
+ },
+ "hommp-0061": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.9e-05,
+  "has_reasoning_block": false,
+  "in": 215,
+  "latency_ms": 594.6,
+  "out": 35,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 521,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838739.4433534,
+  "text": "Somatic therapy focuses on the connection between the mind and body, so it would most likely involve **J. art therapy**.  \n\nFinal answer: J"
+ },
+ "hommp-0062": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.290000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 209,
+  "latency_ms": 472.7,
+  "out": 24,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 393,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838739.5629575,
+  "text": "The selection ratio compares the number of workers needed with the number of applicants available.\n\nFinal answer: D"
+ },
+ "hommp-0063": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.4900000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 389,
+  "latency_ms": 610.2,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 534,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838739.576895,
+  "text": "Echoic memory briefly stores auditory information, but unlike a tape recorder, the sound has already been transformed by auditory processing.\n\nFinal answer: E"
+ },
+ "hommp-0064": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.940000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 234,
+  "latency_ms": 601.4,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 530,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838739.6232874,
+  "text": "The process of administering test items to a diverse group over time to select items for the final test is called standardization.\n\nFinal answer: C"
+ },
+ "hommp-0065": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.47e-05,
+  "has_reasoning_block": false,
+  "in": 217,
+  "latency_ms": 523.0,
+  "out": 26,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 454,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838739.980727,
+  "text": "The ability to generalize findings from a sample to a population is **external validity**.\n\nFinal answer: D"
+ },
+ "hommp-0066": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8e-05,
+  "has_reasoning_block": false,
+  "in": 230,
+  "latency_ms": 602.5,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 525,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838740.0358498,
+  "text": "Andy\u2019s decision to attend class and meet his responsibilities rather than follow his immediate desire reflects the superego.\n\nFinal answer: J"
+ },
+ "hommp-0067": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.01e-05,
+  "has_reasoning_block": false,
+  "in": 376,
+  "latency_ms": 561.3,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 488,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838740.038132,
+  "text": "Because referrals involve nearly the entire class, a class-wide behavior intervention is most appropriate.\n\nFinal answer: D"
+ },
+ "hommp-0068": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.41e-05,
+  "has_reasoning_block": false,
+  "in": 406,
+  "latency_ms": 978.3,
+  "out": 47,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 905,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838740.1878552,
+  "text": "An EPSP is an excitatory postsynaptic potential that makes a nerve cell more likely to fire. An IPSP is an inhibitory postsynaptic potential that makes it less likely to fire.\n\nFinal answer: G"
+ },
+ "hommp-0069": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.28e-05,
+  "has_reasoning_block": false,
+  "in": 218,
+  "latency_ms": 455.0,
+  "out": 22,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 383,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838740.2250214,
+  "text": "A reaction that requires energy input is called an endergonic reaction.\n\nFinal answer: A"
+ },
+ "hommp-0070": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.91e-05,
+  "has_reasoning_block": false,
+  "in": 316,
+  "latency_ms": 548.3,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 479,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838740.5040798,
+  "text": "These elements are abundant in living organisms and readily form covalent bonds; they are also among the lightest elements capable of doing so.\n\nFinal answer: B"
+ },
+ "hommp-0071": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.5e-05,
+  "has_reasoning_block": false,
+  "in": 370,
+  "latency_ms": 594.7,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 519,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838740.5997334,
+  "text": "Cytochalasin B disrupts actin microfilaments, which drive microspike extension and retraction. This effect is reversible.\n\nFinal answer: E"
+ },
+ "hommp-0072": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.00010140000000000001,
+  "has_reasoning_block": false,
+  "in": 419,
+  "latency_ms": 928.1,
+  "out": 119,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 854,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838740.6386425,
+  "text": "Under Hardy\u2013Weinberg equilibrium, phenotype frequencies are: O = \\(0.01^2\\), A = \\(0.95^2+2(0.95)(0.01)\\), B = \\(0.04^2+2(0.04)(0.01)\\), and AB = \\(2(0.95)(0.04)\\). For 424 people, these give approximately O = 0, A = 389, B = 2, AB = 32; the closest choice is J.\n\nFinal answer: J"
+ },
+ "hommp-0073": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.9900000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 174,
+  "latency_ms": 574.9,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 499,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838740.6802444,
+  "text": "Succession describes changes in an ecological community over time, not an interaction between species.\n\nFinal answer: B"
+ },
+ "hommp-0074": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.340000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 459,
+  "latency_ms": 673.2,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 607,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838741.0527372,
+  "text": "Human chorionic gonadotropin (hCG) from the embryo maintains the corpus luteum early in pregnancy by acting like LH.\n\nFinal answer: C"
+ },
+ "hommp-0075": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.05e-05,
+  "has_reasoning_block": false,
+  "in": 425,
+  "latency_ms": 573.2,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 500,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838741.166546,
+  "text": "The ducklings\u2019 improved flying ability may result from maturation of their nervous and muscular systems, rather than learning through practice. **H**  \nFinal answer: H"
+ },
+ "hommp-0076": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.36e-05,
+  "has_reasoning_block": false,
+  "in": 311,
+  "latency_ms": 687.4,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 612,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838741.1946378,
+  "text": "Nerve gases inhibit cholinesterase, causing acetylcholine to build up and overstimulate nerves and muscles. This can lead to tremors, spasms, and death.\n\nFinal answer: J"
+ },
+ "hommp-0077": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.0700000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 357,
+  "latency_ms": 542.1,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 463,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838741.2553287,
+  "text": "D. Successful interbreeding in the laboratory alone does not establish that two populations belong to the same species.\n\nFinal answer: D"
+ },
+ "hommp-0078": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.47e-05,
+  "has_reasoning_block": false,
+  "in": 317,
+  "latency_ms": 552.8,
+  "out": 26,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 473,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838741.5671546,
+  "text": "J. Skeletal, smooth, and cardiac muscle are distinguished by their functions and locations.\n\nFinal answer: J"
+ },
+ "hommp-0079": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.2200000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 202,
+  "latency_ms": 1714.0,
+  "out": 24,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 1645,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838741.7262993,
+  "text": "An enhancer is a short DNA sequence that interacts with regulatory proteins to increase transcription.\n\nFinal answer: F"
+ },
+ "hommp-0080": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.540000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 314,
+  "latency_ms": 402.6,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 329,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838741.7400272,
+  "text": "Final answer: D"
+ },
+ "hommp-0081": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.49e-05,
+  "has_reasoning_block": false,
+  "in": 349,
+  "latency_ms": 1538.3,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1464,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838741.7976084,
+  "text": "Rapid nausea, vomiting, and diarrhea a few hours after eating are consistent with preformed *Staphylococcus aureus* toxin, which can persist despite boiling.\n\nFinal answer: B"
+ },
+ "hommp-0082": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.930000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 498,
+  "latency_ms": 647.3,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 571,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838741.8824813,
+  "text": "Euglena moves using a flagellum, can photosynthesize or feed heterotrophically in darkness, and reproduces by longitudinal binary fission.\n\nFinal answer: F"
+ },
+ "hommp-0083": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.3700000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 282,
+  "latency_ms": 770.0,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 693,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838742.1203592,
+  "text": "Seminal fluid is produced mainly by the seminal vesicles and prostate, with secretions from Cowper\u2019s glands.\n\nFinal answer: D"
+ },
+ "hommp-0084": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.64e-05,
+  "has_reasoning_block": false,
+  "in": 314,
+  "latency_ms": 638.9,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 444,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838742.1429775,
+  "text": "The stomach is protected by its mucus barrier, tightly regulated membrane permeability, and continual renewal of its lining cells.\n\nFinal answer: H"
+ },
+ "hommp-0085": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.84e-05,
+  "has_reasoning_block": false,
+  "in": 344,
+  "latency_ms": 468.2,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 370,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838742.5304942,
+  "text": "Final answer: E"
+ },
+ "hommp-0086": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.7e-05,
+  "has_reasoning_block": false,
+  "in": 330,
+  "latency_ms": 340.7,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 266,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838742.7823398,
+  "text": "Final answer: G"
+ },
+ "hommp-0087": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.7900000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 304,
+  "latency_ms": 983.4,
+  "out": 55,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 908,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838742.8907855,
+  "text": "For \\(n=1\\), the probability density is symmetric about the midpoint \\(x=L/2\\). Thus, the probability of finding the electron in the left half of the box is \\(\\frac{1}{2}\\).\n\nFinal answer: I"
+ },
+ "hommp-0088": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.0001027,
+  "has_reasoning_block": false,
+  "in": 357,
+  "latency_ms": 1090.8,
+  "out": 134,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 1019,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838742.9995754,
+  "text": "At \\(t=0\\), \\(\\sin(at)=0\\) and \\(\\cos(at)=1\\), so the probability density is\n\\[\n|\\Psi(x,0)|^2=\\left(\\frac{32}{\\pi c^6}\\right)^{1/2}x^2e^{-2x^2/c^2}.\n\\]\nFor the narrow interval, estimate \\(P\\approx |\\Psi(2.000,0)|^2(0.001)\\). With \\(c=2.000\\ \\text{\u00c5}\\), this is approximately \\(0.000216\\).\n\nFinal answer: H"
+ },
+ "hommp-0089": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.42e-05,
+  "has_reasoning_block": false,
+  "in": 347,
+  "latency_ms": 1202.4,
+  "out": 119,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 1129,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838743.1234944,
+  "text": "For reversible adiabatic expansion of an ideal gas, \\(q=0\\), so the work done by the gas is \\(w_{\\text{by}}=nC_V(T_1-T_2)\\). Using \\(T V^{\\gamma-1}=\\text{constant}\\) with \\(C_V=\\tfrac{5}{2}R\\) for CO\u2082 gives approximately \\(194\\ \\mathrm{J}\\) of work by the gas. The listed choices are negative, corresponding to work done **on** the gas.\n\nFinal answer: G"
+ },
+ "hommp-0090": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.3700000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 222,
+  "latency_ms": 520.2,
+  "out": 23,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 430,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838743.3361766,
+  "text": "Proteins provide structural support and regulate biological processes, among many other functions.\n\nFinal answer: E"
+ },
+ "hommp-0091": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.53e-05,
+  "has_reasoning_block": false,
+  "in": 303,
+  "latency_ms": 805.1,
+  "out": 110,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 739,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838743.4406357,
+  "text": "In the 2.0 L vessel, the equilibrium concentrations are [H\u2082S] = 0.50 M, [H\u2082] = 0.10 M, and [S\u2082] = 0.40 M.\n\n\\[\nK_c=\\frac{[H_2]^2[S_2]}{[H_2S]^2}\n=\\frac{(0.10)^2(0.40)}{(0.50)^2}=0.016\n\\]\n\nFinal answer: C"
+ },
+ "hommp-0092": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.110000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 241,
+  "latency_ms": 1968.0,
+  "out": 74,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1893,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838743.8567655,
+  "text": "For a weak acid, \\([H^+] \\approx \\sqrt{K_a C}=\\sqrt{(1.8\\times10^{-5})(0.3)}\\approx2.32\\times10^{-3}\\,\\text{M}\\). Thus, pH \\(\\approx 2.63\\).\n\nFinal answer: B"
+ },
+ "hommp-0093": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.6200000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 247,
+  "latency_ms": 687.6,
+  "out": 43,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 611,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838743.8745348,
+  "text": "One liter is 0.001 m\u00b3, and 100 microns is 0.0001 m. Area = volume \u00f7 thickness = 10 m\u00b2.\n\nFinal answer: F"
+ },
+ "hommp-0094": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.000109,
+  "has_reasoning_block": false,
+  "in": 325,
+  "latency_ms": 1588.4,
+  "out": 153,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 1516,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838744.0906115,
+  "text": "For an asymmetric rotor at high temperature,\n\\[\nq_{\\rm rot}\\approx \\frac{\\sqrt{\\pi}}{\\sigma}\n\\left(\\frac{kT}{hc}\\right)^{3/2}\n\\frac{1}{\\sqrt{ABC}}.\n\\]\nUsing \\(T=298.15\\ \\mathrm K\\), \\(kT/hc\\approx207.2\\ \\mathrm{cm^{-1}}\\), and \\(A,B,C=3.1752,0.3951,0.3505\\ \\mathrm{cm^{-1}}\\), with symmetry number \\(\\sigma=1\\), gives \\(q_{\\rm rot}\\approx 8.88\\times10^3\\).\n\nFinal answer: D"
+ },
+ "hommp-0095": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.93e-05,
+  "has_reasoning_block": false,
+  "in": 248,
+  "latency_ms": 789.3,
+  "out": 69,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 719,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838744.2461367,
+  "text": "In \u03b2\u207b decay, \\(^{6}\\mathrm{He}\\to{}^{6}\\mathrm{Li}+e^-+\\bar\\nu_e\\). The available decay energy is about 3.51 MeV, which is the maximum electron kinetic energy when the neutrino carries nearly zero energy.\n\nFinal answer: G"
+ },
+ "hommp-0096": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.85e-05,
+  "has_reasoning_block": false,
+  "in": 450,
+  "latency_ms": 1090.5,
+  "out": 107,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 937,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838744.3265944,
+  "text": "For \\(900\\ \\mathrm{cm}^{-1}\\), \\(\\theta = hc\\widetilde{v}/k \\approx 1295\\ \\mathrm{K}\\). At \\(T=298.15\\ \\mathrm{K}\\), the mode contributes\n\\[\nU_{\\mathrm{m,vib}}=\\frac{R\\theta}{e^{\\theta/T}-1}\\approx 0.17\\ \\mathrm{kJ\\,mol^{-1}}.\n\\]\n\nFinal answer: F"
+ },
+ "hommp-0097": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.5e-05,
+  "has_reasoning_block": false,
+  "in": 335,
+  "latency_ms": 909.7,
+  "out": 83,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 833,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838744.5625424,
+  "text": "Using the Debye equation, \\(P_m=\\frac{\\varepsilon-1}{\\varepsilon+2}\\frac{RT}{p}\\), and subtracting the orientational contribution \\(\\mu^2/(3kT)\\) gives a molecular polarizability of approximately \\(3.85\\times10^{-24}\\,\\text{cm}^3\\).\n\nFinal answer: D"
+ },
+ "hommp-0098": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.940000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 249,
+  "latency_ms": 917.9,
+  "out": 69,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 845,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838745.035845,
+  "text": "For a weak acid, the percent dissociation is approximately proportional to \\(1/\\sqrt{C}\\). Doubling it therefore requires reducing the concentration by a factor of \\(2^2=4\\). Starting from 0.5 M, dilute to 0.125 M\u2014fourfold dilution.\n\nFinal answer: B"
+ },
+ "hommp-0099": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.9e-05,
+  "has_reasoning_block": false,
+  "in": 255,
+  "latency_ms": 863.1,
+  "out": 67,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 792,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838745.4175055,
+  "text": "Using the combined gas law with standard conditions of 1 atm and 273 K, and 273\u00b0C = 546 K:\n\n\\(V_2 = 30 \\times 33.3 \\times \\frac{273}{546} = 499.5\\text{ L}\\)\n\nFinal answer: B"
+ },
+ "hommp-0100": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.15e-05,
+  "has_reasoning_block": false,
+  "in": 255,
+  "latency_ms": 620.6,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 544,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838745.4726815,
+  "text": "Standard temperature and pressure (STP) are 0 \u00b0C and 1 atmosphere, equivalent to 760 torr.\n\nFinal answer: C"
+ },
+ "hommp-0101": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.9e-05,
+  "has_reasoning_block": false,
+  "in": 350,
+  "latency_ms": 495.4,
+  "out": 28,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 425,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838745.6792917,
+  "text": "Water protonates and destroys the Grignard reagent, converting it into a hydrocarbon. **Final answer: E**"
+ },
+ "hommp-0102": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.92e-05,
+  "has_reasoning_block": false,
+  "in": 252,
+  "latency_ms": 703.5,
+  "out": 68,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 631,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838745.8250742,
+  "text": "Using the combined gas law, \\(T_2 = 323.15\\,\\text{K}\\times \\frac{700\\times2000}{300\\times750}\\approx 2013\\,\\text{K}=1740^\\circ\\text{C}\\), closest to C.\n\nFinal answer: C"
+ },
+ "hommp-0103": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.95e-05,
+  "has_reasoning_block": false,
+  "in": 270,
+  "latency_ms": 745.7,
+  "out": 65,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 676,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838745.9541657,
+  "text": "Moles of H\u2082O\u2082 = 5.0 g \u00f7 34 g/mol \u2248 0.147 mol. The solution volume is 0.100 L, so molarity \u2248 1.47 M, which rounds to 1.5 M.\n\nFinal answer: E"
+ },
+ "hommp-0104": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.670000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 387,
+  "latency_ms": 640.5,
+  "out": 56,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 567,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838746.093629,
+  "text": "The reaction ratio is 2 volumes of CO : 1 volume of O\u2082 : 2 volumes of CO\u2082. For 50 L of CO, that requires 25 L of O\u2082 and forms 50 L of CO\u2082.\n\nFinal answer: J"
+ },
+ "hommp-0105": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.72e-05,
+  "has_reasoning_block": false,
+  "in": 332,
+  "latency_ms": 1637.1,
+  "out": 88,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 1563,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838746.175117,
+  "text": "For vaporization, \\(\\Delta V \\approx nRT/P = (1.00)(0.0820)(373)/1.00 = 30.6\\) L. Thus the expansion work magnitude is \\(P\\Delta V = 30.6\\) L\u00b7atm, or \\(30.6 \\times 24.2 \\approx 742\\) cal.  \n\nFinal answer: D"
+ },
+ "hommp-0106": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.2e-05,
+  "has_reasoning_block": false,
+  "in": 280,
+  "latency_ms": 1524.6,
+  "out": 68,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 1451,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838746.281009,
+  "text": "Moles of CaCN\u2082 = 4000/80 = 50 mol. The reaction produces 2 mol NH\u2083 per mole of CaCN\u2082, so 100 mol NH\u2083. At STP, this occupies 100 \u00d7 22.4 = 2240 L.\n\nFinal answer: F"
+ },
+ "hommp-0107": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.3200000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 317,
+  "latency_ms": 637.7,
+  "out": 43,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 562,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838746.528915,
+  "text": "Chromium has atomic number 24, so a neutral atom has 24 protons and 24 electrons. Its neutron count is 52 \u2212 24 = 28.\n\nFinal answer: H"
+ },
+ "hommp-0108": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.87e-05,
+  "has_reasoning_block": false,
+  "in": 467,
+  "latency_ms": 1232.5,
+  "out": 64,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1164,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838746.700187,
+  "text": "The reaction requires 4 mol Al per 3 mol O\u2082. For 0.36 mol Al, 0.27 mol O\u2082 is required, leaving 0.09 mol O\u2082 excess. The Al produces 0.18 mol Al\u2082O\u2083.\n\nFinal answer: B"
+ },
+ "hommp-0109": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.680000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 373,
+  "latency_ms": 972.5,
+  "out": 59,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 897,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838746.7344272,
+  "text": "The unpaired electron couples with nine equivalent methyl protons, giving 10 lines with binomial intensities from \\((1+x)^9\\): 1:9:36:84:126:126:84:36:9:1.\n\nFinal answer: F"
+ },
+ "hommp-0110": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.95e-05,
+  "has_reasoning_block": false,
+  "in": 340,
+  "latency_ms": 949.8,
+  "out": 71,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 876,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838747.168985,
+  "text": "The work function is \\(\\phi = hc/\\lambda \\approx (6.626\\times10^{-34})(3.00\\times10^8)/(564\\times10^{-9}) = 3.52\\times10^{-19}\\,\\text{J}\\), which corresponds to **F**.\n\nFinal answer: F"
+ },
+ "hommp-0111": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.0299999999999995e-05,
+  "has_reasoning_block": false,
+  "in": 288,
+  "latency_ms": 1175.3,
+  "out": 63,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1100,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838747.7073805,
+  "text": "Acid concentration = \\(1.3\\times10^{-6}\\,\\text{eq}/1.3\\,\\text{L}=10^{-6}\\,\\text{M}\\). Thus, pH \\(=-\\log(10^{-6})=6\\).\n\nFinal answer: B"
+ },
+ "hommp-0112": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.430000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 373,
+  "latency_ms": 632.1,
+  "out": 54,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 559,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838747.8060424,
+  "text": "For glycine, the isoelectric point is the average of the two pKa values: \\((2.35 + 9.78)/2 = 6.065\\), which rounds to 6.07.\n\nFinal answer: H"
+ },
+ "hommp-0113": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.51e-05,
+  "has_reasoning_block": false,
+  "in": 386,
+  "latency_ms": 1040.1,
+  "out": 73,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 968,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838747.812489,
+  "text": "For an ideal gas, \\(\\Delta G_m=RT\\ln(P_2/P_1)\\). Thus,\n\\[\n\\Delta G_m=(8.314)(298)\\ln(100)\\approx 11.4\\ \\mathrm{kJ\\,mol^{-1}},\n\\]\nwhich corresponds to **I**.\n\nFinal answer: I"
+ },
+ "hommp-0114": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.259999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 386,
+  "latency_ms": 1254.5,
+  "out": 108,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 1187,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838747.9331195,
+  "text": "The mass defect is \\(238.0508-(234.0437+4.0026)=0.0045\\) amu. Using \\(E=\\Delta mc^2\\), with \\(1\\text{ amu}\\approx1.673\\times10^{-24}\\) g and \\(c=3.00\\times10^{10}\\) cm/s, gives \\(E\\approx6.77\\times10^{-6}\\) ergs, closest to option C.\n\nFinal answer: C"
+ },
+ "hommp-0115": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.16e-05,
+  "has_reasoning_block": false,
+  "in": 431,
+  "latency_ms": 612.3,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 538,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838748.1190257,
+  "text": "Steam-powered technologies were not significant to European hegemony during 1450\u20131750; they became influential later, during the Industrial Revolution.\n\nFinal answer: G"
+ },
+ "hommp-0116": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.28e-05,
+  "has_reasoning_block": false,
+  "in": 178,
+  "latency_ms": 543.8,
+  "out": 30,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 471,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838748.4385695,
+  "text": "Minoan art and archaeology show comparatively little emphasis on warfare or military activity, unlike many other early civilizations.\n\nFinal answer: B"
+ },
+ "hommp-0117": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.030000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 538,
+  "latency_ms": 575.2,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 497,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838748.7316072,
+  "text": "The Iran hostage crisis and Soviet invasion of Afghanistan contributed to public dissatisfaction with Carter and his defeat in the 1980 election.\n\nFinal answer: C"
+ },
+ "hommp-0118": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.48e-05,
+  "has_reasoning_block": false,
+  "in": 208,
+  "latency_ms": 415.2,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 342,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838748.8529499,
+  "text": "Final answer: J"
+ },
+ "hommp-0119": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.25e-05,
+  "has_reasoning_block": false,
+  "in": 385,
+  "latency_ms": 410.9,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 332,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838748.8837988,
+  "text": "Final answer: A"
+ },
+ "hommp-0120": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.25e-05,
+  "has_reasoning_block": false,
+  "in": 200,
+  "latency_ms": 585.3,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 512,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838748.982763,
+  "text": "Anthropologists need to know when Siberia was inhabited, when the Bering Strait was passable, and the Ice Age timeline. Sled-dog domestication is not necessary.\n\nFinal answer: A"
+ },
+ "hommp-0121": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.54e-05,
+  "has_reasoning_block": false,
+  "in": 524,
+  "latency_ms": 517.8,
+  "out": 26,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 450,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838749.1880517,
+  "text": "The observations showed that not all celestial bodies orbit Earth, challenging the geocentric model.\n\nFinal answer: F"
+ },
+ "hommp-0122": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.8800000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 358,
+  "latency_ms": 840.0,
+  "out": 46,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 766,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838749.2685418,
+  "text": "The song criticizes Frederick (\u201cFritz\u201d), the Winter King, for claiming the Bohemian crown instead of Ferdinand, whom it calls the lawful king. This reflects a dispute over royal succession.\n\nFinal answer: C"
+ },
+ "hommp-0123": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.0400000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 264,
+  "latency_ms": 581.8,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 505,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838749.2950637,
+  "text": "Final answer: C"
+ },
+ "hommp-0124": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.71e-05,
+  "has_reasoning_block": false,
+  "in": 426,
+  "latency_ms": 1230.9,
+  "out": 29,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 1155,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838749.307252,
+  "text": "F. The Korean War also produced significant domestic debate over U.S. military intervention and strategy in Asia.\n\nFinal answer: F"
+ },
+ "hommp-0125": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.85e-05,
+  "has_reasoning_block": false,
+  "in": 345,
+  "latency_ms": 556.9,
+  "out": 28,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 486,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838749.5685666,
+  "text": "Traditional Security Studies generally focuses on states, power, and the balance of power in the international system.\n\nFinal answer: A"
+ },
+ "hommp-0126": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.51e-05,
+  "has_reasoning_block": false,
+  "in": 311,
+  "latency_ms": 367.0,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 298,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838749.706314,
+  "text": "Final answer: A"
+ },
+ "hommp-0127": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.75e-05,
+  "has_reasoning_block": false,
+  "in": 410,
+  "latency_ms": 711.3,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 636,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838749.877265,
+  "text": "D. Effective deterrence may require international cooperation, while verifying compliance with traditional arms control measures is especially difficult in cyber warfare.\n\nFinal answer: D"
+ },
+ "hommp-0128": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.7e-05,
+  "has_reasoning_block": false,
+  "in": 730,
+  "latency_ms": 447.5,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 379,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838750.0737386,
+  "text": "Final answer: C"
+ },
+ "hommp-0129": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.0100000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 561,
+  "latency_ms": 451.4,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 378,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838750.1089523,
+  "text": "Final answer: E"
+ },
+ "hommp-0130": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.99e-05,
+  "has_reasoning_block": false,
+  "in": 359,
+  "latency_ms": 421.3,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 346,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838750.125827,
+  "text": "Final answer: F"
+ },
+ "hommp-0131": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.3900000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 204,
+  "latency_ms": 1020.7,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 951,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838750.5216734,
+  "text": "In the U.S., someone can attend an R-rated movie alone at age 17.  \nFinal answer: E"
+ },
+ "hommp-0132": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.86e-05,
+  "has_reasoning_block": false,
+  "in": 236,
+  "latency_ms": 518.4,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 447,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838750.538465,
+  "text": "Conversion price = par value \u00f7 conversion ratio = $500 \u00f7 20 = $25.00.\n\nFinal answer: E"
+ },
+ "hommp-0133": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.35e-05,
+  "has_reasoning_block": false,
+  "in": 310,
+  "latency_ms": 559.2,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 489,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838750.5473948,
+  "text": "Acquisition-related costs are generally expensed as incurred under current business-combination accounting.\n\nFinal answer: I"
+ },
+ "hommp-0134": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.6900000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 229,
+  "latency_ms": 771.4,
+  "out": 8,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 700,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838750.5606081,
+  "text": "Final answer: F"
+ },
+ "hommp-0135": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.41e-05,
+  "has_reasoning_block": false,
+  "in": 256,
+  "latency_ms": 657.0,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 579,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838750.5887966,
+  "text": "A typical estimate is about \\(2 \\times 10^{19}\\) J of additional electricity per year, making option C the closest choice.\n\nFinal answer: C"
+ },
+ "hommp-0136": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8700000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 252,
+  "latency_ms": 523.3,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 449,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838751.0571926,
+  "text": "Teasing and ridicule are informal expressions of disapproval, so this is an informal negative sanction.\n\nFinal answer: F"
+ },
+ "hommp-0137": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8799999999999994e-05,
+  "has_reasoning_block": false,
+  "in": 208,
+  "latency_ms": 558.1,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 484,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838751.1069982,
+  "text": "About 39% of adults aged 18 years or older were overweight in 2016, so the closest option is **B**.\n\nFinal answer: B"
+ },
+ "hommp-0138": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.9400000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 209,
+  "latency_ms": 485.1,
+  "out": 17,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 407,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838751.246208,
+  "text": "The NBA shot clock is 24 seconds.\n\nFinal answer: E"
+ },
+ "hommp-0139": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.86e-05,
+  "has_reasoning_block": false,
+  "in": 326,
+  "latency_ms": 1162.1,
+  "out": 52,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 1091,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838751.3325725,
+  "text": "The omitted prior-year depreciation is corrected retrospectively, not recorded as current-year depreciation expense. The after-tax effect is $40,000 \u00d7 (1 \u2212 20%) = $32,000, increasing accumulated depreciation.\n\nFinal answer: G"
+ },
+ "hommp-0140": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.97e-05,
+  "has_reasoning_block": false,
+  "in": 337,
+  "latency_ms": 978.1,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 909,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838751.5430102,
+  "text": "C. Nonaudit services to design and implement an issuer\u2019s financial information systems are prohibited because they impair auditor independence.\n\nFinal answer: C"
+ },
+ "hommp-0141": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.21e-05,
+  "has_reasoning_block": false,
+  "in": 261,
+  "latency_ms": 558.6,
+  "out": 32,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 483,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838751.5807068,
+  "text": "Pre-testing a questionnaire helps identify problems with question wording and routing, and determine how long it takes to complete.\n\nFinal answer: G and J"
+ },
+ "hommp-0142": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.83e-05,
+  "has_reasoning_block": false,
+  "in": 343,
+  "latency_ms": 488.8,
+  "out": 8,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 417,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838751.6654801,
+  "text": "Final answer: I"
+ },
+ "hommp-0143": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.9100000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 191,
+  "latency_ms": 480.3,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 403,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838751.7316556,
+  "text": "In traditional English puppet shows, Punch is married to Judy.\n\nFinal answer: J"
+ },
+ "hommp-0144": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.5900000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 204,
+  "latency_ms": 636.1,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 561,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838752.1395893,
+  "text": "Delta Burke played Suzanne Sugarbaker, a former beauty queen who worked as a partner at an interior design firm.\n\nFinal answer: D"
+ },
+ "hommp-0145": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.95e-05,
+  "has_reasoning_block": false,
+  "in": 215,
+  "latency_ms": 625.5,
+  "out": 36,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 551,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838752.1545806,
+  "text": "For a small, very valuable item, air transport is the most sensible option because it is fast and can be sent with tracking and insurance.\n\nFinal answer: J"
+ },
+ "hommp-0146": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.55e-05,
+  "has_reasoning_block": false,
+  "in": 215,
+  "latency_ms": 340.0,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 264,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838752.2123303,
+  "text": "Final answer: H"
+ },
+ "hommp-0147": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.4900000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 209,
+  "latency_ms": 693.8,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 621,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838752.49521,
+  "text": "Final answer: I"
+ },
+ "hommp-0148": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.1400000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 204,
+  "latency_ms": 707.1,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 638,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838752.5213215,
+  "text": "B. Vaccines prevent many diseases by building immunity before infection. Hygiene and other options can also reduce the risk of specific diseases, but vaccines are the best single answer.\n\nFinal answer: B"
+ },
+ "hommp-0149": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.92e-05,
+  "has_reasoning_block": false,
+  "in": 197,
+  "latency_ms": 1179.5,
+  "out": 19,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 1099,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838752.5529816,
+  "text": "The normal human diploid chromosome number is 46.\n\nFinal answer: H"
+ },
+ "hommp-0150": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.77e-05,
+  "has_reasoning_block": false,
+  "in": 282,
+  "latency_ms": 716.2,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 641,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838752.7759502,
+  "text": "Glycolysis yields a net of 2 ATP per glucose. Starting from glycogen saves one ATP in the investment phase, yielding 3 ATP.\n\nFinal answer: B"
+ },
+ "hommp-0151": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.83e-05,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 984.9,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 912,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838752.7804067,
+  "text": "Final answer: E"
+ },
+ "hommp-0152": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.45e-05,
+  "has_reasoning_block": false,
+  "in": 245,
+  "latency_ms": 466.8,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 393,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838753.1893106,
+  "text": "Primary motor cortex activity primarily activates contralateral limb muscles.\n\nFinal answer: F"
+ },
+ "hommp-0153": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.5600000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 216,
+  "latency_ms": 415.8,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 345,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838753.2286768,
+  "text": "Final answer: B"
+ },
+ "hommp-0154": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.6300000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 223,
+  "latency_ms": 1073.1,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 997,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838753.4924688,
+  "text": "Final answer: J"
+ },
+ "hommp-0155": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.3e-05,
+  "has_reasoning_block": false,
+  "in": 215,
+  "latency_ms": 456.5,
+  "out": 23,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 389,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838753.6449747,
+  "text": "The orbital floor is the most commonly involved wall in a blowout fracture.\n\nFinal answer: D"
+ },
+ "hommp-0156": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.27e-05,
+  "has_reasoning_block": false,
+  "in": 192,
+  "latency_ms": 499.8,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 426,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838753.656428,
+  "text": "G. Washington, DC has the highest proportion of older adults living alone among the options.  \nFinal answer: G"
+ },
+ "hommp-0157": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.1800000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 363,
+  "latency_ms": 553.0,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 478,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838753.7327032,
+  "text": "Positively birefringent rhomboid crystals indicate calcium pyrophosphate deposition (pseudogout).\n\nFinal answer: E"
+ },
+ "hommp-0158": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.8200000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 242,
+  "latency_ms": 387.6,
+  "out": 8,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 315,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838753.7656302,
+  "text": "Final answer: J"
+ },
+ "hommp-0159": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.44e-05,
+  "has_reasoning_block": false,
+  "in": 534,
+  "latency_ms": 789.3,
+  "out": 62,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 720,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838754.1020155,
+  "text": "He has symptoms of major depression, which may impair his diabetes self-management, but he has intact cognition and no suicidal ideation. There is no evidence that he lacks decision-making capacity, so his request to leave should be respected while discussing safe outpatient and home-care options.\n\nFinal answer: J"
+ },
+ "hommp-0160": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.5100000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 306,
+  "latency_ms": 761.6,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 689,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838754.1536171,
+  "text": "Fixed, wide splitting of S2 with a systolic ejection murmur at the upper left sternal border and a mid-diastolic flow murmur is characteristic of an atrial septal defect.\n\nFinal answer: H"
+ },
+ "hommp-0161": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.98e-05,
+  "has_reasoning_block": false,
+  "in": 273,
+  "latency_ms": 866.5,
+  "out": 45,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 794,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838754.156738,
+  "text": "Topical timolol, a nonselective beta-blocker, can cause bronchoconstriction and worsen shortness of breath, particularly in a patient with smoking-related lung disease.\n\nFinal answer: G"
+ },
+ "hommp-0162": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8900000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 259,
+  "latency_ms": 496.9,
+  "out": 26,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 421,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838754.2863486,
+  "text": "Leucine, methionine, and threonine are all essential amino acids.\n\nFinal answer: A"
+ },
+ "hommp-0163": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.97e-05,
+  "has_reasoning_block": false,
+  "in": 222,
+  "latency_ms": 500.0,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 425,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838754.5661998,
+  "text": "The subclavian arteries give rise to the vertebral arteries, which supply the cerebellum via branches of the basilar artery.\n\nFinal answer: C"
+ },
+ "hommp-0164": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.3899999999999996e-05,
+  "has_reasoning_block": false,
+  "in": 354,
+  "latency_ms": 628.7,
+  "out": 37,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 556,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838754.7836125,
+  "text": "The bystander effect is primarily influenced by the presence of other bystanders. Someone already approaching the girl may make the pedestrian assume help is underway.\n\nFinal answer: B"
+ },
+ "hommp-0165": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.27e-05,
+  "has_reasoning_block": false,
+  "in": 312,
+  "latency_ms": 991.1,
+  "out": 43,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 923,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838754.8919697,
+  "text": "After an overnight fast, hepatic glycogenolysis helps maintain serum glucose. Skeletal muscle lacks glucose-6-phosphatase and cannot release free glucose into the blood.\n\nFinal answer: E"
+ },
+ "hommp-0166": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.1400000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 204,
+  "latency_ms": 489.2,
+  "out": 22,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 414,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838754.9158928,
+  "text": "E. Age is the central variable in gerontological research.  \nFinal answer: E"
+ },
+ "hommp-0167": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.6e-05,
+  "has_reasoning_block": false,
+  "in": 215,
+  "latency_ms": 1162.0,
+  "out": 29,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 1088,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838755.0239134,
+  "text": "C. Exposure to cold temperatures has not been shown to be an effective treatment for depression in older adults.\n\nFinal answer: C"
+ },
+ "hommp-0168": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.03e-05,
+  "has_reasoning_block": false,
+  "in": 233,
+  "latency_ms": 1126.0,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 1051,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838755.0664594,
+  "text": "A depreciation in the international value of the dollar makes domestic goods relatively cheaper, increasing net exports and shifting aggregate demand to the right.\n\nFinal answer: F"
+ },
+ "hommp-0169": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.73e-05,
+  "has_reasoning_block": false,
+  "in": 318,
+  "latency_ms": 895.2,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 821,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838755.4059536,
+  "text": "Land in economics includes natural resources used in production, whether found on or within the earth, sea, or air.\n\nFinal answer: J"
+ },
+ "hommp-0170": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.2e-05,
+  "has_reasoning_block": false,
+  "in": 215,
+  "latency_ms": 525.8,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 452,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838755.4125931,
+  "text": "GDP deflator = (nominal GDP \u00f7 real GDP) \u00d7 100 = (5000 \u00f7 4000) \u00d7 100 = 125.\n\nFinal answer: B"
+ },
+ "hommp-0171": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.170000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 432,
+  "latency_ms": 887.3,
+  "out": 77,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 814,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838755.8834803,
+  "text": "The production function gives \\(S=\\sqrt{W \\times M}\\). For 10 dozen pairs, compare the listed input combinations: delta uses 20 workers and 6 machines, while epsilon uses 20 workers and 5 machines. Epsilon produces the target with fewer machines and the same number of workers, so it is technically efficient.\n\nFinal answer: D"
+ },
+ "hommp-0172": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.98e-05,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 526.4,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 446,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838755.9386177,
+  "text": "The most likely reason is that people are attracted to higher incomes, shorter hours, and better social opportunities in cities.\n\nFinal answer: E"
+ },
+ "hommp-0173": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.0001292,
+  "has_reasoning_block": false,
+  "in": 422,
+  "latency_ms": 1467.4,
+  "out": 174,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 1392,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838756.1861823,
+  "text": "Original required reserves are 24% of $12,000 demand deposits, or $2,880. Against $2,000 cash, the bank has a $880 reserve deficiency, not excess reserves.\n\nThe transactions change cash by \u2212$700 (state withdrawal), demand deposits by \u2212$700 (importer\u2019s payment), and British balances by +$1,300 net (the $2,000 deposit less the $700 payment). The state\u2019s $1,000 obligation purchase increases both securities and state deposits by $1,000, while the $700 withdrawal reduces cash and state deposits by $700. Thus demand deposits become $12,300 and cash becomes $1,300; required reserves are $2,952, leaving a $1,652 deficiency.\n\nNone of the listed choices matches these results. Final answer: No listed letter"
+ },
+ "hommp-0174": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8299999999999996e-05,
+  "has_reasoning_block": false,
+  "in": 238,
+  "latency_ms": 945.8,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 847,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838756.1926742,
+  "text": "D. The linear probability model is estimated using ordinary least squares, just like a standard regression model.  \nFinal answer: D"
+ },
+ "hommp-0175": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8799999999999994e-05,
+  "has_reasoning_block": false,
+  "in": 213,
+  "latency_ms": 503.3,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 432,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838756.3018198,
+  "text": "Log-returns are additive over time, but not generally across assets in a portfolio; portfolio returns depend on asset weights and price changes.\n\nFinal answer: C"
+ },
+ "hommp-0176": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.93e-05,
+  "has_reasoning_block": false,
+  "in": 258,
+  "latency_ms": 889.5,
+  "out": 47,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 812,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838756.4653475,
+  "text": "A transfer earning is income received without providing a current productive service in return. A social security retirement income, welfare payment, lottery prize, and scholarship are transfer payments.\n\nFinal answer: A, G, H, J"
+ },
+ "hommp-0177": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.5900000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 259,
+  "latency_ms": 685.9,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 615,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838756.7711902,
+  "text": "For daily percentage returns, the GARCH-in-mean coefficient is typically very small in magnitude and may be positive, so the best choice is **I**.\n\nFinal answer: I"
+ },
+ "hommp-0178": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.35e-05,
+  "has_reasoning_block": false,
+  "in": 210,
+  "latency_ms": 496.8,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 422,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838756.8054595,
+  "text": "C. When demand for stocks and bonds increases, the asset demand for money falls.\n\nFinal answer: C"
+ },
+ "hommp-0179": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.740000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 244,
+  "latency_ms": 536.4,
+  "out": 26,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 461,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838757.1387668,
+  "text": "An increase in income taxes reduces disposable income and consumption, shifting aggregate demand to the left.\n\nFinal answer: B"
+ },
+ "hommp-0180": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.73e-05,
+  "has_reasoning_block": false,
+  "in": 308,
+  "latency_ms": 892.1,
+  "out": 93,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 821,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838757.3027105,
+  "text": "Total output is $5,000 billion. The withdrawal rate is \\(1 - 0.90(1 - 0.26) = 0.334\\), so total withdrawals are \\(0.334 \\times 5{,}000 = \\$1{,}670\\) billion. This is not among the choices; the listed options appear to assume a different calculation or contain an error.\n\nFinal answer: No valid option"
+ },
+ "hommp-0181": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.15e-05,
+  "has_reasoning_block": false,
+  "in": 295,
+  "latency_ms": 611.4,
+  "out": 44,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 535,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838757.3556135,
+  "text": "GDP in 2005 includes the value of goods produced that year, even if they are not sold until later. The computers add $100,000 to 2005 GDP.\n\nFinal answer: A"
+ },
+ "hommp-0182": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.940000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 244,
+  "latency_ms": 1117.0,
+  "out": 50,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1048,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838757.457491,
+  "text": "Specific tariffs charge a fixed amount per unit (e.g., $5 per imported shirt). Ad valorem tariffs charge a percentage of the item\u2019s value (e.g., 10% of its value).  \nFinal answer: B"
+ },
+ "hommp-0183": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.1299999999999994e-05,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 795.2,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 714,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838757.6539154,
+  "text": "F. A binding minimum wage raises the quantity of labor supplied and lowers the quantity demanded, creating a surplus of fast-food workers.\n\nFinal answer: F"
+ },
+ "hommp-0184": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.7400000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 234,
+  "latency_ms": 430.2,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 355,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838757.6753852,
+  "text": "Final answer: J"
+ },
+ "hommp-0185": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.2400000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 184,
+  "latency_ms": 367.2,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 290,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838757.9675546,
+  "text": "Final answer: A"
+ },
+ "hommp-0186": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.39e-05,
+  "has_reasoning_block": false,
+  "in": 279,
+  "latency_ms": 562.5,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 488,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838758.1058965,
+  "text": "Traditional theory often predicts oligopolies are inefficient, while historical evidence from many manufacturing industries suggests they can be economically efficient.\n\nFinal answer: A"
+ },
+ "hommp-0187": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.27e-05,
+  "has_reasoning_block": false,
+  "in": 287,
+  "latency_ms": 795.0,
+  "out": 68,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 721,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838758.1952276,
+  "text": "Using the standard transaction-cost model, the optimal number is \\(n=\\sqrt{Zi/(2b)}\\). Substituting \\(Z=\\$10{,}000\\), \\(i=0.10\\), and \\(b=\\$5\\) gives \\(n=10\\).\n\nFinal answer: A"
+ },
+ "hommp-0188": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8100000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 281,
+  "latency_ms": 489.5,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 413,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838758.33521,
+  "text": "National Accounts measure economic output and show its sources and allocation.\n\nFinal answer: E"
+ },
+ "hommp-0189": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.57e-05,
+  "has_reasoning_block": false,
+  "in": 237,
+  "latency_ms": 527.6,
+  "out": 24,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 453,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838758.4493973,
+  "text": "$2.00 \u00f7 5 = $0.40 per lemon.\n\nFinal answer: G"
+ },
+ "hommp-0190": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.1299999999999994e-05,
+  "has_reasoning_block": false,
+  "in": 273,
+  "latency_ms": 555.3,
+  "out": 28,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 486,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838758.5748267,
+  "text": "Volume = base area \u00d7 length = 116 \u00d7 30 = 3,480 ft\u00b3.\n\nFinal answer: F"
+ },
+ "hommp-0191": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.46e-05,
+  "has_reasoning_block": false,
+  "in": 231,
+  "latency_ms": 1144.9,
+  "out": 23,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 1070,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838758.668607,
+  "text": "7,285 \u00f7 4 = 1,821 R1.\n\nFinal answer: J"
+ },
+ "hommp-0192": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.98e-05,
+  "has_reasoning_block": false,
+  "in": 223,
+  "latency_ms": 605.5,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 529,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838758.8250275,
+  "text": "$9.48 is 4 times $2.37, so you can buy 4 \u00d7 3 = 12 cans.\n\nFinal answer: C"
+ },
+ "hommp-0193": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.5900000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 224,
+  "latency_ms": 943.0,
+  "out": 67,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 871,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838758.9773712,
+  "text": "A fraction \\(1/n\\) terminates in decimal form exactly when \\(n\\) has no prime factors other than 2 and 5. Among the listed choices, the smallest number containing the digit 9 is \\(8192\\) (which equals \\(2^{13}\\)).\n\nFinal answer: I"
+ },
+ "hommp-0194": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.0001051,
+  "has_reasoning_block": false,
+  "in": 331,
+  "latency_ms": 1112.7,
+  "out": 144,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 1041,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838758.9905553,
+  "text": "By the divergence theorem,\n\\[\n\\nabla\\cdot\\vec F=\\pi\\cos(\\pi x)+3zy^2+2z.\n\\]\nOver the box, the three contributions are\n\\[\n\\int_{-1}^{2}\\pi\\cos(\\pi x)\\,dx=0,\\qquad\n\\int_1^4\\int_0^1 3zy^2\\,dy\\,dz=\\frac{45}{2},\n\\qquad\n\\int_1^4\\int_{-1}^2 2z\\,dx\\,dz=45.\n\\]\nThus the outward flux is \\(67.5\\).\n\nFinal answer: I"
+ },
+ "hommp-0195": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.740000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 264,
+  "latency_ms": 824.1,
+  "out": 82,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 756,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838759.130545,
+  "text": "There are \\(13\\) choices for the four-of-a-kind rank and \\(48\\) choices for the fifth card, out of \\(\\binom{52}{5}=2{,}598{,}960\\) hands. Thus the probability is \\(624/2{,}598{,}960 \\approx 0.00024\\).\n\nFinal answer: F"
+ },
+ "hommp-0196": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.6700000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 247,
+  "latency_ms": 3352.3,
+  "out": 44,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 3276,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838759.4310467,
+  "text": "For independent events, \\(P(A\\cap B)=P(A)P(B)=0.7\\times0.2=0.14\\), which is option G.\n\nFinal answer: G"
+ },
+ "hommp-0197": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.82e-05,
+  "has_reasoning_block": false,
+  "in": 307,
+  "latency_ms": 1213.8,
+  "out": 95,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 1138,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838759.81377,
+  "text": "The first 100 workers are expected to have \\(100 \\times 0.8 \\times 0.95 = 76\\) still on the job at the end of the second year. The second 100, hired at the start of the second year, are expected to have \\(100 \\times 0.8 = 80\\) still on the job then. Total: \\(76+80=156\\).\n\nFinal answer: H"
+ },
+ "hommp-0198": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.5e-05,
+  "has_reasoning_block": false,
+  "in": 245,
+  "latency_ms": 745.4,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 671,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838759.920687,
+  "text": "Rearrange and complete the squares:\n\\[\n(x+5)^2+(y+6)^2=4.\n\\]\nThus the center is \\((-5,-6)\\), the radius is \\(2\\), and \\(a+b+r=-9\\).\n\nFinal answer: J"
+ },
+ "hommp-0199": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.73e-05,
+  "has_reasoning_block": false,
+  "in": 293,
+  "latency_ms": 1090.2,
+  "out": 36,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1022,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838759.9548998,
+  "text": "Neither \\(1/4\\) nor \\(1/13\\) belongs to the standard Cantor set. The matching option is B.\n\nFinal answer: B"
+ },
+ "hommp-0200": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.77e-05,
+  "has_reasoning_block": false,
+  "in": 212,
+  "latency_ms": 940.8,
+  "out": 53,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 867,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838760.103551,
+  "text": "\\((x\\sqrt{x^3})^4=(x\\cdot x^{3/2})^4=(x^{5/2})^4=x^{10}\\), so the exponent is 10.\n\nFinal answer: I"
+ },
+ "hommp-0201": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.19e-05,
+  "has_reasoning_block": false,
+  "in": 254,
+  "latency_ms": 753.3,
+  "out": 73,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 680,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838760.666624,
+  "text": "Let \\(f(x)=x-e^{-x}\\). Since \\(f(0)<0\\) and \\(f(1)>0\\), a valid initial bracket is \\([0,1]\\). Applying Regula\u2013Falsi gives the root \\(x\\approx0.567\\) to three decimal places.\n\nFinal answer: F"
+ },
+ "hommp-0202": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.65e-05,
+  "has_reasoning_block": false,
+  "in": 220,
+  "latency_ms": 552.8,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 478,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838761.027887,
+  "text": "190 \u00f7 8 = 23.75, so at least 24 tables are needed.  \nFinal answer: G"
+ },
+ "hommp-0203": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.92e-05,
+  "has_reasoning_block": false,
+  "in": 272,
+  "latency_ms": 646.1,
+  "out": 64,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 581,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838761.045749,
+  "text": "Integrate the rate from day 0 to day 60:\n\\[\n\\int_0^{60}(2000t+1000)\\,dt=1000(60)^2+1000(60)=3{,}660{,}000.\n\\]\nFinal answer: I"
+ },
+ "hommp-0204": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.690000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 314,
+  "latency_ms": 704.7,
+  "out": 51,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 632,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838761.0467865,
+  "text": "The probability of losing each trial is \\(20/38\\), so losing 7 times and then winning is \\((20/38)^7(18/38) \\approx 0.0112\\).\n\nFinal answer: F"
+ },
+ "hommp-0205": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.5e-05,
+  "has_reasoning_block": false,
+  "in": 245,
+  "latency_ms": 583.1,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 508,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838761.4203591,
+  "text": "4 \u00d7 $2.99 = $11.96, and 3 \u00d7 $6.99 = $20.97. Total: $32.93.\n\nFinal answer: B"
+ },
+ "hommp-0206": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.5900000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 319,
+  "latency_ms": 531.3,
+  "out": 28,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 457,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838761.5809755,
+  "text": "18,096 = 10,000 + 8,000 + 90 + 6.\n\nFinal answer: F"
+ },
+ "hommp-0207": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.1200000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 262,
+  "latency_ms": 472.6,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 405,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838761.6920788,
+  "text": "Volume = 12 \u00d7 6.5 \u00d7 1.25 = 97.5 cubic centimeters.\n\nFinal answer: F"
+ },
+ "hommp-0208": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.13e-05,
+  "has_reasoning_block": false,
+  "in": 283,
+  "latency_ms": 943.6,
+  "out": 86,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 836,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838761.7521331,
+  "text": "On each day, Bob rolls at least once. He rolls an additional time only if the first roll is 1, which has probability \\(1/6\\). Thus the expected rolls per day are \\(1+\\frac16=\\frac76\\), giving \\(365\\cdot\\frac76=\\frac{2555}{6}\\), which is not among the choices.\n\nFinal answer: None of the above"
+ },
+ "hommp-0209": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.0600000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 226,
+  "latency_ms": 652.1,
+  "out": 56,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 578,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838762.0038326,
+  "text": "From \\(7x-y=15x\\), we get \\(y=-8x\\). From \\(-6x+8y=15y\\), we get \\(y=-6x\\). Thus \\(x=0\\).\n\nFinal answer: G"
+ },
+ "hommp-0210": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.440000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 224,
+  "latency_ms": 550.2,
+  "out": 44,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 473,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838762.1126168,
+  "text": "The magnitude is \\(\\sqrt{5^2+0^2+7^2}=\\sqrt{74}\\approx 8.6\\), which is option H.\n\nFinal answer: H"
+ },
+ "hommp-0211": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.6700000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 202,
+  "latency_ms": 602.9,
+  "out": 53,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 534,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838762.164934,
+  "text": "In \\(U_8\\), \\(5^2 \\equiv 1 \\pmod 8\\), while \\(5\\not\\equiv1\\pmod8\\), so the order is 2.\n\nFinal answer: F"
+ },
+ "hommp-0212": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.5600000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 206,
+  "latency_ms": 932.0,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 858,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838762.656351,
+  "text": "\\(12 \\cdot 16 = 192 \\equiv 0 \\pmod{24}\\).\n\nFinal answer: F"
+ },
+ "hommp-0213": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.1400000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 219,
+  "latency_ms": 574.9,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 500,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838762.6630561,
+  "text": "Cross-multiply: \\(13 \\times 7 = 4x\\), so \\(x = 91/4 = 22.75\\).\n\nFinal answer: J"
+ },
+ "hommp-0214": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.440000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 244,
+  "latency_ms": 525.0,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 451,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838762.6959453,
+  "text": "The distance around a circle is its circumference: \\(C=\\pi d\\). With diameter \\(8\\) feet, \\(C=8\\pi\\).\n\nFinal answer: C"
+ },
+ "hommp-0215": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.4900000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 209,
+  "latency_ms": 968.7,
+  "out": 68,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 899,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838762.7680461,
+  "text": "A triangle must satisfy the triangle inequality: the sum of any two sides must be greater than the third. In E, \\(2+2=4\\), so it cannot form a triangle. In F, \\(5+5<11\\), so it also cannot form a triangle.\n\nFinal answer: E and F"
+ },
+ "hommp-0216": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.379999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 313,
+  "latency_ms": 911.6,
+  "out": 85,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 835,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838762.7837327,
+  "text": "100,000 of 150,000 riders is two-thirds of the riders. The shortest interval containing two-thirds of a normal distribution is centered at the mean. For a standard normal distribution, this is approximately \\(z=\\pm 0.967\\), giving \\(35 \\pm 0.967(10)\\), or about 25.3 to 44.7 minutes.\n\nFinal answer: D"
+ },
+ "hommp-0217": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.32e-05,
+  "has_reasoning_block": false,
+  "in": 242,
+  "latency_ms": 524.3,
+  "out": 38,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 454,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838763.221242,
+  "text": "Distribute 9: \\(9(9m + 3t) = 81m + 27t\\), which is choice B.\n\nFinal answer: B"
+ },
+ "hommp-0218": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.890000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 219,
+  "latency_ms": 871.0,
+  "out": 74,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 798,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838763.238099,
+  "text": "The number of ways to divide 8 elements into 5 non-empty ordered subsets is \\(5!S(8,5)\\). Since \\(S(8,5)=1050\\), this gives \\(120 \\times 1050=126{,}000\\), which is not among the choices.\n\nFinal answer: None of the above"
+ },
+ "hommp-0219": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.9e-05,
+  "has_reasoning_block": false,
+  "in": 220,
+  "latency_ms": 1303.9,
+  "out": 74,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 1231,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838763.588768,
+  "text": "Elements of order 15 occur in cyclic subgroups of size 15, and each such subgroup has \\(\\varphi(15)=8\\) generators. Distinct cyclic subgroups of order 15 share no generators, so the number of elements of order 15 is a multiple of 8. Both statements are true.\n\nFinal answer: A"
+ },
+ "hommp-0220": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.180000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 463,
+  "latency_ms": 1612.7,
+  "out": 51,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 1540,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838763.6955905,
+  "text": "The 4 in the ones place is 4, and the 4 in the tenths place is 0.4. Since 4 is 10 times 0.4, statement G is true.\n\nFinal answer: G"
+ },
+ "hommp-0221": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.390000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 239,
+  "latency_ms": 1106.0,
+  "out": 80,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 1040,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838763.7369819,
+  "text": "Let \\(n=|X|\\). Then \\(\\binom n3-\\binom n2=14\\), so\n\\[\n\\frac{n(n-1)(n-5)}6=14.\n\\]\nThis gives \\(n=7\\). Thus the number of 4-element subsets is \\(\\binom74=35\\).\n\nFinal answer: J"
+ },
+ "hommp-0222": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.740000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 244,
+  "latency_ms": 535.8,
+  "out": 26,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 463,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838763.7456822,
+  "text": "Using the standard fixed-rate mortgage formula, the monthly payment is about $804.62.\n\nFinal answer: D"
+ },
+ "hommp-0223": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.00010279999999999999,
+  "has_reasoning_block": false,
+  "in": 318,
+  "latency_ms": 2113.6,
+  "out": 142,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2041,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838764.109522,
+  "text": "Using Fourier\u2019s law, \\(Q = kA(T_1-0)t/L\\). Taking \\(300\\ \\mathrm{K}\\approx 27^\\circ\\mathrm C\\), the heat conducted in 600 s is about \\(3.89\\times10^3\\) cal. Dividing by ice\u2019s latent heat of fusion (\\(\\approx80\\ \\mathrm{cal/g}\\)) gives \\(m\\approx48.6\\) g\u2014not among the choices. The options appear to assume \\(T_1=30^\\circ\\mathrm C\\), yielding \\(54\\) g, also not listed; possibly the intended area or length differs.\n\nFinal answer: H"
+ },
+ "hommp-0224": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.28e-05,
+  "has_reasoning_block": false,
+  "in": 278,
+  "latency_ms": 980.7,
+  "out": 90,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 908,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838764.2817223,
+  "text": "The overflow is the mercury\u2019s volume expansion minus the flask\u2019s volume expansion:\n\\[\n\\Delta V=200(13.2\\times10^{-5}-3\\times0.40\\times10^{-5})(80)\n=1.92\\ \\text{cm}^3,\n\\]\nwhich rounds to \\(1.8\\ \\text{cm}^3\\) among the choices.\n\nFinal answer: J"
+ },
+ "hommp-0225": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.12e-05,
+  "has_reasoning_block": false,
+  "in": 462,
+  "latency_ms": 494.0,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 423,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838764.8433254,
+  "text": "The kinetic energy is less than the initial gravitational potential energy because some energy is converted to thermal energy by friction.\n\nFinal answer: F"
+ },
+ "hommp-0226": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.39e-05,
+  "has_reasoning_block": false,
+  "in": 199,
+  "latency_ms": 401.5,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 331,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838764.8928945,
+  "text": "Final answer: D"
+ },
+ "hommp-0227": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.630000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 348,
+  "latency_ms": 871.4,
+  "out": 63,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 798,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838765.262857,
+  "text": "Using \\(1/f=1/u+1/v\\) and magnification \\(m=v/u\\), the three magnifications are \\(-5/3,\\;1/3,\\;-1\\), which is not listed. The closest choice has the first sign reversed.\n\nFinal answer: B"
+ },
+ "hommp-0228": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.00011020000000000001,
+  "has_reasoning_block": false,
+  "in": 382,
+  "latency_ms": 1309.0,
+  "out": 144,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 1233,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838765.2947826,
+  "text": "For \\(\\mathrm{Na_2(g)\\rightleftharpoons 2Na(g)}\\), the translational factor is\n\\[\n\\left(\\frac{2\\pi m_{\\rm Na}kT}{h^2}\\right)^{3/2}\\frac{2^{3/2}}{N_A},\n\\]\nand the internal partition-function ratio includes the atomic degeneracy \\(2^2\\), the \\(\\mathrm{Na_2}\\) rotational and vibrational factors, and \\(e^{-D_0/RT}\\). Using the given constants gives \\(K_p\\approx 2.25\\times10^{-9}\\).\n\nFinal answer: A"
+ },
+ "hommp-0229": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.25e-05,
+  "has_reasoning_block": false,
+  "in": 250,
+  "latency_ms": 737.2,
+  "out": 55,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 663,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838765.3085043,
+  "text": "Using \\(T=\\frac{2v\\sin\\theta}{g}\\), the flight time is \\(\\frac{2(10)\\sin 30^\\circ}{9.8}\\approx 1.02\\) s.\n\nFinal answer: G"
+ },
+ "hommp-0230": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.2e-05,
+  "has_reasoning_block": false,
+  "in": 600,
+  "latency_ms": 717.9,
+  "out": 64,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 650,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838765.3375,
+  "text": "By Newton\u2019s third law, the carts experience equal and opposite forces over the same collision time, so their changes in linear momentum are equal and opposite. Likewise, the ball and rod experience equal and opposite torques over the same time, giving equal and opposite changes in angular momentum.\n\nFinal answer: F"
+ },
+ "hommp-0231": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.429999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 278,
+  "latency_ms": 745.9,
+  "out": 73,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 670,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838766.0461109,
+  "text": "In the water\u2019s rest frame, light travels at \\(c/n=3c/4\\). Relativistic velocity addition gives\n\\[\nu=\\frac{(3c/4)+(c/2)}{1+(3/4)(1/2)}=\\frac{10}{11}c.\n\\]\nFinal answer: H"
+ },
+ "hommp-0232": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.0799999999999996e-05,
+  "has_reasoning_block": false,
+  "in": 273,
+  "latency_ms": 546.0,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 481,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838766.0558321,
+  "text": "Two non-zero vectors sum to zero only if they are equal in magnitude and opposite in direction.\n\nFinal answer: E"
+ },
+ "hommp-0233": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.54e-05,
+  "has_reasoning_block": false,
+  "in": 424,
+  "latency_ms": 887.2,
+  "out": 86,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 814,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838766.1344287,
+  "text": "For a real image three times as large, the image distance is three times the object distance. Since they are on opposite sides of the lens, their distances add to 32 inches: \\(u+3u=32\\), so \\(u=8\\) and \\(v=24\\). The lens equation gives \\(f=uv/(u+v)=6\\) inches.\n\nFinal answer: D"
+ },
+ "hommp-0234": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.0900000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 214,
+  "latency_ms": 634.6,
+  "out": 39,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 549,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838766.2234545,
+  "text": "A blimp\u2019s buoyancy is explained by Archimedes\u2019 principle: it experiences an upward force equal to the weight of the air it displaces.\n\nFinal answer: A"
+ },
+ "hommp-0235": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.7900000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 214,
+  "latency_ms": 600.1,
+  "out": 33,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 529,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838766.6023657,
+  "text": "Efficiency = useful work \u00f7 energy input = 40 J \u00f7 100 J = 40%, which is H.\n\nFinal answer: H"
+ },
+ "hommp-0236": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.00011059999999999999,
+  "has_reasoning_block": false,
+  "in": 316,
+  "latency_ms": 2262.8,
+  "out": 158,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 2189,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838766.6041944,
+  "text": "Let the specific heats be \\(c_1,c_2,c_3\\). The mixing data give\n\\[\n\\frac{15c_1+20c_2}{c_1+c_2}=18 \\Rightarrow c_1=2c_2,\n\\qquad\n\\frac{25c_3+20c_2}{c_3+c_2}=24 \\Rightarrow c_3=4c_2.\n\\]\nThus mixing equal masses of the first and last liquids gives\n\\[\n\\frac{15(2)+25(4)}{2+4}=21\\tfrac23^\\circ\\text{C}.\n\\]\nThis value is not among the listed choices. Final answer: no listed option"
+ },
+ "hommp-0237": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.18e-05,
+  "has_reasoning_block": false,
+  "in": 313,
+  "latency_ms": 624.5,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 547,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838766.7924685,
+  "text": "The magnetic field inside an ideal solenoid is along its axis. Since the proton moves parallel to the field, it experiences no magnetic force and continues at constant velocity.\n\nFinal answer: I"
+ },
+ "hommp-0238": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.36e-05,
+  "has_reasoning_block": false,
+  "in": 301,
+  "latency_ms": 732.5,
+  "out": 67,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 657,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838766.8584018,
+  "text": "The focal length is \\(f=R/2=2\\) cm. Using the mirror equation with object distance \\(d_o=1.5\\) cm gives \\(d_i=-6\\) cm, so the magnification is \\(|d_i/d_o|=4\\).\n\nFinal answer: A"
+ },
+ "hommp-0239": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.71e-05,
+  "has_reasoning_block": false,
+  "in": 261,
+  "latency_ms": 599.1,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 527,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838767.021891,
+  "text": "At 34 ft underwater, the pressure is about 2 atmospheres absolute; at the surface it is 1 atmosphere. By Boyle\u2019s law, the volume doubles.\n\nFinal answer: E"
+ },
+ "hommp-0240": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.96e-05,
+  "has_reasoning_block": false,
+  "in": 236,
+  "latency_ms": 612.2,
+  "out": 52,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 539,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838767.2029243,
+  "text": "Using Ohm\u2019s law, \\(V = IR = 10\\,\\text{A} \\times 10\\,\\Omega = 100\\,\\text{V}\\), which is greater than 20 V.\n\nFinal answer: G"
+ },
+ "hommp-0241": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.61e-05,
+  "has_reasoning_block": false,
+  "in": 286,
+  "latency_ms": 1456.0,
+  "out": 75,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 1383,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838767.4175494,
+  "text": "The semimajor axis is \\(a=(8.75\\times10^7+5.26\\times10^9)/2=2.67375\\times10^9\\) km. Kepler\u2019s third law gives Halley\u2019s period of approximately \\(2.38\\times10^9\\) s.\n\nFinal answer: J"
+ },
+ "hommp-0242": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.98e-05,
+  "has_reasoning_block": false,
+  "in": 293,
+  "latency_ms": 1239.4,
+  "out": 121,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1166,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838767.5912337,
+  "text": "Initially, the image distance is \\(160\\text{ ft}=1920\\text{ in}\\), and the magnification is 100, so the slide is \\(19.2\\) inches from the lens. After the screen moves 100 inches closer, the image distance is \\(1820\\) inches. Using \\(1/f=1/u+1/v\\) with the same lens gives a new slide distance of about \\(19.00\\) inches, a shift of approximately \\(0.20\\) inches. The closest option is B.\n\nFinal answer: B"
+ },
+ "hommp-0243": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.0001439,
+  "has_reasoning_block": false,
+  "in": 859,
+  "latency_ms": 1241.2,
+  "out": 116,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 1168,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838767.621254,
+  "text": "The equation of motion is \\(I\\ddot\\theta+b\\dot\\theta=N_0(1+\\alpha\\cos\\omega_0t)\\). Its steady solution has mean angular velocity \\(N_0/b\\), and its oscillatory part is\n\\[\n\\frac{\\alpha N_0}{I^2\\omega_0^3+b^2\\omega_0}\n\\left(b\\sin\\omega_0t-I\\omega_0\\cos\\omega_0t\\right).\n\\]\nFinal answer: I"
+ },
+ "hommp-0244": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.85e-05,
+  "has_reasoning_block": false,
+  "in": 375,
+  "latency_ms": 1061.0,
+  "out": 102,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 993,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838767.8154957,
+  "text": "Using the ideal gas law, \\(n=PV/RT=(1.00)(0.18)/(0.08206\\times298)\\approx0.00736\\) mol \\(\\mathrm{O_2}\\). Each hemoglobin molecule binds four \\(\\mathrm{O_2}\\) molecules, so the number of hemoglobin molecules is \\((0.00736/4)N_A\\approx1.11\\times10^{21}\\).\n\nFinal answer: A"
+ },
+ "hommp-0245": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.46e-05,
+  "has_reasoning_block": false,
+  "in": 216,
+  "latency_ms": 530.2,
+  "out": 26,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 456,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838768.8309171,
+  "text": "With no external torque, angular momentum is conserved even as the system contracts and spins faster.\n\nFinal answer: D"
+ },
+ "hommp-0246": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.57e-05,
+  "has_reasoning_block": false,
+  "in": 252,
+  "latency_ms": 539.1,
+  "out": 21,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 466,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838768.8627322,
+  "text": "A. The equation shows that energy and mass are closely related.\n\nFinal answer: A"
+ },
+ "hommp-0247": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6e-05,
+  "has_reasoning_block": false,
+  "in": 260,
+  "latency_ms": 851.9,
+  "out": 68,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 778,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838768.8671618,
+  "text": "For NaCl, the lattice spacing is about 0.28 nm. With scattering angle 20\u00b0 and first order \\(n=1\\), Bragg\u2019s law gives \\(\\lambda = 2d\\sin(10^\\circ) \\approx 0.098\\) nm.  \nFinal answer: J"
+ },
+ "hommp-0248": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.39e-05,
+  "has_reasoning_block": false,
+  "in": 504,
+  "latency_ms": 614.8,
+  "out": 67,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 542,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838768.8736796,
+  "text": "The first stage contributes \\(v_0\\ln(m_1/m_2)\\). The second stage contributes \\(v_0\\ln(m_A/m_B)\\), so the total is \\(v_0\\ln[(m_1/m_2)(m_A/m_B)]\\).\n\nFinal answer: I"
+ },
+ "hommp-0249": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.78e-05,
+  "has_reasoning_block": false,
+  "in": 233,
+  "latency_ms": 562.8,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 492,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838768.876802,
+  "text": "Speed = distance \u00f7 time = 40 m \u00f7 5 s = 8 m/s.\n\nFinal answer: H"
+ },
+ "hommp-0250": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.000103,
+  "has_reasoning_block": false,
+  "in": 765,
+  "latency_ms": 684.2,
+  "out": 53,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 611,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838769.3614311,
+  "text": "Using \\(\\lambda = h/\\sqrt{2m_eK}\\), the wavelengths are approximately \\(12.3\\) \u00c5, \\(0.123\\) \u00c5, and \\(0.039\\) \u00c5.  \nFinal answer: G"
+ },
+ "hommp-0251": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.89e-05,
+  "has_reasoning_block": false,
+  "in": 249,
+  "latency_ms": 674.2,
+  "out": 48,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 602,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838769.4020808,
+  "text": "After 10 seconds, half-life decay gives \\(1{,}000{,}000 \\times 2^{-10/20} \\approx 707{,}000\\) nuclei.\n\nFinal answer: G"
+ },
+ "hommp-0252": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.06e-05,
+  "has_reasoning_block": false,
+  "in": 306,
+  "latency_ms": 731.9,
+  "out": 60,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 667,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838769.4397693,
+  "text": "For a telescope in normal adjustment, the lens separation is the sum of the focal lengths: \\(5+1=6\\) cm. Its magnification is the ratio of the objective to eyepiece focal lengths: \\(5/1=5\\).\n\nFinal answer: I"
+ },
+ "hommp-0253": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.659999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 361,
+  "latency_ms": 692.2,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 591,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838769.4887013,
+  "text": "Using \\(\\lambda = v/f\\):\n\n- Iron: \\(1.6\\times10^4/250 = 64\\) ft\n- Air: \\(1.1\\times10^3/250 = 4.4\\) ft\n\nFinal answer: J"
+ },
+ "hommp-0254": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.65e-05,
+  "has_reasoning_block": false,
+  "in": 250,
+  "latency_ms": 749.0,
+  "out": 63,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 673,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838769.7196386,
+  "text": "Using the mirror equation, \\(1/f=1/d_o+1/d_i\\), with \\(d_o=10\\) cm and \\(d_i=-2\\) cm for a virtual image behind the mirror, gives \\(f=-5/2\\) cm.\n\nFinal answer: D"
+ },
+ "hommp-0255": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.24e-05,
+  "has_reasoning_block": false,
+  "in": 334,
+  "latency_ms": 827.5,
+  "out": 18,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 749,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838770.0459683,
+  "text": "Using fewer bits per second can reduce audio quality. Final answer: D"
+ },
+ "hommp-0256": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.69e-05,
+  "has_reasoning_block": false,
+  "in": 199,
+  "latency_ms": 757.8,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 688,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838770.0764484,
+  "text": "By Cayley\u2019s formula, the number of trees on 5 labeled vertices is \\(5^{5-2}=125\\).\n\nFinal answer: F"
+ },
+ "hommp-0257": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.95e-05,
+  "has_reasoning_block": false,
+  "in": 250,
+  "latency_ms": 579.7,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 510,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838770.17189,
+  "text": "Index 1 selects the second element, `'Chemistry'`. **D** is the matching choice.\n\nFinal answer: D"
+ },
+ "hommp-0258": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.48e-05,
+  "has_reasoning_block": false,
+  "in": 273,
+  "latency_ms": 667.2,
+  "out": 55,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 592,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838770.181036,
+  "text": "The language \\(\\{ww \\mid w\\in\\{0,1\\}^*\\}\\) is decidable by a Turing machine, but it is not context-free, so no pushdown automaton accepts it.\n\nFinal answer: A"
+ },
+ "hommp-0259": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.73e-05,
+  "has_reasoning_block": false,
+  "in": 283,
+  "latency_ms": 660.1,
+  "out": 58,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 589,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838770.4690225,
+  "text": "Statement 1 is false: ID3 uses a greedy heuristic and is not guaranteed to find the optimal decision tree. Statement 2 is false: for a continuous distribution, the probability of any single value is zero; the density is not the probability.\n\nFinal answer: F"
+ },
+ "hommp-0260": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.13e-05,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 763.6,
+  "out": 54,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 694,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838770.7519414,
+  "text": "The constant term does not affect the sampling rate. The sinusoid has frequency \\(50\\pi/(2\\pi)=25\\) Hz, so the Nyquist sampling rate is \\(2(25)=50\\) Hz.\n\nFinal answer: D"
+ },
+ "hommp-0261": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.15e-05,
+  "has_reasoning_block": false,
+  "in": 205,
+  "latency_ms": 625.7,
+  "out": 22,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 555,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838770.8345149,
+  "text": "Buffer-overflow bugs can persist if buffer checks are not done fully.\n\nFinal answer: F"
+ },
+ "hommp-0262": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8100000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 211,
+  "latency_ms": 663.5,
+  "out": 34,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 587,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838770.8483915,
+  "text": "Coverage-based fuzzers use code coverage feedback to guide inputs toward unexplored lines, making them most likely to cover every line.  \nFinal answer: E"
+ },
+ "hommp-0263": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.59e-05,
+  "has_reasoning_block": false,
+  "in": 394,
+  "latency_ms": 1283.6,
+  "out": 53,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 1209,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838770.873718,
+  "text": "I is false: indirect representation does not noticeably increase compilation time. II is true because direct representation avoids pointer indirection. III is true because hiding component storage behind a pointer reduces recompilation when a private component\u2019s size changes.\n\nFinal answer: G"
+ },
+ "hommp-0264": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.59e-05,
+  "has_reasoning_block": false,
+  "in": 274,
+  "latency_ms": 1644.8,
+  "out": 97,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 1570,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838771.129573,
+  "text": "Overflow occurs when adding two numbers with the same sign produces a result with the opposite sign. In F, both operands are negative (\u22121 and \u2212127), and their sum \u2212128? Actually, \u22121 + \u2212127 = \u2212128, which is representable, so no overflow. In D, \u2212127 + \u221286 = \u2212213, which is below the 8-bit range [\u2212128, 127], so overflow occurs.\n\nFinal answer: D"
+ },
+ "hommp-0265": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.57e-05,
+  "has_reasoning_block": false,
+  "in": 232,
+  "latency_ms": 401.9,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 331,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838771.4605768,
+  "text": "The embryonic stage begins around the second week and lasts until about the eighth week.\n\nFinal answer: A"
+ },
+ "hommp-0266": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.01e-05,
+  "has_reasoning_block": false,
+  "in": 416,
+  "latency_ms": 741.2,
+  "out": 77,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 668,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838771.5121145,
+  "text": "A counterexample must make all premises true and the conclusion \\(T \\supset U\\) false, so \\(T\\) is true and \\(U\\) false. In option F, \\(W\\) and \\(Z\\) are true and \\(X\\) is false: all premises are true, while the conclusion is false.\n\nFinal answer: F"
+ },
+ "hommp-0267": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.6200000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 227,
+  "latency_ms": 528.0,
+  "out": 27,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 459,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838771.515968,
+  "text": "Paley argues that nature\u2019s contrivance is greater and grander than a watch\u2019s.\n\nFinal answer: F"
+ },
+ "hommp-0268": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.4200000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 202,
+  "latency_ms": 307.5,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 235,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838771.862839,
+  "text": "Final answer: C"
+ },
+ "hommp-0269": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.7900000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 219,
+  "latency_ms": 1142.9,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 1074,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838772.0443447,
+  "text": "The fallacy of assuming that what is true of an entire object is also true of each part is **division**.\n\nFinal answer: D"
+ },
+ "hommp-0270": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.41e-05,
+  "has_reasoning_block": false,
+  "in": 366,
+  "latency_ms": 795.6,
+  "out": 75,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 721,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838772.1576185,
+  "text": "\u201cImporting beef is a sufficient condition for subsidizing agriculture\u201d means importing beef implies subsidizing agriculture: \\(E \\supset F\\). \u201cPromoting human rights is a necessary condition for supplying diamonds\u201d means supplying diamonds implies promoting human rights: \\(S \\supset C\\). So the correct choice is **G**.\n\nFinal answer: G"
+ },
+ "hommp-0271": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.6700000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 237,
+  "latency_ms": 1059.1,
+  "out": 26,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 987,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838772.1706688,
+  "text": "Ad lazarum is the fallacy of assuming that something is better because it is cheaper.\n\nFinal answer: A"
+ },
+ "hommp-0272": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.73e-05,
+  "has_reasoning_block": false,
+  "in": 218,
+  "latency_ms": 960.3,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 884,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838772.2539012,
+  "text": "In Hobbes\u2019s state of nature, each person has a right to everything, even to another person\u2019s body.\n\nFinal answer: H"
+ },
+ "hommp-0273": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.8400000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 239,
+  "latency_ms": 680.5,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 606,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838772.774771,
+  "text": "Caroline is sweet means \\(Sc\\), and Janet is engaged to Brad means \\(Ej\\). \u201cIf and only if\u201d is the biconditional, so the best choice is **C**.\n\nFinal answer: C"
+ },
+ "hommp-0274": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.0799999999999995e-05,
+  "has_reasoning_block": false,
+  "in": 298,
+  "latency_ms": 582.4,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 508,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838772.9536016,
+  "text": "`~C \u2228 D` means \u201cIf Emily stops working, then Russell makes dinner,\u201d which is equivalent to \u201cEmily doesn\u2019t stop working unless Russell makes dinner.\u201d\n\nFinal answer: A"
+ },
+ "hommp-0275": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.4e-05,
+  "has_reasoning_block": false,
+  "in": 200,
+  "latency_ms": 531.3,
+  "out": 28,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 461,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838773.1877565,
+  "text": "In Jaina traditions, *ajiva* means that which is not a soul or living substance.\n\nFinal answer: D"
+ },
+ "hommp-0276": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.75e-05,
+  "has_reasoning_block": false,
+  "in": 235,
+  "latency_ms": 444.8,
+  "out": 8,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 368,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838773.2144053,
+  "text": "Final answer: D"
+ },
+ "hommp-0277": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.879999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 288,
+  "latency_ms": 871.1,
+  "out": 100,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 798,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838773.2301588,
+  "text": "Maximum efficiency occurs when copper loss equals core loss.\n\nRated secondary current: \\(10{,}000/240=41.67\\text{ A}\\). Rated copper loss: \\(I^2R=(41.67)^2(0.048)\\approx83.33\\text{ W}\\).\n\nThus the load fraction is \\(\\sqrt{75/83.33}\\approx0.949\\), or about 95% of rated load.\n\nFinal answer: D"
+ },
+ "hommp-0278": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.54e-05,
+  "has_reasoning_block": false,
+  "in": 299,
+  "latency_ms": 851.0,
+  "out": 91,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 775,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838773.4557166,
+  "text": "Using convolution, \\(\\mathcal{L}^{-1}(1/s)=1\\) and \\(\\mathcal{L}^{-1}(1/(s^2+4))=\\tfrac12\\sin(2t)\\). Thus\n\\[\n\\int_0^t \\frac12\\sin(2u)\\,du=\\frac14(1-\\cos 2t).\n\\]\n\nFinal answer: C"
+ },
+ "hommp-0279": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.18e-05,
+  "has_reasoning_block": false,
+  "in": 248,
+  "latency_ms": 592.7,
+  "out": 54,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 518,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838773.5372808,
+  "text": "The radius is \\(0.6\\text{ m}=60\\text{ cm}\\). The solid angle is \\(\\Omega=A/r^2=2400/60^2=2/3\\) steradians.\n\nFinal answer: G"
+ },
+ "hommp-0280": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.0001122,
+  "has_reasoning_block": false,
+  "in": 372,
+  "latency_ms": 1199.0,
+  "out": 150,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 1122,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838773.6595402,
+  "text": "\\[\n\\Delta H^\\circ_{\\rm rxn}=[-26.40+3(0)]-[-17.89-57.80]=49.29\\ \\text{kcal/mol}\n\\]\n\n\\[\n\\Delta S^\\circ_{\\rm rxn}=[47.3+3(31.2)]-[44.5+45.1]=51.3\\ \\text{cal/(mol\u00b7K)}\n\\]\n\nAt 298 K, \\(T\\Delta S^\\circ=15.29\\ \\text{kcal/mol}\\), so \\(\\Delta G^\\circ=49.29-15.29=34.0\\ \\text{kcal/mol}\\).\n\nFinal answer: A"
+ },
+ "hommp-0281": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.00011880000000000001,
+  "has_reasoning_block": false,
+  "in": 428,
+  "latency_ms": 1303.5,
+  "out": 152,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 1234,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838773.7198255,
+  "text": "Using \\(i=C\\,dv/dt\\), with \\(C=0.01\\,\\mu\\text{F}=10^{-8}\\,\\text{F}\\):\n\n(a) \\(i(0)=10^{-8}(2\\cdot 2\\pi\\cdot10^6)=0.1256\\,\\text{A}\\).\n\n(b) For \\(v=-2e^{-10^7t}\\), \\(i(0)=0.2\\,\\text{A}\\).\n\n(c) For \\(v=-2e^{-10^7t}\\sin(2\\pi10^6t)\\), \\(i(0)=-0.1256\\,\\text{A}\\).\n\nFinal answer: F"
+ },
+ "hommp-0282": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.35e-05,
+  "has_reasoning_block": false,
+  "in": 275,
+  "latency_ms": 993.4,
+  "out": 112,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 921,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838774.1015346,
+  "text": "Using the Clausius\u2013Clapeyron equation, with \\(P_1=1\\) atm at \\(90.15\\) K and \\(P_2=2.5\\) atm at \\(100\\) K:\n\n\\[\n\\Delta H_{\\text{vap}}=\n\\frac{R\\ln(P_2/P_1)}{1/T_1-1/T_2}\n\\approx 1.66\\times10^3\\ \\text{cal/mol}\n\\]\n\nFinal answer: G"
+ },
+ "hommp-0283": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.00010190000000000001,
+  "has_reasoning_block": false,
+  "in": 334,
+  "latency_ms": 1132.0,
+  "out": 137,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1053,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838774.130427,
+  "text": "Using \\(k=\\dot Q\\,b/(A\\Delta T)\\), convert \\(3.0\\ \\mathrm W\\) to \\(0.716\\ \\mathrm{cal/s}\\), \\(b=0.252\\) in to \\(0.640\\) cm, and \\(A=1\\ \\mathrm{ft^2}\\) to \\(929\\ \\mathrm{cm^2}\\). With \\(\\Delta T=2\\ \\mathrm K\\), \\(k\\approx2.47\\times10^{-4}\\ \\mathrm{cal\\,s^{-1}\\,cm^{-1}\\,K^{-1}}\\).\n\nFinal answer: B"
+ },
+ "hommp-0284": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.2200000000000003e-05,
+  "has_reasoning_block": false,
+  "in": 207,
+  "latency_ms": 592.5,
+  "out": 23,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 520,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838774.3070185,
+  "text": "Incandescent lamps typically have the best CRI, near 100.  \nFinal answer: H"
+ },
+ "hommp-0285": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.780000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 373,
+  "latency_ms": 810.0,
+  "out": 81,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 734,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838774.8588364,
+  "text": "Total weight = \\(1.95 \\times 32.2 = 62.79\\) lb force. Subtract the empty container\u2019s weight: \\(62.79 - 3.22 = 59.57\\) lb force. The water volume is \\(59.57 / 62.4 = 0.955\\) ft\u00b3.\n\nFinal answer: C"
+ },
+ "hommp-0286": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.49e-05,
+  "has_reasoning_block": false,
+  "in": 279,
+  "latency_ms": 821.0,
+  "out": 74,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 748,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838774.899782,
+  "text": "Using the free-space link budget, the path loss at 4 GHz over 48 km is about 138.1 dB. With 40 dB gain at each antenna and a received power of \u221260 dBW, the required transmitter power is about \u22121.9 dBW, or 0.65 W.\n\nFinal answer: F"
+ },
+ "hommp-0287": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.0001301,
+  "has_reasoning_block": false,
+  "in": 501,
+  "latency_ms": 2437.2,
+  "out": 160,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2366,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838775.0236976,
+  "text": "For (I), with gas-film control and pure water, the absorption rate is proportional to the methane partial-pressure driving force. Raising total pressure from 1 to 3 atm increases that force from \\(0.15\\) to \\(0.45\\) atm, so the rate triples (a 200% increase).\n\nFor (II), the driving force changes from \\(0.25-0.17=0.08\\) atm to \\(0.75-0.17=0.58\\) atm, a factor of \\(7.25\\), or a 625% increase. Neither result matches the listed choices.\n\nFinal answer: No listed option (the stated conditions imply a 200% increase in I and a 625% increase in II)."
+ },
+ "hommp-0288": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.4e-05,
+  "has_reasoning_block": false,
+  "in": 230,
+  "latency_ms": 559.1,
+  "out": 22,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 486,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838775.0951884,
+  "text": "NOR and NAND are universal gates; either can implement any Boolean function.\n\nFinal answer: J"
+ },
+ "hommp-0289": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 8.35e-05,
+  "has_reasoning_block": false,
+  "in": 395,
+  "latency_ms": 776.6,
+  "out": 88,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 704,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838775.2630572,
+  "text": "The characteristic roots are \\(1/2\\) and \\(1/3\\), and the steady-state solution is \\(6\\). Thus \\(y[n]=6+A(1/2)^n+B(1/3)^n\\). Applying \\(y[-1]=1\\) and \\(y[-2]=-7\\) gives \\(A=-1\\), \\(B=1\\).\n\nFinal answer: A"
+ },
+ "hommp-0290": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.680000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 343,
+  "latency_ms": 1097.5,
+  "out": 65,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 1024,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838775.654634,
+  "text": "The particle diameter is \\(0.007\\text{ in}=5.83\\times10^{-4}\\text{ ft}\\). Using Stokes\u2019 law with the zinc mineral\u2013water density difference gives a terminal velocity of approximately \\(0.039\\text{ ft/s}\\).\n\nFinal answer: I"
+ },
+ "hommp-0291": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.290000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 304,
+  "latency_ms": 1802.6,
+  "out": 65,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 1730,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838775.6690302,
+  "text": "For a steady-flow heater at constant pressure, the required heat per unit mass is the enthalpy change, \\(q=\\Delta h\\). Using CO\u2082 properties from 80\u00b0F to 900\u00b0F gives approximately \\(265.89\\ \\text{Btu/lbm}\\).\n\nFinal answer: A"
+ },
+ "hommp-0292": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.46e-05,
+  "has_reasoning_block": false,
+  "in": 281,
+  "latency_ms": 694.0,
+  "out": 53,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 622,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838775.7211092,
+  "text": "The limit depends on the path: along \\(y=0\\), the function approaches \\(1\\), while along \\(x=0\\), it approaches \\(-1\\). Thus it is not continuous at the origin.\n\nFinal answer: H"
+ },
+ "hommp-0293": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.98e-05,
+  "has_reasoning_block": false,
+  "in": 283,
+  "latency_ms": 1292.7,
+  "out": 63,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 1218,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838776.0399206,
+  "text": "The rope acceleration is \\(2.5\\ \\text{ft/s}^2\\). With 1 ft of slack, the load falls freely for 1 ft before the rope engages; the resulting impact increases the starting load by approximately \\(7.58\\%\\).\n\nFinal answer: A"
+ },
+ "hommp-0294": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.000106,
+  "has_reasoning_block": false,
+  "in": 315,
+  "latency_ms": 1478.7,
+  "out": 149,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 1405,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838776.4158888,
+  "text": "Using turbulent-tube convection, \\(Nu \\approx 0.023 Re^{0.8}Pr^{0.4}\\). At the stated conditions, \\(Re\\approx 1.1\\times10^4\\), giving \\(h\\approx 25\\ \\mathrm{W\\,m^{-2}K^{-1}}\\). With a 20\u00b0C wall-to-bulk difference, \\(q' = h\\pi D(20)\\approx 80\\ \\mathrm{W/m}\\). The air mass flow is about \\(0.011\\ \\mathrm{kg/s}\\), so over 2 m its temperature rise is approximately \\(14.6^\\circ\\mathrm C\\).\n\nFinal answer: I"
+ },
+ "hommp-0295": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.5e-05,
+  "has_reasoning_block": false,
+  "in": 380,
+  "latency_ms": 743.5,
+  "out": 34,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 671,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838776.7528772,
+  "text": "A reheat factor greater than 1 raises the overall efficiency above the 65% stage efficiency; the matching choice is A.\n\nFinal answer: A"
+ },
+ "hommp-0296": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.0001259,
+  "has_reasoning_block": false,
+  "in": 389,
+  "latency_ms": 1713.9,
+  "out": 174,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1640,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838777.3331301,
+  "text": "For water diffusing through stagnant air with absorption at the far plane, use\n\n\\[\nN_A=\\frac{D_{AB}P}{RTL}\\ln\\!\\left(\\frac{1-y_{A,2}}{1-y_{A,1}}\\right).\n\\]\n\nTaking \\(y_{A,1}=0.35\\), \\(y_{A,2}\\approx0\\), \\(L=0.2\\text{ in}=0.0167\\text{ ft}\\), and \\(D_{AB}\\approx0.30\\text{ ft}^2/\\text{hr}\\) at \\(59^\\circ\\mathrm C\\), gives \\(N_A\\approx0.10\\ \\text{lb-mole}/(\\text{ft}^2\\text{hr})\\).\n\nFinal answer: B"
+ },
+ "hommp-0297": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.59e-05,
+  "has_reasoning_block": false,
+  "in": 409,
+  "latency_ms": 951.8,
+  "out": 50,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 884,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838777.4612734,
+  "text": "Using steam-table properties for the initial and final states, the results are approximately (a) \u22120.82 Btu of actual useful work and (b) \u22122.34 Btu change in availability.\n\nFinal answer: F"
+ },
+ "hommp-0298": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 0.0001039,
+  "has_reasoning_block": false,
+  "in": 344,
+  "latency_ms": 1171.7,
+  "out": 139,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 1096,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838777.471968,
+  "text": "For minimum work, use the reversible exergy change:\n\\[\n\\dot W_{\\min}= \\dot n C_p\\left[T_0\\ln\\!\\left(\\frac{T_2}{T_1}\\right)-(T_2-T_1)\\right],\n\\]\nwith \\(C_p\\approx 7\\ \\text{Btu/(lbmol\u00b7\u00b0R)}\\), \\(T_0=T_1=550\u00b0R\\), and \\(T_2=500\u00b0R\\). This gives about \\(-1{,}500\\) Btu/min, or \\(-35.7\\) hp.\n\nFinal answer: C"
+ },
+ "hommp-0299": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.65e-05,
+  "has_reasoning_block": false,
+  "in": 250,
+  "latency_ms": 981.9,
+  "out": 103,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": null
+  },
+  "server_latency_ms": 908,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838777.4966576,
+  "text": "Using the broad-crested weir equation \\(Q=C\\,L\\,H^{3/2}\\), with \\(C=0.7\\), \\(L=30\\) ft, and \\(H=2\\) ft:\n\n\\[\nQ=0.7(30)(2^{3/2})\\approx59.4\\ \\text{cfs}.\n\\]\n\nThis value is not among the choices; the standard equation gives no matching option.\n\nFinal answer: no matching option"
+ },
+ "hommp-0300": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.340000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 339,
+  "latency_ms": 771.4,
+  "out": 79,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 698,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838777.8949587,
+  "text": "At the midpoint, each charge is 0.05 m away. The fields point in opposite directions, so the net intensity is their difference:\n\n\\[\nE=\\frac{k(40-30)\\times10^{-6}}{(0.05)^2}\n\\approx 36\\times10^6\\ \\text{N/C}.\n\\]\n\nFinal answer: E"
+ }
+}

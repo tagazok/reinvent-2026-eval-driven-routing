@@ -1,0 +1,209 @@
+{
+ "arc": {
+  "auc_completeness": 0.968609865470852,
+  "auc_correctness": 0.9669282511210763,
+  "auc_hallucination": 0.9638452914798207,
+  "auc_mean5": 0.9736547085201793,
+  "auc_recall": 0.9400224215246636,
+  "auc_relevancy": 0.9719730941704036,
+  "flag_poor": false,
+  "gold_pass_rate": 0.9911111111111112,
+  "judge_latency_ms_mean_per_item": 1919.4466666666667,
+  "n_items": 150,
+  "pair_luna-opus": {
+   "decisive_n": 3,
+   "mean_abs_margin_on_gold_ties": 0.4387204081632653,
+   "winner_agreement": 0.6666666666666666
+  },
+  "pair_luna-sonnet": {
+   "decisive_n": 1,
+   "mean_abs_margin_on_gold_ties": 0.40569127516778525,
+   "winner_agreement": 1.0
+  },
+  "pointwise_agreement": 0.9844444444444445
+ },
+ "banking77": {
+  "auc_completeness": 0.758494031221304,
+  "auc_correctness": 0.7726322789018714,
+  "auc_hallucination": 0.7165384250023749,
+  "auc_mean5": 0.7605680630759001,
+  "auc_recall": 0.7690383458408537,
+  "auc_relevancy": 0.744197460498401,
+  "flag_poor": false,
+  "gold_pass_rate": 0.8066666666666666,
+  "judge_latency_ms_mean_per_item": 3309.542,
+  "n_items": 150,
+  "pair_luna-opus": {
+   "decisive_n": 22,
+   "mean_abs_margin_on_gold_ties": 0.3512421875,
+   "winner_agreement": 0.7727272727272727
+  },
+  "pair_luna-sonnet": {
+   "decisive_n": 18,
+   "mean_abs_margin_on_gold_ties": 0.3501878787878788,
+   "winner_agreement": 0.6111111111111112
+  },
+  "pointwise_agreement": 0.8244444444444444
+ },
+ "bbh": {
+  "auc_completeness": 0.6861438458660681,
+  "auc_correctness": 0.7422605686494576,
+  "auc_hallucination": 0.6454592218481108,
+  "auc_mean5": 0.6964319117096894,
+  "auc_recall": 0.6932052001496446,
+  "auc_relevancy": 0.6459970071081182,
+  "flag_poor": false,
+  "gold_pass_rate": 0.88,
+  "judge_latency_ms_mean_per_item": 2194.2039999999997,
+  "n_items": 150,
+  "pair_luna-opus": {
+   "decisive_n": 41,
+   "mean_abs_margin_on_gold_ties": 0.29542385321100917,
+   "winner_agreement": 0.9024390243902439
+  },
+  "pair_luna-sonnet": {
+   "decisive_n": 38,
+   "mean_abs_margin_on_gold_ties": 0.3439285714285715,
+   "winner_agreement": 0.8157894736842105
+  },
+  "pointwise_agreement": 0.86
+ },
+ "bcb": {
+  "auc_completeness": 0.5237200098936433,
+  "auc_correctness": 0.5112663863467722,
+  "auc_hallucination": 0.49065050704922086,
+  "auc_mean5": 0.512663863467722,
+  "auc_recall": 0.5179693297056641,
+  "auc_relevancy": 0.5162750432846895,
+  "flag_poor": true,
+  "gold_pass_rate": 0.7052154195011338,
+  "judge_latency_ms_mean_per_item": 3481.4748299319726,
+  "n_items": 147,
+  "pair_luna-opus": {
+   "decisive_n": 61,
+   "mean_abs_margin_on_gold_ties": 0.2775604651162791,
+   "winner_agreement": 0.5901639344262295
+  },
+  "pair_luna-sonnet": {
+   "decisive_n": 30,
+   "mean_abs_margin_on_gold_ties": 0.2865128205128205,
+   "winner_agreement": 0.3
+  },
+  "pointwise_agreement": 0.6961451247165533
+ },
+ "clinc": {
+  "auc_completeness": 0.6443139125767786,
+  "auc_correctness": 0.6633967439918897,
+  "auc_hallucination": 0.6470272526686147,
+  "auc_mean5": 0.6543622159937981,
+  "auc_recall": 0.660772854672312,
+  "auc_relevancy": 0.6558828791221898,
+  "flag_poor": false,
+  "gold_pass_rate": 0.9088888888888889,
+  "judge_latency_ms_mean_per_item": 3646.572666666667,
+  "n_items": 150,
+  "pair_luna-opus": {
+   "decisive_n": 15,
+   "mean_abs_margin_on_gold_ties": 0.41346222222222223,
+   "winner_agreement": 0.9333333333333333
+  },
+  "pair_luna-sonnet": {
+   "decisive_n": 13,
+   "mean_abs_margin_on_gold_ties": 0.4351547445255474,
+   "winner_agreement": 0.6923076923076923
+  },
+  "pointwise_agreement": 0.9088888888888889
+ },
+ "drop": {
+  "auc_completeness": 0.582828479324144,
+  "auc_correctness": 0.5160487994664296,
+  "auc_hallucination": 0.5302773454868831,
+  "auc_mean5": 0.5671548465984882,
+  "auc_recall": 0.5722126500666963,
+  "auc_relevancy": 0.6004335260115607,
+  "flag_poor": true,
+  "gold_pass_rate": 0.7688888888888888,
+  "judge_latency_ms_mean_per_item": 2937.2239999999997,
+  "n_items": 150,
+  "pair_luna-opus": {
+   "decisive_n": 47,
+   "mean_abs_margin_on_gold_ties": 0.2937902912621359,
+   "winner_agreement": 0.6808510638297872
+  },
+  "pair_luna-sonnet": {
+   "decisive_n": 46,
+   "mean_abs_margin_on_gold_ties": 0.3061365384615385,
+   "winner_agreement": 0.6739130434782609
+  },
+  "pointwise_agreement": 0.7422222222222222
+ },
+ "ifeval": {
+  "auc_completeness": 0.5888034188034188,
+  "auc_correctness": 0.6066239316239316,
+  "auc_hallucination": 0.5143589743589744,
+  "auc_mean5": 0.5942307692307692,
+  "auc_recall": 0.5996367521367522,
+  "auc_relevancy": 0.5926495726495726,
+  "flag_poor": true,
+  "gold_pass_rate": 0.8666666666666667,
+  "judge_latency_ms_mean_per_item": 3226.195333333333,
+  "n_items": 150,
+  "pair_luna-opus": {
+   "decisive_n": 25,
+   "mean_abs_margin_on_gold_ties": 0.4273576,
+   "winner_agreement": 0.72
+  },
+  "pair_luna-sonnet": {
+   "decisive_n": 29,
+   "mean_abs_margin_on_gold_ties": 0.4576801652892562,
+   "winner_agreement": 0.5172413793103449
+  },
+  "pointwise_agreement": 0.6933333333333334
+ },
+ "mmlupro": {
+  "auc_completeness": 0.7731825598259608,
+  "auc_correctness": 0.7588152646845541,
+  "auc_hallucination": 0.7435868382886149,
+  "auc_mean5": 0.771777556200145,
+  "auc_recall": 0.7693301305293692,
+  "auc_relevancy": 0.7655003625815808,
+  "flag_poor": false,
+  "gold_pass_rate": 0.8755555555555555,
+  "judge_latency_ms_mean_per_item": 2380.762666666667,
+  "n_items": 150,
+  "pair_luna-opus": {
+   "decisive_n": 35,
+   "mean_abs_margin_on_gold_ties": 0.43365913043478266,
+   "winner_agreement": 0.8
+  },
+  "pair_luna-sonnet": {
+   "decisive_n": 28,
+   "mean_abs_margin_on_gold_ties": 0.39738196721311475,
+   "winner_agreement": 0.7857142857142857
+  },
+  "pointwise_agreement": 0.8733333333333333
+ },
+ "squad": {
+  "auc_completeness": 0.412291798439806,
+  "auc_correctness": 0.5133429715972411,
+  "auc_hallucination": 0.37366344387217254,
+  "auc_mean5": 0.39539471702659557,
+  "auc_recall": 0.3818409084063733,
+  "auc_relevancy": 0.34468841299960845,
+  "flag_poor": true,
+  "gold_pass_rate": 0.7933333333333333,
+  "judge_latency_ms_mean_per_item": 2642.174666666667,
+  "n_items": 150,
+  "pair_luna-opus": {
+   "decisive_n": 34,
+   "mean_abs_margin_on_gold_ties": 0.38131637931034484,
+   "winner_agreement": 0.6764705882352942
+  },
+  "pair_luna-sonnet": {
+   "decisive_n": 27,
+   "mean_abs_margin_on_gold_ties": 0.403309756097561,
+   "winner_agreement": 0.5185185185185185
+  },
+  "pointwise_agreement": 0.7155555555555555
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "_label": "FROZEN SQuAD 2.0 router v3 (\u03bb rule over Luna/Sonnet/Opus), before any v3 held-out read.",
+ "frozen_at": "2026-11-16T21:22:24+0100",
+ "router": {
+  "categories_from": "v2 frozen criteria round 2",
+  "cells": {
+   "luna": "gpt-6-luna:none",
+   "opus": "opus-5.5:medium",
+   "sonnet": "sonnet-5.5:medium"
+  },
+  "dataset": "squad",
+  "dev_evidence": {
+   "gold": {
+    "date_or_number": {
+     "dc_opus_usd": 0.004480584615384616,
+     "dc_sonnet_usd": 0.0017048461538461538,
+     "dq_opus": 11.538461538461538,
+     "dq_sonnet": -3.8461538461538463,
+     "n": 26
+    },
+    "negated_or_contrary": {
+     "dc_opus_usd": 0.0048912125,
+     "dc_sonnet_usd": 0.0016410125,
+     "dq_opus": 12.5,
+     "dq_sonnet": 25.0,
+     "n": 8
+    },
+    "reasoning_or_open": {
+     "dc_opus_usd": 0.004801766666666667,
+     "dc_sonnet_usd": 0.0017769666666666666,
+     "dq_opus": 50.0,
+     "dq_sonnet": 33.333333333333336,
+     "n": 6
+    },
+    "simple_entity_lookup": {
+     "dc_opus_usd": 0.004902037272727273,
+     "dc_sonnet_usd": 0.001760651818181818,
+     "dq_opus": 17.272727272727273,
+     "dq_sonnet": 9.090909090909092,
+     "n": 110
+    }
+   },
+   "judge": {
+    "date_or_number": {
+     "dc_opus_usd": 0.004480584615384616,
+     "dc_sonnet_usd": 0.0017048461538461538,
+     "dq_opus": 6.690961538461539,
+     "dq_sonnet": 19.691538461538464,
+     "n": 26
+    },
+    "negated_or_contrary": {
+     "dc_opus_usd": 0.0048912125,
+     "dc_sonnet_usd": 0.0016410125,
+     "dq_opus": 15.324374999999998,
+     "dq_sonnet": 16.454375,
+     "n": 8
+    },
+    "reasoning_or_open": {
+     "dc_opus_usd": 0.004801766666666667,
+     "dc_sonnet_usd": 0.0017769666666666666,
+     "dq_opus": 1.6508333333333338,
+     "dq_sonnet": 7.473333333333332,
+     "n": 6
+    },
+    "simple_entity_lookup": {
+     "dc_opus_usd": 0.004902037272727273,
+     "dc_sonnet_usd": 0.001760651818181818,
+     "dq_opus": 8.070409090909092,
+     "dq_sonnet": 13.897818181818181,
+     "n": 110
+    }
+   }
+  },
+  "dev_records_sha256": {
+   "judge_v3": "ac7a93cecb57da032d994790d280eb0d00e74bf41d81a88adb937ada34171604",
+   "luna": "5fca5fe22016e9c63e5d3a84496db8c314e74a538701f72c81cb9c88e5936168",
+   "opus": "6f2cf9705f5704277aa7a7048bc463cd55ac44276d0d1c157f312861cb8bd50f",
+   "sonnet": "f2da3474d89298040508817fcdfcbc7bf00e48a5e2574819c9f0d56986c167fa"
+  },
+  "heldout_used": false,
+  "judge_rubric_sha256": "a1587573e2ee26b091ecb0d2c29f931f3770eb668a96231425dc3a34610ce8c3",
+  "lambda_usd_per_1000_answers_per_point": {
+   "L50": 1.0,
+   "L60": 1.2589254117941675,
+   "L70": 2.5118864315095824,
+   "L80": 5.011872336272725,
+   "L86": null
+  },
+  "pre_registration": "ROUTER-V3.md",
+  "routers": {
+   "gold": {
+    "L50": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "date_or_number": "opus",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "opus",
+      "simple_entity_lookup": "opus"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "date_or_number": "opus",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "opus",
+      "simple_entity_lookup": "opus"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "date_or_number": "opus",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "opus",
+      "simple_entity_lookup": "opus"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "date_or_number": "opus",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "opus",
+      "simple_entity_lookup": "opus"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "date_or_number": "opus",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "opus",
+      "simple_entity_lookup": "opus"
+     }
+    }
+   },
+   "judge": {
+    "L50": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_or_number": "sonnet",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "sonnet",
+      "simple_entity_lookup": "sonnet"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_or_number": "sonnet",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "sonnet",
+      "simple_entity_lookup": "sonnet"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_or_number": "sonnet",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "sonnet",
+      "simple_entity_lookup": "sonnet"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_or_number": "sonnet",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "sonnet",
+      "simple_entity_lookup": "sonnet"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "date_or_number": "sonnet",
+      "negated_or_contrary": "sonnet",
+      "reasoning_or_open": "sonnet",
+      "simple_entity_lookup": "sonnet"
+     }
+    }
+   }
+  },
+  "rule": "argmax_m dq_m - 1000*dc_m/lambda; Luna (0,0); ties -> cheaper; <5 dev items -> dataset-level choice; label outside policy -> opus",
+  "v2_router_sha256": "d0f2fdaad2e5c6802c96b214b6151907a49958196c3584729b29863dbdfac506"
+ },
+ "router_config_sha256": "d42737d60a576ec5cd508b0b0e824b46200e14e501c0c5a3695031f3269ad0c2"
+}

@@ -1,5 +1,6 @@
-import sizing
-import evalsets
+"""sizing.py: Wilson bound, interval half-width, design effect and slice table."""
+from routing_demo.core import sizing
+from routing_demo.core import evalsets
 
 
 def test_slide_number_28_of_30():

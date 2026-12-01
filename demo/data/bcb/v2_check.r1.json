@@ -1,0 +1,54 @@
+{
+ "by_category_outcomes": {
+  "dataframe_plot_report": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 25,
+   "CHEAP_FAIL_STRONG_PASS": 16
+  },
+  "filesystem_process_ops": {
+   "BOTH_FAIL": 3,
+   "BOTH_PASS": 17,
+   "CHEAP_FAIL_STRONG_PASS": 15
+  },
+  "stats_ml_numeric": {
+   "BOTH_FAIL": 5,
+   "BOTH_PASS": 16,
+   "CHEAP_FAIL_STRONG_PASS": 11
+  },
+  "text_string_processing": {
+   "BOTH_PASS": 13,
+   "CHEAP_FAIL_STRONG_PASS": 11
+  },
+  "web_network_email": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 5,
+   "CHEAP_FAIL_STRONG_PASS": 8
+  }
+ },
+ "cheap_fail_strong_pass": 61,
+ "cheap_fail_strong_pass_to_opus": 61,
+ "checks_failed": [],
+ "dataset": "bcb",
+ "dev_luna": 0.5170068027210885,
+ "dev_opus": 0.9319727891156463,
+ "dev_opus_minus_luna_pp": 41.49659863945578,
+ "dev_routed_fit": 0.9319727891156463,
+ "dev_share_to_opus": 1.0,
+ "label_counts": {
+  "dataframe_plot_report": 42,
+  "filesystem_process_ops": 35,
+  "stats_ml_numeric": 32,
+  "text_string_processing": 24,
+  "web_network_email": 14
+ },
+ "n_dev_scored": 147,
+ "passes_checks": true,
+ "policy": {
+  "dataframe_plot_report": "Opus 41 vs Luna 25 of 42; margin 2 -> strong",
+  "filesystem_process_ops": "Opus 32 vs Luna 17 of 35; margin 1 -> strong",
+  "stats_ml_numeric": "Opus 27 vs Luna 16 of 32; margin 1 -> strong",
+  "text_string_processing": "Opus 24 vs Luna 13 of 24; margin 1 -> strong",
+  "web_network_email": "Opus 13 vs Luna 5 of 14; margin 1 -> strong"
+ },
+ "round": 1
+}

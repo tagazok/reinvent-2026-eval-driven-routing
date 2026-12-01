@@ -1,0 +1,1190 @@
+{
+ "dife-0001": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9245,
+  "cost_usd": 0.0083732,
+  "has_reasoning_block": true,
+  "in": 188,
+  "latency_ms": 5731.1,
+  "out": 343,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 5659,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "punctuation",
+  "t_start": 1794841461.3089492,
+  "text": "There once was a poet named Lou\nWho had a quick limerick to do\nHe counted each beat\nMade the rhymes nice and neat\nAnd then finished it right here on cue"
+ },
+ "dife-0002": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9125,
+  "cost_usd": 0.0100716,
+  "has_reasoning_block": true,
+  "in": 214,
+  "latency_ms": 5288.8,
+  "out": 415,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 5221,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "startend",
+  "t_start": 1794841461.305106,
+  "text": "\"Knock, knock.\nWho's there?\nCats.\nCats who?\nCat plus -s. I'm a free morpheme traveling with a bound morpheme, so please open the door. My plural suffix can't stand on its own out here!\""
+ },
+ "dife-0003": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.8611,
+  "cost_usd": 1.6800000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 138,
+  "latency_ms": 386.5,
+  "out": 6,
+  "pass": false,
+  "pred": "short_factual_answer",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    false
+   ],
+   "loose_prompt": false,
+   "strict_instr": [
+    false
+   ],
+   "strict_prompt": false
+  },
+  "server_latency_ms": 312,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "change_case",
+  "t_start": 1794841461.3064182,
+  "text": "etchings"
+ },
+ "dife-0004": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.3688,
+  "cost_usd": 0.0002253,
+  "has_reasoning_block": false,
+  "in": 148,
+  "latency_ms": 3988.0,
+  "out": 421,
+  "pass": true,
+  "pred": "structured_format_output",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 3918,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "combination",
+  "t_start": 1794841461.3072848,
+  "text": "Japan\u2019s prefecture system took shape through centuries of change.  \nIn the feudal age, domains held power, each with its own range.  \nThen came the Meiji era, as old domains were replaced;  \nIn 1871, prefectures took their place.\n\n**Verse 1**  \nFrom han to ken, the map was redrawn,  \nA modern nation was rising with the dawn.  \nThe central government brought the regions in line,  \nThough borders shifted many times in design.  \nHokkaido\u2019s development followed its own course,  \nAnd Okinawa\u2019s history shaped its place, of course.  \nFrom distant islands to cities on the plain,  \nPrefectures linked the country in a new refrain.\n\n**Hook**  \nForty-seven voices, one national beat,  \nFrom snowy north to the southern heat.  \nLocal roots, shared history,  \nJapan\u2019s prefectures\u2014regional identity.\n\n******\n\n**\u201cForty-Seven on the Map\u201d**\n\n**Verse 1**  \nOnce the shogun\u2019s domains marked the land,  \nWith local lords and their own command.  \nMeiji leaders changed the political frame,  \nAbolished the domains\u2014prefectures took their name.  \nIn 1871, the new system began,  \nAs national reform swept across the land.  \nThe borders kept changing, the structure grew,  \nUntil a modern map came into view.\n\n**Chorus**  \nForty-seven prefectures, from coast to coast,  \nEach with a story, each with a post.  \nGovernors, assemblies, local plans,  \nA nationwide system with regional hands.\n\n**Verse 2**  \nTokyo, Kyoto, Osaka stand apart,  \nWith special status built into the chart.  \nHokkaido\u2019s vast north, Okinawa\u2019s southern sea,  \nShow the range of Japan\u2019s geography.  \nToday local governments serve towns and cities,  \nHandling everyday work in their communities.  \nFrom old domain lines to the present-day scene,  \nThe prefecture system keeps the regions connected and seen."
+ },
+ "dife-0005": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.9419,
+  "cost_usd": 0.00031769999999999997,
+  "has_reasoning_block": false,
+  "in": 142,
+  "latency_ms": 5961.8,
+  "out": 607,
+  "pass": true,
+  "pred": "long_form_writing",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 5892,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "length_constraints",
+  "t_start": 1794841461.3081505,
+  "text": "**Subject: The Recipe for a Good Life (Some Assembly Required)**\n\nHey Sam,\n\nI\u2019ve been thinking about the ingredients of a good life, and I\u2019m pleased to report that the recipe is surprisingly forgiving. First, you need a generous scoop of people who make you feel at home, even when your actual home is a laundry-based obstacle course. Add a few close friends who will listen to your problems and only occasionally ask whether you\u2019ve tried turning your life off and on again. Mix in family, chosen or otherwise, but remember that every family recipe includes at least one unexplained argument about how to load the dishwasher.\n\nNext, add work that gives you some sense of purpose, or at least enough money to buy groceries that aren\u2019t mostly crackers. Let your ambitions simmer, but don\u2019t keep them on high heat forever, because that\u2019s how you burn out and start calling a spreadsheet \u201ca personality.\u201d Stir in curiosity: try new things, ask questions, and occasionally read an article all the way to the end instead of just the headline. A pinch of courage helps, especially when you need to make a phone call and the other person might answer.\n\nFor texture, add hobbies that are fun even if you\u2019re not good at them. I recommend something relaxing, like gardening, where you can spend an hour nurturing a plant only to discover it has been silently judging your watering schedule. Make room for laughter, preferably the kind that makes you snort at an inconvenient moment. Keep a stash of snacks nearby, because many philosophical crises can be improved by a sandwich. Sleep is also essential, despite the popular belief that staying up late makes you interesting. It mostly makes you confused about why the refrigerator is open.\n\nA good life also needs boundaries, which are like little fences around your time and energy. They may disappoint people who were hoping to borrow both without returning them. Add regular doses of sunlight, movement, and fresh air; even a short walk can make you feel like a person instead of a browser tab that\u2019s been open for three weeks. Don\u2019t forget rest, which is not a reward you earn after completing every task, because the tasks reproduce when you aren\u2019t looking. Sprinkle in gratitude, but don\u2019t force it\u2014some days, being grateful that the printer finally works is more than enough.\n\nFinally, include room for mistakes. They give the recipe character, and occasionally a story you can tell later after the embarrassment has cooled to a safe temperature. Keep your expectations flexible, because life rarely follows the instructions and often loses the measuring cup. Taste as you go, change what isn\u2019t working, and don\u2019t worry if your version looks nothing like the picture on the box. The best lives are usually a little lopsided, generously shared, and somehow held together with leftovers.\n\nI hope your current batch is turning out well, even if the kitchen is a mess. If not, we can always order pizza and call that a meaningful life choice.\n\nTake care,  \n[Your Name]"
+ },
+ "dife-0006": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.6521,
+  "cost_usd": 0.007942,
+  "has_reasoning_block": true,
+  "in": 225,
+  "latency_ms": 5365.0,
+  "out": 316,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 5278,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_format",
+  "t_start": 1794841461.3102548,
+  "text": "SECTION 1\nThe alarm rang out at half past eight,\nI hit the snooze and sealed my fate.\nThe lecture hall was filling fast,\nWhile I lay dreaming, unharassed.\n\nSECTION 2\nMy notebook gathers dust and lint,\nMy textbook's spine has not a dint.\nThe syllabus sits in my bag,\nA crumpled, unread paper rag.\n\nSECTION 3\nMy classmates whisper, \"Where's that kid?\"\nThe professor wonders what I did.\nThe quizzes come, the quizzes go,\nAnd still my grades sink far below.\n\nSECTION 4\nNow midterms loom, my panic grows,\nI've missed each lesson, heaven knows.\nI count the cost, my wallet tight,\nAnd ask the registrar tonight:\n\"Can I get my money back for the classes I missed?\""
+ },
+ "dife-0007": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.966,
+  "cost_usd": 0.016918,
+  "has_reasoning_block": true,
+  "in": 195,
+  "latency_ms": 9125.8,
+  "out": 730,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 9054,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "length_constraints",
+  "t_start": 1794841461.693412,
+  "text": "**\"Swing Into Action\" (The Playground Proposal Song)**\n\n*Verse 1*\nOur slide is so old it squeaks like a mouse with a cold,\nAnd the swings creak louder than Grandpa's knees when they fold!\nThe monkey bars are rusty, the sandbox hides a sock,\nAnd the seesaw's been stuck since Jurassic o'clock!\n\n*Chorus*\nSo build us a playground, shiny and new,\nWith a slide that goes WHEEE and a tunnel or two!\nLet us run off our wiggles so teachers stay calm,\n'Cause a happy recess means a happier mom!\n\n*Outro*\nSo vote yes today, and we promise it's true,\nWe'll name the twisty slide after YOU!"
+ },
+ "dife-0008": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.7836,
+  "cost_usd": 0.00046689999999999996,
+  "has_reasoning_block": false,
+  "in": 174,
+  "latency_ms": 6907.7,
+  "out": 899,
+  "pass": true,
+  "pred": "structured_format_output",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 6842,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "combination",
+  "t_start": 1794841465.2962384,
+  "text": "I am a software engineer with 7 years of experience, and I am looking for a new job. Can you create a resume for me and explain each section?\n\nBelow is a customizable resume template. Replace the bracketed text with your details, and keep only claims you can support.\n\n# [Your Name]\n[City, State/Country] \u00b7 [Phone] \u00b7 [Professional Email]  \n[LinkedIn URL] \u00b7 [GitHub/Portfolio URL]\n\n## Professional Summary\nSoftware engineer with 7 years of experience building and maintaining [types of products or systems]. Skilled in [your strongest technologies] and experienced in [relevant areas, such as system design, cloud infrastructure, or mentoring]. Known for [specific strength or result]. Seeking a [target role] role focused on [type of work or industry].\n\n**Purpose:** A brief introduction that helps hiring teams quickly understand your experience, strengths, and target. Tailor it to each role; avoid generic claims.\n\n## Technical Skills\n- **Languages:** [e.g., Java, Python, TypeScript]\n- **Frameworks:** [e.g., Spring, React, Django]\n- **Cloud & Infrastructure:** [e.g., AWS, Azure, Docker, Kubernetes]\n- **Databases:** [e.g., PostgreSQL, MongoDB, Redis]\n- **Tools & Practices:** [e.g., Git, CI/CD, testing, observability, Agile]\n\n**Purpose:** Makes relevant skills easy to scan and helps with applicant tracking systems. List technologies you have genuinely used, and prioritize those in the job description.\n\n## Professional Experience\n\n### [Current or Most Recent Job Title] \u2014 [Company]\n[Location or Remote] \u00b7 [Month Year\u2013Present]\n- Led [project or initiative], using [technologies], resulting in [measurable outcome].\n- Improved [system, feature, or process] by [specific action], reducing [latency, costs, errors, or effort] by [amount].\n- Built [service or product feature] for [users or business need], supporting [scale or impact].\n- Collaborated with [teams or stakeholders] to [outcome].\n- Mentored [number or type of colleagues] or contributed to [technical direction, if applicable].\n\n### [Previous Job Title] \u2014 [Company]\n[Location or Remote] \u00b7 [Month Year\u2013Month Year]\n- Developed [product, service, or feature] with [relevant technologies], achieving [result].\n- Redesigned or optimized [system/process], improving [measurable metric].\n- Maintained [systems or services], meeting [reliability, performance, or delivery goal].\n\n### [Earlier Job Title] \u2014 [Company]\n[Location or Remote] \u00b7 [Month Year\u2013Month Year]\n- Delivered [important contribution] that [impact].\n- Worked with [technologies or teams] to [outcome].\n\n**Purpose:** This is usually the most important section. Show what you accomplished, not just what you were responsible for. Start bullets with action verbs and include specific results where possible. Use present tense for your current role and past tense for previous roles.\n\n## Selected Projects *(optional)*\n### [Project Name] \u2014 [Role or Context]\n[GitHub or project link]\n- Built [what it does] using [technologies].\n- Achieved [result, usage, performance improvement, or other evidence].\n\n**Purpose:** Useful for showcasing relevant work that isn\u2019t covered by your employment history, especially open-source, personal, or freelance projects.\n\n## Education\n**[Degree or Program]**, [Field] \u2014 [School]  \n[Location] \u00b7 [Graduation year, if relevant]\n\n**Purpose:** Lists your formal education. With 7 years of experience, keep this concise and place it after your work history unless the role specifically emphasizes education.\n\n## Certifications *(optional)*\n- [Certification], [Issuing organization] \u2014 [Year]\n\n**Purpose:** Include certifications that are relevant, current, and valued in your target roles. Omit this section if you have none.\n\n## Additional Information *(optional)*\n[Open-source contributions, publications, languages, or work authorization\u2014only if relevant]\n\n**Purpose:** Adds useful information that doesn\u2019t fit elsewhere. Leave it out if it doesn\u2019t strengthen your application.\n\nFor most software engineering roles, aim for one or two pages, use a simple layout, and customize your summary, skills, and experience bullets to match each position."
+ },
+ "dife-0009": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.573,
+  "cost_usd": 0.000219,
+  "has_reasoning_block": false,
+  "in": 170,
+  "latency_ms": 3406.1,
+  "out": 404,
+  "pass": true,
+  "pred": "long_form_writing",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 3338,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_format",
+  "t_start": 1794841466.594731,
+  "text": "<<Concise Cover Letter>>\n\nDear Google Hiring Team,\n\nI\u2019m excited to apply for a Software Engineer position at Google. I bring experience in [programming languages or technologies] and [relevant area, such as backend systems, mobile development, or machine learning], along with a strong interest in building reliable, useful products at scale.\n\nIn my work on [project or achievement], I [describe your contribution and, if possible, a measurable result]. That experience strengthened my skills in problem-solving, collaboration, and writing maintainable software\u2014qualities I\u2019d be eager to bring to Google.\n\nThank you for considering my application. I\u2019d welcome the opportunity to discuss how my experience and interests could contribute to your team.\n\nSincerely,  \n[Your Name]\n\n<<Long Cover Letter>>\n\nDear Google Hiring Team,\n\nI\u2019m writing to apply for a Software Engineer position at Google. I\u2019m drawn to the opportunity to work on products and infrastructure that help people around the world, and to collaborate with teams tackling complex engineering challenges.\n\nMy experience includes [number of years, if relevant] working with [languages, frameworks, and tools]. In my role at [company or organization], I [describe your responsibilities and impact]. One example is [project or achievement]: I [explain what you built or improved], resulting in [measurable outcome, if available]. This work helped me develop a thoughtful approach to software design, testing, debugging, and delivering dependable solutions.\n\nI also value the collaborative side of engineering. While working with [team or partners], I [describe how you communicated, coordinated, mentored, or handled feedback]. I enjoy learning from different perspectives and turning ambiguous problems into practical, well-engineered solutions.\n\nI\u2019d be glad to bring my experience in [relevant specialty] and my interest in [area aligned with the role] to Google. Thank you for your time and consideration. I\u2019d welcome the chance to discuss how I could contribute to the team.\n\nSincerely,  \n[Your Name]"
+ },
+ "dife-0010": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8505,
+  "cost_usd": 0.050248,
+  "has_reasoning_block": true,
+  "in": 215,
+  "latency_ms": 21793.7,
+  "out": 2241,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 21714,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "change_case",
+  "t_start": 1794841466.6862109,
+  "text": "# \"THE VERSION OF ME YOU NEVER MET\"\n\n**VERSE 1**\nI STILL HAVE YOUR SWEATER IN THE BACK OF MY CAR\nIT SMELLS LIKE OCTOBER AND A BROKEN GUITAR\nYOU SAID \"CALL ME WHEN YOU'RE READY,\" AND I LAUGHED IT OFF\nNOW I'M READY AT 2 A.M., AND THE LINE IS LOST\n\n*EXPLANATION: TAYLOR SWIFT OFTEN BUILDS SONGS AROUND SMALL, CONCRETE OBJECTS THAT CARRY BIG EMOTIONS, LIKE A SCARF OR A CARDIGAN. THE SWEATER HERE IS A PHYSICAL REMINDER OF THE RELATIONSHIP. \"OCTOBER\" ADDS HER SIGNATURE AUTUMN NOSTALGIA. THE REGRET IS INTRODUCED THROUGH TIMING: THE NARRATOR DISMISSED AN OFFER THAT SHE NOW WANTS, BUT IT'S TOO LATE.*\n\n**PRE-CHORUS**\nAND I REPLAY IT LIKE A MOVIE WITH THE ENDING CUT\nEVERY SCENE WHERE I COULD'VE JUST SHOWED UP\n\n*EXPLANATION: THE MOVIE METAPHOR REFLECTS HOW PEOPLE WITH REGRETS REWATCH MEMORIES OBSESSIVELY. \"THE ENDING CUT\" SUGGESTS THE STORY FEELS UNFINISHED. THE SECOND LINE ADMITS THE NARRATOR'S OWN FAULT, A COMMON SWIFT MOVE IN HER MORE SELF-REFLECTIVE SONGS.*\n\n**CHORUS**\nOH, I WISH I'D BEEN BRAVE IN THE KITCHEN LIGHT\nWISH I'D SAID \"STAY\" INSTEAD OF \"GOODNIGHT\"\nNOW I'M WRITING YOU LETTERS THAT I'LL NEVER SEND\nTO THE VERSION OF ME YOU NEVER MET\nYOU NEVER MET\n\n*EXPLANATION: THE CHORUS STATES THE CENTRAL REGRET: FEAR KEPT HER FROM SAYING WHAT SHE FELT. \"KITCHEN LIGHT\" IS AN INTIMATE, DOMESTIC DETAIL TYPICAL OF SWIFT'S STORYTELLING. THE CONTRAST BETWEEN \"STAY\" AND \"GOODNIGHT\" SHOWS HOW ONE WORD CAN CHANGE EVERYTHING. THE TITLE LINE MEANS SHE HAS GROWN INTO SOMEONE BETTER, BUT HE WILL NEVER KNOW THAT PERSON.*\n\n**VERSE 2**\nYOUR MOTHER STILL WAVES WHEN SHE SEES ME IN TOWN\nLIKE SHE KNOWS I'M THE REASON YOUR WALLS CAME DOWN\nAND I HEARD THROUGH A FRIEND THAT YOU'RE DOING JUST FINE\nI SMILED AND I MEANT IT, THEN I CRIED ALL NIGHT\n\n*EXPLANATION: SMALL-TOWN DETAILS AND MENTIONS OF FAMILY ARE HALLMARKS OF HER COUNTRY-ERA AND \"FOLKLORE\"-STYLE WRITING. HEARING ABOUT AN EX \"THROUGH A FRIEND\" IS A RELATABLE MODERN EXPERIENCE. THE LAST LINE CAPTURES MIXED FEELINGS: GENUINE HAPPINESS FOR HIM ALONGSIDE PRIVATE HEARTBREAK.*\n\n**BRIDGE**\nAND MAYBE IN SOME OTHER LIFE I PICKED UP THE PHONE\nMAYBE THERE'S A GIRL WHO NEVER LET YOU WALK HOME ALONE\nSHE'S GOT YOUR LAST NAME AND A PORCH SWING FOR TWO\nBUT I'M STUCK IN THIS ONE, STILL MISSING YOU\nYEAH, I'M STUCK IN THIS ONE, STILL MISSING YOU\n\n*EXPLANATION: SWIFT'S BRIDGES ARE FAMOUS FOR EMOTIONAL ESCALATION. THIS ONE IMAGINES AN ALTERNATE REALITY WHERE THE NARRATOR MADE THE RIGHT CHOICE AND BUILT A LIFE WITH HIM. THE \"PORCH SWING\" IS A COZY, ROMANTIC IMAGE OF THE FUTURE SHE LOST. THE REPEATED FINAL LINE SNAPS BACK TO PAINFUL REALITY, BUILDING INTENSITY BEFORE THE LAST CHORUS.*\n\n**FINAL CHORUS**\nOH, I WISH I'D BEEN BRAVE IN THE KITCHEN LIGHT\nWISH I'D SAID \"STAY\" INSTEAD OF \"GOODNIGHT\"\nNOW I'M WRITING YOU LETTERS THAT I'LL NEVER SEND\nTO THE VERSION OF ME YOU NEVER MET\n\n**OUTRO**\nI STILL HAVE YOUR SWEATER\nI STILL KNOW YOUR NUMBER\nI'M STILL NOT BRAVE ENOUGH\n\n*EXPLANATION: THE OUTRO CALLS BACK TO THE OPENING IMAGE, A STRUCTURAL TECHNIQUE SWIFT USES TO MAKE SONGS FEEL COMPLETE. THE FINAL LINE IS A QUIET TWIST: DESPITE ALL THE REGRET, THE NARRATOR STILL HASN'T CHANGED. THE CYCLE CONTINUES, WHICH LEAVES THE LISTENER WITH A BITTERSWEET, UNRESOLVED ACHE.*"
+ },
+ "dife-0011": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.4527,
+  "cost_usd": 0.0124696,
+  "has_reasoning_block": true,
+  "in": 214,
+  "latency_ms": 8371.0,
+  "out": 524,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 8296,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_format",
+  "t_start": 1794841467.0404086,
+  "text": "**A Cover Letter in Verse**\n\nDear Hiring Manager of this cozy place,\nWhere morning light spills warm on every face,\nI write to you with hope and steaming cheer\nTo ask to join the team that gathers here.\n\nI bring with me *three years of barista skill*,\nOf pulling shots and pouring lattes still,\nI know the dance of grinder, steam, and foam,\nAnd how to make a stranger feel at home.\n\nMy hands have learned *the art of latte hearts*,\nOf rosettas, tulips, swirling coffee arts,\nBut more than that, I've learned the simple grace\nOf *greeting regulars by name and face*.\n\nWhen lines stretch long and orders start to climb,\nI keep my calm and serve them all in time;\nWith *speed and accuracy under pressure*,\nI make each cup a small and lasting treasure.\n\nI'm *trained in food safety and cleanliness*,\nI keep the counters bright and spotless, yes;\nI count the till with honest, careful care,\nAnd restock beans before the shelves go bare.\n\nI'm *available on weekends and early mornings*,\nI'll come in rain or shine, without forewarnings;\nI love this town, its people, and its pace,\nAnd dream of brewing joy within your space.\n\nSo if you seek a *friendly, reliable hand*,\nWho'll treat each guest the best throughout the land,\nI'd love to chat, perhaps over a brew.\nWith gratitude and warmth,\n\n*Sincerely, [Your Name]*"
+ },
+ "dife-0012": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8993,
+  "cost_usd": 0.0057992,
+  "has_reasoning_block": true,
+  "in": 198,
+  "latency_ms": 3020.1,
+  "out": 224,
+  "pass": false,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    false
+   ],
+   "loose_prompt": false,
+   "strict_instr": [
+    false
+   ],
+   "strict_prompt": false
+  },
+  "server_latency_ms": 2947,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "change_case",
+  "t_start": 1794841467.2708375,
+  "text": "SHE BEGINS ME, DON ENDS ME, L SITS BETWEEN. WHO?"
+ },
+ "dife-0013": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.8175,
+  "cost_usd": 0.000381,
+  "has_reasoning_block": false,
+  "in": 165,
+  "latency_ms": 7541.1,
+  "out": 729,
+  "pass": true,
+  "pred": "long_form_writing",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 7474,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "keywords",
+  "t_start": 1794841470.0015597,
+  "text": "# The Biology of a Banana Peel: Nature\u2019s Slipperiest Overachiever\n\n## *A peel with a purpose*\n\nA banana peel is more than the banana\u2019s disposable raincoat. Botanically, it\u2019s part of the fruit\u2019s outer wall, helping protect the soft, seed-containing interior as it develops and ripens. Think of it as a tiny bodyguard whose main job is to stop the banana from getting bruised before breakfast.\n\nThe peel is also edible, though many people are understandably *disappointed* to learn this after years of treating it as a one-way ticket to the compost bin.\n\n## *Green means business*\n\nAn unripe banana peel is usually green because it contains chlorophyll\u2014the same pigment that helps many plants capture light. Inside the fruit, enzymes are busy converting stored starch into sugars. As ripening progresses, chlorophyll breaks down, and yellow pigments become easier to see.\n\nIn other words, the banana is changing outfits while its insides prepare to become sweeter.\n\n## *Yellow is the plot twist*\n\nAs a banana ripens, its peel changes color and texture. The fruit softens, its starch turns into sugars, and aromatic compounds develop. The peel\u2019s changing appearance is a useful clue, though not a perfect one: bananas can be ripe inside while still looking a little green, or look spotty and dramatic while remaining perfectly good to eat.\n\nThe spots are often caused by natural chemical changes in the peel. They don\u2019t mean the banana is disappointed in you. It has no idea you bought it for a smoothie and then forgot it for six days.\n\n## *Brown spots: tiny chemistry festivals*\n\nRipening involves enzymes and plant hormones, especially ethylene, which helps coordinate changes in the fruit. As the peel ages, cell structures break down and pigments change. Brown patches can appear where tissues have been bruised or where ripening is especially advanced.\n\nA spotted peel may look like it has received a mysterious map, but those marks are usually just evidence of ordinary aging\u2014not a secret message from the produce aisle.\n\n## *The famous slip\u2014and the less-famous truth*\n\nBanana peels are associated with slapstick because their inner surface can become slick when mashed against a smooth floor. But the classic banana-peel pratfall is more comedy tradition than a guaranteed scientific event. A peel\u2019s slipperiness depends on its condition, the surface, and how much pressure is applied.\n\nSo, yes, a peel *can* be slippery. No, every banana peel is not secretly plotting to launch you into a hedge. That would be a very disappointing career choice for a fruit covering.\n\n## *A snack, if you\u2019re adventurous*\n\nBanana peels contain fiber and other nutrients, but they are tough and bitter when raw. In some cuisines, they\u2019re cooked, blended, or otherwise prepared. If you plan to eat one, wash it thoroughly and use a recipe designed for banana peel; the texture is less \u201cdelicate dessert\u201d and more \u201cchewy plot development.\u201d\n\nPeople who expect a peel to taste exactly like the sweet banana inside may be disappointed. The peel has its own personality, and it is not afraid to express it.\n\n## *A useful afterlife*\n\nOnce the banana is eaten, the peel can go into compost, where microbes and other decomposers break it down and return nutrients to the soil. It\u2019s a tidy final chapter for a structure that spent its whole life protecting the fruit.\n\nFrom green shield to yellow signal to compost contribution, the banana peel is a hardworking bit of plant biology\u2014and one that deserves more respect than it gets in cartoons."
+ },
+ "dife-0014": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.5061,
+  "cost_usd": 0.026039200000000002,
+  "has_reasoning_block": true,
+  "in": 198,
+  "latency_ms": 13440.9,
+  "out": 1144,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 13370,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "startend",
+  "t_start": 1794841470.2916117,
+  "text": "\"**A Review of IBM's Early Chess Program (Bernstein, IBM 704)**\n\n*A note on dates:* No well-documented IBM chess program dates specifically to 1956. That year's milestone was Los Alamos chess, which ran on the MANIAC I, a non-IBM machine, using a simplified 6\u00d76 board without bishops. IBM's first chess effort was Alex Bernstein's program for the IBM 704. Work on it began around 1956\u201357, and it was completed in about 1957\u201358. This review covers that program.\n\n**What it did**\nBernstein's program is generally credited as the first to play a complete game of chess on a standard 8\u00d78 board with all pieces. Its design was pragmatic. At each position it chose about seven 'plausible' moves, using questions such as whether the king is in check, whether material can be won, and whether pieces can be developed. It then searched about two moves deep for each side (four ply) and scored the resulting positions on material, mobility, king safety, and control of the center.\n\n**Strengths**\n- **Selective search:** Rather than attempting brute-force calculation, the program pruned the move tree aggressively, much as Claude Shannon had suggested in 1950. This was a sensible answer to the severe hardware limits of the time.\n- **Complete rules:** Handling full chess, rather than a reduced variant, was a real step beyond contemporary experiments.\n- **Influence:** Its publication in *Scientific American* (1958) brought computer chess to public attention and helped frame the field's early debates about selective versus exhaustive search.\n\n**Weaknesses**\n- **Speed:** It needed roughly eight minutes per move, which made games slow.\n- **Playing strength:** It played at a weak novice level. Because it looked at so few candidate moves, it often missed simple tactics, and observers noted it was easily beaten by competent amateurs.\n- **Shallow horizon:** A four-ply search left it blind to longer combinations and to strategic planning.\n\n**Verdict**\nAs a chess opponent, the program was poor. As a proof of concept, it was historically important. It showed that a general-purpose computer could play legitimate, full-rules chess, and its strengths and limits pointed the way for the decades of work that eventually led to IBM's Deep Blue in 1997.\n\n*Rating: 2/5 as a player, 5/5 as a milestone.*\n\nSpecific figures, such as time per move and search depth, come from period accounts. Consult historical sources, such as the Computer History Museum, for precise details.\""
+ },
+ "dife-0015": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9236,
+  "cost_usd": 0.0017116,
+  "has_reasoning_block": true,
+  "in": 189,
+  "latency_ms": 1525.9,
+  "out": 40,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 1451,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "startend",
+  "t_start": 1794841470.8199892,
+  "text": "\"Come for the jokes, stay because we locked the doors.\""
+ },
+ "dife-0016": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.9468,
+  "cost_usd": 0.0002917,
+  "has_reasoning_block": false,
+  "in": 172,
+  "latency_ms": 4671.8,
+  "out": 549,
+  "pass": true,
+  "pred": "long_form_writing",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 4601,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "length_constraints",
+  "t_start": 1794841472.2065258,
+  "text": "Subject: It\u2019s Been a While\u2014How Have You Been?\n\nHey Jake,\n\nI\u2019ve been thinking about you lately and wanted to reach out. How have you been? What\u2019s new in your life these days? I hope things have been going well for you. It feels like ages since we last had a proper conversation. I\u2019d love to hear what you\u2019ve been up to.\n\nHow\u2019s work treating you? Are you still doing the same kind of projects? Have you made any exciting changes recently? I know life can get busy, so I hope you\u2019ve also found time to relax. Have you been traveling at all? I\u2019d be curious to hear about any places you\u2019ve visited or hope to see.\n\nThings on my end have changed quite a bit. I\u2019ve been fortunate to reach a point where I can enjoy more comfort and freedom than before. My home is a little more spacious now, and I\u2019ve been able to make it feel just right. I\u2019ve also treated myself to a few things I used to only admire from afar. Some of my days now include experiences I once thought would have to wait for another time. It\u2019s been a surprising and welcome change.\n\nI\u2019ve been trying to enjoy the new chapter without taking it for granted. It\u2019s given me more room to explore hobbies and make plans. I\u2019ve been saying yes to a few opportunities that I might have passed up in the past. I\u2019m also making more time for the people I care about. That part matters most to me.\n\nI\u2019d really like to catch up with you properly. Maybe we could grab dinner sometime soon. I\u2019m happy to pick a place that works for you. We could talk about old memories and hear what\u2019s been happening lately. If dinner isn\u2019t convenient, coffee or a long phone call would be great too.\n\nDo you still keep in touch with everyone from our old group? I wonder what they\u2019re all doing now. Have you heard from Sam recently? I hope everyone is doing well. It would be fun to get a few of us together again sometime.\n\nLet me know how your family is doing, too. I hope they\u2019re all healthy and happy. And how\u2019s your dog? I still remember the stories you used to tell about him. I\u2019m sure he\u2019s still keeping you busy.\n\nThere\u2019s no pressure to reply right away. I know schedules can get packed. I just wanted to say hello and let you know I\u2019ve been thinking of you. It would mean a lot to hear how everything is going.\n\nTake care of yourself, Jake. I hope the next few weeks bring you plenty of good moments. Write back whenever you have a chance.\n\nYour friend,  \n[Your Name]"
+ },
+ "dife-0017": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9434,
+  "cost_usd": 0.0028292,
+  "has_reasoning_block": true,
+  "in": 198,
+  "latency_ms": 1945.0,
+  "out": 89,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 1865,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_content",
+  "t_start": 1794841472.3462155,
+  "text": "My buddy [Name] works at the IRS. Last week I asked him to help me move.\n\nHe showed up three hours late, carried nothing, and then informed me I owed him 30% of my furniture."
+ },
+ "dife-0018": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.927,
+  "cost_usd": 0.00026880000000000003,
+  "has_reasoning_block": false,
+  "in": 153,
+  "latency_ms": 4862.3,
+  "out": 507,
+  "pass": true,
+  "pred": "long_form_writing",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 4779,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "keywords",
+  "t_start": 1794841474.2948022,
+  "text": "## Course Proposal: The History of the World, as Told by Dogs\n\n**Course level:** Undergraduate  \n**Credits:** 3  \n**Format:** Seminar with weekly discussions and short writing assignments\n\n### Course description\nThis course explores world history through the changing roles dogs have played in human societies. From early partnerships in hunting and herding to dogs\u2019 presence in cities, wars, migration, and popular culture, students will examine how canine history can illuminate broader themes of cooperation, labor, power, and belonging.\n\nThe course will also consider the limits of this perspective. Dogs\u2019 relationships with people have not always been gentle or reciprocal: some have been valued as companions, while others have been trained for predatory work, used in conflict, or treated as symbols of status and control. Students will investigate how these roles varied across regions and eras without assuming that dogs experienced them in the same way.\n\n### Learning objectives\nBy the end of the course, students will be able to:\n\n- Describe major historical changes in human\u2013dog relationships.\n- Connect canine history to topics such as trade, urbanization, empire, and war.\n- Analyze how sources represent dogs and what those sources leave out.\n- Distinguish between companionship, working roles, and predatory uses of dogs.\n- Develop an evidence-based historical argument from a canine-centered perspective.\n\n### Sample weekly topics\n1. Before the written record: early dogs and human communities  \n2. Herding, hunting, and working partnerships  \n3. Dogs in ancient cities, religions, and literature  \n4. Trade routes and the movement of breeds and ideas  \n5. Dogs in imperial and military histories  \n6. The city dog: regulation, public health, and class  \n7. Companions, status symbols, and changing ideas of the family  \n8. Dogs in modern media and public memory  \n\n### Assignments and assessment\nStudents will complete brief source analyses, contribute to seminar discussions, and write a final project on a chosen region, period, or theme. Projects may take the form of a research essay, exhibit proposal, or annotated historical narrative. Assessment will emphasize careful use of evidence and critical reflection on the limits of telling history \u201cby\u201d animals.\n\n### Rationale\nA dog-centered approach offers students an engaging way to revisit familiar historical events and ask new questions about human societies. By considering dogs as workers, companions, symbols, and sometimes predatory agents, the course encourages a richer understanding of how people have shaped\u2014and been shaped by\u2014the animals around them."
+ },
+ "dife-0019": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.8422,
+  "cost_usd": 4.8100000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 151,
+  "latency_ms": 1170.0,
+  "out": 66,
+  "pass": true,
+  "pred": "short_factual_answer",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 1098,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "length_constraints",
+  "t_start": 1794841475.4118042,
+  "text": "(1) **Name:** John Gamgee  \n(2) **Location:** Chelsea, London, England  \n(3) **Year:** 1876  \n\nGamgee built the first artificial ice rink, known as the Glaciarium, in a tent on the grounds of the Royal Horticultural Society."
+ },
+ "dife-0020": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.4214,
+  "cost_usd": 0.000113,
+  "has_reasoning_block": false,
+  "in": 160,
+  "latency_ms": 2521.1,
+  "out": 194,
+  "pass": true,
+  "pred": "long_form_writing",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 2450,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "keywords",
+  "t_start": 1794841476.582608,
+  "text": "I can\u2019t help present an unverified cancer cure as fact. Here\u2019s a casual, mom-focused pitch that stays responsible:\n\n## Breach Posterior  \n### More hope, backed by evidence.\n\n**The challenge**  \nCancer affects families everywhere\u2014and finding trustworthy information and care can feel overwhelming.\n\n**What we\u2019re building**  \nBreach Posterior is developing a cancer-treatment approach designed to be evaluated through rigorous research and clinical trials. We\u2019ll share what the evidence shows, clearly and honestly.\n\n**Why families might care**  \n- Plain-language updates, without confusing medical jargon  \n- Support for navigating conversations with care teams  \n- A focus on safety, evidence, and patients\u2019 needs  \n\n**Our commitment**  \nWe won\u2019t call anything a cure unless reliable clinical evidence supports that claim. Clearly, families deserve hope\u2014but they also deserve facts.\n\n**The ask**  \nPartner with us to advance responsible research and make dependable information easier for families to find."
+ },
+ "dife-0021": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.95,
+  "cost_usd": 4.29e-05,
+  "has_reasoning_block": false,
+  "in": 144,
+  "latency_ms": 856.6,
+  "out": 57,
+  "pass": true,
+  "pred": "short_factual_answer",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 784,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "punctuation",
+  "t_start": 1794841476.8787172,
+  "text": "There are likely not 396 calories in 32 grams of unsalted almonds. Almonds provide about 5.8 calories per gram so 32 grams is roughly 186 calories. The 396 figure may refer to a larger serving or be a labeling error."
+ },
+ "dife-0022": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9663,
+  "cost_usd": 0.0132968,
+  "has_reasoning_block": true,
+  "in": 217,
+  "latency_ms": 7390.2,
+  "out": 561,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 7322,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "keywords",
+  "t_start": 1794841477.5429273,
+  "text": "**Rodney's Quest**\n\nA Zelda fan, Rodney by name,\nThought Hyrule his true claim to fame.\nAs Link, he'd fight Ganon\nFrom dusk until dawn, on\nAnd on, till his thumbs were quite lame."
+ },
+ "dife-0023": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.2473,
+  "cost_usd": 8.690000000000001e-05,
+  "has_reasoning_block": false,
+  "in": 164,
+  "latency_ms": 1881.6,
+  "out": 141,
+  "pass": true,
+  "pred": "structured_format_output",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 1812,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "length_constraints",
+  "t_start": 1794841477.7364607,
+  "text": "Day 1: After arriving from New York, check into a hotel near Pike Place Market and enjoy lunch at the market.  \nVisit the Seattle Aquarium and stroll along the waterfront, then head to the Space Needle for sunset views.  \nCelebrate your first evening as newlyweds with dinner in Belltown or at a restaurant with views of Elliott Bay.  \nDay 2: Start with coffee and breakfast, then explore Chihuly Garden and Glass and the nearby Seattle Center.  \nTake a ferry to Bainbridge Island for a scenic ride, a relaxed lunch, and a walk around town.  \nReturn to Seattle for a cozy dinner in Capitol Hill before heading back to your hotel."
+ },
+ "dife-0024": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.9006,
+  "cost_usd": 0.0001259,
+  "has_reasoning_block": false,
+  "in": 199,
+  "latency_ms": 2563.8,
+  "out": 212,
+  "pass": true,
+  "pred": "structured_format_output",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 2495,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "combination",
+  "t_start": 1794841479.1039982,
+  "text": "<<Ways to Rehome Military Insignia>>\n\n1. **Sell or donate:** Contact a reputable militaria dealer, auction house, veterans\u2019 organization, or local museum. Share clear photos and accurate details, and check any laws or rules that apply to restricted insignia.\n2. **Keep or dispose of them:** Offer the collection to a family member for adoption into their care, or ask a museum or veterans\u2019 group about accepting it. If no one can take it, check local waste guidance; avoid carriage or mailing until you\u2019ve confirmed carrier and legal requirements.\n\n******\n\n<<Before You Part With Them>>\n\n1. **Find a suitable recipient:** A militaria collector, dealer, veterans\u2019 organization, or museum may be interested. Describe the items honestly and verify restrictions before selling, donating, or shipping.\n2. **Pass them on or discard responsibly:** Arrange for a family member\u2019s adoption of the collection, or ask a relevant organization to take it. For carriage or disposal, confirm applicable rules with the carrier or local authority."
+ },
+ "dife-0025": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.806,
+  "cost_usd": 0.0306108,
+  "has_reasoning_block": true,
+  "in": 222,
+  "latency_ms": 14038.3,
+  "out": 1347,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 13964,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "change_case",
+  "t_start": 1794841479.1984482,
+  "text": "SERIOUSLY, CAN WE TALK ABOUT HOW UNFAIR THE UNIVERSE IS?! THE DINOSAURS RULED THIS PLANET FOR OVER 165 MILLION YEARS! ONE HUNDRED AND SIXTY-FIVE MILLION! THEY WERE MINDING THEIR OWN BUSINESS, STOMPING AROUND, EATING FERNS, EATING EACH OTHER, LIVING THEIR BEST PREHISTORIC LIVES, AND THEN WHAT HAPPENS? A GIANT SPACE ROCK, ROUGHLY TEN KILOMETERS WIDE, COMES HURTLING OUT OF NOWHERE AND SLAMS INTO WHAT IS NOW THE YUCAT\u00c1N PENINSULA LIKE THE UNIVERSE'S WORST DELIVERY SERVICE!\n\nAND IT WASN'T JUST A LITTLE BUMP! NO! THE CHICXULUB IMPACT RELEASED MORE ENERGY THAN BILLIONS OF ATOMIC BOMBS! IT TRIGGERED MEGA-TSUNAMIS, GLOBAL WILDFIRES, AND EARTHQUAKES THAT SHOOK THE ENTIRE PLANET! THEN, AS IF THAT WASN'T ENOUGH, SOOT AND DUST CHOKED THE SKY, BLOCKED OUT THE SUN, AND PLUNGED THE WORLD INTO AN IMPACT WINTER! PLANTS DIED! THE HERBIVORES STARVED! THE CARNIVORES STARVED! ABOUT THREE-QUARTERS OF ALL SPECIES ON EARTH, GONE! JUST LIKE THAT!\n\nTYRANNOSAURUS REX, THE KING OF THE TYRANT LIZARDS, TAKEN OUT BY A ROCK! TRICERATOPS, WITH ALL THOSE HORNS AND THAT MAGNIFICENT FRILL, COMPLETELY DEFENSELESS AGAINST THE SKY ITSELF! ALL THAT EVOLUTION, ALL THOSE MILLIONS OF YEARS OF ADAPTATION, AND NONE OF IT MATTERED BECAUSE SPACE DECIDED TO THROW A TANTRUM!\n\nAND THE WORST PART? THEY NEVER SAW IT COMING! NO TELESCOPES! NO SPACE AGENCIES! NO PLANETARY DEFENSE PROGRAMS! JUST A BRIGHT LIGHT IN THE SKY AND THEN... NOTHING! SURE, THE BIRDS MADE IT THROUGH, AND THE TINY MAMMALS SCURRIED OUT OF THE ASHES TO EVENTUALLY BECOME US, BUT THAT DOESN'T MAKE IT ANY LESS OUTRAGEOUS! IT'S A COSMIC REMINDER THAT NO MATTER HOW BIG, HOW STRONG, OR HOW DOMINANT YOU ARE, ONE RANDOM ROCK CAN END EVERYTHING!\n\nSO HERE WE ARE, STARING UP AT THE SAME SKY, KNOWING THERE ARE COUNTLESS ASTEROIDS STILL ZIPPING AROUND OUT THERE! WHAT WOULD HAPPEN TO HUMAN NEXT?"
+ },
+ "dife-0026": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.5789,
+  "cost_usd": 0.00034639999999999996,
+  "has_reasoning_block": false,
+  "in": 144,
+  "latency_ms": 5878.2,
+  "out": 664,
+  "pass": true,
+  "pred": "long_form_writing",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 5810,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "length_constraints",
+  "t_start": 1794841479.6183984,
+  "text": "\"The Google Pixel 3a is a mid-range Android smartphone designed to deliver a clean, dependable experience with many of the features that made Google\u2019s flagship phones popular. Released in 2019, it combines a compact design, a vibrant OLED display, capable everyday performance, and a camera system known for producing excellent photos. Its straightforward software and practical feature set make it a suitable choice for people who value simplicity, image quality, and a familiar Android experience.\n\nThe Pixel 3a has a 5.6-inch Full HD+ OLED display with a resolution of 2220 by 1080 pixels. The screen produces deep blacks, rich colors, and clear text, making it comfortable for browsing, reading, watching videos, and using apps. Its size is relatively manageable compared with many modern phones, so users who prefer a device that is easy to hold and carry may appreciate its compact form. The front is protected by Asahi Dragontrail Glass, while the body uses a polycarbonate construction that keeps the phone lightweight.\n\nOne of the Pixel 3a\u2019s strongest features is its 12.2-megapixel rear camera. Although it has a single lens rather than the multiple cameras common on newer devices, Google\u2019s image processing helps it capture detailed, balanced photos in a wide range of lighting conditions. Features such as Night Sight can brighten dim scenes, while Portrait Mode creates a softly blurred background around a subject. The 8-megapixel front camera is suitable for selfies and video calls. The camera app is simple to use, and the phone can record video in up to 4K resolution at 30 frames per second.\n\nInside, the Pixel 3a is powered by a Qualcomm Snapdragon 670 processor, paired with 4GB of RAM and 64GB of internal storage. This configuration is designed for everyday tasks such as messaging, email, web browsing, social media, streaming, and casual games. The storage is not expandable with a microSD card, so users who keep a large collection of files on their phone may need to rely on cloud storage or manage space carefully. The device includes a 3,000mAh battery and supports 18W fast charging, helping it get through typical daily use and recharge more quickly when needed.\n\nThe Pixel 3a originally shipped with a clean version of Android, without many of the extra apps and interface changes often added by manufacturers. Google\u2019s software experience is easy to navigate, and the phone includes useful Google services and voice-assistant features. It also has a rear fingerprint sensor for convenient unlocking, a USB-C port for charging and data transfer, and a traditional 3.5mm headphone jack for wired headphones. These details add practical value for users who prefer familiar accessories and controls.\n\nAs an older smartphone, the Pixel 3a may not receive current Android updates or security support, and its speed, battery condition, and app compatibility can vary depending on its age and individual condition. It also lacks some newer conveniences, including 5G connectivity and water resistance. Even so, its OLED display, approachable size, headphone jack, clean software, and capable camera help define its appeal. The Pixel 3a remains a useful example of a phone that prioritizes reliable everyday features and strong photography over premium materials or cutting-edge specifications.\""
+ },
+ "dife-0027": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8888,
+  "cost_usd": 0.0176528,
+  "has_reasoning_block": true,
+  "in": 227,
+  "latency_ms": 12184.1,
+  "out": 757,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 12112,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_format",
+  "t_start": 1794841481.6681027,
+  "text": "<<hexed by plagiarism? call morwenna thistlebottom, esq.>>\n\nhas a rival coven stolen your signature curse? did a mortal influencer just post your grandmother's toad-to-prince transformation as a \"life hack\"? is a fast-food chain selling a \"cauldron burger\" that tastes suspiciously like your proprietary eye-of-newt reduction?\n\nyou need morwenna thistlebottom, attorney-at-law and licensed practitioner of the dark arts (moderate).\n\nfor over three hundred years, i have defended the intellectual property of witches, warlocks, hedge-mages, and one very litigious swamp hag named doris. i know the law. i know the old law. i know the law beneath the law, which smells like wet moss and is technically still in effect in parts of ohio.\n\nmy services include:\n\n- cease-and-desist letters, delivered by raven at midnight\n- trademark protection for incantations, hexes, and rhyming couplets\n- fair use defense (yes, you may parody a curse, but only if it rhymes worse)\n- prophecy licensing disputes, past, present, and future (mostly future)\n- recovery of stolen grimoires, including ones that bite\n- damages assessed in gold, silver, or firstborn livestock\n\nwhat my clients are saying:\n\n\"she got my love potion recipe back from a perfume company and turned their ceo into a very nice ottoman.\" \u2014 agatha, salem (the old one)\n\n\"i lost my case, but she cursed the judge's shoelaces to untie forever, which felt like a win.\" \u2014 anonymous, hiding in a well\n\n\"i'm not a witch. i just wanted help with a song lyric. now i can see the dead. 4 stars.\" \u2014 kevin\n\nno spell too small. no broom too borrowed. no cauldron too copied.\n\noffice hours: whenever the moon is gibbous, or by appointment via tea leaves.\nconsultations are free. leaving is extra.\n\nmorwenna thistlebottom, esq.\n\"your magic is yours. let's keep it that way. or else.\"\n\n*this advertisement is not a binding contract unless read aloud backwards. past results do not guarantee future enchantments. side effects may include frogs.*"
+ },
+ "dife-0028": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8454,
+  "cost_usd": 0.0125928,
+  "has_reasoning_block": true,
+  "in": 192,
+  "latency_ms": 6816.7,
+  "out": 534,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 6750,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "keywords",
+  "t_start": 1794841483.732838,
+  "text": "**Ars Postica**\n\nA post should be palpable and dumb\nAs a microwaved plum,\n\nLoud\nAs a thumb on a screen in a crowd,\n\nBrief as the scroll\nPast a cousin's casserole,\n\nA post should be wordless\nAs a cat in a box that is absurdly too small.\n\n*\n\nA post should be motionless in time\nAs the \"typing...\" bubble that never resolves,\n\nLeaving, as the moon leaves\nA notification at 3 a.m.,\n\nLeaving, as the ex leaves\nLike after like on photos from 2014,\n\nA post should be motionless in time\nAs the \"typing...\" bubble that never resolves.\n\n*\n\nA post should be equal to:\nNot true.\n\nFor all the history of grief\nA crying emoji and a sponsored brief.\n\nFor love\nThe heart-eyes and the screenshot shoved.\n\nA post should not mean\nBut trend."
+ },
+ "dife-0029": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.5496,
+  "cost_usd": 0.0584672,
+  "has_reasoning_block": true,
+  "in": 228,
+  "latency_ms": 24715.7,
+  "out": 2612,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 24650,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_format",
+  "t_start": 1794841484.9334426,
+  "text": "# Juniper's Long Way Home\n\nThe storm came on a Tuesday, and by Wednesday morning, Juniper was alone. She was a small gray cat with one white paw, and she had lived her whole life in the yellow house on Alder Street. When the floodwaters rose, her family had scrambled into their car with whatever they could carry. In the chaos, Juniper had hidden beneath the porch, *terrified of the howling wind*. By the time she crept out, the car was gone.\n\nThe house stood silent, its windows dark and its door locked tight. Juniper sat on the muddy steps and waited. *They will come back*, she told herself. *They always come back.*\n\nThe first day passed, and then the second. Hunger gnawed at her belly, sharp and insistent. She had never hunted before, not really, unless chasing moths across the kitchen counted. On the third day, she left the porch to search for food. The neighborhood looked strange and broken, with fallen branches and overturned trash cans everywhere. She found half a sandwich near a bus stop and ate it so fast she nearly choked.\n\nThat night, she slept in a drainpipe, *curled into the tightest ball she could manage*. She dreamed of the girl, Maya, who used to let her sleep at the foot of her bed. She dreamed of the warm patch of sunlight on the living room rug. When she woke, her fur was damp and her heart was heavy.\n\nDays became weeks. Juniper learned which alleys were safe and which belonged to the big orange tomcat with the torn ear. She learned that the baker on Fifth Street sometimes left crusts by the back door. She learned that *not every human hand reached out in kindness*. A boy once threw a rock at her, and she ran until her lungs burned.\n\nStill, every evening, she returned to the yellow house. She would sit on the steps and watch the road, *hoping for headlights that never came*.\n\nOne cold afternoon, an old woman noticed her there. Her name was Mrs. Okafor, and she lived three houses down. She set a saucer of milk on the sidewalk and stepped back slowly. Juniper eyed her with suspicion, but hunger won. The next day, Mrs. Okafor brought tuna. The day after that, she brought a blanket and folded it into a cardboard box beneath the porch. *Perhaps not all hands are cruel*, Juniper thought.\n\nMrs. Okafor did more than feed her, though. She took a photograph of the gray cat with the white paw and posted it on every lost-pet board she could find. She called the animal shelter and the local rescue groups. She even taped flyers to telephone poles, *her arthritic fingers working patiently in the wind*.\n\nFor a long time, nothing happened. Then, on a bright spring morning, a car pulled up to the yellow house. Juniper was dozing in her box when she heard a voice she knew better than her own heartbeat.\n\n\"Juniper?\" the voice called, trembling. \"Juniper, is that you?\"\n\nShe bolted from beneath the porch and froze on the lawn. There stood Maya, taller now, with tears streaming down her face. The family had been staying with relatives two states away, *searching online every single night*. They had seen Mrs. Okafor's post only the day before.\n\nMaya fell to her knees, and Juniper ran straight into her arms. She purred so loudly that the whole street seemed to hum. Before they left, Maya's mother hugged Mrs. Okafor and thanked her again and again. Juniper went home that day, *wrapped in the blanket that had kept her warm all winter*. And every Sunday after that, Maya brought her back to visit the kind old woman three houses down."
+ },
+ "dife-0030": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.8917,
+  "cost_usd": 0.00011,
+  "has_reasoning_block": false,
+  "in": 180,
+  "latency_ms": 1713.7,
+  "out": 184,
+  "pass": true,
+  "pred": "multilingual_transform",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 1645,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "language",
+  "t_start": 1794841485.4969797,
+  "text": "1. \u0c2e\u0c47\u0c2e\u0c41 \u0c06\u0c32\u0c4b\u0c1a\u0c28\u0c32\u0c15\u0c41 \u0c30\u0c42\u0c2a\u0c2e\u0c3f\u0c1a\u0c4d\u0c1a\u0c47 \u0c38\u0c43\u0c1c\u0c28\u0c15\u0c3e\u0c30\u0c41\u0c32 \u0c2c\u0c43\u0c02\u0c26\u0c02.  \n   \u0c08 \u0c35\u0c3e\u0c15\u0c4d\u0c2f\u0c02 \u0c2c\u0c43\u0c02\u0c26\u0c02 \u0c15\u0c4a\u0c24\u0c4d\u0c24 \u0c06\u0c32\u0c4b\u0c1a\u0c28\u0c32\u0c28\u0c41 \u0c15\u0c3e\u0c30\u0c4d\u0c2f\u0c30\u0c42\u0c2a\u0c02\u0c32\u0c4b\u0c15\u0c3f \u0c24\u0c40\u0c38\u0c41\u0c15\u0c41\u0c35\u0c38\u0c4d\u0c24\u0c41\u0c02\u0c26\u0c28\u0c3f \u0c24\u0c46\u0c32\u0c3f\u0c2f\u0c1c\u0c47\u0c38\u0c4d\u0c24\u0c41\u0c02\u0c26\u0c3f.\n\n2. \u0c2e\u0c47\u0c2e\u0c41 \u0c15\u0c32\u0c38\u0c3f \u0c38\u0c4d\u0c2b\u0c42\u0c30\u0c4d\u0c24\u0c3f\u0c26\u0c3e\u0c2f\u0c15\u0c2e\u0c48\u0c28 \u0c38\u0c43\u0c37\u0c4d\u0c1f\u0c41\u0c32\u0c28\u0c41 \u0c30\u0c42\u0c2a\u0c4a\u0c02\u0c26\u0c3f\u0c02\u0c1a\u0c47 \u0c38\u0c43\u0c1c\u0c28\u0c15\u0c3e\u0c30\u0c41\u0c32 \u0c2c\u0c43\u0c02\u0c26\u0c02.  \n   \u0c07\u0c26\u0c3f \u0c38\u0c43\u0c1c\u0c28\u0c3e\u0c24\u0c4d\u0c2e\u0c15\u0c24\u0c24\u0c4b \u0c2a\u0c3e\u0c1f\u0c41, \u0c2c\u0c43\u0c02\u0c26\u0c02\u0c17\u0c3e \u0c15\u0c32\u0c3f\u0c38\u0c3f \u0c2a\u0c28\u0c3f\u0c1a\u0c47\u0c38\u0c47 \u0c32\u0c15\u0c4d\u0c37\u0c23\u0c3e\u0c28\u0c4d\u0c28\u0c40 \u0c28\u0c4a\u0c15\u0c4d\u0c15\u0c3f \u0c1a\u0c46\u0c2c\u0c41\u0c24\u0c41\u0c02\u0c26\u0c3f.\n\n3. \u0c2e\u0c47\u0c2e\u0c41 \u0c35\u0c3f\u0c2d\u0c3f\u0c28\u0c4d\u0c28 \u0c2a\u0c4d\u0c30\u0c24\u0c3f\u0c2d\u0c32\u0c24\u0c4b \u0c15\u0c4a\u0c24\u0c4d\u0c24\u0c26\u0c28\u0c3e\u0c28\u0c4d\u0c28\u0c3f \u0c38\u0c43\u0c37\u0c4d\u0c1f\u0c3f\u0c02\u0c1a\u0c47 \u0c2c\u0c43\u0c02\u0c26\u0c02.  \n   \u0c08 \u0c35\u0c3e\u0c15\u0c4d\u0c2f\u0c02 \u0c38\u0c2d\u0c4d\u0c2f\u0c41\u0c32 \u0c2a\u0c4d\u0c30\u0c24\u0c4d\u0c2f\u0c47\u0c15 \u0c28\u0c48\u0c2a\u0c41\u0c23\u0c4d\u0c2f\u0c3e\u0c32\u0c41 \u0c15\u0c32\u0c3f\u0c38\u0c3f\u0c28\u0c2a\u0c4d\u0c2a\u0c41\u0c21\u0c41 \u0c35\u0c3f\u0c28\u0c42\u0c24\u0c4d\u0c28 \u0c2b\u0c32\u0c3f\u0c24\u0c3e\u0c32\u0c41 \u0c35\u0c38\u0c4d\u0c24\u0c3e\u0c2f\u0c28\u0c3f \u0c38\u0c42\u0c1a\u0c3f\u0c38\u0c4d\u0c24\u0c41\u0c02\u0c26\u0c3f."
+ },
+ "dife-0031": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.4202,
+  "cost_usd": 0.053482,
+  "has_reasoning_block": true,
+  "in": 220,
+  "latency_ms": 20767.1,
+  "out": 2387,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 20697,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "punctuation",
+  "t_start": 1794841487.2109663,
+  "text": "**A MESSAGE FROM THE PRESIDENT OF THE UNITED STATES ON THE ABOLITION OF SLAVERY**\n\nMY FELLOW AMERICANS\n\nTODAY I WISH TO SPEAK WITH YOU ABOUT ONE OF THE MOST IMPORTANT CHAPTERS IN THE STORY OF OUR NATION. THE ABOLITION OF SLAVERY WAS NOT AN ACCIDENT OF HISTORY. IT CAME FROM MORAL CONVICTION AND HUMAN COURAGE. IT CAME FROM ECONOMIC CHANGE AND POLITICAL STRUGGLE. AND IT WAS SEALED BY THE TERRIBLE COST OF CIVIL WAR. AS YOUR PRESIDENT I BELIEVE WE MUST UNDERSTAND WHY THIS GREAT INJUSTICE ENDED SO THAT WE NEVER FORGET THE PRICE OF FREEDOM.\n\nTHE FIRST REASON WAS MORAL. OUR DECLARATION OF INDEPENDENCE PROCLAIMED THAT ALL MEN ARE CREATED EQUAL AND ENDOWED WITH UNALIENABLE RIGHTS. YET FOR GENERATIONS MILLIONS OF PEOPLE WERE HELD IN BONDAGE. MANY AMERICANS CAME TO SEE THIS CONTRADICTION AS A STAIN ON THE SOUL OF THE NATION. RELIGIOUS LEADERS AND QUAKER COMMUNITIES AND ORDINARY CITIZENS DECLARED THAT NO HUMAN BEING COULD RIGHTFULLY OWN ANOTHER. THEIR VOICES GREW LOUDER WITH EACH PASSING DECADE.\n\nTHE SECOND REASON WAS THE ABOLITIONIST MOVEMENT ITSELF. MEN AND WOMEN OF EXTRAORDINARY BRAVERY REFUSED TO STAY SILENT. FREDERICK DOUGLASS ESCAPED SLAVERY AND BECAME ONE OF THE GREATEST ORATORS IN OUR HISTORY. HARRIET TUBMAN RISKED HER LIFE AGAIN AND AGAIN TO LEAD OTHERS TO FREEDOM ON THE UNDERGROUND RAILROAD. WILLIAM LLOYD GARRISON PRINTED HIS NEWSPAPER THE LIBERATOR TO DEMAND IMMEDIATE EMANCIPATION. HARRIET BEECHER STOWE WROTE UNCLE TOM'S CABIN AND OPENED THE EYES OF MILLIONS TO THE CRUELTY OF SLAVERY. ABOVE ALL ENSLAVED PEOPLE THEMSELVES RESISTED THROUGH ESCAPE AND REBELLION AND DAILY ACTS OF DEFIANCE. THEIR STRUGGLE FORCED THE NATION TO CONFRONT THE TRUTH.\n\nTHE THIRD REASON WAS ECONOMIC AND POLITICAL DIVISION. THE NORTH WAS BUILDING AN ECONOMY OF FREE LABOR AND FACTORIES AND RAILROADS. THE SOUTH DEPENDED ON PLANTATIONS WORKED BY ENSLAVED PEOPLE. AS THE NATION EXPANDED WEST THE QUESTION OF WHETHER NEW TERRITORIES WOULD ALLOW SLAVERY TORE AT THE BONDS OF UNION. THE MISSOURI COMPROMISE AND THE COMPROMISE OF 1850 AND THE KANSAS NEBRASKA ACT ONLY DELAYED THE CRISIS. THE DRED SCOTT DECISION DEEPENED THE ANGER OF THE NORTH. A NEW REPUBLICAN PARTY ROSE TO OPPOSE THE SPREAD OF SLAVERY AND ELECTED ABRAHAM LINCOLN IN 1860.\n\nTHE FOURTH REASON WAS THE CIVIL WAR. WHEN SOUTHERN STATES SECEDED TO PROTECT SLAVERY THE NATION WENT TO WAR. PRESIDENT LINCOLN FIRST FOUGHT TO SAVE THE UNION. BUT HE CAME TO UNDERSTAND THAT THE UNION COULD NOT ENDURE HALF SLAVE AND HALF FREE. IN 1863 HE ISSUED THE EMANCIPATION PROCLAMATION. IT DECLARED FREEDOM FOR ENSLAVED PEOPLE IN THE REBELLING STATES AND OPENED THE WAY FOR NEARLY TWO HUNDRED THOUSAND BLACK SOLDIERS AND SAILORS TO FIGHT FOR THE UNION. THEIR SERVICE HELPED WIN THE WAR AND PROVED THEIR CLAIM TO FULL CITIZENSHIP.\n\nTHE FINAL REASON WAS THE LAW OF THE LAND. IN 1865 CONGRESS AND THE STATES RATIFIED THE THIRTEENTH AMENDMENT TO THE CONSTITUTION. IT DECLARED THAT NEITHER SLAVERY NOR INVOLUNTARY SERVITUDE SHALL EXIST WITHIN THE UNITED STATES EXCEPT AS PUNISHMENT FOR CRIME. WITH THOSE WORDS SLAVERY WAS ENDED FOREVER IN OUR NATION.\n\nMY FELLOW CITIZENS THE ABOLITION OF SLAVERY REMINDS US THAT AMERICA IS AT ITS BEST WHEN IT LIVES UP TO ITS FOUNDING IDEALS. THE WORK OF FREEDOM DID NOT END IN 1865. IT CONTINUED THROUGH RECONSTRUCTION AND THE CIVIL RIGHTS MOVEMENT AND IT CONTINUES TODAY. LET US HONOR THOSE WHO SUFFERED AND THOSE WHO FOUGHT BY BUILDING A NATION WHERE LIBERTY AND JUSTICE TRULY BELONG TO ALL.\n\nGOD BLESS YOU AND GOD BLESS THE UNITED STATES OF AMERICA."
+ },
+ "dife-0032": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.9306,
+  "cost_usd": 0.00010640000000000001,
+  "has_reasoning_block": false,
+  "in": 139,
+  "latency_ms": 1748.6,
+  "out": 185,
+  "pass": true,
+  "pred": "structured_format_output",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 1668,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_format",
+  "t_start": 1794841488.4802337,
+  "text": "{\n  \"name\": \"Lionel Andr\u00e9s Messi\",\n  \"known_as\": \"Lionel Messi\",\n  \"nationality\": \"Argentine\",\n  \"profession\": \"Professional footballer\",\n  \"date_of_birth\": \"1987-06-24\",\n  \"place_of_birth\": \"Rosario, Santa Fe, Argentina\",\n  \"position\": \"Forward\",\n  \"club\": \"Inter Miami CF\",\n  \"national_team\": \"Argentina\",\n  \"notable_achievements\": [\n    \"Won the FIFA World Cup with Argentina in 2022\",\n    \"Won the Copa Am\u00e9rica with Argentina in 2021 and 2024\",\n    \"Won multiple UEFA Champions League titles with FC Barcelona\",\n    \"Received multiple Ballon d'Or awards\"\n  ],\n  \"note\": \"This is a selection of widely reported facts, not an exhaustive list of every fact about Messi.\"\n}"
+ },
+ "dife-0033": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.6756,
+  "cost_usd": 4.3299999999999995e-05,
+  "has_reasoning_block": false,
+  "in": 153,
+  "latency_ms": 926.1,
+  "out": 56,
+  "pass": true,
+  "pred": "structured_format_output",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 853,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "combination",
+  "t_start": 1794841490.2290843,
+  "text": "Write an interesting riddle that uses math notation.\n\nI am a number. Double me, then add 10; the result is 42. What number am I?\n\n\\(2x + 10 = 42\\)\n\nFinal answer: \\(16\\)"
+ },
+ "dife-0034": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.9142,
+  "cost_usd": 9.35e-05,
+  "has_reasoning_block": false,
+  "in": 170,
+  "latency_ms": 1733.6,
+  "out": 153,
+  "pass": true,
+  "pred": "multilingual_transform",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 1653,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "language",
+  "t_start": 1794841490.549825,
+  "text": "\u062a\u0633\u0639\u0649 \u0627\u0644\u0634\u0631\u0643\u0629 \u0625\u0644\u0649 \u062a\u0648\u0633\u064a\u0639 \u0646\u0637\u0627\u0642 \u0623\u0639\u0645\u0627\u0644\u0647\u0627 \u0648\u0627\u0644\u062f\u062e\u0648\u0644 \u0625\u0644\u0649 \u0623\u0633\u0648\u0627\u0642 \u062c\u062f\u064a\u062f\u0629 \u062e\u0644\u0627\u0644 \u0627\u0644\u0645\u0631\u062d\u0644\u0629 \u0627\u0644\u0645\u0642\u0628\u0644\u0629\u060c \u0641\u064a \u062e\u0637\u0648\u0629 \u062a\u0647\u062f\u0641 \u0625\u0644\u0649 \u062a\u0639\u0632\u064a\u0632 \u062d\u0636\u0648\u0631\u0647\u0627 \u0648\u062a\u0642\u062f\u064a\u0645 \u062e\u062f\u0645\u0627\u062a\u0647\u0627 \u0644\u0642\u0627\u0639\u062f\u0629 \u0623\u0648\u0633\u0639 \u0645\u0646 \u0627\u0644\u0639\u0645\u0644\u0627\u0621. \u0648\u0645\u0646 \u0627\u0644\u0645\u062a\u0648\u0642\u0639 \u0623\u0646 \u062a\u062a\u064a\u062d \u0647\u0630\u0647 \u0627\u0644\u062e\u0637\u0648\u0629 \u0641\u0631\u0635\u064b\u0627 \u0644\u0644\u0646\u0645\u0648 \u0648\u0627\u0644\u062a\u0639\u0627\u0648\u0646 \u0645\u0639 \u0634\u0631\u0643\u0627\u0621 \u062c\u062f\u062f\u060c \u0625\u0644\u0649 \u062c\u0627\u0646\u0628 \u062f\u0639\u0645 \u062e\u0637\u0637 \u0627\u0644\u0634\u0631\u0643\u0629 \u0644\u0632\u064a\u0627\u062f\u0629 \u0627\u0633\u062a\u062b\u0645\u0627\u0631\u0627\u062a\u0647\u0627 \u0648\u062a\u0637\u0648\u064a\u0631 \u0639\u0645\u0644\u064a\u0627\u062a\u0647\u0627.\n\n\u0648\u0641\u064a \u0625\u0637\u0627\u0631 \u0647\u0630\u0627 \u0627\u0644\u062a\u0648\u0633\u0639\u060c \u062a\u0639\u062a\u0632\u0645 \u0627\u0644\u0634\u0631\u0643\u0629 \u062a\u0648\u0641\u064a\u0631 \u0645\u0626\u0627\u062a \u0627\u0644\u0648\u0638\u0627\u0626\u0641 \u062e\u0644\u0627\u0644 \u0627\u0644\u0639\u0627\u0645 \u0627\u0644\u062c\u0627\u0631\u064a \u0641\u064a \u0645\u062c\u0627\u0644\u0627\u062a \u0645\u062a\u0639\u062f\u062f\u0629\u060c \u0628\u0645\u0627 \u064a\u0633\u0647\u0645 \u0641\u064a \u0627\u0633\u062a\u0642\u0637\u0627\u0628 \u0643\u0641\u0627\u0621\u0627\u062a \u062c\u062f\u064a\u062f\u0629 \u0648\u062f\u0639\u0645 \u0641\u0631\u0642 \u0627\u0644\u0639\u0645\u0644. \u0643\u0645\u0627 \u062a\u062a\u0648\u0642\u0639 \u0623\u0646 \u064a\u0646\u0639\u0643\u0633 \u0647\u0630\u0627 \u0627\u0644\u062a\u0648\u0638\u064a\u0641 \u0625\u064a\u062c\u0627\u0628\u064b\u0627 \u0639\u0644\u0649 \u0646\u0634\u0627\u0637\u0647\u0627 \u0641\u064a \u0627\u0644\u0623\u0633\u0648\u0627\u0642 \u0627\u0644\u0645\u0633\u062a\u0647\u062f\u0641\u0629 \u0648\u0623\u0646 \u064a\u062f\u0639\u0645 \u062e\u0637\u0637\u0647\u0627 \u0627\u0644\u0645\u0633\u062a\u0642\u0628\u0644\u064a\u0629 \u0644\u0644\u0646\u0645\u0648."
+ },
+ "dife-0035": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.3907,
+  "cost_usd": 5.59e-05,
+  "has_reasoning_block": false,
+  "in": 159,
+  "latency_ms": 1021.6,
+  "out": 80,
+  "pass": false,
+  "pred": "long_form_writing",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    false,
+    true
+   ],
+   "loose_prompt": false,
+   "strict_instr": [
+    false,
+    true
+   ],
+   "strict_prompt": false
+  },
+  "server_latency_ms": 948,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "change_case",
+  "t_start": 1794841491.155513,
+  "text": "job title: cashier and stock monitor\n\nclifford blu is looking for a reliable employee to operate the cash register, assist people with purchases, and monitor shelves to keep track of stock levels. The role includes processing payments, answering questions, restocking items, and reporting low or missing stock.\n\nskills: customer service, cash handling, attention to detail, communication, and teamwork."
+ },
+ "dife-0036": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.3054,
+  "cost_usd": 8.87e-05,
+  "has_reasoning_block": false,
+  "in": 172,
+  "latency_ms": 1933.1,
+  "out": 143,
+  "pass": true,
+  "pred": "short_factual_answer",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 1859,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "keywords",
+  "t_start": 1794841492.1774457,
+  "text": "- Two teams of five enter a fantasy battlefield; one ancient base must fall, and snacks may be sacrificed.\n- Heroes bring wildly different powers, from spell-slinging to bonking things with enormous weapons.\n- Players earn gold and experience, buy gear, and grow stronger\u2014basically fantasy shopping with consequences.\n- Creepy little creeps march down lanes while towers and other defenses make every push a spicy gamble.\n- Teamwork, strategy, and quick decisions matter; charging in alone can turn you into a dramatic pile of pixels.\n- It\u2019s a free-to-play multiplayer battle arena with a huge cast, competitive tournaments, and enough complexity to make your brain wear a tiny wizard hat."
+ },
+ "dife-0037": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9481,
+  "cost_usd": 0.019157599999999997,
+  "has_reasoning_block": true,
+  "in": 199,
+  "latency_ms": 10347.6,
+  "out": 831,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 10270,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "startend",
+  "t_start": 1794841492.2889109,
+  "text": "\"**Build It Loud**\n\n*Verse 1*\nWoke up with a spark at 2 a.m.,\nSketching out a world on a notebook page again,\nThey said it's just a dream, said it's way too wild,\nBut every big idea starts as someone's crazy smile.\n\n*Pre-Chorus*\nGot a laptop, got a vision,\nGot a heart that won't stop spinning,\nIf the door's not open wide,\nWe'll design a new way inside!\n\n*Chorus*\nSo build it loud, let the whole world hear,\nWe're the code, the change, the next frontier,\nEvery glitch is a step, every fail's a key,\nWe're inventing the future, you and me!\nTurn it up, light it bright,\nWe're the makers of tomorrow tonight,\nOh-oh-oh, we're breaking through,\nThe world is waiting on something new!\n\n*Verse 2*\nGot a 3D printer humming in the garage,\nSolar panels on a skateboard, call it a mirage,\nApps that plant a forest, drones that drop a seed,\nWe don't wait for permission, we just make what we need.\n\n*Pre-Chorus*\nGot our friends and got our questions,\nEvery 'what if' is a lesson,\nIf the rules don't fit our size,\nWe'll rewrite them, realize!\n\n*Chorus*\nSo build it loud, let the whole world hear,\nWe're the code, the change, the next frontier,\nEvery glitch is a step, every fail's a key,\nWe're inventing the future, you and me!\nTurn it up, light it bright,\nWe're the makers of tomorrow tonight,\nOh-oh-oh, we're breaking through,\nThe world is waiting on something new!\n\n*Bridge*\nDon't be scared to try and miss,\nEdison failed a thousand times like this,\nEvery legend started small,\nWith a spark, a plan, and the nerve to fall.\nSo take that thought inside your head,\nAnd make it real instead!\n\n*Final Chorus*\nSo build it loud, let the whole world hear,\nWe're the code, the change, the next frontier,\nEvery glitch is a step, every fail's a key,\nWe're inventing the future, you and me!\nTurn it up, light it bright,\nWe're the makers of tomorrow tonight,\nOh-oh-oh, we're breaking through,\nThe future's got a place for you!\n\n*Outro*\nYeah, the future's got a place for you,\nGo build it loud, go make it new!\""
+ },
+ "dife-0038": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.4888,
+  "cost_usd": 9.17e-05,
+  "has_reasoning_block": false,
+  "in": 162,
+  "latency_ms": 1576.8,
+  "out": 151,
+  "pass": true,
+  "pred": "structured_format_output",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 1504,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_format",
+  "t_start": 1794841493.237139,
+  "text": "\u201cTop\u201d depends on practice area, jurisdiction, and how success is measured; there\u2019s no single definitive national ranking. Here are 10 widely recognized U.S. attorneys, in no particular order:\n\n* Neal Katyal \u2014 Supreme Court and appellate litigation\n* Paul Clement \u2014 Supreme Court and appellate litigation\n* Lisa Blatt \u2014 Supreme Court and appellate litigation\n* David Boies \u2014 Complex litigation and trials\n* Theodore Olson \u2014 Appellate litigation and constitutional law\n* Roberta Kaplan \u2014 Civil rights and complex litigation\n* Bryan Stevenson \u2014 Criminal justice and civil rights\n* Benjamin Crump \u2014 Civil rights and personal injury\n* Mary Jo White \u2014 Securities law and investigations\n* Preet Bharara \u2014 White-collar crime and investigations"
+ },
+ "dife-0039": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.6158,
+  "cost_usd": 0.0238436,
+  "has_reasoning_block": true,
+  "in": 209,
+  "latency_ms": 13388.8,
+  "out": 1042,
+  "pass": true,
+  "pred": "short_creative_piece",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 13314,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_format",
+  "t_start": 1794841493.8525229,
+  "text": "<<Knuckles of the Sleepless>>\n\n**Logline:** A washed-up underground boxer discovers he can enter other people's dreams, but only through hand-to-hand combat, and must fight his way through a city's collective nightmare to stop a dream-eating tyrant.\n\n**Act One**\nMarcus \"Iron\" Reyes, 38, once a promising boxer, now takes dives in illegal bare-knuckle fights in Detroit to pay for his younger sister Lena's medical care. Lena has been in an unexplained coma for six months, one of hundreds of similar cases across the city. During a brutal fight, Marcus is knocked unconscious and wakes inside a strange, shifting landscape: his opponent's dream. There he realizes every punch he throws reshapes the dream world. When he wakes, his opponent remembers everything and is terrified.\n\n**Act Two**\nMarcus learns his power from Dr. Amara Osei, a sleep researcher who has been tracking the coma epidemic. She explains that he is a \"Lucid Striker\": physical contact during combat links his mind to his opponent's subconscious. Inside dreams, his strength, speed, and durability are limited only by his will.\n\nAmara's data points to the cause: Silas Vane, a tech billionaire whose sleep-aid app, *Drift*, secretly traps users' minds in a shared dreamscape. Vane feeds on their dream energy and has gained terrifying powers of his own: in the real world he can bend perception, and in the dream world he rules as a god.\n\nTo reach Lena, Marcus must fight his way deeper through layered dreams. Each layer is guarded by \"Sleepwalkers,\" trapped dreamers whom Vane has turned into enforcers. The fights grow surreal: a boxing ring on a sinking ship, a brawl on gravity-flipping staircases, a duel against a giant version of Marcus's childhood bully. Each victory frees a dreamer, and Marcus begins to confront his own buried guilt. He was supposed to drive Lena home the night she downloaded *Drift*, but he was drunk after a loss.\n\n**Act Three**\nVane captures Amara in the waking world and uses her research to make himself unbeatable in dreams. Marcus realizes he can't out-punch a god, so he chooses the one fight Vane can't control: the real one. He tracks Vane to his penthouse and forces a bare-knuckle brawl. With every blow, the two crash between the real and dream worlds. Freed dreamers, including Lena, join the fight in the dreamscape, overwhelming Vane with the collective will he stole.\n\nMarcus lands a final punch that shatters the dream network, waking hundreds of sleepers at once. Vane is left trapped in his own endless nightmare.\n\n**Epilogue**\nLena wakes in the hospital, holding Marcus's bruised hand. Marcus opens a free boxing gym for kids. But in the final scene, a young girl sparring there brushes his glove, and Marcus suddenly glimpses her dream: something dark is waiting in it."
+ },
+ "dife-0040": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.846,
+  "cost_usd": 0.00014659999999999999,
+  "has_reasoning_block": false,
+  "in": 161,
+  "latency_ms": 2285.7,
+  "out": 261,
+  "pass": true,
+  "pred": "multilingual_transform",
+  "retries": 0,
+  "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+  "score": {
+   "loose_instr": [
+    true,
+    true
+   ],
+   "loose_prompt": true,
+   "strict_instr": [
+    true,
+    true
+   ],
+   "strict_prompt": true
+  },
+  "server_latency_ms": 2213,
+  "slice": "ifeval",
+  "stop": "end_turn",
+  "subset": "detectable_content",
+  "t_start": 1794841494.1114285,
+  "text": "\u09e8\u09e6\u09e8\u09e8 \u09b8\u09be\u09b2\u09c7\u09b0 \u0997\u09c1\u0997\u09b2 \u0986\u0987/\u0993-\u09a4\u09c7 \u09ae\u09c2\u09b2 \u0998\u09cb\u09b7\u09a3\u09be:\n\n- **\u0985\u09cd\u09af\u09be\u09a8\u09cd\u09a1\u09cd\u09b0\u09af\u09bc\u09c7\u09a1 \u09e7\u09e9:** \u0986\u09b0\u0993 \u09ac\u09cd\u09af\u0995\u09cd\u09a4\u09bf\u0997\u09a4\u0995\u09b0\u09a3, \u0989\u09a8\u09cd\u09a8\u09a4 \u0997\u09cb\u09aa\u09a8\u09c0\u09af\u09bc\u09a4\u09be \u09a8\u09bf\u09af\u09bc\u09a8\u09cd\u09a4\u09cd\u09b0\u09a3 \u098f\u09ac\u0982 \u09ac\u09a1\u09bc \u09aa\u09b0\u09cd\u09a6\u09be\u09b0 \u09af\u09a8\u09cd\u09a4\u09cd\u09b0\u09c7 \u09ad\u09be\u09b2\u09cb \u0985\u09ad\u09bf\u099c\u09cd\u099e\u09a4\u09be\u0964\n- **\u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2 \u09ed \u0993 \u09ed \u09aa\u09cd\u09b0\u09cb:** \u09a8\u09a4\u09c1\u09a8 \u099f\u09c7\u09a8\u09b8\u09b0 \u099a\u09bf\u09aa\u09b8\u09b9 \u0986\u09b8\u09a8\u09cd\u09a8 \u09ab\u09cb\u09a8\u09c7\u09b0 \u099d\u09b2\u0995 \u09a6\u09c7\u0996\u09be\u09a8\u09cb \u09b9\u09af\u09bc\u0964\n- **\u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2 \u0993\u09af\u09bc\u09be\u099a:** \u0997\u09c1\u0997\u09b2\u09c7\u09b0 \u09aa\u09cd\u09b0\u09a5\u09ae \u09a8\u09bf\u099c\u09b8\u09cd\u09ac \u09b8\u09cd\u09ae\u09be\u09b0\u09cd\u099f\u0993\u09af\u09bc\u09be\u099a \u0998\u09cb\u09b7\u09a3\u09be \u0995\u09b0\u09be \u09b9\u09af\u09bc\u0964\n- **\u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2 \u099f\u09cd\u09af\u09be\u09ac\u09b2\u09c7\u099f:** \u09e8\u09e6\u09e8\u09e9 \u09b8\u09be\u09b2\u09c7 \u0986\u09b8\u09be\u09b0 \u0995\u09a5\u09be \u099c\u09be\u09a8\u09be\u09a8\u09cb \u09b9\u09af\u09bc\u0964\n- **\u0985\u09a8\u09c1\u09b8\u09a8\u09cd\u09a7\u09be\u09a8 \u0993 \u09ae\u09be\u09a8\u099a\u09bf\u09a4\u09cd\u09b0:** \u0985\u09a8\u09c1\u09b8\u09a8\u09cd\u09a7\u09be\u09a8\u09c7 \u09ac\u09b9\u09c1\u09ae\u09be\u09a4\u09cd\u09b0\u09bf\u0995 \u09a4\u09a5\u09cd\u09af \u09ac\u09cb\u099d\u09be\u09b0 \u09b8\u09c1\u09ac\u09bf\u09a7\u09be \u098f\u09ac\u0982 \u09ae\u09be\u09a8\u099a\u09bf\u09a4\u09cd\u09b0\u09c7 \u0986\u09b0\u0993 \u09b8\u09ae\u09c3\u09a6\u09cd\u09a7 \u09a6\u09c3\u09b6\u09cd\u09af\u09c7\u09b0 \u0998\u09cb\u09b7\u09a3\u09be\u0964\n- **\u0995\u09c3\u09a4\u09cd\u09b0\u09bf\u09ae \u09ac\u09c1\u09a6\u09cd\u09a7\u09bf\u09ae\u09a4\u09cd\u09a4\u09be:** \u09ad\u09be\u09b7\u09be, \u0985\u09a8\u09c1\u09ac\u09be\u09a6 \u0993 \u099b\u09ac\u09bf \u09a4\u09c8\u09b0\u09bf\u09b0 \u09a8\u09a4\u09c1\u09a8 \u09b8\u0995\u09cd\u09b7\u09ae\u09a4\u09be \u09a4\u09c1\u09b2\u09c7 \u09a7\u09b0\u09be \u09b9\u09af\u09bc\u0964\n\n\u09b8\u0982\u0995\u09cd\u09b7\u09c7\u09aa\u09c7, \u0985\u09a8\u09c1\u09b7\u09cd\u09a0\u09be\u09a8\u099f\u09bf\u09b0 \u09aa\u09cd\u09b0\u09a7\u09be\u09a8 \u09b2\u0995\u09cd\u09b7\u09cd\u09af \u099b\u09bf\u09b2 \u09ab\u09cb\u09a8, \u0998\u09a1\u09bc\u09bf, \u099f\u09cd\u09af\u09be\u09ac\u09b2\u09c7\u099f \u0993 \u09b8\u09ab\u099f\u0993\u09af\u09bc\u09cd\u09af\u09be\u09b0\u0995\u09c7 \u098f\u0995\u099f\u09bf \u09b8\u09ae\u09a8\u09cd\u09ac\u09bf\u09a4 \u0997\u09c1\u0997\u09b2 \u09ac\u09cd\u09af\u09ac\u09b8\u09cd\u09a5\u09be\u09af\u09bc \u0986\u09a8\u09be\u0964 [\u09aa\u09a3\u09cd\u09af] \u09b9\u09b2\u09cb \u09b8\u09c7\u0987 \u09ac\u09c3\u09b9\u09a4\u09cd\u09a4\u09b0 \u09aa\u09b0\u09bf\u0995\u09b2\u09cd\u09aa\u09a8\u09be\u09b0 \u098f\u0995\u099f\u09bf \u0985\u0982\u09b6\u0964"
+ }
+}

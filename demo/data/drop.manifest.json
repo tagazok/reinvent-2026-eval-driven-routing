@@ -1,0 +1,71 @@
+{
+ "dataset": "allenai/drop (official release drop_dataset.zip)",
+ "dev": {
+  "by_domain": {
+   "history": 17,
+   "nfl": 23
+  },
+  "by_subset": {
+   "date": 1,
+   "number": 25,
+   "span": 12,
+   "spans": 2
+  },
+  "ids_sha256": "1a18b6ddaf84e399945ae39ef38182c1f54e537d75f1b97295c450ef53c55950",
+  "n": 40,
+  "sha256": "c9a26178799aff934aadc6a87ff0a649a05e09b28a80d4ce83bf1ccaf0071dff"
+ },
+ "dev_source_splits": [
+  "train"
+ ],
+ "heldout": {
+  "by_domain": {
+   "history": 214,
+   "nfl": 86
+  },
+  "by_subset": {
+   "date": 5,
+   "number": 184,
+   "span": 93,
+   "spans": 18
+  },
+  "ids_sha256": "b838b5272678e219bf5632621b9ceba64a63a71dc760914a75c26405dec10046",
+  "n": 300,
+  "sha256": "5255d33924c2f7cf44016303f86beb5307a3ee8524887578c443f4e9bcf1e35b"
+ },
+ "heldout_source_splits": [
+  "dev"
+ ],
+ "judge": false,
+ "license": "CC-BY-SA-4.0",
+ "metric": "drop_f1>=0.8",
+ "overlap": {
+  "dev_internal_id_dupes": 0,
+  "dev_source_id_dupes": 0,
+  "heldout_internal_id_dupes": 0,
+  "heldout_source_id_dupes": 0,
+  "passage_overlap": 0,
+  "passage_text_overlap": 0,
+  "prompt_norm": 0,
+  "source_id": 0
+ },
+ "revision": "39d2278a29fd729de301b111a45f434c24834f40df8f4ff116d864589e3249d6",
+ "seed": 20261116,
+ "sizes": {
+  "dev": 40,
+  "heldout": 300
+ },
+ "sources": {
+  "drop_dataset.zip": {
+   "sha256": "39d2278a29fd729de301b111a45f434c24834f40df8f4ff116d864589e3249d6",
+   "url": "https://s3-us-west-2.amazonaws.com/allennlp/datasets/drop/drop_dataset.zip"
+  }
+ },
+ "stratified_by": "official answer type, proportional to dev-split counts",
+ "validation_type_counts": {
+  "date": 157,
+  "number": 5850,
+  "span": 2962,
+  "spans": 567
+ }
+}

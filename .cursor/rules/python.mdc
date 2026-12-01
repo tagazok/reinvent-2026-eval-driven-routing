@@ -1,0 +1,19 @@
+---
+description: Python in the stage demo and eval harness
+globs: "**/*.py"
+alwaysApply: false
+---
+
+# Python
+
+Match the surrounding file. Do not restyle a module.
+
+Keep imports at the top. An import inside a function is only for a cycle or a heavy optional dependency, and the reason stays in a comment next to it.
+
+Replay and `--offline` paths must not construct a Bedrock client or call a paid model. Paid entry points already require `--confirm-paid` or an explicit live flag. Leave that gate in place.
+
+Do not delete or rewrite files under `demo/data/` or the result markdown. Those are measured records.
+
+`demo/vendor/` is a pinned upstream copy. Leave it byte-for-byte.
+
+Tests live in `demo/tests/`. From `demo/`: `uv run --group dev pytest -q tests`.

@@ -1,0 +1,52 @@
+{
+ "by_category_outcomes": {
+  "arithmetic_and_schedules": {
+   "BOTH_PASS": 7,
+   "CHEAP_FAIL_STRONG_PASS": 1
+  },
+  "bracket_and_sorting": {
+   "BOTH_PASS": 12,
+   "CHEAP_FAIL_STRONG_PASS": 11
+  },
+  "language_judgment": {
+   "BOTH_FAIL": 2,
+   "BOTH_PASS": 29,
+   "CHEAP_FAIL_STRONG_PASS": 6
+  },
+  "ordering_and_table_logic": {
+   "BOTH_PASS": 37,
+   "CHEAP_FAIL_STRONG_PASS": 11,
+   "CHEAP_PASS_STRONG_FAIL": 2
+  },
+  "state_tracking_swaps": {
+   "BOTH_PASS": 22,
+   "CHEAP_FAIL_STRONG_PASS": 10
+  }
+ },
+ "cheap_fail_strong_pass": 39,
+ "cheap_fail_strong_pass_to_opus": 38,
+ "checks_failed": [],
+ "dataset": "bbh",
+ "dev_luna": 0.7266666666666667,
+ "dev_opus": 0.9733333333333334,
+ "dev_opus_minus_luna_pp": 24.666666666666668,
+ "dev_routed_fit": 0.9666666666666667,
+ "dev_share_to_opus": 0.9466666666666667,
+ "label_counts": {
+  "arithmetic_and_schedules": 8,
+  "bracket_and_sorting": 23,
+  "language_judgment": 37,
+  "ordering_and_table_logic": 50,
+  "state_tracking_swaps": 32
+ },
+ "n_dev_scored": 150,
+ "passes_checks": true,
+ "policy": {
+  "arithmetic_and_schedules": "Opus 8 vs Luna 7 of 8; margin 1 -> cheap",
+  "bracket_and_sorting": "Opus 23 vs Luna 12 of 23; margin 1 -> strong",
+  "language_judgment": "Opus 35 vs Luna 29 of 37; margin 1 -> strong",
+  "ordering_and_table_logic": "Opus 48 vs Luna 39 of 50; margin 2 -> strong",
+  "state_tracking_swaps": "Opus 32 vs Luna 22 of 32; margin 1 -> strong"
+ },
+ "round": 1
+}

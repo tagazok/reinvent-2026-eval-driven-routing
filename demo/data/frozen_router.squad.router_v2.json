@@ -1,0 +1,166 @@
+{
+ "_label": "FROZEN SQuAD 2.0 router v2 (criteria v3 round 2, 150-item dev tier map) before any held-out decision or routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T18:24:07+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 6000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 6000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "squad_v2:criteria_v3_r2+dev150_tier_map(margin max(1,floor(0.05n))):luna6none/opus55medium",
+  "criteria_round": 2,
+  "decider": {
+   "criteria": {
+    "date_or_number": "Question asking for a time, year, count, percentage or duration (when, what year, how many, how long, what percentage). e.g. 'When was the club founded?', 'How many continents did he visit?'. Excludes negated or contrary phrasings.",
+    "negated_or_contrary": "Question that contains negation or a contrary or odd framing, so it may be unanswerable from the passage. Look for not, n't, never, unable, failed, 'other than', 'only', an opposite adjective, or a detail that seems altered. e.g. 'What wasn't his constituency?', 'What is the city-owned cable company?'.",
+    "reasoning_or_open": "Question needing interpretation rather than copying a name: why/how/explain, either/or or more/less choices, 'what type of', 'what is different', circumstances, causes, techniques, or a fuzzy or ungrammatical wording. e.g. 'Why shouldn't zinc be given alone?', 'Was the war popular or unpopular?'.",
+    "simple_entity_lookup": "Short who/what/which/where question whose answer is a named person, place, thing or term stated plainly in the passage, with no negation or twist. e.g. 'Who ran the record label?', 'What airport serves Melbourne?'. Excludes dates, counts and negated questions."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "criteria_file": "criteria.squad.v3.r2.json",
+   "criteria_sha256": "7d89c90279d32baa2c77b9d26ff6ae37938f740bc8a7bd5cab230d474334bd83",
+   "dataset": "squad",
+   "dev_decisions_sha256": "e87a35f8413219c514881f6e986734f31c6b05fc4e6836dc1cb77b879b18a7f0",
+   "dev_file_sha256": "c70fadb93b6dad8bd756fe2ea9af2e4670e96c1cc3c993c54ecd5d4c5ce7af8e",
+   "dev_records_sha256": {
+    "luna": "5fca5fe22016e9c63e5d3a84496db8c314e74a538701f72c81cb9c88e5936168",
+    "opus": "6f2cf9705f5704277aa7a7048bc463cd55ac44276d0d1c157f312861cb8bd50f"
+   },
+   "dev_set": "dev150_squad",
+   "heldout_used": false,
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "pre_registration": "ROUTER-V2.md"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "date_or_number": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 21,
+     "dev_n": 26,
+     "dev_opus_pass": 24
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 24 vs Luna 21 of 26; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "negated_or_contrary": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 5,
+     "dev_n": 8,
+     "dev_opus_pass": 6
+    },
+    "margin": 1,
+    "policy": "always_small",
+    "reason": "Opus 6 vs Luna 5 of 8; margin 1 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "reasoning_or_open": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 2,
+     "dev_n": 6,
+     "dev_opus_pass": 5
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 5 vs Luna 2 of 6; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "simple_entity_lookup": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 78,
+     "dev_n": 110,
+     "dev_opus_pass": 97
+    },
+    "margin": 5,
+    "policy": "always_large",
+    "reason": "Opus 97 vs Luna 78 of 110; margin 5 -> strong",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "d0f2fdaad2e5c6802c96b214b6151907a49958196c3584729b29863dbdfac506"
+}

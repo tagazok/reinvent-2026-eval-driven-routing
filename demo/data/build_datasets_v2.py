@@ -32,7 +32,6 @@ from __future__ import annotations
 
 import argparse
 import hashlib
-import io
 import json
 import pathlib
 import random
@@ -106,7 +105,9 @@ SIZES = {  # slice: (dev, heldout)
 }
 
 # DRAFT generic per-type rubrics for the PASS/FAIL judge (same text for every candidate model, no model-tuned
-# wording). Pending Luca; validate on dev before any held-out use. Only the judge-scored types need one.
+# wording). Pending Luca. The sealed held-out was not scored, so these strings are not the pass rule of any
+# committed result. Local metrics are scorers_v2. Router v3 does not read them. Manifest key stays
+# rubrics_v2_draft. Only the judge-scored types need one.
 RUBRICS_V2 = {
     "summarization_bill": "PASS if the answer is a faithful summary of the bill: it states the bill's main purpose and its "
                           "key provisions found in the reference summary, and adds no claim the bill does not support. "

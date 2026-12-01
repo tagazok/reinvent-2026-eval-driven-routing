@@ -1,0 +1,178 @@
+{
+ "_label": "BigCodeBench (instruct, v0.1.4): $0 projection (no Bedrock call). Output tokens are an ANALOGUE, not measured on this dataset; routed share is an ASSUMPTION until the dev tier map exists.",
+ "dataset": "bcb",
+ "n_dev": 40,
+ "n_heldout": 300,
+ "warmup_calls_per_arm": 20,
+ "input_fit_a_b": {
+  "gpt-6-luna:none": [
+   120.8725689961104,
+   0.20516739390594754
+  ],
+  "opus-5.5:medium": [
+   160.35238361236748,
+   0.3352005159670692
+  ],
+  "sonnet-5.5:medium": [
+   160.35238361236748,
+   0.3352005159670692
+  ]
+ },
+ "analogue": {
+  "slices": [
+   "code"
+  ],
+  "out_scale": 3.5860974169977187,
+  "out_scale_note": "output tokens x 3.59 = mean BigCodeBench reference code chars (661, code_prompt + canonical_solution) / mean MBPP reference chars (184); ASSUMPTION, conservative",
+  "cells": {
+   "gpt-6-luna:none": {
+    "n": 40,
+    "mean": 195.71126653265048,
+    "p25": 121.030787823673,
+    "p95": 394.8293256114488,
+    "max": 455.43437195871024
+   },
+   "opus-5.5:medium": {
+    "n": 40,
+    "mean": 454.4481951690359,
+    "p25": 189.16663874662964,
+    "p95": 1413.8189066513492,
+    "max": 2180.347229534613
+   },
+   "sonnet-5.5:medium": {
+    "n": 40,
+    "mean": 387.7467832128783,
+    "p25": 164.96048118189506,
+    "p95": 970.9358756521303,
+    "max": 1671.1213963209368
+   }
+  }
+ },
+ "scenarios": {
+  "low": {
+   "luna": {
+    "calls": 360,
+    "mean_in": 282.99128438517,
+    "out_tokens": 121.030787823673,
+    "usd": 0.03197322804612726
+   },
+   "opus": {
+    "calls": 360,
+    "mean_in": 425.2203824291907,
+    "out_tokens": 189.16663874662964,
+    "usd": 2.171748864641145
+   },
+   "sonnet": {
+    "calls": 360,
+    "mean_in": 425.2203824291907,
+    "out_tokens": 164.96048118189506,
+    "usd": 0.9000164076038396
+   },
+   "routed": {
+    "strong_share": 0.0,
+    "usd": 0.03197322804612726
+   }
+  },
+  "expected": {
+   "luna": {
+    "calls": 360,
+    "mean_in": 282.99128438517,
+    "out_tokens": 195.71126653265048,
+    "usd": 0.04541571421374321
+   },
+   "opus": {
+    "calls": 360,
+    "mean_in": 425.2203824291907,
+    "out_tokens": 454.4481951690359,
+    "usd": 4.272778791506602
+   },
+   "sonnet": {
+    "calls": 360,
+    "mean_in": 425.2203824291907,
+    "out_tokens": 387.7467832128783,
+    "usd": 1.7020470949153792
+   },
+   "routed": {
+    "strong_share": 0.5,
+    "usd": 2.159097252860173
+   }
+  },
+  "high": {
+   "luna": {
+    "calls": 360,
+    "mean_in": 282.99128438517,
+    "out_tokens": 394.8293256114488,
+    "usd": 0.0812569648479269
+   },
+   "opus": {
+    "calls": 360,
+    "mean_in": 425.2203824291907,
+    "out_tokens": 1413.8189066513492,
+    "usd": 11.870994826446521
+   },
+   "sonnet": {
+    "calls": 360,
+    "mean_in": 425.2203824291907,
+    "out_tokens": 970.9358756521303,
+    "usd": 3.801527827696686
+   },
+   "routed": {
+    "strong_share": 1.0,
+    "usd": 11.870994826446521
+   }
+  },
+  "worst": {
+   "luna": {
+    "calls": 360,
+    "mean_in": 282.99128438517,
+    "out_tokens": 1500,
+    "usd": 0.2801876862378661
+   },
+   "opus": {
+    "calls": 360,
+    "mean_in": 425.2203824291907,
+    "out_tokens": 6000,
+    "usd": 48.193549085767835
+   },
+   "sonnet": {
+    "calls": 360,
+    "mean_in": 425.2203824291907,
+    "out_tokens": 6000,
+    "usd": 21.906158675349015
+   },
+   "routed": {
+    "strong_share": 1.0,
+    "usd": 48.193549085767835
+   }
+  }
+ },
+ "phase_a": {
+  "input_tokens_est": 10769.783914486074,
+  "expected_usd": 0.024539567828972146,
+  "worst_usd": 0.061651,
+  "cap_usd": 0.5
+ },
+ "total": {
+  "low": {
+   "luna_opus_routed": 2.2602348885623713,
+   "with_sonnet": 3.160251296166211
+  },
+  "expected": {
+   "luna_opus_routed": 6.501831326409491,
+   "with_sonnet": 8.20387842132487
+  },
+  "high": {
+   "luna_opus_routed": 23.84778618556994,
+   "with_sonnet": 27.649314013266626
+  },
+  "worst": {
+   "luna_opus_routed": 96.72893685777353,
+   "with_sonnet": 118.63509553312255
+  }
+ },
+ "ledger_spent_usd": 253.55956730999858,
+ "cap_usd": 500.0,
+ "remaining_usd": 246.44043269000142,
+ "flag_expected_exceeds_10": false,
+ "flag_high_exceeds_10": true
+}

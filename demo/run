@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+# ONE entry point for the demo: picks the lightest Python environment that works, then runs `routing-demo <subcommand>`.
+#   ./demo/run --help                         map of the configurations
+#   ./demo/run doctor [--aws]                 what can run on this machine (free, read-only)
+#   ./demo/run web [--live] [--port N]        web UI (recorded $0; --live is paid once armed in the browser)
+#   ./demo/run stage act2 --offline           stage replay ($0)       ./demo/run stage act1|act2 --yes   (PAID, needs the Decider)
+#   ./demo/run decider start|stop|status      local Decider           ./demo/run setup | preflight       (PAID, cents)
+#   ./demo/run run [--config ...] | list      router replay CLI ($0)
+#
+# Environments (nothing is installed into the project; uv.lock is not touched):
+#   web, stage, run, list : uv run --no-project, Python >=3.10, boto3 1.40, httpx 0.28, rich 14 (no torch).
+#                           Recorded replay imports none of boto3/httpx; stage needs all three at import time.
+#   doctor                : standard library only (adds boto3 with --aws), so it reports what the machine itself has.
+#   decider, setup, preflight : the dispatcher needs the standard library only; decider.sh, setup.sh and preflight.sh then
+#                           call `uv run` themselves, which is the one place the full project (strands-decider, torch) is used.
+# Works from any current directory. macOS (zsh or bash) and Linux. Needs uv, or Python 3.10+ for the web UI and doctor.
+set -euo pipefail
+
+# Own directory, even when the path to this file is relative. CDPATH is cleared so cd cannot jump elsewhere.
+CDPATH= cd "$(dirname "$0")"
+
+if [ -x "${HOME}/.local/bin/uv" ]; then
+  PATH="${HOME}/.local/bin:${PATH}"
+  export PATH
+fi
+
+# The package is imported from src/ (no install, no sys.path edits in the code).
+export PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}"
+
+sub=""
+for a in "$@"; do
+  case "$a" in -*) ;; *) sub="$a"; break ;; esac
+done
+wants_aws=0
+for a in "$@"; do [ "$a" = "--aws" ] && wants_aws=1; done
+
+case "$sub" in
+  web|stage|run|list) env_kind=light ;;
+  doctor)             env_kind=bare; [ "$wants_aws" = 1 ] && env_kind=aws ;;
+  *)                  env_kind=bare ;;   # decider, setup, preflight, --help
+esac
+
+narrate() { [ "$sub" = web ] && printf '[%-4s] %-12s %s\n' "$1" "environment" "$2" || true; }
+
+if command -v uv >/dev/null 2>&1; then
+  [ "$env_kind" = light ] && narrate ok 'uv run --no-project, Python >=3.10, boto3 1.40.*, httpx 0.28.*, rich 14.*, PYTHONPATH=demo/src (nothing is installed into the project)'
+  case "$env_kind" in
+    light) exec uv run --no-project --python ">=3.10" --with "boto3==1.40.*" --with "httpx==0.28.*" --with "rich==14.*" python -m routing_demo.cli "$@" ;;
+    aws)   exec uv run --no-project --python ">=3.10" --with "boto3==1.40.*" python -m routing_demo.cli "$@" ;;
+    *)     exec uv run --no-project --python ">=3.10" python -m routing_demo.cli "$@" ;;
+  esac
+elif command -v python3 >/dev/null 2>&1 && python3 -c 'import sys; sys.exit(sys.version_info < (3, 10))'; then
+  if [ "$env_kind" = light ] && [ "$sub" != web ]; then
+    printf '%s\n' "'$sub' needs uv (it provides rich, httpx and boto3). Install uv, open a new terminal, then run this again:" \
+      "  curl -LsSf https://astral.sh/uv/install.sh | sh" >&2
+    exit 1
+  fi
+  narrate warn 'no uv: the system Python 3.10+ with the standard library only (enough for Recorded mode)'
+  exec python3 -m routing_demo.cli "$@"
+fi
+printf '%s\n' \
+  "Neither uv nor Python 3.10+ is on PATH. Install uv, open a new terminal, then run this script again:" \
+  "  curl -LsSf https://astral.sh/uv/install.sh | sh" >&2
+exit 1

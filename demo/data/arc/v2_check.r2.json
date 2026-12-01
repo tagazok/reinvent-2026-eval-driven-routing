@@ -1,0 +1,48 @@
+{
+ "by_category_outcomes": {
+  "data_and_investigation": {
+   "BOTH_PASS": 10,
+   "CHEAP_FAIL_STRONG_PASS": 1
+  },
+  "explanatory_scenario": {
+   "BOTH_PASS": 57,
+   "CHEAP_PASS_STRONG_FAIL": 1
+  },
+  "numeric_calculation": {
+   "BOTH_PASS": 5
+  },
+  "paired_option_combo": {
+   "BOTH_PASS": 4,
+   "CHEAP_FAIL_STRONG_PASS": 1
+  },
+  "short_factual_recall": {
+   "BOTH_PASS": 71
+  }
+ },
+ "cheap_fail_strong_pass": 2,
+ "cheap_fail_strong_pass_to_opus": 0,
+ "checks_failed": [],
+ "dataset": "arc",
+ "dev_luna": 0.9866666666666667,
+ "dev_opus": 0.9933333333333333,
+ "dev_opus_minus_luna_pp": 0.6666666666666667,
+ "dev_routed_fit": 0.9866666666666667,
+ "dev_share_to_opus": 0.0,
+ "label_counts": {
+  "data_and_investigation": 11,
+  "explanatory_scenario": 58,
+  "numeric_calculation": 5,
+  "paired_option_combo": 5,
+  "short_factual_recall": 71
+ },
+ "n_dev_scored": 150,
+ "passes_checks": true,
+ "policy": {
+  "data_and_investigation": "Opus 11 vs Luna 10 of 11; margin 1 -> cheap",
+  "explanatory_scenario": "Opus 57 vs Luna 58 of 58; margin 2 -> cheap",
+  "numeric_calculation": "Opus 5 vs Luna 5 of 5; margin 1 -> cheap",
+  "paired_option_combo": "Opus 5 vs Luna 4 of 5; margin 1 -> cheap",
+  "short_factual_recall": "Opus 71 vs Luna 71 of 71; margin 3 -> cheap"
+ },
+ "round": 2
+}

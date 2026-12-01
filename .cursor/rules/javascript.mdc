@@ -1,0 +1,11 @@
+---
+description: Browser script for the benchmark page
+globs: "**/*.js"
+alwaysApply: false
+---
+
+# JavaScript
+
+`demo/benchmark_html.js` is the script the benchmark page loads. Keep it one file, with no build step and no network calls.
+
+Numbers and labels on that page come from `demo/benchmark_html.py` and the measured records. Do not hard-code a new figure in the script.

@@ -1,6 +1,7 @@
+"""frontier.py: Pareto fronts, relative metrics and held-out curve."""
 import pytest
 
-import frontier as fr
+from routing_demo.routers.per_type import frontier as fr
 
 
 def P(q, c, p50, p95):
@@ -41,6 +42,8 @@ def test_heldout_curve_pure_with_ci_and_refusal():
 
 
 def test_no_uncertainty_filter_left():
-    import dynamic_router, event_router, simulate
+    from routing_demo.routers.per_type import dynamic_router
+    from routing_demo.routers.per_type import event_router
+    from routing_demo.routers.per_type import simulate
     assert "dynamic_filter" not in event_router.STRATEGY_POLICIES and "dynamic_filter" not in simulate.STRATEGIES
     assert "filter_enabled" not in dynamic_router.Params.__dataclass_fields__

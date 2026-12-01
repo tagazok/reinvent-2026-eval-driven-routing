@@ -1,0 +1,214 @@
+{
+ "dataset": "suzgunmirac/BIG-Bench-Hard",
+ "dev": {
+  "by_subset": {
+   "boolean_expressions": 2,
+   "causal_judgement": 1,
+   "date_understanding": 2,
+   "disambiguation_qa": 2,
+   "dyck_languages": 2,
+   "formal_fallacies": 2,
+   "geometric_shapes": 2,
+   "hyperbaton": 2,
+   "logical_deduction_five_objects": 2,
+   "logical_deduction_seven_objects": 2,
+   "logical_deduction_three_objects": 2,
+   "movie_recommendation": 1,
+   "multistep_arithmetic_two": 2,
+   "navigate": 2,
+   "object_counting": 2,
+   "penguins_in_a_table": 1,
+   "reasoning_about_colored_objects": 1,
+   "ruin_names": 1,
+   "salient_translation_error_detection": 1,
+   "snarks": 1,
+   "sports_understanding": 1,
+   "temporal_sequences": 1,
+   "tracking_shuffled_objects_five_objects": 1,
+   "tracking_shuffled_objects_seven_objects": 1,
+   "tracking_shuffled_objects_three_objects": 1,
+   "web_of_lies": 1,
+   "word_sorting": 1
+  },
+  "ids_sha256": "306aca3edbeea35b77d6e186d3ccc03b287069b06e81c05348f06236a9d4730f",
+  "n": 40,
+  "sha256": "6933b6306a942a0424d83a368e0811f446bb78f6e2740bc91bf480298cfb0bcd"
+ },
+ "dev_source_splits": [
+  "bbh"
+ ],
+ "dropped_label_errors": [
+  "causal_judgement:104 duplicate_input",
+  "causal_judgement:119 duplicate_input",
+  "movie_recommendation:163 label_format",
+  "ruin_names:144 label_format",
+  "ruin_names:99 label_format",
+  "sports_understanding:155 duplicate_input",
+  "sports_understanding:227 duplicate_input"
+ ],
+ "heldout": {
+  "by_subset": {
+   "boolean_expressions": 12,
+   "causal_judgement": 9,
+   "date_understanding": 12,
+   "disambiguation_qa": 12,
+   "dyck_languages": 12,
+   "formal_fallacies": 12,
+   "geometric_shapes": 12,
+   "hyperbaton": 12,
+   "logical_deduction_five_objects": 12,
+   "logical_deduction_seven_objects": 12,
+   "logical_deduction_three_objects": 12,
+   "movie_recommendation": 11,
+   "multistep_arithmetic_two": 12,
+   "navigate": 12,
+   "object_counting": 11,
+   "penguins_in_a_table": 7,
+   "reasoning_about_colored_objects": 11,
+   "ruin_names": 11,
+   "salient_translation_error_detection": 11,
+   "snarks": 8,
+   "sports_understanding": 11,
+   "temporal_sequences": 11,
+   "tracking_shuffled_objects_five_objects": 11,
+   "tracking_shuffled_objects_seven_objects": 11,
+   "tracking_shuffled_objects_three_objects": 11,
+   "web_of_lies": 11,
+   "word_sorting": 11
+  },
+  "ids_sha256": "f1b563645aa471ba4a2f2d3aed87d8ffe5d51adcb5d386ecb4796a8a6cbb2917",
+  "n": 300,
+  "sha256": "6a531c377ffe8cde08714248448744b6380bf275c464715cdd8c9be999bf9c54"
+ },
+ "heldout_source_splits": [
+  "bbh"
+ ],
+ "judge": false,
+ "license": "MIT",
+ "metric": "bbh_exact_match",
+ "overlap": {
+  "dev_internal_id_dupes": 0,
+  "dev_source_id_dupes": 0,
+  "heldout_internal_id_dupes": 0,
+  "heldout_source_id_dupes": 0,
+  "prompt_ws_norm": 0,
+  "source_id": 0
+ },
+ "revision": "9ee07bd481feebf959a6b59d61ea57bdcf30964d",
+ "seed": 20261116,
+ "sizes": {
+  "dev": 40,
+  "heldout": 300
+ },
+ "sources": {
+  "boolean_expressions.json": {
+   "sha256": "ea6c754ec005e2d3f2d085d349a740f593b5764f32ea4638ffed4cfc0061b12a",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/boolean_expressions.json"
+  },
+  "causal_judgement.json": {
+   "sha256": "6e8bca44dd402008ed41c07a3d0a1d5e7b03db7001a7e002fcdf4c60985ea081",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/causal_judgement.json"
+  },
+  "date_understanding.json": {
+   "sha256": "0148d4ac5fca05b2f82373e5fef7208e15363b9c6079493034d77b3dab496bf5",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/date_understanding.json"
+  },
+  "disambiguation_qa.json": {
+   "sha256": "cf06df9ebf911b883671cb1b35d3fbd1a1c306b19b9e9a012407e596c85fe8c6",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/disambiguation_qa.json"
+  },
+  "dyck_languages.json": {
+   "sha256": "3f9badedf15c2be1ce53d94fdf016299bb30ba231ef087ab9f51a7ed6d0bdc25",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/dyck_languages.json"
+  },
+  "formal_fallacies.json": {
+   "sha256": "4c1adb664821157faade1d4153685403afcc02648f3c180a608a18f17f589629",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/formal_fallacies.json"
+  },
+  "geometric_shapes.json": {
+   "sha256": "07be68a124420caa2ebc0b2c858ad79fc55c5c8806170e496e1e17ebfb11f31c",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/geometric_shapes.json"
+  },
+  "hyperbaton.json": {
+   "sha256": "b6d7f55c75f5d02f2987a4f3123802dfa093872089a56a334144aae8a7264fdc",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/hyperbaton.json"
+  },
+  "logical_deduction_five_objects.json": {
+   "sha256": "d2df31394b903b7f0e085d42a69572a092987856eac076799017d70ef266fa8f",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/logical_deduction_five_objects.json"
+  },
+  "logical_deduction_seven_objects.json": {
+   "sha256": "2896c7e3482eea318dd37bcc370d24ec3cc91e8374c1784287b5dbd38a529e33",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/logical_deduction_seven_objects.json"
+  },
+  "logical_deduction_three_objects.json": {
+   "sha256": "e590fae72e3a6041fbd23bd8ff6b74baf44ca563f6ba40a041c55e7b867c1681",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/logical_deduction_three_objects.json"
+  },
+  "movie_recommendation.json": {
+   "sha256": "a8b53a87ee21a865b7248e694f388a9b8f7cf6b839b11d44796a2dd3fc088983",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/movie_recommendation.json"
+  },
+  "multistep_arithmetic_two.json": {
+   "sha256": "c9d5a6433c9b78256422a15c78463949c8bec8d85607aa28b52d7234ad4a8595",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/multistep_arithmetic_two.json"
+  },
+  "navigate.json": {
+   "sha256": "b7944dfd3c81da5c4815bd75b00d6fa3c64140823498e78ed496f4c3d36f7f0d",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/navigate.json"
+  },
+  "object_counting.json": {
+   "sha256": "8acef14dbbdd40d2326ef7755750b6b5fe919fef06276af1bab3f1c297f022ff",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/object_counting.json"
+  },
+  "penguins_in_a_table.json": {
+   "sha256": "bb87ee449698eee51215e025a453b1bcb2f5e6589c2063b2c79e68b8f0655228",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/penguins_in_a_table.json"
+  },
+  "reasoning_about_colored_objects.json": {
+   "sha256": "0a8850cf95166020fce7a78244026ceedd7ea839302471512b4f8744e85a6a49",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/reasoning_about_colored_objects.json"
+  },
+  "ruin_names.json": {
+   "sha256": "b6f723aef2bafdd4c7bfc3c7e0329c7e8a8279391a609969c8ed76c9319f5f7f",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/ruin_names.json"
+  },
+  "salient_translation_error_detection.json": {
+   "sha256": "becf3eb8dd53c821a555ecd5c1334ecd93eb25f980e63be963c518e7138de5da",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/salient_translation_error_detection.json"
+  },
+  "snarks.json": {
+   "sha256": "54a0661fe2de06167645a4965e6bcf963c4ba307e76262a7c750998b0e3d0d0e",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/snarks.json"
+  },
+  "sports_understanding.json": {
+   "sha256": "63ca262858f6176864515cd8cf53cdaa40839ebecc155b726d77930855d167bf",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/sports_understanding.json"
+  },
+  "temporal_sequences.json": {
+   "sha256": "92a1189faaa84aacc4c405aaa13f13f48c2992eb884772eedb622505252baef5",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/temporal_sequences.json"
+  },
+  "tracking_shuffled_objects_five_objects.json": {
+   "sha256": "2063a46a4fb484236ed4310523606543a3e1dd4a4dc34eda65d407910ece25a5",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/tracking_shuffled_objects_five_objects.json"
+  },
+  "tracking_shuffled_objects_seven_objects.json": {
+   "sha256": "b59fd05b850c37cf57cb514ae1e6975c00b1638ade2291722056b2af3c54084d",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/tracking_shuffled_objects_seven_objects.json"
+  },
+  "tracking_shuffled_objects_three_objects.json": {
+   "sha256": "546cc7bf10c6a01a6a4c17ae28a4966485f21f29fd5d111f37858ec78e354f6b",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/tracking_shuffled_objects_three_objects.json"
+  },
+  "web_of_lies.json": {
+   "sha256": "3e60323f8514a107fdb4edf35f8832a9171c5a09c0eaa47823559de905e8ab8b",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/web_of_lies.json"
+  },
+  "word_sorting.json": {
+   "sha256": "2a6132d2c99f00d0d2eb1113ac6b4a918bd969d863c48749210d969713db8d43",
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/word_sorting.json"
+  }
+ },
+ "stratified_by": "task, proportional to task sizes"
+}

@@ -1,7 +1,7 @@
 # Dynamic router (cost vs quality, minimum-quality floor): design and harness
 
 Status: real run done on 2026-10-31 (Bedrock, hero-main). Results, spend and the per-type agreement are in
-[`../DISCUSSION.md`](../DISCUSSION.md) §8. `--backend replay` replays the cached real answers ($0). `--backend mock`
+[`../DISCUSSION.md`](../docs/notebook/DISCUSSION.md) §8. `--backend replay` replays the cached real answers ($0). `--backend mock`
 output is still a simulation: it is stamped "SIMULATED" and gitignored. Tuned parameters (dev):
 `data/dynamic_params.dev_calib_v1.json`.
 
@@ -18,7 +18,7 @@ output is still a simulation: it is stamped "SIMULATED" and gitignored. Tuned pa
 
 **Models (Luca's decision, 2026-10-31 15:21; not a proposal):** cheap tier = **Amazon Nova Micro** for every
 request type; strong tier = **Claude Opus 5.5**; judge = GPT-5.6 sol. Prices and sources: `PRICING.md`.
-AWS profile `hero-main` (account 012889498144, us-east-1). Decisions: `../DECISIONS.md` 15–21; reasoning and real results: `../DISCUSSION.md`.
+AWS profile `hero-main`, us-east-1. Decisions: `../DECISIONS.md` 15–21; reasoning and real results: `../DISCUSSION.md`.
 
 ## Mechanism (`dynamic_router.py`)
 1. Router features per request: the local Strands Decider answers a 4-type question (`router.CRITERIA_DYNAMIC`:
@@ -143,22 +143,22 @@ tokens (+300) are assumptions; replace them after the first paid calls.
 `events.py` (schema, append-only JSONL log, in-process bus) and `event_router.py` (the router as a projection: per-type
 threshold consumers, gate consumer, policy per type: always_small | always_large | static[:T] | dynamic | cascade).
 ```bash
-uv run python event_router.py coverage --set dev     # recorded answers/verdicts complete? ($0)
-uv run python event_router.py replay --set dev       # sanity check vs simulate.py, writes data/events/dev.stream.*.jsonl
-uv run python whatif.py all                          # dev-only what-ifs, policy per type, cascade, confusion, calibration
-uv run python prompt_fix.py estimate                 # prompt v2 + cross-family check: cost, no calls
-uv run python prompt_fix.py run --confirm-paid       # PAID, needs Luca's OK
-uv run python prompt_fix.py replay                   # after the paid pass, $0
+uv run python -m routing_demo.routers.per_type.event_router coverage --set dev     # recorded answers/verdicts complete? ($0)
+uv run python -m routing_demo.routers.per_type.event_router replay --set dev       # sanity check vs simulate.py, writes data/events/dev.stream.*.jsonl
+uv run python -m routing_demo.routers.per_type.whatif all                          # dev-only what-ifs, policy per type, cascade, confusion, calibration
+uv run python -m routing_demo.routers.per_type.prompt_fix estimate                 # prompt v2 + cross-family check: cost, no calls
+uv run python -m routing_demo.routers.per_type.prompt_fix run --confirm-paid       # PAID, needs Luca's OK
+uv run python -m routing_demo.routers.per_type.prompt_fix replay                   # after the paid pass, $0
 ```
 
 Policy selection and new small candidates (DISCUSSION.md §10):
 ```bash
-uv run python select_policy.py cv                       # stratified 5-fold x 5 CV + bootstrap on recorded dev, $0
-uv run python select_policy.py cv --source v2 --freeze  # after prompt_fix.py run: same procedure, writes data/policy.frozen.v2.json
-uv run python candidates.py matrix                      # model x reasoning level cost matrix, $0
-uv run python candidates.py run --role answerer --candidates gemma-3-12b:none,gpt-oss-20b:low --confirm-paid   # PAID, dev only
-uv run python candidates.py run --role judge --candidates gemma-3-4b:none,gpt-6-luna:none --confirm-paid       # PAID, dev only
-uv run python select_policy.py cv --scope per_type      # joint arm (cheap model:level + judge) chosen per type instead of globally
+uv run python -m routing_demo.routers.per_type.select_policy cv                       # stratified 5-fold x 5 CV + bootstrap on recorded dev, $0
+uv run python -m routing_demo.routers.per_type.select_policy cv --source v2 --freeze  # after prompt_fix.py run: same procedure, writes data/policy.frozen.v2.json
+uv run python -m routing_demo.harness.candidates matrix                      # model x reasoning level cost matrix, $0
+uv run python -m routing_demo.harness.candidates run --role answerer --candidates gemma-3-12b:none,gpt-oss-20b:low --confirm-paid   # PAID, dev only
+uv run python -m routing_demo.harness.candidates run --role judge --candidates gemma-3-4b:none,gpt-6-luna:none --confirm-paid       # PAID, dev only
+uv run python -m routing_demo.routers.per_type.select_policy cv --scope per_type      # joint arm (cheap model:level + judge) chosen per type instead of globally
 ```
 `candidates.py run` refuses without `--confirm-paid`, on any set other than dev, for models whose Bedrock agreement is not
 accepted (checked in config and again on the free control plane), for unknown levels, and over budget. Answers and
@@ -177,14 +177,14 @@ from that procedure, and `load_frozen()` refuses any other file.
 ## Commands
 Real-run sequence (2026-10-31; each paid step checks the $65 budget against the ledger):
 ```bash
-uv run python estimate_plan.py                                   # whole-run estimate, no calls
-uv run python judge_agreement.py                                 # Sol vs CUAD annotations (paid)
-uv run python benchmark.py --set dev                             # paid; then --set heldout
-uv run python learning_judge.py run --set dev                    # paid (cents); needs router_decisions.dynamic.dev.json
-uv run python learning_judge.py agreement --set dev              # free; writes data/agreement.dev.json (gate)
-uv run python simulate.py calibrate-static --backend replay --set dev
-uv run python simulate.py tune --backend replay --set dev
-uv run python simulate.py --backend replay --set heldout --scenario stream|shift|stress [--no-gate] [--t-max 0.95 --tag x]
+uv run python -m routing_demo.harness.estimates.estimate_plan                                   # whole-run estimate, no calls
+uv run python -m routing_demo.harness.judge_agreement                                 # Sol vs CUAD annotations (paid)
+uv run python -m routing_demo.harness.benchmark --set dev                             # paid; then --set heldout
+uv run python -m routing_demo.routers.per_type.learning_judge run --set dev                    # paid (cents); needs router_decisions.dynamic.dev.json
+uv run python -m routing_demo.routers.per_type.learning_judge agreement --set dev              # free; writes data/agreement.dev.json (gate)
+uv run python -m routing_demo.routers.per_type.simulate calibrate-static --backend replay --set dev
+uv run python -m routing_demo.routers.per_type.simulate tune --backend replay --set dev
+uv run python -m routing_demo.routers.per_type.simulate --backend replay --set heldout --scenario stream|shift|stress [--no-gate] [--t-max 0.95 --tag x]
 ```
 Decider decisions (`simulate.py decide`) need the Decider server. On 2026-10-31 it ran on Luca's Mac, in a
 separate temp dir on port 8766.
@@ -192,16 +192,16 @@ separate temp dir on port 8766.
 ```bash
 cd demo
 uv run --group dev pytest -q tests                               # unit tests, no calls
-uv run python simulate.py tune --backend mock                    # SIMULATED tradeoff table (dev)
-uv run python simulate.py --backend mock --scenario shift        # dry run (SIMULATED)
-uv run python simulate.py --estimate --set heldout               # call counts + cost incl. judge and setup
-uv run python benchmark.py --set heldout --estimate              # typical + worst case
+uv run python -m routing_demo.routers.per_type.simulate tune --backend mock                    # SIMULATED tradeoff table (dev)
+uv run python -m routing_demo.routers.per_type.simulate --backend mock --scenario shift        # dry run (SIMULATED)
+uv run python -m routing_demo.routers.per_type.simulate --estimate --set heldout               # call counts + cost incl. judge and setup
+uv run python -m routing_demo.harness.benchmark --set heldout --estimate              # typical + worst case
 ./preflight.sh                                                   # profile hero-main, account check
-uv run python simulate.py decide --set dev && uv run python simulate.py decide --set heldout   # Decider (Mac)
-uv run python benchmark.py --set dev && uv run python simulate.py tune --backend replay --allow-calls
-uv run python benchmark.py --set heldout
-uv run python simulate.py --backend replay --scenario stream --set heldout --allow-calls
-uv run python simulate.py --backend replay --scenario shift  --set heldout --allow-calls
-uv run --group plot python plot_curves.py stream.heldout.replay
-uv run --group plot python plot_curves.py shift.heldout.replay
+uv run python -m routing_demo.routers.per_type.simulate decide --set dev && uv run python -m routing_demo.routers.per_type.simulate decide --set heldout   # Decider (Mac)
+uv run python -m routing_demo.harness.benchmark --set dev && uv run python -m routing_demo.routers.per_type.simulate tune --backend replay --allow-calls
+uv run python -m routing_demo.harness.benchmark --set heldout
+uv run python -m routing_demo.routers.per_type.simulate --backend replay --scenario stream --set heldout --allow-calls
+uv run python -m routing_demo.routers.per_type.simulate --backend replay --scenario shift  --set heldout --allow-calls
+uv run --group plot python -m routing_demo.reports.plot_curves stream.heldout.replay
+uv run --group plot python -m routing_demo.reports.plot_curves shift.heldout.replay
 ```

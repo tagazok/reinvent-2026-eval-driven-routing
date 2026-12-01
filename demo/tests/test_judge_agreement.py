@@ -1,8 +1,9 @@
+"""Judge-agreement sampling and statistics (judge_agreement.py)."""
 import json
 import random
 
-import evalsets
-import judge_agreement as ja
+from routing_demo.core import evalsets
+from routing_demo.harness import judge_agreement as ja
 
 
 def test_sample_is_dev_stratified_one_per_contract():

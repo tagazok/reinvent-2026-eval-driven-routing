@@ -1,0 +1,65 @@
+{
+ "_label": "Canonical solutions run through the same no-network sandbox, before any model answer. Items whose gold fails here are excluded from the pre-registered primary metric for every arm (DATASETS-bigcodebench.md section 4); unmasked numbers are reported next to it.",
+ "set": "dev_bcb",
+ "n": 40,
+ "gold_pass": 39,
+ "by_status": {
+  "pass": 39,
+  "fail": 1
+ },
+ "env_freeze_sha256": "998f506ad9435e6dbcf62ae41f9db948aeb15fef18e75870920356969a86281d",
+ "timeout_s": 120.0,
+ "network": false,
+ "per_item": {
+  "dbcb-hard-0001": true,
+  "dbcb-hard-0002": true,
+  "dbcb-hard-0003": true,
+  "dbcb-hard-0004": true,
+  "dbcb-hard-0005": true,
+  "dbcb-hard-0006": true,
+  "dbcb-hard-0007": true,
+  "dbcb-hard-0008": true,
+  "dbcb-hard-0009": true,
+  "dbcb-hard-0010": true,
+  "dbcb-hard-0011": true,
+  "dbcb-hard-0012": true,
+  "dbcb-hard-0013": true,
+  "dbcb-hard-0014": true,
+  "dbcb-hard-0015": true,
+  "dbcb-hard-0016": true,
+  "dbcb-hard-0017": true,
+  "dbcb-hard-0018": false,
+  "dbcb-hard-0019": true,
+  "dbcb-hard-0020": true,
+  "dbcb-other-0001": true,
+  "dbcb-other-0002": true,
+  "dbcb-other-0003": true,
+  "dbcb-other-0004": true,
+  "dbcb-other-0005": true,
+  "dbcb-other-0006": true,
+  "dbcb-other-0007": true,
+  "dbcb-other-0008": true,
+  "dbcb-other-0009": true,
+  "dbcb-other-0010": true,
+  "dbcb-other-0011": true,
+  "dbcb-other-0012": true,
+  "dbcb-other-0013": true,
+  "dbcb-other-0014": true,
+  "dbcb-other-0015": true,
+  "dbcb-other-0016": true,
+  "dbcb-other-0017": true,
+  "dbcb-other-0018": true,
+  "dbcb-other-0019": true,
+  "dbcb-other-0020": true
+ },
+ "failed": {
+  "dbcb-hard-0018": {
+   "pass": false,
+   "status": "fail",
+   "detail": [
+    "TESTS_RUN 6 FAILURES 1 ERRORS 0",
+    "FAIL __test__.TestCases.test_successful_download_and_extraction AssertionError: 'Download and extraction successful' not found in 'Error: HTTPSConnectionPool(host=\\'drive.google.com\\', port=443): Max retries exceeded with url: /uc?export=download&id=1MRyf-bpPYb7hT3Oj4ZK35O-fzM2_HZ7A (Caused by NameResolutionError(\"HTTPSConnection(host=\\'drive.google.com\\', port="
+   ]
+  }
+ }
+}

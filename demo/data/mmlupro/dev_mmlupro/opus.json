@@ -1,0 +1,762 @@
+{
+ "dmmp-0001": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0044924,
+  "has_reasoning_block": true,
+  "in": 311,
+  "latency_ms": 2585.7,
+  "out": 142,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2509,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838502.152412,
+  "text": "The ring 2\u2124 = {\u2026, \u22124, \u22122, 0, 2, 4, \u2026} has characteristic 0. For any positive integer n, n\u00b72 = 2n \u2260 0, so no positive integer n gives n\u00b7a = 0 for every a in 2\u2124.\n\nFinal answer: A"
+ },
+ "dmmp-0002": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0078011999999999995,
+  "has_reasoning_block": true,
+  "in": 398,
+  "latency_ms": 3302.3,
+  "out": 275,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 3231,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838502.15379,
+  "text": "Compute each composition for an arbitrary polynomial p(x):\n\n- ST(p) = S(xp(x)) = d/dx [x\u00b7p(x)] = p(x) + x\u00b7p\u2032(x)\n- TS(p) = T(p\u2032(x)) = x\u00b7p\u2032(x)\n\nTherefore (ST \u2212 TS)(p) = p(x) for every p, so ST \u2212 TS is the identity map on V.\n\nThe other options fail:\n- ST is not the identity or 1, because of the extra term x\u00b7p\u2032(x).\n- TS \u2260 0. For example, TS(x) = x.\n- ST \u2260 TS, since their difference is the identity.\n\nFinal answer: H"
+ },
+ "dmmp-0003": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00836,
+  "has_reasoning_block": true,
+  "in": 310,
+  "latency_ms": 3679.5,
+  "out": 318,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 3606,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838502.1571612,
+  "text": "Solve 7m + 12n = 22 over the integers.\n\n- One solution is m = \u22122, n = 3, since 7(\u22122) + 12(3) = \u221214 + 36 = 22.\n- Because gcd(7, 12) = 1, every solution has the form m = \u22122 + 12k, n = 3 \u2212 7k for an integer k.\n- Then m + n = 1 + 5k.\n\nFor m + n to be negative, we need 1 + 5k < 0, so k \u2264 \u22121. The largest such value comes from k = \u22121, giving 1 \u2212 5 = \u22124. As a check, m = \u221214 and n = 10 give 7(\u221214) + 12(10) = \u221298 + 120 = 22.\n\nThe greatest negative number in B is \u22124, which is option E.\n\nFinal answer: E"
+ },
+ "dmmp-0004": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0039028,
+  "has_reasoning_block": true,
+  "in": 407,
+  "latency_ms": 1846.3,
+  "out": 96,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1773,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838502.1550558,
+  "text": "To find the number of teams, divide the total number of players by the number of players on each team: 30 \u00f7 5 = 6 teams.\n\nFinal answer: B"
+ },
+ "dmmp-0005": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004144800000000001,
+  "has_reasoning_block": true,
+  "in": 292,
+  "latency_ms": 2203.4,
+  "out": 130,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2127,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838502.1561835,
+  "text": "The pituitary gland sits in the sella turcica of the sphenoid bone, at the base of the brain. This places it within the **cranial cavity**, which is a subdivision of the dorsal cavity. Cranial is the most specific correct choice.\n\nFinal answer: J"
+ },
+ "dmmp-0006": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004901600000000001,
+  "has_reasoning_block": true,
+  "in": 399,
+  "latency_ms": 2640.8,
+  "out": 143,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2569,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838504.0017335,
+  "text": "The main difference is length. The male urethra is much longer than the female urethra (about 18\u201320 cm versus about 4 cm), so male catheters are longer, typically about 40 cm compared with about 20 cm for female catheters. Diameter (Charri\u00e8re/French size) and material are chosen by clinical need, not by sex.\n\nFinal answer: F"
+ },
+ "dmmp-0007": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0035948,
+  "has_reasoning_block": true,
+  "in": 307,
+  "latency_ms": 2187.5,
+  "out": 102,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2111,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838504.3599174,
+  "text": "Standard clinical guidance is to make **2 attempts** at cannulation. If both fail, pass the task to a more experienced or senior colleague. This limits patient discomfort and preserves veins for future access.\n\nFinal answer: F"
+ },
+ "dmmp-0008": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057596,
+  "has_reasoning_block": true,
+  "in": 334,
+  "latency_ms": 2684.2,
+  "out": 195,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 2606,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838504.7384462,
+  "text": "Light-gathering power scales with aperture area, which is proportional to the diameter squared.\n\nRatio = (50 cm \u00f7 5 mm)\u00b2 = (500 mm \u00f7 5 mm)\u00b2 = 100\u00b2 = 10,000\n\nThe telescope gathers 10,000 times more light than your eye, which is option E.\n\nFinal answer: E"
+ },
+ "dmmp-0009": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005029200000000001,
+  "has_reasoning_block": true,
+  "in": 548,
+  "latency_ms": 2182.6,
+  "out": 119,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2108,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838505.456411,
+  "text": "**A.** Most short-period comets come from the **Kuiper belt**. We know this because their orbits tend to lie close to the plane of the solar system, which matches the flattened, disk-like shape of the Kuiper belt. Long-period comets arrive from random directions, which points to the spherical Oort Cloud instead.\n\nFinal answer: A"
+ },
+ "dmmp-0010": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0059048,
+  "has_reasoning_block": true,
+  "in": 302,
+  "latency_ms": 2589.0,
+  "out": 208,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2515,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838505.837322,
+  "text": "For a refracting telescope focused at infinity, the lens separation equals the sum of the focal lengths.\n\n- Objective focal length: f_o = 100 cm \u2212 20 cm = 80 cm\n- Angular magnification: M = f_o / f_e = 80 / 20 = 4\n\nThis matches option H.\n\nFinal answer: H"
+ },
+ "dmmp-0011": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0034716000000000005,
+  "has_reasoning_block": true,
+  "in": 314,
+  "latency_ms": 1951.8,
+  "out": 95,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 1872,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838506.5477467,
+  "text": "Power is voltage times current: P = V \u00d7 I = 120 V \u00d7 2 A = 240 W.\n\nFinal answer: A"
+ },
+ "dmmp-0012": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005315200000000001,
+  "has_reasoning_block": true,
+  "in": 548,
+  "latency_ms": 2206.4,
+  "out": 132,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2133,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838506.6427858,
+  "text": "**F**. Buycotts reward companies for good behaviour by encouraging people to buy from them. Boycotts do the opposite and punish companies by refusing to buy. Digital technology, such as social media and apps, has made buycott campaigns more effective, helping the targeted companies increase their sales.\n\nFinal answer: F"
+ },
+ "dmmp-0013": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004109600000000001,
+  "has_reasoning_block": true,
+  "in": 314,
+  "latency_ms": 1910.5,
+  "out": 124,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 1840,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838507.4229515,
+  "text": "This is the textbook definition of **Business ethics management** (Crane & Matten): the direct attempt to formally or informally manage ethical issues or problems through specific policies, practices and programmes.\n\nFinal answer: D"
+ },
+ "dmmp-0014": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004470399999999999,
+  "has_reasoning_block": true,
+  "in": 326,
+  "latency_ms": 2095.4,
+  "out": 138,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2022,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838507.6394155,
+  "text": "The group of people in an organization responsible for buying decisions is called the **decision-making unit (DMU)**, also known as the buying centre. It typically includes users, influencers, deciders, buyers and gatekeepers.\n\nFinal answer: H"
+ },
+ "dmmp-0015": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0057596,
+  "has_reasoning_block": true,
+  "in": 359,
+  "latency_ms": 2680.8,
+  "out": 190,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2611,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838508.4267206,
+  "text": "**B** is correct: arthropods have an open circulatory system, with a dorsal heart pumping hemolymph into the body cavity (hemocoel).\n\nThe other options are wrong:\n- **A:** Arthropod exoskeletons are made mainly of chitin. Peptidoglycan is found in bacterial cell walls.\n- **C:** Arthropods are the most successful animal phylum, living in nearly every habitat and using diverse food sources.\n- **D:** Paired, jointed appendages are a defining feature of arthropods.\n\nFinal answer: B"
+ },
+ "dmmp-0016": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.006591200000000001,
+  "has_reasoning_block": true,
+  "in": 473,
+  "latency_ms": 3125.5,
+  "out": 205,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 3047,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838508.499775,
+  "text": "**D. By changing the shape of the protein.**\n\nReplacing a polar amino acid with a nonpolar one changes how that residue interacts with its surroundings. It may now bury itself in the protein's hydrophobic interior or disrupt hydrogen bonds. This can alter the protein's overall three-dimensional folding. Even though the mutation is far from the active site, the change in shape can travel through the structure and alter the active site's conformation. That in turn can change which substrates fit and bind, so substrate specificity can change.\n\nFinal answer: D"
+ },
+ "dmmp-0017": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0045232,
+  "has_reasoning_block": true,
+  "in": 298,
+  "latency_ms": 2679.7,
+  "out": 146,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2605,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838508.8495007,
+  "text": "**B. 8**\n\n- The \u00b9\u00b3C nucleus (I = 1/2) splits the signal into 2 lines.\n- Each of those is split by the three equivalent \u00b9H nuclei (I = 1/2) into n + 1 = 4 lines.\n- Total: 2 \u00d7 4 = 8 lines.\n\nFinal answer: B"
+ },
+ "dmmp-0018": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0058344,
+  "has_reasoning_block": true,
+  "in": 531,
+  "latency_ms": 2373.2,
+  "out": 159,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2298,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838509.333816,
+  "text": "Thermal stability of group-14 hydrides decreases down the group. As the central atom gets larger, the E\u2013H bond becomes longer and weaker. CH\u2084 is therefore the most stable and PbH\u2084 the least stable.\n\nThe order from lowest to highest stability is PbH\u2084 < SnH\u2084 < GeH\u2084 < SiH\u2084 < CH\u2084.\n\nFinal answer: J"
+ },
+ "dmmp-0019": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0034408000000000004,
+  "has_reasoning_block": true,
+  "in": 282,
+  "latency_ms": 1875.5,
+  "out": 100,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 1804,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838509.7350917,
+  "text": "An acid anhydride is a nonmetal oxide that forms an acid when it reacts with water. SO\u2082 fits this definition, since SO\u2082 + H\u2082O \u2192 H\u2082SO\u2083 (sulfurous acid).\n\nFinal answer: E"
+ },
+ "dmmp-0020": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.011646799999999999,
+  "has_reasoning_block": true,
+  "in": 352,
+  "latency_ms": 4726.0,
+  "out": 459,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 4657,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838511.108232,
+  "text": "**Answer: A. 5.78**\n\n1. Initial acid concentration: 0.0050 mol \u00f7 0.500 L = 0.010 M.\n2. Hydrogen ion concentration from the pH: [H\u207a] = 10\u207b\u00b3\u00b7\u2078\u2079 \u2248 1.29 \u00d7 10\u207b\u2074 M. For a monoprotic acid, [A\u207b] = [H\u207a].\n3. Acid dissociation constant: Ka = [H\u207a]\u00b2 / (C \u2212 [H\u207a]) \u2248 (10\u207b\u00b3\u00b7\u2078\u2079)\u00b2 / 0.010 = 10\u207b\u2077\u00b7\u2077\u2078 / 10\u207b\u00b2 = 10\u207b\u2075\u00b7\u2077\u2078.\n   - [H\u207a] is only about 1.3% of C, so subtracting it changes the result by less than 0.01.\n4. pKa = 5.78.\n\nThe molar mass is not needed for this calculation.\n\nFinal answer: A"
+ },
+ "dmmp-0021": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005874,
+  "has_reasoning_block": true,
+  "in": 375,
+  "latency_ms": 2493.2,
+  "out": 192,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2422,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838511.5297732,
+  "text": "**Answer: I (9 instructions)**\n\nSince subtraction takes its left operand from the accumulator, compute (D + E) * F first and store it in a temporary. Then compute (A + B) * C and subtract the temporary.\n\n1. LOAD D\n2. ADD E\n3. MUL F\n4. STORE T\n5. LOAD A\n6. ADD B\n7. MUL C\n8. SUB T\n9. STORE G\n\nFinal answer: I"
+ },
+ "dmmp-0022": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005214,
+  "has_reasoning_block": true,
+  "in": 330,
+  "latency_ms": 2751.0,
+  "out": 171,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 2679,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838511.6108465,
+  "text": "**F. Eventually die away.**\n\nIn a stationary autoregressive process, all roots of the characteristic equation lie outside the unit circle. For example, in an AR(1) with |\u03c6| < 1, the effect of a shock k periods later is \u03c6\u1d4f, which decays toward zero as k grows. So a shock's impact gradually fades rather than persisting or growing. Shocks persisting indefinitely is the unit-root, non-stationary case.\n\nFinal answer: F"
+ },
+ "dmmp-0023": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0055924,
+  "has_reasoning_block": true,
+  "in": 331,
+  "latency_ms": 2894.6,
+  "out": 188,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 2814,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838511.625515,
+  "text": "For a stationary AR(1) process y\u209c = \u03bc + \u03c6y\u209c\u208b\u2081 + u\u209c with E[u\u209c] = 0, the unconditional mean is:\n\nE[y] = \u03bc / (1 \u2212 \u03c6) = 0.2 / (1 \u2212 0.4) = 0.2 / 0.6 \u2248 0.33\n\nThis matches option H.\n\nFinal answer: H"
+ },
+ "dmmp-0024": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.003146,
+  "has_reasoning_block": true,
+  "in": 260,
+  "latency_ms": 1528.7,
+  "out": 91,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 1453,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838511.7075205,
+  "text": "A concentration ratio measures the combined market share of the largest firms in an industry. In a monopoly, one firm holds the entire market, so the ratio is 100 (percent).\n\nFinal answer: F"
+ },
+ "dmmp-0025": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.010934,
+  "has_reasoning_block": true,
+  "in": 345,
+  "latency_ms": 4081.7,
+  "out": 428,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 4008,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838513.2369392,
+  "text": "Use Coulomb's law for magnetic poles:\n\nF = m\u2081m\u2082 / (4\u03c0\u03bc\u2080r\u00b2)\n\nThe values are:\n- m\u2081 = 4\u03c0 \u00d7 10\u207b\u2074 Wb\n- m\u2082 = 4\u03c0 \u00d7 1.5 \u00d7 10\u207b\u2074 Wb\n- r = 10 cm = 0.1 m\n- \u03bc\u2080 = 4\u03c0 \u00d7 10\u207b\u2077 H/m\n\nNumerator: m\u2081m\u2082 = 16\u03c0\u00b2 \u00d7 1.5 \u00d7 10\u207b\u2078 = 24\u03c0\u00b2 \u00d7 10\u207b\u2078\n\nDenominator: 4\u03c0 \u00d7 (4\u03c0 \u00d7 10\u207b\u2077) \u00d7 (0.1)\u00b2 = 16\u03c0\u00b2 \u00d7 10\u207b\u2079\n\nF = (24\u03c0\u00b2 \u00d7 10\u207b\u2078) / (16\u03c0\u00b2 \u00d7 10\u207b\u2079) = 1.5 \u00d7 10 = 15 N, which is option C.\n\nFinal answer: C"
+ },
+ "dmmp-0026": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0066352,
+  "has_reasoning_block": true,
+  "in": 318,
+  "latency_ms": 3316.3,
+  "out": 238,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 3241,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838514.0232725,
+  "text": "**C. S=1, R=1** is not allowed. In a NOR-based SR latch, setting both inputs high forces both outputs Q and Q\u0304 to 0, which breaks the rule that they are complements. When both inputs then return to 0, the next state is unpredictable (a race condition).\n\nThe other valid binary combinations are allowed. S=0, R=0 holds the current state, S=1, R=0 sets the latch, and S=0, R=1 resets it. Options using 2 or -1 are not valid binary logic levels at all.\n\nFinal answer: C"
+ },
+ "dmmp-0027": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.005561600000000001,
+  "has_reasoning_block": true,
+  "in": 324,
+  "latency_ms": 2558.1,
+  "out": 188,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 2482,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838514.3626146,
+  "text": "In a lap winding, the number of parallel paths equals the number of poles, so A = P = 2.\n\n- Conductors per path = 100 / 2 = 50\n- Resistance per path = 50 \u00d7 2 \u03a9 = 100 \u03a9\n- Total resistance (2 equal paths in parallel) = 100 / 2 = 50 \u03a9\n\nThis matches option A (50\u03a9).\n\nFinal answer: A"
+ },
+ "dmmp-0028": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0066132,
+  "has_reasoning_block": true,
+  "in": 333,
+  "latency_ms": 3164.7,
+  "out": 234,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 3089,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838514.5208528,
+  "text": "The sentence has the structure \"(Turtles live long lives and are happy creatures) unless (they are injured).\"\n\n- \"Unless\" is standardly symbolized as \"\u2228\", so \"P unless Q\" becomes P \u2228 Q.\n- The comma before \"unless\" shows it applies to the whole conjunction (L \u2022 H), not just to H.\n\nThat gives (L \u2022 H) \u2228 I.\n\n- **A** uses a biconditional, which is too strong for \"unless.\"\n- **C** wrongly limits \"unless\" to \"happy creatures\" only.\n- **D** introduces an undefined letter, R, and changes the meaning.\n\nFinal answer: B"
+ },
+ "dmmp-0029": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0041976,
+  "has_reasoning_block": true,
+  "in": 309,
+  "latency_ms": 2261.4,
+  "out": 129,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 2192,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838515.8345437,
+  "text": "**D. Circumcision.** In Judaism, circumcision (*brit milah*) is the sign of the covenant between God and Abraham's descendants, as commanded in Genesis 17:10\u201311. The rainbow (C) is the sign of God's covenant with Noah, not the Abrahamic covenant.\n\nFinal answer: D"
+ },
+ "dmmp-0030": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00638,
+  "has_reasoning_block": true,
+  "in": 310,
+  "latency_ms": 3006.5,
+  "out": 228,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2930,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838516.9210534,
+  "text": "**B. Dove symbol** is the example of nonmaterial culture. Nonmaterial culture is made up of ideas, beliefs, values and symbols. The dove as a symbol (for example, of peace) is an abstract shared meaning, not a physical thing.\n\nThe other options are not nonmaterial culture:\n- The lotion, deodorant, soap, candy bar, conditioner, chocolate and shampoo are physical products, so they are material culture.\n- A dove feather and a dove (bird) are physical natural objects.\n\nFinal answer: B"
+ },
+ "dmmp-0031": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0061248000000000006,
+  "has_reasoning_block": true,
+  "in": 372,
+  "latency_ms": 3030.6,
+  "out": 204,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 2950,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838517.3192132,
+  "text": "**B. Miranda v. Arizona (1966).** The Supreme Court held that police must inform suspects in custody of their right to remain silent, their right to an attorney, and that anything they say can be used against them. These are the \"Miranda warnings,\" which protect the Fifth Amendment privilege against self-incrimination.\n\nGideon v. Wainwright (H) is a common distractor. It guaranteed state-appointed counsel for indigent defendants in felony cases. It did not require police to warn suspects of their rights.\n\nFinal answer: B"
+ },
+ "dmmp-0032": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0038104000000000002,
+  "has_reasoning_block": true,
+  "in": 296,
+  "latency_ms": 1931.9,
+  "out": 114,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 1856,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838517.3401222,
+  "text": "Cheap Trick's 1979 live album is **\"Cheap Trick at Budokan.\"** It was recorded at the Nippon Budokan arena in Tokyo, Japan.\n\nFinal answer: J"
+ },
+ "dmmp-0033": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0063096,
+  "has_reasoning_block": true,
+  "in": 899,
+  "latency_ms": 2087.2,
+  "out": 107,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 2008,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838517.686186,
+  "text": "Baron Montesquieu, in *The Spirit of the Laws* (1748), argued for separating government into legislative, executive and judicial branches. Each branch checks the others, which prevents abuses of power.\n\nFinal answer: C"
+ },
+ "dmmp-0034": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.004347200000000001,
+  "has_reasoning_block": true,
+  "in": 468,
+  "latency_ms": 2038.9,
+  "out": 104,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 1967,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838518.0962617,
+  "text": "In Caplan's consultee-centered case consultation, the consultant focuses on the consultee rather than the client. The goal is to find and remove the sources of the consultee's difficulty in handling the case, such as a lack of knowledge, skill, confidence or objectivity.\n\nFinal answer: H"
+ },
+ "dmmp-0035": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0048312,
+  "has_reasoning_block": true,
+  "in": 343,
+  "latency_ms": 2404.9,
+  "out": 151,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 2328,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838519.2724943,
+  "text": "Believing that your own attitudes and behavior largely determine what happens to you is the definition of an **internal locus of control**. The opposite belief, that outcomes depend on luck, fate, or other people, is an external locus of control (F).\n\nFinal answer: J"
+ },
+ "dmmp-0036": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00418,
+  "has_reasoning_block": true,
+  "in": 345,
+  "latency_ms": 2333.1,
+  "out": 121,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 2255,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838519.7737231,
+  "text": "**E. individualism.** The United States has the highest individualism score in Hofstede's research. It scores above average on masculinity but not at the top. It scores relatively low on power distance, uncertainty avoidance and long-term orientation.\n\nFinal answer: E"
+ },
+ "dmmp-0037": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.00451,
+  "has_reasoning_block": true,
+  "in": 520,
+  "latency_ms": 2023.5,
+  "out": 101,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 1927,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838519.9278865,
+  "text": "Under Article 31 of the ICJ Statute, if a party to a contentious case has no judge of its nationality on the bench, it may choose a person to sit as judge solely for that case. That person is called a judge ad hoc.\n\nFinal answer: I"
+ },
+ "dmmp-0038": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0064944,
+  "has_reasoning_block": true,
+  "in": 326,
+  "latency_ms": 2978.5,
+  "out": 230,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 2908,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838520.135435,
+  "text": "The law's recognized functions include limiting government power, keeping the peace, maintaining order, providing a basis for compromise, and promoting individual freedom and social justice. Promoting the principles of a particular economic system, such as free enterprise, is not one of them.\n\nFinal answer: I"
+ },
+ "dmmp-0039": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0052623999999999995,
+  "has_reasoning_block": true,
+  "in": 306,
+  "latency_ms": 2728.3,
+  "out": 178,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 2655,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838520.3500972,
+  "text": "Weber tied the rise of formally rational law to capitalism. Capitalist enterprise needed law that was predictable and calculable, with general rules applied consistently. That let market actors plan and enforce contracts reliably.\n\nFinal answer: G"
+ },
+ "dmmp-0040": {
+  "cell": "opus-5.5:medium",
+  "cost_usd": 0.0127248,
+  "has_reasoning_block": true,
+  "in": 612,
+  "latency_ms": 5439.6,
+  "out": 456,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 5368,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838521.6781063,
+  "text": "**The commerce clause (F)** gives the man his strongest challenge.\n\n- **Commerce clause:** The statute bans all nuclear waste disposal in the state, which shuts out out-of-state waste as well. That burdens interstate commerce. Under the dormant commerce clause, a state generally cannot block the interstate flow of waste or discriminate against out-of-state commerce, as the Supreme Court held in *Philadelphia v. New Jersey*. His contracts with out-of-state firms show this interstate effect directly.\n- **Why not the contract clause:** It is not among the choices, and it would fail anyway. He signed the contracts after the law passed, so the law did not impair existing contracts.\n- **Due process and equal protection:** These would get only rational basis review, which the state would likely pass.\n- **Privileges and immunities (Art. IV):** This clause protects individual citizens of other states against discrimination. It does not fit a challenge by an in-state business operator.\n- **Tenth Amendment:** This supports state power rather than limiting it.\n- **The remaining options** (Second, First, Sixth and Eighth Amendments) are irrelevant to these facts.\n\nFinal answer: F"
+ }
+}

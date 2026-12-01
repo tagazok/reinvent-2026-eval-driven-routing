@@ -1,0 +1,10 @@
+{
+ "_label": "Official DROP evaluator, vendored VERBATIM (no edits). Licence: Apache (setup.py of the same commit declares license='Apache'; the repo ships no LICENSE file). __init__.py is empty and ours.",
+ "repo": "https://github.com/allenai/allennlp-reading-comprehension",
+ "path": "allennlp_rc/eval/drop_eval.py",
+ "commit": "14fc0a424441de1b1c9cba8745f678df447b407f",
+ "files_sha256": {
+  "drop_eval.py": "589abfbb8a85760cdb3d30381068acb4545c82076311c2da5a112e283193e0a2"
+ },
+ "requires": "uv dependency group 'drop': numpy, scipy (linear_sum_assignment)"
+}

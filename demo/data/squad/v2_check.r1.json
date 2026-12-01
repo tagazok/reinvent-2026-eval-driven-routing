@@ -1,0 +1,47 @@
+{
+ "by_category_outcomes": {
+  "altered_premise": {
+   "BOTH_PASS": 1
+  },
+  "direct_fact_lookup": {
+   "BOTH_FAIL": 14,
+   "BOTH_PASS": 100,
+   "CHEAP_FAIL_STRONG_PASS": 26,
+   "CHEAP_PASS_STRONG_FAIL": 3
+  },
+  "inference_explain": {
+   "BOTH_PASS": 1,
+   "CHEAP_FAIL_STRONG_PASS": 2
+  },
+  "vague_or_garbled": {
+   "CHEAP_FAIL_STRONG_PASS": 2,
+   "CHEAP_PASS_STRONG_FAIL": 1
+  }
+ },
+ "cheap_fail_strong_pass": 30,
+ "cheap_fail_strong_pass_to_opus": 28,
+ "checks_failed": [
+  "(a) one category holds 95% of dev items"
+ ],
+ "dataset": "squad",
+ "dev_luna": 0.7066666666666667,
+ "dev_opus": 0.88,
+ "dev_opus_minus_luna_pp": 17.333333333333336,
+ "dev_routed_fit": 0.8733333333333333,
+ "dev_share_to_opus": 0.9733333333333334,
+ "label_counts": {
+  "altered_premise": 1,
+  "direct_fact_lookup": 143,
+  "inference_explain": 3,
+  "vague_or_garbled": 3
+ },
+ "n_dev_scored": 150,
+ "passes_checks": false,
+ "policy": {
+  "altered_premise": "Opus 1 vs Luna 1 of 1; margin 1 -> cheap",
+  "direct_fact_lookup": "Opus 126 vs Luna 103 of 143; margin 7 -> strong",
+  "inference_explain": "Opus 3 vs Luna 1 of 3; margin 1 -> strong",
+  "vague_or_garbled": "Opus 2 vs Luna 1 of 3; margin 1 -> cheap"
+ },
+ "round": 1
+}

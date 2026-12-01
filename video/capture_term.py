@@ -1,6 +1,6 @@
 """Run a real command in a pseudo-terminal and save its timed output.
 
-    .venv/bin/python capture_term.py NAME "uv run python demo.py act1"  [--cwd DIR] [--cols 100] [--rows 32]
+    .venv/bin/python capture_term.py NAME "uv run python -m routing_demo.stage.demo act1"  [--cwd DIR] [--cols 100] [--rows 32]
 
 Writes casts/NAME.cast.json (tracked in git, so Part 7 rebuilds from a fresh clone): {cols, rows, cmd, events: [[seconds, "text chunk"], ...]}.
 Only the program's OUTPUT is captured; the on-screen typing of the command is added later by the renderer.

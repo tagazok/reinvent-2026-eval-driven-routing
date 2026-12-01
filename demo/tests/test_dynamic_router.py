@@ -4,9 +4,9 @@ import random
 
 import pytest
 
-import evalsets
-import simulate
-from dynamic_router import DynamicRouter, Params
+from routing_demo.core import evalsets
+from routing_demo.routers.per_type import dynamic_router, simulate
+from routing_demo.routers.per_type.dynamic_router import DynamicRouter, Params
 
 CHEAP = {"faq": "small", "extraction": "medium", "reasoning": "medium", "out_of_scope": "small"}
 
@@ -24,7 +24,7 @@ def test_config_defaults_load():
     assert set(p.types) == set(CHEAP) and p.strong_tier == "large"
     # Luca 2026-10-31: Nova Micro is the cheap tier for every type, Opus 5.5 the strong tier
     assert set(p.cheap_tier.values()) == {"small"}
-    from models import CONFIG
+    from routing_demo.core.models import CONFIG
     assert CONFIG["models"]["small"]["id"] == "us.amazon.nova-micro-v1:0"
     assert CONFIG["models"]["large"]["id"] == "us.anthropic.claude-opus-5-5"
     assert CONFIG["eval_tiers"] == ["small", "large"] and CONFIG["aws_profile"] == "hero-main"
@@ -125,7 +125,7 @@ def test_controller_rejects_items_and_dicts():
 
 
 def test_controller_module_does_not_touch_datasets():
-    src = open(simulate.__file__.replace("simulate.py", "dynamic_router.py")).read()
+    src = open(dynamic_router.__file__).read()
     for bad in ("evalsets", "expected", "jsonl", "\"slice\"", "['slice']", "source"):
         assert bad not in src.split('"""', 2)[2], bad
 
@@ -170,7 +170,7 @@ def test_poisoned_labels_do_not_change_routing():
 
 def test_learning_judge_gets_no_reference(monkeypatch, tmp_path):
     calls = []
-    import learning_judge
+    from routing_demo.routers.per_type import learning_judge
     monkeypatch.setattr(learning_judge, "judge", lambda req, ans, t: calls.append((req, ans, t)) or
                         {"pass": True, "raw": '{"correct": true}', "in": 10, "out": 5, "cost_usd": 3e-6})
     b = simulate.ReplayBackend.__new__(simulate.ReplayBackend)
@@ -180,13 +180,13 @@ def test_learning_judge_gets_no_reference(monkeypatch, tmp_path):
     assert b.jf["x:small"]["type"] == "extraction"
     text = learning_judge.prompt_for("req", "ans", "extraction")
     assert "Reference" not in text and "req" in text and "ans" in text
-    import models
+    from routing_demo.core import models
     assert models.LABEL_FREE_RUBRIC.keys() == set(simulate.TYPES)
     assert all("Reference" not in models.RUBRICS[v] for v in models.LABEL_FREE_RUBRIC.values())
 
 
 def test_learning_judge_config_is_another_family():
-    from models import CONFIG
+    from routing_demo.core.models import CONFIG
     lj = CONFIG["learning_judge"]
     assert lj["family"] not in ("Qwen", "Amazon", "Anthropic", "OpenAI")
     assert lj["id"] not in {CONFIG["judge"]["id"], *(m["id"] for m in CONFIG["models"].values())}
@@ -194,14 +194,14 @@ def test_learning_judge_config_is_another_family():
 
 
 def test_learning_judge_parse():
-    import learning_judge as lj
+    from routing_demo.routers.per_type import learning_judge as lj
     assert lj.parse('{"correct": true}') is True
     assert lj.parse('blah {"correct": false} trailing') is False
     assert lj.parse("no json here") is None
 
 
 def test_gold_pass_gsm8k_and_cuad():
-    import learning_judge as lj
+    from routing_demo.routers.per_type import learning_judge as lj
     g = {"source": "gsm8k", "expected": "1900"}
     assert lj.gold_pass(g, "so the answer is 1,900") is True
     assert lj.gold_pass(g, "1900 then 12") is False
@@ -244,7 +244,7 @@ def test_static_types_gate_bypasses_learning():
 
 
 def test_budget_ledger_refuses(monkeypatch, tmp_path):
-    import models
+    from routing_demo.core import models
     monkeypatch.setenv("DEMO_SPEND_LEDGER", str(tmp_path / "ledger.jsonl"))
     monkeypatch.setenv("DEMO_BUDGET_USD", "1.0")
     models.record_spend("m", 0.7, "test", 1, 1)
@@ -333,7 +333,7 @@ def test_always_small_uses_cheap_tier_map():
 
 def test_placeholder_prices_block_paid_and_cost_runs(monkeypatch):
     import copy as _c
-    import models
+    from routing_demo.core import models
     cfg = _c.deepcopy(models.CONFIG)
     cfg["judge"]["in"] = None
     monkeypatch.setattr(models, "CONFIG", cfg)
@@ -350,7 +350,7 @@ def test_placeholder_prices_block_paid_and_cost_runs(monkeypatch):
 
 
 def test_judge_price_matches_documented_source():
-    from models import CONFIG
+    from routing_demo.core.models import CONFIG
     j = CONFIG["judge"]
     assert j["id"].startswith("global.") and (j["in"], j["out"]) == (4.0, 20.0)   # Global CRIS row of the model card
     assert (CONFIG["models"]["large"]["in"], CONFIG["models"]["large"]["out"]) == (4.4, 22.0)  # us. = geo rate

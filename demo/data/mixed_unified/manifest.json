@@ -1,0 +1,172 @@
+{
+  "schema": [
+    "id",
+    "source_dataset",
+    "task_type",
+    "split",
+    "prompt",
+    "reference",
+    "scoring_method",
+    "metadata"
+  ],
+  "counts": {
+    "dev": 759,
+    "heldout": 4347,
+    "dropped": 4,
+    "by_source": {
+      "mixed_v1": {
+        "dev": 360,
+        "heldout": 1350
+      },
+      "arc": {
+        "dev": 40,
+        "heldout": 300
+      },
+      "squad": {
+        "dev": 40,
+        "heldout": 300
+      },
+      "ifeval": {
+        "dev": 40,
+        "heldout": 300
+      },
+      "bigcodebench": {
+        "dev": 39,
+        "heldout": 297
+      },
+      "mmlu_pro": {
+        "dev": 40,
+        "heldout": 300
+      },
+      "bbh": {
+        "dev": 40,
+        "heldout": 300
+      },
+      "drop": {
+        "dev": 40,
+        "heldout": 300
+      },
+      "clinc150": {
+        "dev": 40,
+        "heldout": 300
+      },
+      "banking77": {
+        "dev": 40,
+        "heldout": 300
+      },
+      "hotpotqa": {
+        "dev": 40,
+        "heldout": 300
+      }
+    }
+  },
+  "task_types": [
+    "arc",
+    "banking77",
+    "bbh",
+    "bigcodebench",
+    "clinc",
+    "drop",
+    "extraction",
+    "faq",
+    "hotpotqa",
+    "ifeval",
+    "mmlu_pro",
+    "out_of_scope",
+    "reasoning",
+    "squad"
+  ],
+  "scoring_methods": [
+    "bbh_exact_match",
+    "bcb_unit_tests_pass@1",
+    "drop_f1>=0.8",
+    "exact_match_letter",
+    "exact_match_letter_aj",
+    "extraction_cuad",
+    "faq_banking",
+    "hotpot_f1>=0.8",
+    "ifeval_prompt_strict",
+    "intent_exact_match",
+    "out_of_scope",
+    "reasoning_numeric",
+    "squad_v2_f1>=0.8"
+  ],
+  "shared_heldout_source_ids": {
+    "banking77": 43,
+    "clinc150": 13
+  },
+  "dropped": [
+    {
+      "id": "dbcb-hard-0018",
+      "source_dataset": "bigcodebench",
+      "split": "dev",
+      "source_id": "BigCodeBench/1012",
+      "reason": "Gold tests download from Google Drive. The committed sandbox gold check fails with no network, so the item is not usable offline."
+    },
+    {
+      "id": "hobcb-hard-0010",
+      "source_dataset": "bigcodebench",
+      "split": "heldout",
+      "source_id": "BigCodeBench/101",
+      "reason": "Gold tests fetch a URL. The committed sandbox gold check fails with no network, so the item is not usable offline."
+    },
+    {
+      "id": "hobcb-hard-0052",
+      "source_dataset": "bigcodebench",
+      "split": "heldout",
+      "source_id": "BigCodeBench/590",
+      "reason": "Gold tests fetch a URL. The committed sandbox gold check fails with no network, so the item is not usable offline."
+    },
+    {
+      "id": "hobcb-hard-0094",
+      "source_dataset": "bigcodebench",
+      "split": "heldout",
+      "source_id": "BigCodeBench/1040",
+      "reason": "Gold tests open a network connection (connection reset). The committed sandbox gold check fails with no network, so the item is not usable offline."
+    }
+  ],
+  "not_merged": [
+    {
+      "path": "demo/data/dev150_*.jsonl",
+      "reason": "Later dev draws. Each file is a superset of the canonical dev_*.jsonl (same ids plus extra train or validation rows) and shares no id with held-out. Merging them would duplicate the original dev membership. HotpotQA has no dev150 file."
+    },
+    {
+      "path": "demo/data/heldout_v2.jsonl",
+      "reason": "A second disjoint draw of the same four mixed sources. The original mixed set is dev_calib_v1.jsonl and heldout_v1.jsonl."
+    },
+    {
+      "path": "demo/data/dev_v2.jsonl",
+      "reason": "Datasets v2 (MATH, MBPP, QuALITY, MT-Bench-101, BillSum, JRC-Acquis) were not in the requested source list. The matching held-out file is sealed and is not committed."
+    },
+    {
+      "path": "demo/data/demo_live_50.jsonl",
+      "reason": "Hand-written stage prompts, not one of the public benchmark sources."
+    }
+  ],
+  "inputs_sha256": {
+    "dev_calib_v1.jsonl": "a51e38be22a6e07307505ab8e0a92e8c7455a165b4d9fa4d012f47878f8efb28",
+    "heldout_v1.jsonl": "f23aa861de5604596b01ea104f61ac03fe9d4d2f2929e107d21d1cab4c268454",
+    "dev_arc.jsonl": "8a63bf527478aefc51b7958db7ef6b66c54200c4da69deb01820e7d630d063ba",
+    "heldout_arc.jsonl": "b0417e10478c0a4b94ee52cd3eaf26227afe95baecd463ddff6ee7816002dda3",
+    "dev_squad.jsonl": "5fedb87dd87f1782b9f90df4adf330b6610487cbf32cc5f183bde43a405763a6",
+    "heldout_squad.jsonl": "40fb3236603c9b5074883dba589cc8430990df5ec90d0a99bbbac590c0455062",
+    "dev_ifeval.jsonl": "7eac42ab28482f2aa161d8e483a86868d0ef294ef977cbee5ac6b8900359eb00",
+    "heldout_ifeval.jsonl": "94af4bc7329b16149ce0073d7e8ad585abb18af226aeae986fd22a10af1f5c83",
+    "dev_bcb.jsonl": "2e5610046ff85a198b13fc1e1456c467b223f2334a9b091dccee3d0f9c8ca853",
+    "heldout_bcb.jsonl": "cf2a310145c51e509e00f31d58ce8d5bd6f3fc63f00006c1a3995a84f32185b0",
+    "dev_mmlupro.jsonl": "8e6861e59caf28334e01f0ddd1e30499054d117d37461d28f9d51e52588626c9",
+    "heldout_mmlupro.jsonl": "db9c0c7e5243f4ba379b4513deefa98b554daf685c3473fb181249ad9184872b",
+    "dev_bbh.jsonl": "6933b6306a942a0424d83a368e0811f446bb78f6e2740bc91bf480298cfb0bcd",
+    "heldout_bbh.jsonl": "6a531c377ffe8cde08714248448744b6380bf275c464715cdd8c9be999bf9c54",
+    "dev_drop.jsonl": "c9a26178799aff934aadc6a87ff0a649a05e09b28a80d4ce83bf1ccaf0071dff",
+    "heldout_drop.jsonl": "5255d33924c2f7cf44016303f86beb5307a3ee8524887578c443f4e9bcf1e35b",
+    "dev_clinc.jsonl": "bb6acf042f9859438dd3dbffc309c5e27539677fd749b6271d4d898d0e1c9506",
+    "heldout_clinc.jsonl": "e4ab1ab55fc23e00aa8245d6c02918d35dc5653f9a8004e47b8d21a6e32548bf",
+    "dev_banking77.jsonl": "efa0e6cb37325d513603a8030982172fd0da587737ff253c7daaa07529738150",
+    "heldout_banking77.jsonl": "f68779841f466f8c86d6488157a829907d99d3e9469be9d68d21fc327326de11",
+    "dev_hotpotqa.jsonl": "6f4f67e716c0b7a59f7039c29ade3c8f21b55dc466bcb58f875912b5f11d32a8",
+    "heldout_hotpotqa.jsonl": "2fec32f9e04d005004334fc80439b4c8e62073d82b270e3cca40ba69639fe277",
+    "bcb/gold_check.dev_bcb.json": "247be18d6aa77b1117587e2325f2a2fc63001e03729f201d963d520ea48c8bef",
+    "bcb/gold_check.heldout_bcb.json": "1da73237f26dd57be8bc60dfe6bf557944f7f39603d2e88d73cf20e3a07f5bdb"
+  }
+}

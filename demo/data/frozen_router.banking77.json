@@ -1,0 +1,214 @@
+{
+ "_label": "FROZEN Banking77 router (derived criteria, dev tier map) before any routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T16:24:42+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 4000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 4000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "banking77_v1:derived_criteria+dev_tier_map:luna6none/opus55medium",
+  "decider": {
+   "criteria": {
+    "account_action_request": "User asks to perform or start a specific action, such as activating, ordering, linking, changing or closing something, or obtaining a card; mostly direct mapping to one intent.",
+    "charge_or_fraud_dispute": "User questions an unexpected, duplicate, unrecognised or wrongly sized charge, fee or payment, or reports suspicious activity; requires distinguishing between many near-identical intents.",
+    "general_info_query": "Short, generic question about product features, policies, fees, supported options or how-to steps; the intent is usually clear from keywords and needs little reasoning.",
+    "transaction_status_issue": "User reports a pending, delayed, missing, declined or failed transfer, top-up, withdrawal or refund and wants status or cause; must pick the right sub-type among similar intents."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "confidence_threshold": null,
+   "criteria_file": "demo/data/criteria.banking77.json",
+   "criteria_file_sha256": "7285cff0d0997b37969bda3d08a27aace5296cfee37e38de030c0200745c65d7",
+   "criteria_sha256": "ebfb78082e7b8b46d30b34d2d43ac47b4b838924fba12238418c2aca5d866079",
+   "dataset": "banking77",
+   "dev_decisions_sha256": "10d356baabcad4886009a1d3575a11ed26542e1190e87ee72077be4ef7fb1779",
+   "dev_records_sha256": {
+    "luna": "09bce11fce30c4f48f07e4d5cfa857a46f0b3fa1e40a35c2aeffdead3fd05ae2",
+    "opus": "1263d43d5571a782855f0476995d5dbe7fa90645f94a6d4221de6f69ece6c000"
+   },
+   "heldout_used": false,
+   "plan_d_frozen_file": "demo/data/generic/heldout_v2.headline.frozen.json",
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "tier_rule": "- each category -> always_small (GPT-6 Luna none), unless Opus passed MORE THAN ONE more dev item of that\n    category than always-Luna did (opus_pass - luna_pass > 1) -> always_large (Opus 5.5 medium)\n  - no confidence fallback (no plan D 0.9 cutoff)\n  - a Decider label outside the policy -> strong (plan D type_not_in_policy)"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "account_action_request": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dbank-0002",
+      "dbank-0003",
+      "dbank-0024",
+      "dbank-0025",
+      "dbank-0031",
+      "dbank-0037"
+     ],
+     "dev_luna_pass": 4,
+     "dev_n": 6,
+     "dev_opus_pass": 5
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (5 vs 4 of 6) -> cheap",
+    "rule": "Decider pred == account_action_request: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "charge_or_fraud_dispute": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dbank-0005",
+      "dbank-0006",
+      "dbank-0009",
+      "dbank-0014",
+      "dbank-0015",
+      "dbank-0034"
+     ],
+     "dev_luna_pass": 5,
+     "dev_n": 6,
+     "dev_opus_pass": 5
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (5 vs 5 of 6) -> cheap",
+    "rule": "Decider pred == charge_or_fraud_dispute: cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "general_info_query": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dbank-0004",
+      "dbank-0010",
+      "dbank-0016",
+      "dbank-0017",
+      "dbank-0026",
+      "dbank-0027",
+      "dbank-0032",
+      "dbank-0033",
+      "dbank-0036",
+      "dbank-0038",
+      "dbank-0039",
+      "dbank-0040"
+     ],
+     "dev_luna_pass": 7,
+     "dev_n": 12,
+     "dev_opus_pass": 10
+    },
+    "policy": "always_large",
+    "reason": "Opus beat Luna on dev by 3 > 1 (10 vs 7 of 12) -> strong",
+    "rule": "Decider pred == general_info_query: strong",
+    "strong": "opus-5.5:medium"
+   },
+   "transaction_status_issue": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_ids": [
+      "dbank-0001",
+      "dbank-0007",
+      "dbank-0008",
+      "dbank-0011",
+      "dbank-0012",
+      "dbank-0013",
+      "dbank-0018",
+      "dbank-0019",
+      "dbank-0020",
+      "dbank-0021",
+      "dbank-0022",
+      "dbank-0023",
+      "dbank-0028",
+      "dbank-0029",
+      "dbank-0030",
+      "dbank-0035"
+     ],
+     "dev_luna_pass": 14,
+     "dev_n": 16,
+     "dev_opus_pass": 15
+    },
+    "policy": "always_small",
+    "reason": "Opus did not beat Luna on dev by more than 1 (15 vs 14 of 16) -> cheap",
+    "rule": "Decider pred == transaction_status_issue: cheap",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "ab3654ed5754eedfd2e52559b2e668c7e71edfb431086a02b87a4d0ca904db60"
+}

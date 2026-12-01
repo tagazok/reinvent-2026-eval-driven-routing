@@ -1,0 +1,398 @@
+{
+ "_label": "heldout_ifeval: arms ['luna', 'opus', 'sonnet', 'routed'], metric ifeval_prompt_strict, no judge",
+ "n": 300,
+ "n_items_total": 300,
+ "scorable_mask": false,
+ "router_config_sha256": "02c1931be25457cd1a42885a9b7e43bffc923910f10ee331ddae7ae0031c9c65",
+ "arms": {
+  "luna": {
+   "pass_rate": 0.85,
+   "pass": 255,
+   "wilson95": [
+    0.8051814866362912,
+    0.8859681123652938
+   ],
+   "answers_usd": 0.0352283,
+   "p50_ms": 1344.65,
+   "p95_ms": 5795.640000000001,
+   "truncated": 2,
+   "cells": {
+    "gpt-6-luna:none": 300
+   },
+   "prompt_loose": 0.8766666666666667,
+   "instruction_strict": 0.8951965065502183,
+   "instruction_loose": 0.9126637554585153
+  },
+  "opus": {
+   "pass_rate": 0.94,
+   "pass": 282,
+   "wilson95": [
+    0.90715983751747,
+    0.9617139440845225
+   ],
+   "answers_usd": 6.8069936,
+   "p50_ms": 9102.55,
+   "p95_ms": 26504.390000000003,
+   "truncated": 1,
+   "cells": {
+    "opus-5.5:medium": 300
+   },
+   "prompt_loose": 0.96,
+   "instruction_strict": 0.9585152838427947,
+   "instruction_loose": 0.9716157205240175
+  },
+  "sonnet": {
+   "pass_rate": 0.8766666666666667,
+   "pass": 263,
+   "wilson95": [
+    0.8346254157811881,
+    0.9091832002871845
+   ],
+   "answers_usd": 2.166028,
+   "p50_ms": 5141.1,
+   "p95_ms": 14491.880000000003,
+   "truncated": 0,
+   "cells": {
+    "sonnet-5.5:medium": 300
+   },
+   "prompt_loose": 0.93,
+   "instruction_strict": 0.9170305676855895,
+   "instruction_loose": 0.9541484716157205
+  },
+  "routed": {
+   "pass_rate": 0.88,
+   "pass": 264,
+   "wilson95": [
+    0.8383413318338598,
+    0.9120496613678611
+   ],
+   "answers_usd": 1.9146253,
+   "p50_ms": 2740.5,
+   "p95_ms": 15171.110000000004,
+   "truncated": 3,
+   "cells": {
+    "gpt-6-luna:none": 201,
+    "opus-5.5:medium": 99
+   },
+   "prompt_loose": 0.9066666666666666,
+   "instruction_strict": 0.9126637554585153,
+   "instruction_loose": 0.9301310043668122
+  }
+ },
+ "paired": {
+  "routed_vs_luna": {
+   "dquality_pct": 3.529411764705886,
+   "dquality_pp": 3.0000000000000027,
+   "dcost_pct": 5334.906878844566,
+   "dp50_pct": 103.80768229650837,
+   "dp95_pct": 161.76763912182264,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -1.3333333333333308,
+     "hi95": 7.000000000000006
+    },
+    "dcost_pct": {
+     "lo95": 4062.856574398767,
+     "hi95": 6722.890866215225
+    },
+    "dp50_pct": {
+     "lo95": 78.03522830359846,
+     "hi95": 149.8986907730673
+    },
+    "dp95_pct": {
+     "lo95": 109.21502651656766,
+     "hi95": 232.12528406283988
+    }
+   }
+  },
+  "routed_vs_opus": {
+   "dquality_pct": -6.38297872340425,
+   "dquality_pp": -5.999999999999995,
+   "dcost_pct": -71.87267371604403,
+   "dp50_pct": -69.89305194698188,
+   "dp95_pct": -42.7600107001142,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -9.666666666666668,
+     "hi95": -2.3333333333333317
+    },
+    "dcost_pct": {
+     "lo95": -77.99527925369142,
+     "hi95": -65.11411857779328
+    },
+    "dp50_pct": {
+     "lo95": -73.8388354451837,
+     "hi95": -63.540466423929566
+    },
+    "dp95_pct": {
+     "lo95": -53.7564058427187,
+     "hi95": -32.240518263174465
+    }
+   }
+  },
+  "routed_vs_sonnet": {
+   "dquality_pct": 0.38022813688212537,
+   "dquality_pp": 0.33333333333332993,
+   "dcost_pct": -11.606622813740175,
+   "dp50_pct": -46.69428721479839,
+   "dp95_pct": 4.686969530523309,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -4.333333333333322,
+     "hi95": 4.666666666666663
+    },
+    "dcost_pct": {
+     "lo95": -31.780100002212862,
+     "hi95": 10.785966620277893
+    },
+    "dp50_pct": {
+     "lo95": -53.36257599461353,
+     "hi95": -34.486373165618446
+    },
+    "dp95_pct": {
+     "lo95": -14.880121254275826,
+     "hi95": 25.93850442510697
+    }
+   }
+  },
+  "luna_vs_opus": {
+   "dquality_pct": -9.57446808510638,
+   "dquality_pp": -8.999999999999996,
+   "dcost_pct": -99.48246903008695,
+   "dp50_pct": -85.22776584583441,
+   "dp95_pct": -78.13328282597712,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -13.33333333333333,
+     "hi95": -4.666666666666663
+    },
+    "dcost_pct": {
+     "lo95": -99.5154095758463,
+     "hi95": -99.44865543215838
+    },
+    "dp50_pct": {
+     "lo95": -86.59430755215855,
+     "hi95": -83.81406673126135
+    },
+    "dp95_pct": {
+     "lo95": -81.64625649600814,
+     "hi95": -75.1942707296176
+    }
+   }
+  }
+ },
+ "by_subset": {
+  "change_case": {
+   "luna": {
+    "n": 36,
+    "pass_rate": 0.8333333333333334,
+    "answers_usd": 0.0037451
+   },
+   "opus": {
+    "n": 36,
+    "pass_rate": 0.9722222222222222,
+    "answers_usd": 0.7989828
+   },
+   "sonnet": {
+    "n": 36,
+    "pass_rate": 0.7777777777777778,
+    "answers_usd": 0.262964
+   },
+   "routed": {
+    "n": 36,
+    "pass_rate": 0.8333333333333334,
+    "answers_usd": 0.4313336
+   }
+  },
+  "combination": {
+   "luna": {
+    "n": 32,
+    "pass_rate": 0.84375,
+    "answers_usd": 0.0037501
+   },
+   "opus": {
+    "n": 32,
+    "pass_rate": 0.90625,
+    "answers_usd": 0.7058216
+   },
+   "sonnet": {
+    "n": 32,
+    "pass_rate": 0.8125,
+    "answers_usd": 0.183898
+   },
+   "routed": {
+    "n": 32,
+    "pass_rate": 0.84375,
+    "answers_usd": 0.0351393
+   }
+  },
+  "detectable_content": {
+   "luna": {
+    "n": 19,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0019234
+   },
+   "opus": {
+    "n": 19,
+    "pass_rate": 0.9473684210526315,
+    "answers_usd": 0.3887048
+   },
+   "sonnet": {
+    "n": 19,
+    "pass_rate": 0.9473684210526315,
+    "answers_usd": 0.117804
+   },
+   "routed": {
+    "n": 19,
+    "pass_rate": 0.9473684210526315,
+    "answers_usd": 0.0676071
+   }
+  },
+  "detectable_format": {
+   "luna": {
+    "n": 63,
+    "pass_rate": 0.8253968253968254,
+    "answers_usd": 0.007223
+   },
+   "opus": {
+    "n": 63,
+    "pass_rate": 0.9365079365079365,
+    "answers_usd": 1.3585968
+   },
+   "sonnet": {
+    "n": 63,
+    "pass_rate": 0.9523809523809523,
+    "answers_usd": 0.415134
+   },
+   "routed": {
+    "n": 63,
+    "pass_rate": 0.9206349206349206,
+    "answers_usd": 0.2915027
+   }
+  },
+  "keywords": {
+   "luna": {
+    "n": 49,
+    "pass_rate": 0.8367346938775511,
+    "answers_usd": 0.0050205
+   },
+   "opus": {
+    "n": 49,
+    "pass_rate": 0.9387755102040817,
+    "answers_usd": 1.1285252
+   },
+   "sonnet": {
+    "n": 49,
+    "pass_rate": 0.7959183673469388,
+    "answers_usd": 0.364436
+   },
+   "routed": {
+    "n": 49,
+    "pass_rate": 0.8367346938775511,
+    "answers_usd": 0.4449546
+   }
+  },
+  "language": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0016935
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.4632848
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.139724
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 0.9090909090909091,
+    "answers_usd": 0.0182953
+   }
+  },
+  "length_constraints": {
+   "luna": {
+    "n": 43,
+    "pass_rate": 0.7209302325581395,
+    "answers_usd": 0.0069651
+   },
+   "opus": {
+    "n": 43,
+    "pass_rate": 0.8837209302325582,
+    "answers_usd": 0.991826
+   },
+   "sonnet": {
+    "n": 43,
+    "pass_rate": 0.9534883720930233,
+    "answers_usd": 0.38016
+   },
+   "routed": {
+    "n": 43,
+    "pass_rate": 0.8372093023255814,
+    "answers_usd": 0.2626884
+   }
+  },
+  "punctuation": {
+   "luna": {
+    "n": 19,
+    "pass_rate": 0.9473684210526315,
+    "answers_usd": 0.0018038
+   },
+   "opus": {
+    "n": 19,
+    "pass_rate": 0.9473684210526315,
+    "answers_usd": 0.4221492
+   },
+   "sonnet": {
+    "n": 19,
+    "pass_rate": 0.7368421052631579,
+    "answers_usd": 0.135316
+   },
+   "routed": {
+    "n": 19,
+    "pass_rate": 0.9473684210526315,
+    "answers_usd": 0.1169822
+   }
+  },
+  "startend": {
+   "luna": {
+    "n": 28,
+    "pass_rate": 0.9285714285714286,
+    "answers_usd": 0.0031038
+   },
+   "opus": {
+    "n": 28,
+    "pass_rate": 1.0,
+    "answers_usd": 0.5491024
+   },
+   "sonnet": {
+    "n": 28,
+    "pass_rate": 0.9285714285714286,
+    "answers_usd": 0.166592
+   },
+   "routed": {
+    "n": 28,
+    "pass_rate": 0.9285714285714286,
+    "answers_usd": 0.2461221
+   }
+  }
+ },
+ "routing_split": {
+  "pred": {
+   "structured_format_output": 85,
+   "long_form_writing": 67,
+   "short_creative_piece": 99,
+   "short_factual_answer": 31,
+   "multilingual_transform": 18
+  },
+  "cell": {
+   "gpt-6-luna:none": 201,
+   "opus-5.5:medium": 99
+  }
+ },
+ "ledger_spent_usd": 273.30827560999955
+}

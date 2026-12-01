@@ -1,0 +1,179 @@
+{
+ "_label": "FROZEN MMLU-Pro router v2 (criteria v3 round 1, 150-item dev tier map) before any held-out decision or routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T18:24:08+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 4000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 4000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "mmlupro_v2:criteria_v3_r1+dev150_tier_map(margin max(1,floor(0.05n))):luna6none/opus55medium",
+  "criteria_round": 1,
+  "decider": {
+   "criteria": {
+    "case_scenario": "Long narrative vignettes (legal fact patterns, clinical cases, or quoted historical passages) followed by a question asking for a ruling, best management, or inference. Needs reading and applying rules to the facts. e.g. 'a rancher built a drainage pipe across two parcels; who prevails?'.",
+    "logic_and_structure": "Formal or puzzle-like reasoning on abstract structure: symbolizing sentences in propositional or predicate logic, counting instructions or cycles for code or pipelines, evaluating combinations of statements (i)-(iv), 'all but which', and trace-the-program questions. e.g. 'minimum cycles to compute AB+ABC+BC'.",
+    "multistep_calculation": "Applied problems needing several computation steps with specific given values and numeric or expression answer choices: engineering, thermodynamics, finance or interest, differential equations, probability, matrices. Excludes one-step arithmetic and pure recall. e.g. 'find the exit pressure and flowrate of air through a nozzle', 'implied volatility from an option price'.",
+    "short_recall": "Short single-sentence conceptual or factual questions answered from memory: definitions, terminology, names, theories, classification of a type, or a specific statistic or survey figure, across the humanities, social sciences, business, and biology. e.g. 'which case required Miranda warnings', 'mean cranial capacity of Homo erectus'.",
+    "simple_arithmetic": "Short, easy quantitative questions solved in one or two basic steps: unit conversion, percent, basic algebra or rates, a single standard formula, a small chemistry or physics plug-in. e.g. 'how far does a train go in 6 hours at 20 mph', 'molarity of 3.4 g/L sodium'."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "criteria_file": "criteria.mmlupro.v3.r1.json",
+   "criteria_sha256": "7d067bfeb5a9c5c16c396e0eb649ce82bbf6e19f16e98bd663935b6ec5b08690",
+   "dataset": "mmlupro",
+   "dev_decisions_sha256": "d04c64d69eb57b8b43d015930b11c566433633a9a6b5af5ff00556c3a524fc17",
+   "dev_file_sha256": "dafb0c655ec7ed201c1a76b16175778b7a4e04144f07302211cf5564e8618ec0",
+   "dev_records_sha256": {
+    "luna": "890367644e9ae8477d586f1c5a9bbb6721e2a8b16bf47cc0348e9961ef9ec293",
+    "opus": "de6ce2afeb9c9c5f5108b9486d454a042aafb8810fdde894d0e59ac91b3fe6c2"
+   },
+   "dev_set": "dev150_mmlupro",
+   "heldout_used": false,
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "pre_registration": "ROUTER-V2.md"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "case_scenario": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 5,
+     "dev_n": 9,
+     "dev_opus_pass": 5
+    },
+    "margin": 1,
+    "policy": "always_small",
+    "reason": "Opus 5 vs Luna 5 of 9; margin 1 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "logic_and_structure": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 3,
+     "dev_n": 7,
+     "dev_opus_pass": 7
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 7 vs Luna 3 of 7; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "multistep_calculation": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 26,
+     "dev_n": 38,
+     "dev_opus_pass": 37
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 37 vs Luna 26 of 38; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "short_recall": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 61,
+     "dev_n": 78,
+     "dev_opus_pass": 77
+    },
+    "margin": 3,
+    "policy": "always_large",
+    "reason": "Opus 77 vs Luna 61 of 78; margin 3 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "simple_arithmetic": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 18,
+     "dev_n": 18,
+     "dev_opus_pass": 18
+    },
+    "margin": 1,
+    "policy": "always_small",
+    "reason": "Opus 18 vs Luna 18 of 18; margin 1 -> cheap",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "3325ff367426c5bf7ca0cd1c43c641e7df652d6d81de8020fb5213ddecb0e0ce"
+}

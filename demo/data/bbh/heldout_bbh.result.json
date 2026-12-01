@@ -1,0 +1,782 @@
+{
+ "_label": "heldout_bbh: arms ['luna', 'opus', 'sonnet', 'routed'], metric bbh_exact_match, no judge",
+ "n": 300,
+ "n_items_total": 300,
+ "scorable_mask": false,
+ "router_config_sha256": "9c11991e4aa5b216c7c420a8c722a0acf40505badf8beb55bdf1bad209ff24b7",
+ "arms": {
+  "luna": {
+   "pass_rate": 0.7633333333333333,
+   "pass": 229,
+   "wilson95": [
+    0.712095744869948,
+    0.8079120486645778
+   ],
+   "answers_usd": 0.014686600000000001,
+   "p50_ms": 646.5,
+   "p95_ms": 1137.48,
+   "truncated": 3,
+   "cells": {
+    "gpt-6-luna:none": 300
+   }
+  },
+  "opus": {
+   "pass_rate": 0.9833333333333333,
+   "pass": 295,
+   "wilson95": [
+    0.9615840563782944,
+    0.9928606279572277
+   ],
+   "answers_usd": 1.8084,
+   "p50_ms": 2587.3,
+   "p95_ms": 4934.370000000003,
+   "truncated": 0,
+   "cells": {
+    "opus-5.5:medium": 300
+   }
+  },
+  "sonnet": {
+   "pass_rate": 0.9633333333333334,
+   "pass": 289,
+   "wilson95": [
+    0.9355455130036123,
+    0.9794049085318193
+   ],
+   "answers_usd": 0.6608,
+   "p50_ms": 1522.4,
+   "p95_ms": 2667.0350000000003,
+   "truncated": 0,
+   "cells": {
+    "sonnet-5.5:medium": 300
+   }
+  },
+  "routed": {
+   "pass_rate": 0.8166666666666667,
+   "pass": 245,
+   "wilson95": [
+    0.7689704376794906,
+    0.85635538998861
+   ],
+   "answers_usd": 0.9263496,
+   "p50_ms": 1455.45,
+   "p95_ms": 3979.3400000000006,
+   "truncated": 0,
+   "cells": {
+    "opus-5.5:medium": 154,
+    "gpt-6-luna:none": 146
+   }
+  }
+ },
+ "paired": {
+  "routed_vs_luna": {
+   "dquality_pct": 6.9868995633187785,
+   "dquality_pp": 5.333333333333334,
+   "dcost_pct": 6207.44760530007,
+   "dp50_pct": 125.1276102088167,
+   "dp95_pct": 249.83823891409085,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": 1.0000000000000009,
+     "hi95": 9.666666666666668
+    },
+    "dcost_pct": {
+     "lo95": 5214.169850032306,
+     "hi95": 7292.333523921498
+    },
+    "dp50_pct": {
+     "lo95": 59.972405334968585,
+     "hi95": 152.671405640908
+    },
+    "dp95_pct": {
+     "lo95": 220.04725701099403,
+     "hi95": 277.3701085928668
+    }
+   }
+  },
+  "routed_vs_opus": {
+   "dquality_pct": -16.94915254237288,
+   "dquality_pp": -16.666666666666664,
+   "dcost_pct": -48.77518248175182,
+   "dp50_pct": -43.746376531519346,
+   "dp95_pct": -19.354649124406997,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -21.333333333333325,
+     "hi95": -12.333333333333329
+    },
+    "dcost_pct": {
+     "lo95": -55.39151371444402,
+     "hi95": -42.625433445546875
+    },
+    "dp50_pct": {
+     "lo95": -59.887229987293516,
+     "hi95": -35.65994178460303
+    },
+    "dp95_pct": {
+     "lo95": -29.463841285643174,
+     "hi95": -5.042323470947558
+    }
+   }
+  },
+  "routed_vs_sonnet": {
+   "dquality_pct": -15.224913494809693,
+   "dquality_pp": -14.666666666666671,
+   "dcost_pct": 40.18607748184019,
+   "dp50_pct": -4.397661586967948,
+   "dp95_pct": 49.20464110894683,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -18.999999999999993,
+     "hi95": -10.33333333333334
+    },
+    "dcost_pct": {
+     "lo95": 22.433085038977907,
+     "hi95": 57.25420683751225
+    },
+    "dp50_pct": {
+     "lo95": -32.6221928665786,
+     "hi95": 8.02046102895368
+    },
+    "dp95_pct": {
+     "lo95": 37.02874837256767,
+     "hi95": 65.88476254601312
+    }
+   }
+  },
+  "luna_vs_opus": {
+   "dquality_pct": -22.3728813559322,
+   "dquality_pp": -21.999999999999996,
+   "dcost_pct": -99.18786772837866,
+   "dp50_pct": -75.0125613573996,
+   "dp95_pct": -76.94781704655306,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -26.99999999999999,
+     "hi95": -17.33333333333332
+    },
+    "dcost_pct": {
+     "lo95": -99.29670783282525,
+     "hi95": -99.0474909012146
+    },
+    "dp50_pct": {
+     "lo95": -76.0641781270465,
+     "hi95": -73.20491803278688
+    },
+    "dp95_pct": {
+     "lo95": -79.79398796128582,
+     "hi95": -72.60534805500623
+    }
+   }
+  }
+ },
+ "by_subset": {
+  "boolean_expressions": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0003147
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0312488
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.013794
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0331848
+   }
+  },
+  "causal_judgement": {
+   "luna": {
+    "n": 9,
+    "pass_rate": 0.5555555555555556,
+    "answers_usd": 0.0004199
+   },
+   "opus": {
+    "n": 9,
+    "pass_rate": 0.8888888888888888,
+    "answers_usd": 0.0632324
+   },
+   "sonnet": {
+    "n": 9,
+    "pass_rate": 0.7777777777777778,
+    "answers_usd": 0.025472
+   },
+   "routed": {
+    "n": 9,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.059361699999999996
+   }
+  },
+  "date_understanding": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 0.9166666666666666,
+    "answers_usd": 0.0005056
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.06511560000000001
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.022478
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0634656
+   }
+  },
+  "disambiguation_qa": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 0.4166666666666667,
+    "answers_usd": 0.00044110000000000004
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 0.8333333333333334,
+    "answers_usd": 0.0656832
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.023316
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 0.4166666666666667,
+    "answers_usd": 0.0004351
+   }
+  },
+  "dyck_languages": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 0.08333333333333333,
+    "answers_usd": 0.0025482
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.1217172
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.049476
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.1261832
+   }
+  },
+  "formal_fallacies": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0005165
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0959464
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.036692
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.1039324
+   }
+  },
+  "geometric_shapes": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 0.5,
+    "answers_usd": 0.0004883
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.07890520000000001
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.035426
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 0.4166666666666667,
+    "answers_usd": 0.00047630000000000003
+   }
+  },
+  "hyperbaton": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.00041650000000000004
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0581812
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.021126
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 0.8333333333333334,
+    "answers_usd": 0.00044050000000000003
+   }
+  },
+  "logical_deduction_five_objects": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 0.9166666666666666,
+    "answers_usd": 0.0005604000000000001
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0717772
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.027076
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.07179920000000001
+   }
+  },
+  "logical_deduction_seven_objects": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 0.8333333333333334,
+    "answers_usd": 0.0007624
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.1015212
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.037106
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.1000912
+   }
+  },
+  "logical_deduction_three_objects": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0004519
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.04246
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.01645
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.043824
+   }
+  },
+  "movie_recommendation": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.9090909090909091,
+    "answers_usd": 0.00038520000000000004
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0557128
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.023944
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.00039170000000000003
+   }
+  },
+  "multistep_arithmetic_two": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0005559
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0521312
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.017236
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0528352
+   }
+  },
+  "navigate": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.0003578
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.048246000000000004
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.01875
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 0.6666666666666666,
+    "answers_usd": 0.0003378
+   }
+  },
+  "object_counting": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.9090909090909091,
+    "answers_usd": 0.0003463
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0456456
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.015948
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0460856
+   }
+  },
+  "penguins_in_a_table": {
+   "luna": {
+    "n": 7,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0003214
+   },
+   "opus": {
+    "n": 7,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0291368
+   },
+   "sonnet": {
+    "n": 7,
+    "pass_rate": 1.0,
+    "answers_usd": 0.011434
+   },
+   "routed": {
+    "n": 7,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0038256999999999996
+   }
+  },
+  "reasoning_about_colored_objects": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0004308
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.043626
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.01666
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0199258
+   }
+  },
+  "ruin_names": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.7272727272727273,
+    "answers_usd": 0.0003376
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0498344
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.018852
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 0.9090909090909091,
+    "answers_usd": 0.0003151
+   }
+  },
+  "salient_translation_error_detection": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.8181818181818182,
+    "answers_usd": 0.0005563
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 0.8181818181818182,
+    "answers_usd": 0.0884224
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 0.6363636363636364,
+    "answers_usd": 0.027792
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 0.8181818181818182,
+    "answers_usd": 0.0005888
+   }
+  },
+  "snarks": {
+   "luna": {
+    "n": 8,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002548
+   },
+   "opus": {
+    "n": 8,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0335588
+   },
+   "sonnet": {
+    "n": 8,
+    "pass_rate": 1.0,
+    "answers_usd": 0.012384
+   },
+   "routed": {
+    "n": 8,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0002608
+   }
+  },
+  "sports_understanding": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.7272727272727273,
+    "answers_usd": 0.0003596
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0453904
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 0.9090909090909091,
+    "answers_usd": 0.019202
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 0.6363636363636364,
+    "answers_usd": 0.0003546
+   }
+  },
+  "temporal_sequences": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0006004000000000001
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0587092
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.024036000000000002
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0540232
+   }
+  },
+  "tracking_shuffled_objects_five_objects": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.5454545454545454,
+    "answers_usd": 0.0005607
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.1088648
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.032564
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 0.18181818181818182,
+    "answers_usd": 0.0006047
+   }
+  },
+  "tracking_shuffled_objects_seven_objects": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.18181818181818182,
+    "answers_usd": 0.0006432
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.1268784
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.040742
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 0.09090909090909091,
+    "answers_usd": 0.0006147
+   }
+  },
+  "tracking_shuffled_objects_three_objects": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.6363636363636364,
+    "answers_usd": 0.000544
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.08032639999999999
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.025362
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 0.45454545454545453,
+    "answers_usd": 0.0004715
+   }
+  },
+  "web_of_lies": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.9090909090909091,
+    "answers_usd": 0.0005378
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.069828
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.02019
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.068178
+   }
+  },
+  "word_sorting": {
+   "luna": {
+    "n": 11,
+    "pass_rate": 0.8181818181818182,
+    "answers_usd": 0.0004693
+   },
+   "opus": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0763004
+   },
+   "sonnet": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.027292
+   },
+   "routed": {
+    "n": 11,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0743424
+   }
+  }
+ },
+ "routing_split": {
+  "pred": {
+   "mechanical_computation": 75,
+   "constraint_deduction": 79,
+   "table_geometry_analysis": 34,
+   "quick_lookup_judgment": 65,
+   "state_tracking": 47
+  },
+  "cell": {
+   "opus-5.5:medium": 154,
+   "gpt-6-luna:none": 146
+  }
+ },
+ "ledger_spent_usd": 281.24905761
+}

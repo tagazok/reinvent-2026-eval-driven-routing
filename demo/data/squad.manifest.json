@@ -1,0 +1,69 @@
+{
+ "dataset": "rajpurkar/squad_v2",
+ "dev": {
+  "by_source_split": {
+   "train": 40
+  },
+  "by_subset": {
+   "answerable": 20,
+   "unanswerable": 20
+  },
+  "distinct_titles": 35,
+  "ids_sha256": "3b3667dbc3fb657ddd095896021c48cfc13ccc0ec596ff15b1239cc64ac28b03",
+  "n": 40,
+  "sha256": "5fedb87dd87f1782b9f90df4adf330b6610487cbf32cc5f183bde43a405763a6"
+ },
+ "dev_source_splits": [
+  "train"
+ ],
+ "heldout": {
+  "by_source_split": {
+   "validation": 300
+  },
+  "by_subset": {
+   "answerable": 150,
+   "unanswerable": 150
+  },
+  "distinct_titles": 35,
+  "ids_sha256": "f6e8f6dd447370cc0a5ab10edcb48aba9a3e05a3fb6f2f699aa880a3b1e9de95",
+  "n": 300,
+  "sha256": "40fb3236603c9b5074883dba589cc8430990df5ec90d0a99bbbac590c0455062"
+ },
+ "heldout_source_splits": [
+  "validation"
+ ],
+ "judge": false,
+ "license": "CC BY-SA 4.0",
+ "metric": "squad_v2_f1>=0.8",
+ "overlap": {
+  "dev_internal_id_dupes": 0,
+  "dev_source_id_dupes": 0,
+  "heldout_internal_id_dupes": 0,
+  "heldout_source_id_dupes": 0,
+  "prompt_norm": 0,
+  "source_id": 0,
+  "title": 0
+ },
+ "revision": "3ffb306f725f7d2ce8394bc1873b24868140c412",
+ "seed": 20261116,
+ "sizes": {
+  "answerable": {
+   "dev": 20,
+   "heldout": 150
+  },
+  "unanswerable": {
+   "dev": 20,
+   "heldout": 150
+  }
+ },
+ "sources": {
+  "train-00000-of-00001.parquet": {
+   "sha256": "f6da32ffb482ff463ad056477740d1bb284b96a45db3a08bee6a225ca6abf291",
+   "url": "https://huggingface.co/datasets/rajpurkar/squad_v2/resolve/3ffb306f725f7d2ce8394bc1873b24868140c412/squad_v2/train-00000-of-00001.parquet"
+  },
+  "validation-00000-of-00001.parquet": {
+   "sha256": "0560174ab095c5ac0a8c8dc8da05f1625453c45a77e4ce9cabc6947ddfdd24cb",
+   "url": "https://huggingface.co/datasets/rajpurkar/squad_v2/resolve/3ffb306f725f7d2ce8394bc1873b24868140c412/squad_v2/validation-00000-of-00001.parquet"
+  }
+ }
+}

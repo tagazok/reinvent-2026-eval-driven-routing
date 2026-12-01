@@ -1,0 +1,482 @@
+{
+ "ddrop-0001": {
+  "conf": 0.635,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 253.3,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0904,
+   "direct_extraction": 0.7263,
+   "multi_item_counting": 0.094,
+   "simple_arithmetic": 0.0894
+  }
+ },
+ "ddrop-0002": {
+  "conf": 0.4689,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 234.8,
+  "pred": "multi_item_counting",
+  "probs": {
+   "comparison_ordering": 0.0147,
+   "direct_extraction": 0.3082,
+   "multi_item_counting": 0.6016,
+   "simple_arithmetic": 0.0755
+  }
+ },
+ "ddrop-0003": {
+  "conf": 0.6714,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 209.4,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0341,
+   "direct_extraction": 0.7535,
+   "multi_item_counting": 0.1199,
+   "simple_arithmetic": 0.0925
+  }
+ },
+ "ddrop-0004": {
+  "conf": 0.4579,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 316.3,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.0253,
+   "direct_extraction": 0.3416,
+   "multi_item_counting": 0.0397,
+   "simple_arithmetic": 0.5934
+  }
+ },
+ "ddrop-0005": {
+  "conf": 0.338,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 255.9,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0283,
+   "direct_extraction": 0.5035,
+   "multi_item_counting": 0.4448,
+   "simple_arithmetic": 0.0234
+  }
+ },
+ "ddrop-0006": {
+  "conf": 0.5913,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 246.7,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.0782,
+   "direct_extraction": 0.1862,
+   "multi_item_counting": 0.0422,
+   "simple_arithmetic": 0.6935
+  }
+ },
+ "ddrop-0007": {
+  "conf": 0.7846,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 263.4,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.1128,
+   "direct_extraction": 0.8385,
+   "multi_item_counting": 0.0354,
+   "simple_arithmetic": 0.0134
+  }
+ },
+ "ddrop-0008": {
+  "conf": 0.7511,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 341.9,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0999,
+   "direct_extraction": 0.8133,
+   "multi_item_counting": 0.0595,
+   "simple_arithmetic": 0.0272
+  }
+ },
+ "ddrop-0009": {
+  "conf": 0.845,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 310.1,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0802,
+   "direct_extraction": 0.8838,
+   "multi_item_counting": 0.0266,
+   "simple_arithmetic": 0.0095
+  }
+ },
+ "ddrop-0010": {
+  "conf": 0.6819,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 317.4,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0932,
+   "direct_extraction": 0.7615,
+   "multi_item_counting": 0.0448,
+   "simple_arithmetic": 0.1006
+  }
+ },
+ "ddrop-0011": {
+  "conf": 0.7372,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 264.0,
+  "pred": "multi_item_counting",
+  "probs": {
+   "comparison_ordering": 0.0271,
+   "direct_extraction": 0.1549,
+   "multi_item_counting": 0.8029,
+   "simple_arithmetic": 0.0152
+  }
+ },
+ "ddrop-0012": {
+  "conf": 0.8132,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 253.1,
+  "pred": "comparison_ordering",
+  "probs": {
+   "comparison_ordering": 0.8599,
+   "direct_extraction": 0.1217,
+   "multi_item_counting": 0.0128,
+   "simple_arithmetic": 0.0056
+  }
+ },
+ "ddrop-0013": {
+  "conf": 0.3745,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 334.9,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0336,
+   "direct_extraction": 0.5309,
+   "multi_item_counting": 0.1119,
+   "simple_arithmetic": 0.3235
+  }
+ },
+ "ddrop-0014": {
+  "conf": 0.7289,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 257.2,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0435,
+   "direct_extraction": 0.7966,
+   "multi_item_counting": 0.1231,
+   "simple_arithmetic": 0.0367
+  }
+ },
+ "ddrop-0015": {
+  "conf": 0.9614,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 292.9,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0156,
+   "direct_extraction": 0.9711,
+   "multi_item_counting": 0.0058,
+   "simple_arithmetic": 0.0075
+  }
+ },
+ "ddrop-0016": {
+  "conf": 0.5718,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 213.4,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.2659,
+   "direct_extraction": 0.6789,
+   "multi_item_counting": 0.0442,
+   "simple_arithmetic": 0.011
+  }
+ },
+ "ddrop-0017": {
+  "conf": 0.796,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 263.4,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0163,
+   "direct_extraction": 0.847,
+   "multi_item_counting": 0.1278,
+   "simple_arithmetic": 0.009
+  }
+ },
+ "ddrop-0018": {
+  "conf": 0.668,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 346.8,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.0604,
+   "direct_extraction": 0.1501,
+   "multi_item_counting": 0.0385,
+   "simple_arithmetic": 0.751
+  }
+ },
+ "ddrop-0019": {
+  "conf": 0.4033,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 318.1,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.0291,
+   "direct_extraction": 0.3314,
+   "multi_item_counting": 0.087,
+   "simple_arithmetic": 0.5525
+  }
+ },
+ "ddrop-0020": {
+  "conf": 0.4449,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 255.9,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0133,
+   "direct_extraction": 0.5837,
+   "multi_item_counting": 0.3888,
+   "simple_arithmetic": 0.0142
+  }
+ },
+ "ddrop-0021": {
+  "conf": 0.7036,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 214.0,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.1009,
+   "direct_extraction": 0.7777,
+   "multi_item_counting": 0.1019,
+   "simple_arithmetic": 0.0195
+  }
+ },
+ "ddrop-0022": {
+  "conf": 0.331,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 242.1,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0293,
+   "direct_extraction": 0.4983,
+   "multi_item_counting": 0.0355,
+   "simple_arithmetic": 0.437
+  }
+ },
+ "ddrop-0023": {
+  "conf": 0.8696,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 261.4,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0221,
+   "direct_extraction": 0.9022,
+   "multi_item_counting": 0.0569,
+   "simple_arithmetic": 0.0189
+  }
+ },
+ "ddrop-0024": {
+  "conf": 0.4779,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 235.1,
+  "pred": "multi_item_counting",
+  "probs": {
+   "comparison_ordering": 0.0273,
+   "direct_extraction": 0.3425,
+   "multi_item_counting": 0.6084,
+   "simple_arithmetic": 0.0218
+  }
+ },
+ "ddrop-0025": {
+  "conf": 0.3191,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 261.0,
+  "pred": "multi_item_counting",
+  "probs": {
+   "comparison_ordering": 0.0248,
+   "direct_extraction": 0.4255,
+   "multi_item_counting": 0.4893,
+   "simple_arithmetic": 0.0603
+  }
+ },
+ "ddrop-0026": {
+  "conf": 0.4482,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 254.0,
+  "pred": "multi_item_counting",
+  "probs": {
+   "comparison_ordering": 0.0242,
+   "direct_extraction": 0.3758,
+   "multi_item_counting": 0.5861,
+   "simple_arithmetic": 0.0138
+  }
+ },
+ "ddrop-0027": {
+  "conf": 0.6137,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 243.0,
+  "pred": "comparison_ordering",
+  "probs": {
+   "comparison_ordering": 0.7103,
+   "direct_extraction": 0.2238,
+   "multi_item_counting": 0.0507,
+   "simple_arithmetic": 0.0153
+  }
+ },
+ "ddrop-0028": {
+  "conf": 0.3609,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 343.8,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.0341,
+   "direct_extraction": 0.3491,
+   "multi_item_counting": 0.0961,
+   "simple_arithmetic": 0.5207
+  }
+ },
+ "ddrop-0029": {
+  "conf": 0.6387,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 209.2,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.0555,
+   "direct_extraction": 0.1989,
+   "multi_item_counting": 0.0166,
+   "simple_arithmetic": 0.729
+  }
+ },
+ "ddrop-0030": {
+  "conf": 0.8996,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 251.4,
+  "pred": "comparison_ordering",
+  "probs": {
+   "comparison_ordering": 0.9247,
+   "direct_extraction": 0.0562,
+   "multi_item_counting": 0.0154,
+   "simple_arithmetic": 0.0037
+  }
+ },
+ "ddrop-0031": {
+  "conf": 0.7129,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 237.6,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.0562,
+   "direct_extraction": 0.142,
+   "multi_item_counting": 0.0171,
+   "simple_arithmetic": 0.7847
+  }
+ },
+ "ddrop-0032": {
+  "conf": 0.6848,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 260.4,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.0547,
+   "direct_extraction": 0.1306,
+   "multi_item_counting": 0.0511,
+   "simple_arithmetic": 0.7636
+  }
+ },
+ "ddrop-0033": {
+  "conf": 0.4505,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 376.6,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.1078,
+   "direct_extraction": 0.1407,
+   "multi_item_counting": 0.1636,
+   "simple_arithmetic": 0.5879
+  }
+ },
+ "ddrop-0034": {
+  "conf": 0.7644,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 294.6,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0243,
+   "direct_extraction": 0.8233,
+   "multi_item_counting": 0.0747,
+   "simple_arithmetic": 0.0778
+  }
+ },
+ "ddrop-0035": {
+  "conf": 0.5996,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 553.8,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.224,
+   "direct_extraction": 0.6997,
+   "multi_item_counting": 0.0646,
+   "simple_arithmetic": 0.0117
+  }
+ },
+ "ddrop-0036": {
+  "conf": 0.5164,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 269.6,
+  "pred": "multi_item_counting",
+  "probs": {
+   "comparison_ordering": 0.0317,
+   "direct_extraction": 0.2094,
+   "multi_item_counting": 0.6373,
+   "simple_arithmetic": 0.1216
+  }
+ },
+ "ddrop-0037": {
+  "conf": 0.4352,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 286.4,
+  "pred": "comparison_ordering",
+  "probs": {
+   "comparison_ordering": 0.5764,
+   "direct_extraction": 0.3755,
+   "multi_item_counting": 0.0199,
+   "simple_arithmetic": 0.0282
+  }
+ },
+ "ddrop-0038": {
+  "conf": 0.8563,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 202.8,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0162,
+   "direct_extraction": 0.8923,
+   "multi_item_counting": 0.077,
+   "simple_arithmetic": 0.0146
+  }
+ },
+ "ddrop-0039": {
+  "conf": 0.9232,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 304.6,
+  "pred": "direct_extraction",
+  "probs": {
+   "comparison_ordering": 0.0212,
+   "direct_extraction": 0.9424,
+   "multi_item_counting": 0.0248,
+   "simple_arithmetic": 0.0115
+  }
+ },
+ "ddrop-0040": {
+  "conf": 0.6044,
+  "criteria_sha256": "6543495f37d54bcab900ceccff11715d4af925be46b56cb259edccc1cd19cae3",
+  "latency_ms": 262.8,
+  "pred": "simple_arithmetic",
+  "probs": {
+   "comparison_ordering": 0.0761,
+   "direct_extraction": 0.1786,
+   "multi_item_counting": 0.0419,
+   "simple_arithmetic": 0.7033
+  }
+ }
+}

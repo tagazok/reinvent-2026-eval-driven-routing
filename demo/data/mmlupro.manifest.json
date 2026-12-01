@@ -1,0 +1,79 @@
+{
+ "dataset": "TIGER-Lab/MMLU-Pro",
+ "dev": {
+  "by_subset": {
+   "biology": 2,
+   "business": 3,
+   "chemistry": 4,
+   "computer science": 1,
+   "economics": 3,
+   "engineering": 3,
+   "health": 3,
+   "history": 1,
+   "law": 4,
+   "math": 4,
+   "other": 3,
+   "philosophy": 2,
+   "physics": 4,
+   "psychology": 3
+  },
+  "ids_sha256": "44ea75c82fcf3070593c95cf1ba580c1ac211afedd74667ea6346cd2d64124f9",
+  "n": 40,
+  "sha256": "8e6861e59caf28334e01f0ddd1e30499054d117d37461d28f9d51e52588626c9"
+ },
+ "dev_source_splits": [
+  "validation"
+ ],
+ "heldout": {
+  "by_subset": {
+   "biology": 18,
+   "business": 20,
+   "chemistry": 28,
+   "computer science": 10,
+   "economics": 21,
+   "engineering": 24,
+   "health": 20,
+   "history": 10,
+   "law": 28,
+   "math": 34,
+   "other": 23,
+   "philosophy": 12,
+   "physics": 32,
+   "psychology": 20
+  },
+  "ids_sha256": "0b3d60873b8fc78dd87b446a88ce5fa550c267f816c37550980be294d52aea51",
+  "n": 300,
+  "sha256": "db9c0c7e5243f4ba379b4513deefa98b554daf685c3473fb181249ad9184872b"
+ },
+ "heldout_source_splits": [
+  "test"
+ ],
+ "judge": false,
+ "license": "MIT",
+ "metric": "exact_match_letter_aj",
+ "overlap": {
+  "dev_internal_id_dupes": 0,
+  "dev_source_id_dupes": 0,
+  "heldout_internal_id_dupes": 0,
+  "heldout_source_id_dupes": 0,
+  "prompt_norm": 0,
+  "source_id": 0
+ },
+ "revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+ "seed": 20261116,
+ "sizes": {
+  "dev": 40,
+  "heldout": 300
+ },
+ "sources": {
+  "test-00000-of-00001.parquet": {
+   "sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+   "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/resolve/b189ec765aa7ed75c8acfea42df31fdae71f97be/data/test-00000-of-00001.parquet"
+  },
+  "validation-00000-of-00001.parquet": {
+   "sha256": "139423c23722e480c807ac4a191409a710cfce4eba744c1d641cf88e730e2078",
+   "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/resolve/b189ec765aa7ed75c8acfea42df31fdae71f97be/data/validation-00000-of-00001.parquet"
+  }
+ },
+ "stratified_by": "category, proportional to test sizes"
+}

@@ -1,2 +1,6 @@
 .venv/
-build/
+# Render artifacts (frames, mixed audio, per-part mp4s, timelines).
+# Keep the Polly sentence cache so a later render can run without AWS.
+build/*
+!build/tts/
+!build/tts/**

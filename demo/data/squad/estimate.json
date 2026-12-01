@@ -1,0 +1,178 @@
+{
+ "_label": "SQuAD 2.0: $0 projection (no Bedrock call). Output tokens are an ANALOGUE, not measured on this dataset; routed share is an ASSUMPTION until the dev tier map exists.",
+ "dataset": "squad",
+ "n_dev": 40,
+ "n_heldout": 300,
+ "warmup_calls_per_arm": 20,
+ "input_fit_a_b": {
+  "gpt-6-luna:none": [
+   120.8725689961104,
+   0.20516739390594754
+  ],
+  "opus-5.5:medium": [
+   160.35238361236748,
+   0.3352005159670692
+  ],
+  "sonnet-5.5:medium": [
+   160.35238361236748,
+   0.3352005159670692
+  ]
+ },
+ "analogue": {
+  "slices": [
+   "long_doc_qa"
+  ],
+  "out_scale": 1.0,
+  "out_scale_note": null,
+  "cells": {
+   "gpt-6-luna:none": {
+    "n": 40,
+    "mean": 34.15,
+    "p25": 27.0,
+    "p95": 54.05,
+    "max": 57.0
+   },
+   "opus-5.5:medium": {
+    "n": 40,
+    "mean": 282.775,
+    "p25": 211.75,
+    "p95": 497.79999999999984,
+    "max": 688.0
+   },
+   "sonnet-5.5:medium": {
+    "n": 40,
+    "mean": 208.5,
+    "p25": 159.25,
+    "p95": 317.2,
+    "max": 356.0
+   }
+  }
+ },
+ "scenarios": {
+  "low": {
+   "luna": {
+    "calls": 360,
+    "mean_in": 356.9296237828809,
+    "out_tokens": 27.0,
+    "usd": 0.017709466456183712
+   },
+   "opus": {
+    "calls": 360,
+    "mean_in": 546.020130595912,
+    "out_tokens": 211.75,
+    "usd": 2.5419558868639247
+   },
+   "sonnet": {
+    "calls": 360,
+    "mean_in": 546.020130595912,
+    "out_tokens": 159.25,
+    "usd": 0.9664344940290567
+   },
+   "routed": {
+    "strong_share": 0.0,
+    "usd": 0.017709466456183712
+   }
+  },
+  "expected": {
+   "luna": {
+    "calls": 360,
+    "mean_in": 356.9296237828809,
+    "out_tokens": 34.15,
+    "usd": 0.018996466456183712
+   },
+   "opus": {
+    "calls": 360,
+    "mean_in": 546.020130595912,
+    "out_tokens": 282.775,
+    "usd": 3.104473886863924
+   },
+   "sonnet": {
+    "calls": 360,
+    "mean_in": 546.020130595912,
+    "out_tokens": 208.5,
+    "usd": 1.1437344940290568
+   },
+   "routed": {
+    "strong_share": 0.5,
+    "usd": 1.561735176660054
+   }
+  },
+  "high": {
+   "luna": {
+    "calls": 360,
+    "mean_in": 356.9296237828809,
+    "out_tokens": 54.05,
+    "usd": 0.022578466456183714
+   },
+   "opus": {
+    "calls": 360,
+    "mean_in": 546.020130595912,
+    "out_tokens": 497.79999999999984,
+    "usd": 4.807471886863923
+   },
+   "sonnet": {
+    "calls": 360,
+    "mean_in": 546.020130595912,
+    "out_tokens": 317.2,
+    "usd": 1.5350544940290567
+   },
+   "routed": {
+    "strong_share": 1.0,
+    "usd": 4.807471886863923
+   }
+  },
+  "worst": {
+   "luna": {
+    "calls": 360,
+    "mean_in": 356.9296237828809,
+    "out_tokens": 1500,
+    "usd": 0.2828494664561837
+   },
+   "opus": {
+    "calls": 360,
+    "mean_in": 546.020130595912,
+    "out_tokens": 6000,
+    "usd": 48.38489588686392
+   },
+   "sonnet": {
+    "calls": 360,
+    "mean_in": 546.020130595912,
+    "out_tokens": 6000,
+    "usd": 21.993134494029057
+   },
+   "routed": {
+    "strong_share": 1.0,
+    "usd": 48.38489588686392
+   }
+  }
+ },
+ "phase_a": {
+  "input_tokens_est": 16117.908146740663,
+  "expected_usd": 0.03523581629348133,
+  "worst_usd": 0.077606,
+  "cap_usd": 0.5
+ },
+ "total": {
+  "low": {
+   "luna_opus_routed": 2.612610636069774,
+   "with_sonnet": 3.5790451300988306
+  },
+  "expected": {
+   "luna_opus_routed": 4.720441346273643,
+   "with_sonnet": 5.8641758403027
+  },
+  "high": {
+   "luna_opus_routed": 9.67275805647751,
+   "with_sonnet": 11.207812550506567
+  },
+  "worst": {
+   "luna_opus_routed": 97.13024724018403,
+   "with_sonnet": 119.1233817342131
+  }
+ },
+ "ledger_spent_usd": 253.54591410999856,
+ "cap_usd": 500.0,
+ "remaining_usd": 246.45408589000144,
+ "flag_expected_exceeds_10": false,
+ "flag_high_exceeds_10": true
+}

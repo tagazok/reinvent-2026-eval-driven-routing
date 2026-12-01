@@ -5,12 +5,12 @@ import random
 
 import pytest
 
-import candidates as cd
-import event_router as er
-import learning_judge as lj
-import models
-import select_policy as sp
-from events import EventBus
+from routing_demo.harness import candidates as cd
+from routing_demo.routers.per_type import event_router as er
+from routing_demo.routers.per_type import learning_judge as lj
+from routing_demo.core import models
+from routing_demo.routers.per_type import select_policy as sp
+from routing_demo.routers.per_type.events import EventBus
 
 TYPES = er.TYPES
 OSS = cd.cands()["gpt-oss-20b"]["id"]                     # OpenAI family = Sol's family

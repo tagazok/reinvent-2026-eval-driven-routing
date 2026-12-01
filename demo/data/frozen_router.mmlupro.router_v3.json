@@ -1,0 +1,214 @@
+{
+ "_label": "FROZEN MMLU-Pro router v3 (\u03bb rule over Luna/Sonnet/Opus), before any v3 held-out read.",
+ "frozen_at": "2026-11-16T21:22:24+0100",
+ "router": {
+  "categories_from": "v2 frozen criteria round 1",
+  "cells": {
+   "luna": "gpt-6-luna:none",
+   "opus": "opus-5.5:medium",
+   "sonnet": "sonnet-5.5:medium"
+  },
+  "dataset": "mmlupro",
+  "dev_evidence": {
+   "gold": {
+    "case_scenario": {
+     "dc_opus_usd": 0.013638744444444444,
+     "dc_sonnet_usd": 0.0043410555555555555,
+     "dq_opus": 0.0,
+     "dq_sonnet": 22.22222222222222,
+     "n": 9
+    },
+    "logic_and_structure": {
+     "dc_opus_usd": 0.0064886,
+     "dc_sonnet_usd": 0.0040020285714285715,
+     "dq_opus": 57.142857142857146,
+     "dq_sonnet": 42.857142857142854,
+     "n": 7
+    },
+    "multistep_calculation": {
+     "dc_opus_usd": 0.011681181578947368,
+     "dc_sonnet_usd": 0.0037767184210526317,
+     "dq_opus": 28.94736842105263,
+     "dq_sonnet": 21.05263157894737,
+     "n": 38
+    },
+    "short_recall": {
+     "dc_opus_usd": 0.006269584615384616,
+     "dc_sonnet_usd": 0.002296723076923077,
+     "dq_opus": 20.512820512820515,
+     "dq_sonnet": 14.102564102564102,
+     "n": 78
+    },
+    "simple_arithmetic": {
+     "dc_opus_usd": 0.004592272222222222,
+     "dc_sonnet_usd": 0.0015952055555555555,
+     "dq_opus": 0.0,
+     "dq_sonnet": 0.0,
+     "n": 18
+    }
+   },
+   "judge": {
+    "case_scenario": {
+     "dc_opus_usd": 0.013638744444444444,
+     "dc_sonnet_usd": 0.0043410555555555555,
+     "dq_opus": 24.50111111111111,
+     "dq_sonnet": 39.64611111111111,
+     "n": 9
+    },
+    "logic_and_structure": {
+     "dc_opus_usd": 0.0064886,
+     "dc_sonnet_usd": 0.0040020285714285715,
+     "dq_opus": 28.568571428571428,
+     "dq_sonnet": 14.542142857142856,
+     "n": 7
+    },
+    "multistep_calculation": {
+     "dc_opus_usd": 0.011681181578947368,
+     "dc_sonnet_usd": 0.0037767184210526317,
+     "dq_opus": 11.49263157894737,
+     "dq_sonnet": 6.79421052631579,
+     "n": 38
+    },
+    "short_recall": {
+     "dc_opus_usd": 0.006269584615384616,
+     "dc_sonnet_usd": 0.002296723076923077,
+     "dq_opus": 21.57775641025641,
+     "dq_sonnet": 14.440641025641025,
+     "n": 78
+    },
+    "simple_arithmetic": {
+     "dc_opus_usd": 0.004592272222222222,
+     "dc_sonnet_usd": 0.0015952055555555555,
+     "dq_opus": 6.229166666666665,
+     "dq_sonnet": -1.2675,
+     "n": 18
+    }
+   }
+  },
+  "dev_records_sha256": {
+   "judge_v3": "1fb6c521fdffba1c0ebdc0b4fc1914f82a3ee3c7fbb0ef3b78fd9d0470dbb75e",
+   "luna": "890367644e9ae8477d586f1c5a9bbb6721e2a8b16bf47cc0348e9961ef9ec293",
+   "opus": "de6ce2afeb9c9c5f5108b9486d454a042aafb8810fdde894d0e59ac91b3fe6c2",
+   "sonnet": "f93b2edcefeb8d16d116d5176a00f65100d6344017abf924df93c0a7875d4b5c"
+  },
+  "heldout_used": false,
+  "judge_rubric_sha256": "a1587573e2ee26b091ecb0d2c29f931f3770eb668a96231425dc3a34610ce8c3",
+  "lambda_usd_per_1000_answers_per_point": {
+   "L50": 1.0,
+   "L60": 1.2589254117941675,
+   "L70": 2.5118864315095824,
+   "L80": 5.011872336272725,
+   "L86": null
+  },
+  "pre_registration": "ROUTER-V3.md",
+  "routers": {
+   "gold": {
+    "L50": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "sonnet",
+      "short_recall": "opus",
+      "simple_arithmetic": "luna"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "opus",
+      "short_recall": "opus",
+      "simple_arithmetic": "luna"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "opus",
+      "short_recall": "opus",
+      "simple_arithmetic": "luna"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "opus",
+      "short_recall": "opus",
+      "simple_arithmetic": "luna"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "opus",
+      "short_recall": "opus",
+      "simple_arithmetic": "luna"
+     }
+    }
+   },
+   "judge": {
+    "L50": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "sonnet",
+      "short_recall": "opus",
+      "simple_arithmetic": "opus"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "sonnet",
+      "short_recall": "opus",
+      "simple_arithmetic": "opus"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "opus",
+      "short_recall": "opus",
+      "simple_arithmetic": "opus"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "opus",
+      "short_recall": "opus",
+      "simple_arithmetic": "opus"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "case_scenario": "sonnet",
+      "logic_and_structure": "opus",
+      "multistep_calculation": "opus",
+      "short_recall": "opus",
+      "simple_arithmetic": "opus"
+     }
+    }
+   }
+  },
+  "rule": "argmax_m dq_m - 1000*dc_m/lambda; Luna (0,0); ties -> cheaper; <5 dev items -> dataset-level choice; label outside policy -> opus",
+  "v2_router_sha256": "3325ff367426c5bf7ca0cd1c43c641e7df652d6d81de8020fb5213ddecb0e0ce"
+ },
+ "router_config_sha256": "af9cf17f2fde76d716351f6b07e801f8730a9b5765fd8e248637b1539c957c29"
+}

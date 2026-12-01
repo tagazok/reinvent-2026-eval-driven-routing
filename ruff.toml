@@ -1,0 +1,13 @@
+# Same check as .pre-commit-config.yaml and .github/workflows/ci.yml.
+# Unused imports, unused locals, empty f-strings, redefined names.
+# Broader style is not selected: the modules already use short names and
+# dense lines, and restyling them would be a rewrite.
+extend-exclude = [
+  "demo/vendor",
+  "video",
+  "archive",
+  ".venv",
+]
+
+[lint]
+select = ["F401", "F841", "F541", "F811"]

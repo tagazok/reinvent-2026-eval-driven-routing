@@ -1,0 +1,179 @@
+{
+ "_label": "FROZEN BIG-Bench Hard router v2 (criteria v3 round 1, 150-item dev tier map) before any held-out decision or routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T18:24:08+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 4000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 4000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "bbh_v2:criteria_v3_r1+dev150_tier_map(margin max(1,floor(0.05n))):luna6none/opus55medium",
+  "criteria_round": 1,
+  "decider": {
+   "criteria": {
+    "arithmetic_and_schedules": "Straightforward calculations and lookups: nested integer arithmetic, calendar date questions, scheduling gaps from sightings, step-walk return questions, colored-object row questions. e.g. '((3 * -3 * 6 + -5) - (-2 + -7)) ='",
+    "bracket_and_sorting": "Mechanical symbol-manipulation tasks needing exact, long, careful output: completing/closing a bracket sequence, alphabetically sorting a list of words, evaluating chained boolean expressions, counting items in a list. e.g. 'Complete the rest of the sequence: ( < [ ( )'",
+    "language_judgment": "Short language or commonsense judgments: pronoun antecedent, adjective order, humorous name edits, sarcasm, plausibility, translation error type, movie similarity. Mostly single-sentence or short with 2-6 options, no long computation. e.g. 'Which is a humorous edit of this movie name?'",
+    "ordering_and_table_logic": "Deductive puzzles about a fixed order of objects (golfers, shelves, prices), truth-teller/liar chains, formal argument validity, table lookups with filters, SVG path shape identification, or trick questions about causation. e.g. 'The loquats are cheaper than the apples... which is cheapest?'",
+    "state_tracking_swaps": "Puzzles where named people (Alice, Bob, Claire...) start with items, partners, positions or books and then swap pairwise in a sequence; asks who ends with what. Also multi-step instruction-following or date arithmetic with several sequential updates. e.g. 'After these swaps, Claire has the...'"
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "criteria_file": "criteria.bbh.v3.r1.json",
+   "criteria_sha256": "3220c82e93ab0de3380585b4569f15b7430e8d971c64d33ca027a10a6807d4c4",
+   "dataset": "bbh",
+   "dev_decisions_sha256": "540dbcf18c757924d45a9919d80ed701b70ef4c88e9d8dc73e17df3764df7935",
+   "dev_file_sha256": "18040f1c94a89ece2401c8526027486f637f5d9aeb742e54e3556270614f2818",
+   "dev_records_sha256": {
+    "luna": "d13073597d2868f5295b00ddfbbc5acee9e4e7119817c7cdec5e7c09d6a4f490",
+    "opus": "4a812ca7d0725fc022560dc30eb050c10c2215303b9aff6b7198cffd369df9ba"
+   },
+   "dev_set": "dev150_bbh",
+   "heldout_used": false,
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "pre_registration": "ROUTER-V2.md"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "arithmetic_and_schedules": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 7,
+     "dev_n": 8,
+     "dev_opus_pass": 8
+    },
+    "margin": 1,
+    "policy": "always_small",
+    "reason": "Opus 8 vs Luna 7 of 8; margin 1 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "bracket_and_sorting": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 12,
+     "dev_n": 23,
+     "dev_opus_pass": 23
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 23 vs Luna 12 of 23; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "language_judgment": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 29,
+     "dev_n": 37,
+     "dev_opus_pass": 35
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 35 vs Luna 29 of 37; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "ordering_and_table_logic": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 39,
+     "dev_n": 50,
+     "dev_opus_pass": 48
+    },
+    "margin": 2,
+    "policy": "always_large",
+    "reason": "Opus 48 vs Luna 39 of 50; margin 2 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "state_tracking_swaps": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 22,
+     "dev_n": 32,
+     "dev_opus_pass": 32
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 32 vs Luna 22 of 32; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "d39ebd12cca5133d654e4996e5bf95d5a6dd9664491190ee1751401fa5bfd92d"
+}

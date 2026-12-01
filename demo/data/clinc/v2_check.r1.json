@@ -1,0 +1,60 @@
+{
+ "by_category_outcomes": {
+  "calculation_howto": {
+   "BOTH_PASS": 5,
+   "CHEAP_FAIL_STRONG_PASS": 3
+  },
+  "clear_assistant_task": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 87,
+   "CHEAP_FAIL_STRONG_PASS": 2
+  },
+  "general_knowledge_oos": {
+   "BOTH_FAIL": 1,
+   "BOTH_PASS": 24,
+   "CHEAP_FAIL_STRONG_PASS": 2
+  },
+  "reminder_calendar_misc": {
+   "BOTH_FAIL": 4,
+   "BOTH_PASS": 5,
+   "CHEAP_FAIL_STRONG_PASS": 1
+  },
+  "travel_duration_queries": {
+   "BOTH_PASS": 8,
+   "CHEAP_FAIL_STRONG_PASS": 7
+  }
+ },
+ "cheap_fail_strong_pass": 15,
+ "cheap_fail_strong_pass_to_opus": 12,
+ "checks_failed": [],
+ "clinc_out_of_scope": {
+  "categories": [
+   "general_knowledge_oos"
+  ],
+  "gold": 27,
+  "predicted": 27
+ },
+ "dataset": "clinc",
+ "dev_luna": 0.86,
+ "dev_opus": 0.96,
+ "dev_opus_minus_luna_pp": 10.0,
+ "dev_routed_fit": 0.94,
+ "dev_share_to_opus": 0.3333333333333333,
+ "label_counts": {
+  "calculation_howto": 8,
+  "clear_assistant_task": 90,
+  "general_knowledge_oos": 27,
+  "reminder_calendar_misc": 10,
+  "travel_duration_queries": 15
+ },
+ "n_dev_scored": 150,
+ "passes_checks": true,
+ "policy": {
+  "calculation_howto": "Opus 8 vs Luna 5 of 8; margin 1 -> strong",
+  "clear_assistant_task": "Opus 89 vs Luna 87 of 90; margin 4 -> cheap",
+  "general_knowledge_oos": "Opus 26 vs Luna 24 of 27; margin 1 -> strong",
+  "reminder_calendar_misc": "Opus 6 vs Luna 5 of 10; margin 1 -> cheap",
+  "travel_duration_queries": "Opus 15 vs Luna 8 of 15; margin 1 -> strong"
+ },
+ "round": 1
+}

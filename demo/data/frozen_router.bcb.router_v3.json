@@ -1,0 +1,214 @@
+{
+ "_label": "FROZEN BigCodeBench (instruct, v0.1.4) router v3 (\u03bb rule over Luna/Sonnet/Opus), before any v3 held-out read.",
+ "frozen_at": "2026-11-16T21:22:24+0100",
+ "router": {
+  "categories_from": "v2 frozen criteria round 1",
+  "cells": {
+   "luna": "gpt-6-luna:none",
+   "opus": "opus-5.5:medium",
+   "sonnet": "sonnet-5.5:medium"
+  },
+  "dataset": "bcb",
+  "dev_evidence": {
+   "gold": {
+    "dataframe_plot_report": {
+     "dc_opus_usd": 0.020498140476190477,
+     "dc_sonnet_usd": 0.005138788095238095,
+     "dq_opus": 38.095238095238095,
+     "dq_sonnet": 16.666666666666668,
+     "n": 42
+    },
+    "filesystem_process_ops": {
+     "dc_opus_usd": 0.02303356,
+     "dc_sonnet_usd": 0.00496604,
+     "dq_opus": 42.857142857142854,
+     "dq_sonnet": 17.142857142857142,
+     "n": 35
+    },
+    "stats_ml_numeric": {
+     "dc_opus_usd": 0.02292329375,
+     "dc_sonnet_usd": 0.00571633125,
+     "dq_opus": 34.375,
+     "dq_sonnet": 18.75,
+     "n": 32
+    },
+    "text_string_processing": {
+     "dc_opus_usd": 0.0212746625,
+     "dc_sonnet_usd": 0.0054124125,
+     "dq_opus": 45.833333333333336,
+     "dq_sonnet": 4.166666666666667,
+     "n": 24
+    },
+    "web_network_email": {
+     "dc_opus_usd": 0.025634842857142858,
+     "dc_sonnet_usd": 0.006205785714285714,
+     "dq_opus": 57.142857142857146,
+     "dq_sonnet": 14.285714285714286,
+     "n": 14
+    }
+   },
+   "judge": {
+    "dataframe_plot_report": {
+     "dc_opus_usd": 0.020498140476190477,
+     "dc_sonnet_usd": 0.005138788095238095,
+     "dq_opus": 7.273571428571429,
+     "dq_sonnet": 1.6720238095238094,
+     "n": 42
+    },
+    "filesystem_process_ops": {
+     "dc_opus_usd": 0.02303356,
+     "dc_sonnet_usd": 0.00496604,
+     "dq_opus": 9.052714285714286,
+     "dq_sonnet": -7.9835714285714285,
+     "n": 35
+    },
+    "stats_ml_numeric": {
+     "dc_opus_usd": 0.02292329375,
+     "dc_sonnet_usd": 0.00571633125,
+     "dq_opus": 5.42296875,
+     "dq_sonnet": -7.6315625,
+     "n": 32
+    },
+    "text_string_processing": {
+     "dc_opus_usd": 0.0212746625,
+     "dc_sonnet_usd": 0.0054124125,
+     "dq_opus": 2.629791666666666,
+     "dq_sonnet": 4.0791666666666675,
+     "n": 24
+    },
+    "web_network_email": {
+     "dc_opus_usd": 0.025634842857142858,
+     "dc_sonnet_usd": 0.006205785714285714,
+     "dq_opus": 5.231428571428572,
+     "dq_sonnet": 2.802857142857142,
+     "n": 14
+    }
+   }
+  },
+  "dev_records_sha256": {
+   "judge_v3": "8203c29374aaae6933c1e0aed5cbf45bef7a2b48025d8150d9569328db7205ec",
+   "luna": "5e99730b48c7259413fb5fc8a76e8af3e092c8088391a58145822748b273499e",
+   "opus": "293ec8475482d365284f2dd4a69431616544c7b957300f2e6aac1403998e3cfb",
+   "sonnet": "9dfac46e33be5f3fc662ebdda7addc08c16d145904989b73ac2ac1475cc82dc7"
+  },
+  "heldout_used": false,
+  "judge_rubric_sha256": "a1587573e2ee26b091ecb0d2c29f931f3770eb668a96231425dc3a34610ce8c3",
+  "lambda_usd_per_1000_answers_per_point": {
+   "L50": 1.0,
+   "L60": 1.2589254117941675,
+   "L70": 2.5118864315095824,
+   "L80": 5.011872336272725,
+   "L86": null
+  },
+  "pre_registration": "ROUTER-V3.md",
+  "routers": {
+   "gold": {
+    "L50": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "dataframe_plot_report": "opus",
+      "filesystem_process_ops": "opus",
+      "stats_ml_numeric": "sonnet",
+      "text_string_processing": "opus",
+      "web_network_email": "opus"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "dataframe_plot_report": "opus",
+      "filesystem_process_ops": "opus",
+      "stats_ml_numeric": "opus",
+      "text_string_processing": "opus",
+      "web_network_email": "opus"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "dataframe_plot_report": "opus",
+      "filesystem_process_ops": "opus",
+      "stats_ml_numeric": "opus",
+      "text_string_processing": "opus",
+      "web_network_email": "opus"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "dataframe_plot_report": "opus",
+      "filesystem_process_ops": "opus",
+      "stats_ml_numeric": "opus",
+      "text_string_processing": "opus",
+      "web_network_email": "opus"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "dataframe_plot_report": "opus",
+      "filesystem_process_ops": "opus",
+      "stats_ml_numeric": "opus",
+      "text_string_processing": "opus",
+      "web_network_email": "opus"
+     }
+    }
+   },
+   "judge": {
+    "L50": {
+     "dataset_level_choice": "luna",
+     "policy": {
+      "dataframe_plot_report": "luna",
+      "filesystem_process_ops": "luna",
+      "stats_ml_numeric": "luna",
+      "text_string_processing": "luna",
+      "web_network_email": "luna"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "luna",
+     "policy": {
+      "dataframe_plot_report": "luna",
+      "filesystem_process_ops": "luna",
+      "stats_ml_numeric": "luna",
+      "text_string_processing": "luna",
+      "web_network_email": "luna"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "luna",
+     "policy": {
+      "dataframe_plot_report": "luna",
+      "filesystem_process_ops": "luna",
+      "stats_ml_numeric": "luna",
+      "text_string_processing": "sonnet",
+      "web_network_email": "sonnet"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "dataframe_plot_report": "opus",
+      "filesystem_process_ops": "opus",
+      "stats_ml_numeric": "opus",
+      "text_string_processing": "sonnet",
+      "web_network_email": "sonnet"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "dataframe_plot_report": "opus",
+      "filesystem_process_ops": "opus",
+      "stats_ml_numeric": "opus",
+      "text_string_processing": "sonnet",
+      "web_network_email": "opus"
+     }
+    }
+   }
+  },
+  "rule": "argmax_m dq_m - 1000*dc_m/lambda; Luna (0,0); ties -> cheaper; <5 dev items -> dataset-level choice; label outside policy -> opus",
+  "v2_router_sha256": "226fe73228d5573a7f4bd5505953998d40224999e8d624c223221537a3ab112d"
+ },
+ "router_config_sha256": "da032a6b2c9265996e5a4775dbfc4c50413351ad514c8609c80d7060a0344a18"
+}

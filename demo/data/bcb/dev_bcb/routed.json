@@ -1,0 +1,1008 @@
+{
+ "dbcb-hard-0001": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9657,
+  "cost_usd": 0.016539599999999998,
+  "has_reasoning_block": true,
+  "in": 344,
+  "latency_ms": 6481.8,
+  "out": 683,
+  "pass": true,
+  "pred": "file_system_ops",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 3 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 6402,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841794.085386,
+  "text": "```python\nimport subprocess\nimport psutil\nimport time\n\ndef task_func(process_name: str) -> str:\n    # Find all running processes whose name matches process_name\n    matching = []\n    for proc in psutil.process_iter():\n        try:\n            if proc.name() == process_name:\n                matching.append(proc)\n        except (psutil.NoSuchProcess, psutil.AccessDenied, psutil.ZombieProcess):\n            continue\n\n    if not matching:\n        # Process is not running, so start it\n        subprocess.Popen(process_name)\n        return \"Process not found. Starting {}.\".format(process_name)\n\n    # Process is running, so terminate every matching instance\n    for proc in matching:\n        try:\n            proc.terminate()\n        except (psutil.NoSuchProcess, psutil.AccessDenied):\n            continue\n    time.sleep(5)  # Give the processes time to shut down\n\n    # Restart the process\n    subprocess.Popen(process_name)\n    return \"Process found. Restarting {}.\".format(process_name)\n\n\nif __name__ == \"__main__\":\n    print(task_func(\"notepad\"))\n```"
+ },
+ "dbcb-hard-0002": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8654,
+  "cost_usd": 0.0427548,
+  "has_reasoning_block": true,
+  "in": 462,
+  "latency_ms": 14879.8,
+  "out": 1851,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 11 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 14804,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841794.086535,
+  "text": "```python\nimport pandas as pd\nimport matplotlib.pyplot as plt\nfrom statsmodels.tsa.seasonal import seasonal_decompose\n\n\ndef task_func(df, freq='D', decomposition_model='multiplicative'):\n    # Validate the DataFrame and its required columns\n    required_columns = ['group', 'date', 'value']\n    if not isinstance(df, pd.DataFrame):\n        raise ValueError(\"Invalid 'df': must be a pandas DataFrame.\")\n    if not all(col in df.columns for col in required_columns):\n        raise ValueError(\"Invalid 'df': must contain 'group', 'date', and 'value' columns.\")\n\n    # Validate the decomposition model\n    if decomposition_model not in ('additive', 'multiplicative'):\n        raise ValueError(\"Invalid 'decomposition_model': must be 'additive' or 'multiplicative'.\")\n\n    # Validate the frequency string\n    if not isinstance(freq, str):\n        raise ValueError(\"Invalid 'freq': must be a string representing a frequency.\")\n    try:\n        pd.tseries.frequencies.to_offset(freq)\n    except (ValueError, TypeError):\n        raise ValueError(f\"Invalid 'freq': '{freq}' is not a valid frequency string.\")\n\n    # Prepare the data\n    data = df.copy()\n    try:\n        data['date'] = pd.to_datetime(data['date'])\n    except (ValueError, TypeError):\n        raise ValueError(\"Invalid 'date' column: values must be convertible to datetime.\")\n\n    data = data.set_index('date').sort_index()\n    try:\n        data = data.asfreq(freq, method='pad')\n    except (ValueError, TypeError) as e:\n        raise ValueError(f\"Could not apply frequency '{freq}': {e}\")\n\n    data['value'] = pd.to_numeric(data['value'], errors='coerce')\n    if data['value'].isnull().any():\n        raise ValueError(\"Non-numeric or missing values found in 'value' column.\")\n\n    if decomposition_model == 'multiplicative' and (data['value'] <= 0).any():\n        raise ValueError(\"Multiplicative decomposition requires strictly positive values.\")\n\n    # Decompose the series\n    try:\n        result = seasonal_decompose(data['value'], model=decomposition_model)\n    except ValueError as e:\n        raise ValueError(f\"Decomposition failed: {e}\")\n\n    # Plot the original series\n    ax = data.plot(y='value')\n    ax.set_ylabel('Value')\n    ax.set_title('Time Series Decomposition')\n\n    return result, ax\n```\n\n**Usage example:**\n\n```python\ndf = pd.DataFrame({\n    \"group\": [\"A\"] * 14,\n    \"date\": pd.date_range(\"2022-01-01\", periods=14),\n    \"value\": [10, 12, 13, 15, 17, 16, 14, 13, 12, 15, 17, 18, 20, 19],\n})\nresult, ax = task_func(df, freq='D', decomposition_model='multiplicative')\nprint(result.trend)\nplt.show()\n```\n\nThe script assumes the DataFrame has `group`, `date` and `value` columns. It returns a tuple of the `DecomposeResult` and the matplotlib `Axes`.\n\nIt raises `ValueError` in these cases:\n- `df` is not a DataFrame, or a required column is missing.\n- `date` or `value` contains invalid data.\n- `freq` is not a valid frequency string.\n- `decomposition_model` is not `'additive'` or `'multiplicative'`.\n\n`seasonal_decompose` also needs at least two full seasonal cycles. For daily data, the inferred period is 7, so you need at least 14 observations."
+ },
+ "dbcb-hard-0003": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8856,
+  "cost_usd": 0.018079599999999998,
+  "has_reasoning_block": true,
+  "in": 374,
+  "latency_ms": 6661.3,
+  "out": 747,
+  "pass": true,
+  "pred": "data_plotting",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 6593,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841794.08747,
+  "text": "The script takes `original` as a list of `(label, value)` tuples, such as `[('a', 1), ('b', 2)]`. It pulls out the numeric values and scales them so their Euclidean (L2) norm equals 1. It then plots the original and normalized values on the same axes.\n\n```python\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom sklearn import preprocessing\n\n\ndef task_func(original):\n    # Extract the numeric values from the (label, value) tuples\n    arr = np.array([value for _, value in original], dtype=float)\n\n    # Normalize the array (L2 norm); handle the empty case gracefully\n    if arr.size == 0:\n        norm_arr = np.array([])\n    else:\n        norm_arr = preprocessing.normalize([arr])[0]\n\n    # Plot original and normalized data\n    fig, ax = plt.subplots()\n    ax.plot(arr, label='Original')\n    ax.plot(norm_arr, label='Normalized')\n    ax.set_title('Original vs. Normalized Data')\n    ax.legend()\n\n    return arr, norm_arr, ax\n\n\nif __name__ == \"__main__\":\n    original = [('a', 1), ('b', 2), ('c', 3), ('d', 4)]\n    arr, norm_arr, ax = task_func(original)\n    print(\"Original:\", arr)\n    print(\"Normalized:\", norm_arr)\n    plt.show()\n```"
+ },
+ "dbcb-hard-0004": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8995,
+  "cost_usd": 0.0224136,
+  "has_reasoning_block": true,
+  "in": 289,
+  "latency_ms": 8647.8,
+  "out": 961,
+  "pass": true,
+  "pred": "file_system_ops",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 8576,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841794.0883095,
+  "text": "```python\nfrom collections import Counter\nimport os\nimport json\n\n\ndef task_func(filename, directory):\n    \"\"\"\n    Count the words in all .txt files within `directory`, export the\n    per-word counts to the JSON file `filename`, and return the total\n    number of words.\n\n    Parameters:\n        filename (str): Path of the JSON file to write the word counts to.\n        directory (str): Directory containing the .txt files.\n\n    Returns:\n        int: Total number of words in the .txt files.\n    \"\"\"\n    word_counts = Counter()\n\n    for file_name in os.listdir(directory):\n        if not file_name.endswith('.txt'):\n            continue\n        file_path = os.path.join(directory, file_name)\n        if not os.path.isfile(file_path):\n            continue\n        with open(file_path, 'r', encoding='utf-8') as f:\n            words = f.read().split()\n            word_counts.update(words)\n\n    with open(filename, 'w', encoding='utf-8') as f:\n        json.dump(dict(word_counts), f)\n\n    total_words = sum(word_counts.values())\n    return total_words\n\n\nif __name__ == \"__main__\":\n    import tempfile\n\n    with tempfile.TemporaryDirectory() as tmp_dir:\n        with open(os.path.join(tmp_dir, \"a.txt\"), \"w\") as f:\n            f.write(\"hello world hello\")\n        with open(os.path.join(tmp_dir, \"b.txt\"), \"w\") as f:\n            f.write(\"python is fun\")\n        with open(os.path.join(tmp_dir, \"c.csv\"), \"w\") as f:\n            f.write(\"ignored file content\")\n\n        output_json = os.path.join(tmp_dir, \"word_counts.json\")\n        total = task_func(output_json, tmp_dir)\n        print(\"Total words:\", total)  # 6\n\n        with open(output_json) as f:\n            print(\"Counts:\", json.load(f))\n```\n\nWords are split on whitespace and counted case-sensitively, so \"Hello\" and \"hello\" are separate entries. Only regular files ending in `.txt` are read."
+ },
+ "dbcb-hard-0005": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8814,
+  "cost_usd": 0.020842799999999998,
+  "has_reasoning_block": true,
+  "in": 512,
+  "latency_ms": 7668.4,
+  "out": 845,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 6 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 7589,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841794.0897145,
+  "text": "```python\nimport pandas as pd\nfrom statistics import mean\nimport random\n\n# Constants for generating the report data\nFIELDS = ['Physics', 'Math', 'Chemistry', 'Biology', 'English', 'History']\nSTUDENTS = ['Student_' + str(i) for i in range(1, 101)]\n\n\ndef task_func(additional_fields=[]):\n    \"\"\"\n    Generate a report of random student grades (0-100) for each subject,\n    including each student's average grade and each subject's average grade.\n\n    Parameters:\n        additional_fields (list): Extra subject names to include in the report.\n\n    Returns:\n        pd.DataFrame: Rows are students plus an 'Average' row. Columns are\n                      subjects plus an 'Average Grade' column.\n    \"\"\"\n    # Build a new list so the default argument and FIELDS are never mutated\n    all_fields = FIELDS + list(additional_fields)\n\n    # Generate a random grade between 0 and 100 for each student and subject\n    report_data = {\n        field: [random.randint(0, 100) for _ in STUDENTS]\n        for field in all_fields\n    }\n\n    df = pd.DataFrame(report_data, index=STUDENTS)\n\n    # Average grade for each student (across subjects)\n    df['Average Grade'] = df.apply(mean, axis=1)\n\n    # Average grade for each subject (across students)\n    df.loc['Average'] = df.apply(mean)\n\n    return df\n\n\nif __name__ == \"__main__\":\n    random.seed(0)\n    report = task_func(['Computer Science', 'Geography'])\n    print(report)\n```\n\n**How it works:**\n- `all_fields` combines the predefined subjects with any extra subjects passed in.\n- Each student gets a random integer grade from 0 to 100 in every subject.\n- The `'Average Grade'` column holds the mean of each student's row.\n- The `'Average'` row holds the mean of each column. Its value in the `'Average Grade'` column is the overall average."
+ },
+ "dbcb-hard-0006": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9805,
+  "cost_usd": 0.0222728,
+  "has_reasoning_block": true,
+  "in": 487,
+  "latency_ms": 7956.3,
+  "out": 915,
+  "pass": true,
+  "pred": "data_plotting",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 7885,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841794.0910861,
+  "text": "```python\nfrom datetime import datetime, timedelta\nimport pandas as pd\nimport random\nimport seaborn as sns\n\n\ndef task_func(days_in_past=7, random_seed=0):\n    \"\"\"\n    Generate random daily activity durations for a number of past days and plot them.\n\n    Parameters:\n        days_in_past (int): Number of days in the past to generate data for. Must be >= 1.\n        random_seed (int): Seed for the random number generator.\n\n    Returns:\n        tuple:\n            ax (matplotlib.axes.Axes): Seaborn lineplot with date on the x-axis,\n                duration on the y-axis and activity as hue.\n            df (pd.DataFrame): DataFrame used for plotting, with columns\n                [\"Date\", \"Activity\", \"Duration\"].\n\n    Raises:\n        ValueError: If days_in_past is less than 1.\n    \"\"\"\n    random.seed(random_seed)\n\n    if days_in_past < 1:\n        raise ValueError(\"days_in_past must be in the past\")\n\n    activities = [\"Running\", \"Swimming\", \"Cycling\", \"Yoga\", \"Weight Training\"]\n\n    data = []\n    today = datetime.now().date()\n    for i in range(days_in_past):\n        date = today - timedelta(days=i)\n        for activity in activities:\n            duration = random.randint(0, 120)\n            data.append([date, activity, duration])\n\n    df = pd.DataFrame(data, columns=[\"Date\", \"Activity\", \"Duration\"])\n    ax = sns.lineplot(data=df, x=\"Date\", y=\"Duration\", hue=\"Activity\")\n\n    return ax, df\n\n\nif __name__ == \"__main__\":\n    import matplotlib.pyplot as plt\n\n    ax, df = task_func(7, 0)\n    print(df.head())\n    plt.show()\n```\n\nThe problem statement swaps the descriptions of the two outputs. In this script, `ax` is the Seaborn lineplot Axes and `df` is the DataFrame used for plotting.\n\nThe dates are relative to the current day, so the dates in `df` change depending on when you run it. With the same seed, the durations are always the same."
+ },
+ "dbcb-hard-0007": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8374,
+  "cost_usd": 0.023922799999999998,
+  "has_reasoning_block": true,
+  "in": 372,
+  "latency_ms": 8753.7,
+  "out": 1013,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 8 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 8679,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841794.091885,
+  "text": "```python\nimport numpy as np\nimport pandas as pd\nfrom datetime import datetime\n\n\ndef task_func(\n    days_in_past=7, stock_names=[\"AAPL\", \"GOOGL\", \"MSFT\", \"AMZN\", \"FB\"], random_seed=0\n):\n    \"\"\"\n    Create a DataFrame of random stock prices for a specified number of days in the past.\n\n    Parameters:\n        days_in_past (int): Number of past days to generate data for (must be positive).\n        stock_names (list of str): Stock names, used as the DataFrame columns.\n        random_seed (int): Seed that makes the random data reproducible.\n\n    Returns:\n        DataFrame: Random stock prices (floats in [0.0, 1.0)), indexed by date,\n                   with one column per stock.\n\n    Raises:\n        ValueError: If days_in_past is not a positive integer, or if stock_names\n                    is empty or contains non-string items.\n    \"\"\"\n    np.random.seed(random_seed)\n\n    # bool is a subclass of int, so reject it explicitly.\n    if (\n        not isinstance(days_in_past, int)\n        or isinstance(days_in_past, bool)\n        or days_in_past <= 0\n    ):\n        raise ValueError(\"days_in_past must be a positive integer.\")\n    if not stock_names or not all(isinstance(name, str) for name in stock_names):\n        raise ValueError(\"stock_names must be a non-empty list of strings.\")\n\n    # One date per day, ending today.\n    dates = pd.date_range(end=datetime.now().date(), periods=days_in_past)\n\n    # One row per date and one column per stock.\n    prices = np.random.rand(days_in_past, len(stock_names))\n\n    return pd.DataFrame(prices, columns=stock_names, index=dates)\n\n\nif __name__ == \"__main__\":\n    df = task_func(5, random_seed=42)\n    print(df)\n```\n\nThe function sets the random seed, checks its inputs, and builds a date index of `days_in_past` days ending today. It fills a grid of uniform random values in [0.0, 1.0) using `np.random.rand`, then returns them as a DataFrame with one column per stock."
+ },
+ "dbcb-hard-0008": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.6388,
+  "cost_usd": 0.0247852,
+  "has_reasoning_block": true,
+  "in": 398,
+  "latency_ms": 8227.7,
+  "out": 1047,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 7 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 8150,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841794.0927646,
+  "text": "```python\nimport pandas as pd\nimport numpy as np\nimport matplotlib.pyplot as plt\n\n\ndef task_func(column, data):\n    \"\"\"\n    Analyze employee data and compute statistics for a given column,\n    then visualize the column with a pie chart labeled by Age.\n\n    Parameters\n    ----------\n    column : str\n        The column to analyze. Must be one of 'Age', 'Salary', 'Experience'.\n    data : list of lists\n        Employee records, each in the form [Age, Salary, Experience].\n\n    Returns\n    -------\n    tuple\n        (dict, matplotlib.axes.Axes)\n        - dict with keys 'sum', 'mean', 'min', 'max' for the column.\n        - Axes object containing the pie chart of the column data.\n\n    Raises\n    ------\n    KeyError\n        If the requested column is not a valid column name.\n    \"\"\"\n    COLUMNS = [\"Age\", \"Salary\", \"Experience\"]\n    if column not in COLUMNS:\n        raise KeyError(f\"Invalid column '{column}'. Valid columns are: {COLUMNS}\")\n\n    df = pd.DataFrame(data, columns=COLUMNS)\n    column_data = df[column]\n\n    if df.empty:\n        result = {\"sum\": 0, \"mean\": np.nan, \"min\": np.nan, \"max\": np.nan}\n    else:\n        result = {\n            \"sum\": np.sum(column_data),\n            \"mean\": np.mean(column_data),\n            \"min\": np.min(column_data),\n            \"max\": np.max(column_data),\n        }\n\n    fig, ax = plt.subplots()\n    ax.pie(column_data, labels=df[\"Age\"], autopct=\"%1.1f%%\")\n    ax.set_title(f\"Pie Chart of {column}\")\n\n    return result, ax\n\n\nif __name__ == \"__main__\":\n    sample = [\n        [25, 50000, 2],\n        [30, 75000, 5],\n        [35, 100000, 7],\n        [40, 125000, 10],\n        [45, 150000, 12],\n    ]\n    stats, ax = task_func(\"Salary\", sample)\n    print(stats)\n\n    empty_stats, _ = task_func(\"Age\", [])\n    print(empty_stats)\n\n    plt.show()\n```"
+ },
+ "dbcb-hard-0009": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.359,
+  "cost_usd": 0.0338448,
+  "has_reasoning_block": true,
+  "in": 407,
+  "latency_ms": 12227.7,
+  "out": 1457,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 12150,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841800.5676482,
+  "text": "This script reads the CSV with the `csv` module, counts repeated rows with `Counter`, puts the duplicates into a pandas DataFrame and draws a bar chart.\n\n```python\nimport csv\nfrom collections import Counter\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n\ndef task_func(file_path):\n    \"\"\"\n    Identify duplicate rows in a CSV file, convert them into a pandas DataFrame,\n    and plot their counts as a bar chart.\n\n    Parameters:\n        file_path (str): Path to a .csv file.\n\n    Returns:\n        dict: Duplicate rows (as tuples) mapped to their counts.\n        Axes: Matplotlib Axes with the bar chart, or None if there are no duplicates.\n\n    Raises:\n        ValueError: If the file does not have a .csv extension.\n    \"\"\"\n    if not isinstance(file_path, str) or not file_path.lower().endswith(\".csv\"):\n        raise ValueError(\"Invalid file format. Only .csv files are accepted.\")\n\n    # Read every row using the csv library\n    with open(file_path, \"r\", newline=\"\") as f:\n        reader = csv.reader(f)\n        rows = [tuple(row) for row in reader]\n\n    # Count all rows, keeping only those that appear more than once\n    counts = Counter(rows)\n    duplicates = Counter({row: cnt for row, cnt in counts.items() if cnt > 1})\n\n    ax = None\n    if duplicates:\n        # Build a DataFrame from the duplicated rows and their counts\n        df = pd.DataFrame(\n            {\"Count\": list(duplicates.values())},\n            index=[\", \".join(row) for row in duplicates.keys()],\n        )\n        ax = df.plot(kind=\"bar\", legend=False, title=\"Duplicate Entries\")\n        ax.set_xlabel(\"Row\")\n        ax.set_ylabel(\"Count\")\n        plt.tight_layout()\n\n    return duplicates, ax\n\n\nif __name__ == \"__main__\":\n    import os\n    import tempfile\n\n    # Create a sample CSV file for demonstration\n    sample = [\n        [\"Name\", \"Age\", \"City\"],\n        [\"Alice\", \"25\", \"New York\"],\n        [\"Alice\", \"25\", \"New York\"],\n        [\"Bob\", \"30\", \"London\"],\n        [\"Alice\", \"25\", \"New York\"],\n        [\"Bob\", \"30\", \"London\"],\n        [\"Carol\", \"22\", \"Paris\"],\n    ]\n    tmp_dir = tempfile.mkdtemp()\n    path = os.path.join(tmp_dir, \"sample.csv\")\n    with open(path, \"w\", newline=\"\") as f:\n        csv.writer(f).writerows(sample)\n\n    dups, axes = task_func(path)\n    print(dups)  # Counter({('Alice', '25', 'New York'): 3, ('Bob', '30', 'London'): 2})\n    plt.show()\n```\n\nNotes:\n- **Return value:** The function returns a `Counter`, which is a subclass of `dict`. Each key is a duplicated row as a tuple, and each value is how many times that row appears.\n- **File check:** Any path that does not end in `.csv` raises a `ValueError`.\n- **Header row:** The header is treated like any other row, so it would only be counted if it were repeated.\n- **No duplicates:** If no row repeats, the function returns an empty `Counter` and `None` instead of an Axes object."
+ },
+ "dbcb-hard-0010": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9781,
+  "cost_usd": 0.0129184,
+  "has_reasoning_block": false,
+  "in": 316,
+  "latency_ms": 6828.4,
+  "out": 524,
+  "pass": true,
+  "pred": "data_plotting",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 6756,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841800.7490966,
+  "text": "```python\nimport numpy as np\nfrom scipy import stats\nimport matplotlib.pyplot as plt\n\n\ndef task_func(size=1000):\n    \"\"\"\n    Generate normally distributed random numbers and plot their histogram\n    along with the probability density function (PDF).\n\n    Parameters:\n        size (int): Number of random samples to generate. Default is 1000.\n\n    Returns:\n        matplotlib.figure.Figure: A figure object containing the histogram and PDF plot.\n    \"\"\"\n    # Generate standard normal random numbers\n    data = np.random.randn(size)\n\n    # Fit a normal distribution to the data\n    mu, std = stats.norm.fit(data)\n\n    # Create the figure and axes\n    fig, ax = plt.subplots()\n\n    # Plot the normalized histogram\n    ax.hist(data, bins='auto', density=True, alpha=0.6, color='g', label='Histogram')\n\n    # Plot the PDF across the visible x-range\n    xmin, xmax = ax.get_xlim()\n    x = np.linspace(xmin, xmax, size)\n    pdf = stats.norm.pdf(x, mu, std)\n    ax.plot(x, pdf, 'k', linewidth=2, label='PDF')\n\n    # Labels and title\n    ax.set_title(f\"Normal Distribution: mu = {mu:.2f}, std = {std:.2f}\")\n    ax.set_xlabel(\"Value\")\n    ax.set_ylabel(\"Density\")\n    ax.legend()\n\n    return fig\n\n\nif __name__ == \"__main__\":\n    fig = task_func()\n    plt.show()\n```"
+ },
+ "dbcb-hard-0011": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.978,
+  "cost_usd": 0.00014869999999999998,
+  "has_reasoning_block": false,
+  "in": 257,
+  "latency_ms": 1833.3,
+  "out": 246,
+  "pass": false,
+  "pred": "text_and_algorithms",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 1",
+    "FAIL __test__.TestCases.test_case_3 ValueError: No tokens remain after cleaning and stop-word removal."
+   ],
+   "status": "fail"
+  },
+  "server_latency_ms": 1756,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841801.7583933,
+  "text": "```python\nimport re\nimport nltk\nfrom gensim.models import Word2Vec\n\n# Constants\nALPHANUMERIC = re.compile('[\\W_]+')\n\n\ndef task_func(texts, stopwords=None):\n    \"\"\"Train and return a Word2Vec model from a list of texts.\"\"\"\n    if stopwords is None:\n        try:\n            stopwords = set(nltk.corpus.stopwords.words(\"english\"))\n        except LookupError:\n            nltk.download(\"stopwords\", quiet=True)\n            stopwords = set(nltk.corpus.stopwords.words(\"english\"))\n    else:\n        stopwords = set(stopwords)\n\n    sentences = []\n    for text in texts:\n        cleaned = ALPHANUMERIC.sub(\" \", str(text)).lower()\n        tokens = [word for word in cleaned.split() if word not in stopwords]\n        if tokens:\n            sentences.append(tokens)\n\n    if not sentences:\n        raise ValueError(\"No tokens remain after cleaning and stop-word removal.\")\n\n    return Word2Vec(\n        sentences=sentences,\n        vector_size=100,\n        window=5,\n        min_count=1,\n        workers=1,\n        seed=42,\n    )\n```"
+ },
+ "dbcb-hard-0012": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9709,
+  "cost_usd": 0.027984,
+  "has_reasoning_block": true,
+  "in": 330,
+  "latency_ms": 10106.5,
+  "out": 1206,
+  "pass": true,
+  "pred": "file_system_ops",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 10038,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841802.0476656,
+  "text": "The function below creates the directory if needed and writes a header row only when the file is new. It then appends one row of random sensor data and returns the file path. Deletion happens in the `__main__` block after use, so the file still exists when the function returns.\n\n```python\nimport os\nimport csv\nimport random\nfrom datetime import datetime\n\n\ndef task_func():\n    \"\"\"\n    Create (or append to) a CSV file 'task_func_data/Output.txt' containing\n    randomly generated temperature and humidity sensor data.\n\n    Returns:\n        str: The path to the CSV file (before it is deleted by the caller).\n    \"\"\"\n    FILE_NAME = 'task_func_data/Output.txt'\n    FIELDS = ['Timestamp', 'Temperature', 'Humidity']\n\n    # Ensure the directory exists\n    os.makedirs(os.path.dirname(FILE_NAME), exist_ok=True)\n\n    # Generate random sensor data\n    temperature = random.uniform(20, 30)   # degrees Celsius\n    humidity = random.uniform(50, 60)      # percent\n    timestamp = datetime.now()\n\n    # Write the header if the file does not exist yet\n    if not os.path.isfile(FILE_NAME):\n        with open(FILE_NAME, 'w', newline='') as f:\n            csv.writer(f).writerow(FIELDS)\n\n    # Append the data row\n    with open(FILE_NAME, 'a', newline='') as f:\n        csv.writer(f).writerow([timestamp, temperature, humidity])\n\n    return FILE_NAME\n\n\nif __name__ == \"__main__\":\n    path = task_func()\n    print(\"CSV file path:\", path)\n\n    # Use the file: print its contents\n    with open(path, newline='') as f:\n        for row in csv.reader(f):\n            print(row)\n\n    # Delete the file after use\n    os.remove(path)\n    print(\"File deleted:\", not os.path.exists(path))\n```"
+ },
+ "dbcb-hard-0013": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.988,
+  "cost_usd": 0.025524400000000003,
+  "has_reasoning_block": true,
+  "in": 371,
+  "latency_ms": 9033.0,
+  "out": 1086,
+  "pass": true,
+  "pred": "file_system_ops",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 8956,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841802.3208156,
+  "text": "```python\nimport re\nimport os\nimport shutil\n\ndef task_func(source_dir, target_dir, file_pattern=r'\\b[A-Za-z0-9]+\\.(txt|doc|docx)\\b'):\n    \"\"\"\n    Move files from source_dir to target_dir if their names match file_pattern.\n\n    Parameters:\n        source_dir (str): Path to the source directory.\n        target_dir (str): Path to the target directory. Created if it does not exist.\n        file_pattern (str): Regex pattern matched against the start of each file name.\n\n    Returns:\n        moved_files_count (int): Number of files successfully moved.\n    \"\"\"\n    if not os.path.exists(source_dir):\n        raise FileNotFoundError(f\"The source directory '{source_dir}' does not exist.\")\n\n    os.makedirs(target_dir, exist_ok=True)\n\n    pattern = re.compile(file_pattern)\n    moved_files_count = 0\n\n    for filename in os.listdir(source_dir):\n        source_path = os.path.join(source_dir, filename)\n        if os.path.isfile(source_path) and pattern.match(filename):\n            target_path = os.path.join(target_dir, filename)\n            try:\n                shutil.move(source_path, target_path)\n                moved_files_count += 1\n            except (OSError, shutil.Error):\n                # Skip files that cannot be moved.\n                continue\n\n    return moved_files_count\n\n\nif __name__ == \"__main__\":\n    import tempfile\n\n    with tempfile.TemporaryDirectory() as src, tempfile.TemporaryDirectory() as tgt:\n        for name in [\"file1.txt\", \"doc2.docx\", \"image.png\", \"notes.doc\", \"bad-name.txt\"]:\n            with open(os.path.join(src, name), \"w\") as f:\n                f.write(\"sample\")\n\n        count = task_func(src, tgt)\n        print(\"Moved files:\", count)\n        print(\"Target contents:\", sorted(os.listdir(tgt)))\n        print(\"Source contents:\", sorted(os.listdir(src)))\n```\n\nNotes:\n- The function uses `re.match`, so the pattern must match at the start of the file name.\n- Only regular files are moved. Subdirectories are skipped.\n- The target directory is created if it does not exist.\n- Files that fail to move are skipped and not counted.\n- In the demo, `bad-name.txt` is still moved. `re.match` checks only the start, so `\\b` matches inside it before `name.txt`. To require the whole file name to match, use `pattern.fullmatch(filename)` instead."
+ },
+ "dbcb-hard-0014": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9843,
+  "cost_usd": 0.0288156,
+  "has_reasoning_block": true,
+  "in": 384,
+  "latency_ms": 9958.5,
+  "out": 1233,
+  "pass": true,
+  "pred": "file_system_ops",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 7 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 9887,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841802.7364337,
+  "text": "```python\nimport os\nimport glob\nfrom pathlib import Path\nimport zipfile\n\n\ndef task_func(source_directory, target_directory, zip_name):\n    \"\"\"\n    Zip files with valid extensions from source_directory into a zip file\n    named zip_name.zip, saved in target_directory.\n\n    Valid extensions: ['.txt', '.docx', '.xlsx', '.csv']\n\n    Parameters:\n        source_directory (str): Directory to search for files (recursively).\n        target_directory (str): Directory where the zip file will be saved.\n        zip_name (str): Name of the zip file, without the '.zip' extension.\n\n    Returns:\n        str: Full path to the created zip file,\n             e.g. \"/path/to/target_directory/zip_name.zip\".\n\n    Raises:\n        OSError: If source_directory does not exist.\n    \"\"\"\n    VALID_EXTENSIONS = [\".txt\", \".docx\", \".xlsx\", \".csv\"]\n\n    if not os.path.exists(source_directory):\n        raise OSError(f\"Source directory '{source_directory}' does not exist.\")\n\n    os.makedirs(target_directory, exist_ok=True)\n\n    zip_path = os.path.join(target_directory, f\"{zip_name.strip()}.zip\")\n\n    with zipfile.ZipFile(zip_path, \"w\", zipfile.ZIP_DEFLATED) as zipf:\n        for extension in VALID_EXTENSIONS:\n            pattern = os.path.join(source_directory, \"**\", f\"*{extension}\")\n            for file in glob.glob(pattern, recursive=True):\n                if os.path.isfile(file):\n                    zipf.write(file, arcname=Path(file).name)\n\n    return os.path.abspath(zip_path)\n\n\nif __name__ == \"__main__\":\n    import tempfile\n\n    with tempfile.TemporaryDirectory() as src, tempfile.TemporaryDirectory() as tgt:\n        for name in [\"a.txt\", \"b.docx\", \"c.xlsx\", \"d.csv\", \"e.pdf\"]:\n            Path(src, name).write_text(\"sample\")\n        result = task_func(src, tgt, \"archive\")\n        print(result)\n        with zipfile.ZipFile(result) as z:\n            print(sorted(z.namelist()))  # ['a.txt', 'b.docx', 'c.xlsx', 'd.csv']\n```\n\nNotes on behaviour:\n- The search is recursive, so matching files in subdirectories are included.\n- Files are stored under their base name only, so two files with the same name in different subdirectories would collide inside the archive.\n- The target directory is created if it does not already exist."
+ },
+ "dbcb-hard-0015": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9866,
+  "cost_usd": 0.0235444,
+  "has_reasoning_block": true,
+  "in": 421,
+  "latency_ms": 8491.3,
+  "out": 986,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 7 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 8420,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841802.8458407,
+  "text": "```python\nimport numpy as np\nfrom sklearn.preprocessing import MinMaxScaler\nimport pandas as pd\n\n\ndef task_func(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"\n    Computes the MinMax-normalized cumulative sum for each numeric column in the given DataFrame.\n\n    Parameters:\n        df (pd.DataFrame): Input DataFrame containing only numeric columns.\n\n    Returns:\n        pd.DataFrame: A DataFrame where each column contains the normalized cumulative sum of the\n        respective column in the input DataFrame, retaining the original column names.\n\n    Raises:\n        TypeError: If the DataFrame contains non-numeric data types.\n        ValueError: If the DataFrame is empty or contains NaN values.\n    \"\"\"\n    # Every column must have a numeric dtype.\n    if df.select_dtypes(include=np.number).shape[1] != df.shape[1]:\n        raise TypeError(\"Input DataFrame contains non-numeric data types.\")\n\n    # The DataFrame must have data and no missing values.\n    if df.empty or df.isnull().values.any():\n        raise ValueError(\"Input DataFrame is empty or contains NaN values.\")\n\n    # Cumulative sum down each column.\n    df_cumsum = df.cumsum()\n\n    # Scale each column to the range [0, 1].\n    scaler = MinMaxScaler()\n    normalized = scaler.fit_transform(df_cumsum)\n\n    return pd.DataFrame(normalized, columns=df.columns, index=df.index)\n\n\nif __name__ == \"__main__\":\n    data = pd.DataFrame({\"A\": [1, 2, 3], \"B\": [3, 2, 1]})\n    print(task_func(data))\n```\n\nExample output:\n```\n          A         B\n0  0.000000  0.000000\n1  0.400000  0.666667\n2  1.000000  1.000000\n```"
+ },
+ "dbcb-hard-0016": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.9446,
+  "cost_usd": 0.0001461,
+  "has_reasoning_block": false,
+  "in": 446,
+  "latency_ms": 1429.0,
+  "out": 203,
+  "pass": true,
+  "pred": "text_and_algorithms",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 6 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 1352,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841803.5919771,
+  "text": "```python\nimport binascii\nimport base64\nimport urllib.parse\nimport codecs\n\n\ndef task_func(hex_string):\n    raw_bytes = binascii.unhexlify(hex_string)\n    text = raw_bytes.decode(\"utf-8\")\n\n    try:\n        ascii_text = text.encode(\"ascii\").decode(\"ascii\")\n    except UnicodeEncodeError:\n        ascii_text = \"Not representable in ASCII\"\n\n    return {\n        \"hex\": text.encode(\"utf-8\").hex(),\n        \"base64\": base64.b64encode(text.encode(\"utf-8\")).decode(\"ascii\"),\n        \"utf-8\": text,\n        \"utf-16\": text.encode(\"utf-16\").decode(\"utf-16\"),\n        \"utf-32\": text.encode(\"utf-32\").decode(\"utf-32\"),\n        \"ASCII\": ascii_text,\n        \"URL\": urllib.parse.quote(text, safe=\"\"),\n        \"ROT13\": codecs.encode(text, \"rot_13\"),\n    }\n```"
+ },
+ "dbcb-hard-0017": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9469,
+  "cost_usd": 0.0229768,
+  "has_reasoning_block": true,
+  "in": 502,
+  "latency_ms": 8096.3,
+  "out": 944,
+  "pass": true,
+  "pred": "network_and_services",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 8019,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841805.0212662,
+  "text": "```python\nimport urllib.request\nfrom lxml import etree\nimport pandas as pd\n\n\ndef task_func(url):\n    \"\"\"\n    Fetch an XML file from a URL, parse it, and convert its 'item' elements\n    into a pandas DataFrame.\n\n    Each 'item' element becomes one row. Each child element of an 'item'\n    becomes a column, using the child's tag as the column name and its text\n    as the value.\n\n    Raises:\n        ValueError: If the URL is invalid or the file cannot be fetched,\n                    if the XML has invalid syntax, or if the XML structure\n                    does not match the expected format.\n    \"\"\"\n    # 1. Fetch the XML data\n    try:\n        with urllib.request.urlopen(url) as response:\n            xml_data = response.read()\n    except Exception as e:\n        raise ValueError(f\"Error fetching the XML file: {e}\")\n\n    # 2. Parse the XML\n    try:\n        if isinstance(xml_data, str):\n            xml_data = xml_data.encode(\"utf-8\")\n        xml_tree = etree.fromstring(xml_data)\n    except (etree.XMLSyntaxError, ValueError) as e:\n        raise ValueError(f\"Invalid XML syntax: {e}\")\n\n    # 3. Extract the 'item' elements\n    data = []\n    for item in xml_tree.findall(\".//item\"):\n        row = {\n            child.tag: child.text\n            for child in item\n            if isinstance(child.tag, str)  # skip comments and processing instructions\n        }\n        data.append(row)\n\n    if not data:\n        raise ValueError(\"XML structure does not match expected format.\")\n\n    return pd.DataFrame(data)\n\n\nif __name__ == \"__main__\":\n    # Example usage (requires network access to a valid XML URL):\n    try:\n        df = task_func(\"http://example.com/sample_data.xml\")\n        print(df)\n    except ValueError as err:\n        print(f\"ValueError: {err}\")\n```"
+ },
+ "dbcb-hard-0018": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.779,
+  "cost_usd": 0.0294316,
+  "has_reasoning_block": true,
+  "in": 409,
+  "latency_ms": 10275.5,
+  "out": 1256,
+  "pass": false,
+  "pred": "network_and_services",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 6 FAILURES 1 ERRORS 0",
+    "FAIL __test__.TestCases.test_successful_download_and_extraction AssertionError: 'Download and extraction successful' not found in 'Error: HTTPSConnectionPool(host=\\'drive.google.com\\', port=443): Max retries exceeded with url: /uc?export=download&id=1MRyf-bpPYb7hT3Oj4ZK35O-fzM2_HZ7A (Caused by NameResolutionError(\"HTTPSConnection(host=\\'drive.google.com\\', port="
+   ],
+   "status": "fail"
+  },
+  "server_latency_ms": 10207,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841807.5778718,
+  "text": "```python\nimport requests\nfrom pathlib import Path\nimport zipfile\n\n# Constants\nDOWNLOAD_DIR = Path(\"downloads\")\nZIP_DIR = Path(\"unzipped_files\")\n\n\ndef task_func(url, filename):\n    \"\"\"\n    Download a zip file from `url`, save it as DOWNLOAD_DIR / filename,\n    and extract it into ZIP_DIR / <filename without extension>.\n\n    Returns:\n        tuple: (status message, list of filenames in the unzipped directory).\n               The list is empty if the download or extraction fails.\n    \"\"\"\n    try:\n        # Download the file\n        response = requests.get(url, stream=True, timeout=5)\n        if response.status_code != 200:\n            return f\"Download failed: HTTP status code {response.status_code}\", []\n\n        filepath = DOWNLOAD_DIR / filename\n        filepath.parent.mkdir(parents=True, exist_ok=True)\n\n        with open(filepath, \"wb\") as handle:\n            for data in response.iter_content(chunk_size=8192):\n                if data:\n                    handle.write(data)\n\n        # Extract into a folder named after the file, minus its extension\n        zip_dir = ZIP_DIR / Path(filename).stem\n        zip_dir.mkdir(parents=True, exist_ok=True)\n\n        with zipfile.ZipFile(filepath, \"r\") as zip_ref:\n            zip_ref.extractall(zip_dir)\n\n        return \"Download and extraction successful\", [\n            file.name for file in zip_dir.iterdir()\n        ]\n\n    except requests.exceptions.RequestException as e:\n        # Network-related errors (connection, timeout, invalid URL, etc.)\n        return f\"Error: {e}\", []\n    except zipfile.BadZipFile as e:\n        # The downloaded file is not a valid zip archive\n        return f\"Error: Invalid zip file: {e}\", []\n    except (OSError, zipfile.LargeZipFile) as e:\n        # File handling errors (permissions, disk space, etc.)\n        return f\"Error: {e}\", []\n\n\nif __name__ == \"__main__\":\n    status, files = task_func(\"https://example.com/sample.zip\", \"sample.zip\")\n    print(status)\n    print(files)\n```"
+ },
+ "dbcb-hard-0019": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9768,
+  "cost_usd": 0.0389664,
+  "has_reasoning_block": true,
+  "in": 596,
+  "latency_ms": 13821.1,
+  "out": 1652,
+  "pass": true,
+  "pred": "network_and_services",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 13747,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841808.966729,
+  "text": "```python\nimport requests\nfrom lxml import html\nimport pandas as pd\nimport sqlite3\n\n\ndef task_func(webpage_url: str, database_name: str = \"my_database.db\") -> int:\n    \"\"\"\n    Parse HTML table data from a URL or a local file (prefixed with 'file://')\n    and store it in the SQLite table \"my_table\", replacing any existing table.\n\n    Returns:\n        int: The number of rows in the parsed HTML table (0 if no table or empty).\n\n    Raises:\n        requests.RequestException: On network issues (connection errors, timeouts, HTTP errors).\n        sqlite3.DatabaseError: On issues connecting to or writing to the SQLite database.\n    \"\"\"\n    try:\n        # Fetch content\n        if webpage_url.startswith(\"file://\"):\n            with open(webpage_url[len(\"file://\"):], \"r\", encoding=\"utf-8\") as f:\n                content = f.read()\n        else:\n            response = requests.get(webpage_url, timeout=5)\n            response.raise_for_status()\n            content = response.content\n\n        # Empty content means there is no table\n        if not content or not (content.strip() if isinstance(content, (str, bytes)) else content):\n            return 0\n\n        # Parse table rows, keeping only rows that contain data cells\n        tree = html.fromstring(content)\n        rows = tree.xpath(\"//tr\")\n        data = []\n        for row in rows:\n            cells = [cell.text_content().strip() for cell in row.xpath(\".//td\")]\n            if cells:\n                data.append(cells)\n\n        df = pd.DataFrame(data)\n        if df.empty:\n            return 0\n\n        # Store in the SQLite database, replacing \"my_table\"\n        conn = None\n        try:\n            conn = sqlite3.connect(database_name)\n            df.to_sql(\"my_table\", conn, if_exists=\"replace\", index=False)\n        finally:\n            if conn:\n                conn.close()\n\n        return len(df)\n\n    except requests.RequestException as e:\n        raise requests.RequestException(f\"Error accessing URL {webpage_url}: {e}\")\n    except sqlite3.DatabaseError as e:\n        raise sqlite3.DatabaseError(f\"Database error with {database_name}: {e}\")\n```\n\nNotes:\n- Local files are read when the URL starts with `file://`. Anything else is fetched with `requests`.\n- Rows with no `<td>` cells, such as header-only rows, are skipped. If no data rows remain, the function returns 0 and does not touch the database.\n- `my_table` is replaced on every call that finds data."
+ },
+ "dbcb-hard-0020": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9817,
+  "cost_usd": 0.0291896,
+  "has_reasoning_block": true,
+  "in": 404,
+  "latency_ms": 10197.4,
+  "out": 1246,
+  "pass": true,
+  "pred": "network_and_services",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 10125,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "hard",
+  "t_start": 1794841811.3374605,
+  "text": "```python\nimport smtplib\nfrom email.message import EmailMessage\nimport getpass\n\nSERVER_ADDRESS = \"localhost\"\nSERVER_PORT = 25\nBUFFER_SIZE = 1024\nSMTP_SERVER = \"smtp.gmail.com\"\nSMTP_PORT = 587\n\n\ndef task_func(client_socket):\n    \"\"\"\n    Receive a message from a client socket and send it as an email via an SMTP server.\n\n    The function prompts for the sender's email, the recipient's email, and the\n    sender's email password. It then forwards the received message by email,\n    replies to the client with a confirmation, and closes the socket.\n\n    Parameters:\n        client_socket (socket.socket): The connected client socket to read from.\n\n    Returns:\n        None\n    \"\"\"\n    # Receive the message from the client\n    request = client_socket.recv(BUFFER_SIZE).decode(\"utf-8\")\n    print(f\"Received: {request}\")\n\n    # Build the email\n    email = EmailMessage()\n    email[\"From\"] = getpass.getpass(\"Email: \")\n    email[\"To\"] = getpass.getpass(\"Recipient: \")\n    email[\"Subject\"] = \"Message from socket client\"\n    email.set_content(request)\n\n    # Send the email via the SMTP server using STARTTLS\n    with smtplib.SMTP(SMTP_SERVER, SMTP_PORT) as smtp:\n        smtp.starttls()\n        smtp.login(email[\"From\"], getpass.getpass(\"Password: \"))\n        smtp.send_message(email)\n\n    # Confirm to the client and close the connection\n    response = \"Message sent.\"\n    client_socket.send(response.encode(\"utf-8\"))\n    client_socket.close()\n\n\nif __name__ == \"__main__\":\n    import socket\n\n    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as server:\n        server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)\n        server.bind((SERVER_ADDRESS, SERVER_PORT))\n        server.listen(1)\n        print(f\"Listening on {SERVER_ADDRESS}:{SERVER_PORT}...\")\n        conn, addr = server.accept()\n        print(f\"Connection from {addr}\")\n        task_func(conn)\n```\n\n**Notes:**\n- The function uses `getpass.getpass` for all three prompts, so none of the inputs are echoed to the terminal.\n- Gmail requires an **App Password** when 2-Step Verification is enabled. Your normal account password will not work. Other providers have their own SMTP settings and authentication rules, so check those with your provider.\n- Binding to port 25 usually needs administrator or root privileges. For local testing, set `SERVER_PORT` to a higher number such as 12345."
+ },
+ "dbcb-other-0001": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.8367,
+  "cost_usd": 0.00022669999999999998,
+  "has_reasoning_block": false,
+  "in": 267,
+  "latency_ms": 2660.0,
+  "out": 400,
+  "pass": true,
+  "pred": "text_and_algorithms",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 6 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 2583,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841811.3540676,
+  "text": "```python\nimport numpy as np\nimport math\n\n\ndef task_func(data, target, k):\n    \"\"\"\n    Return the k geographically nearest points to target, sorted by distance.\n\n    Args:\n        data: Iterable of [latitude, longitude] points.\n        target: [latitude, longitude] point.\n        k: Number of neighbors to return.\n\n    Returns:\n        A list of up to k points, each represented as [latitude, longitude].\n\n    Raises:\n        ValueError: If k is not an integer or is negative.\n    \"\"\"\n    if isinstance(k, (bool, np.bool_)) or not isinstance(k, (int, np.integer)) or k < 0:\n        raise ValueError(\"'k' must be a non-negative integer\")\n\n    points = np.asarray(data, dtype=float)\n    target = np.asarray(target, dtype=float)\n\n    if points.size == 0 or k == 0:\n        return []\n\n    points = points.reshape(-1, 2)\n    target = target.reshape(2)\n\n    # Haversine distance, with coordinates in degrees and distance in kilometers.\n    lat1 = np.radians(target[0])\n    lon1 = np.radians(target[1])\n    lat2 = np.radians(points[:, 0])\n    lon2 = np.radians(points[:, 1])\n\n    dlat = lat2 - lat1\n    dlon = lon2 - lon1\n    a = (\n        np.sin(dlat / 2) ** 2\n        + np.cos(lat1) * np.cos(lat2) * np.sin(dlon / 2) ** 2\n    )\n    a = np.clip(a, 0.0, 1.0)\n    distances = 2 * 6371 * np.arcsin(np.sqrt(a))\n\n    nearest_indices = np.argsort(distances, kind=\"stable\")[:k]\n    return points[nearest_indices].tolist()\n```"
+ },
+ "dbcb-other-0002": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9404,
+  "cost_usd": 0.0195228,
+  "has_reasoning_block": true,
+  "in": 542,
+  "latency_ms": 6719.5,
+  "out": 779,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 6 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 6650,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841812.1545377,
+  "text": "```python\nimport pandas as pd\nfrom random import randint, uniform, seed\n\n\ndef task_func(categories=None, months=None, random_seed=42):\n    \"\"\"\n    Generate a DataFrame of simulated monthly sales data for product categories.\n\n    Parameters:\n        categories (list): Product category names. Defaults to five standard categories.\n        months (list): Month names. Defaults to January through December.\n        random_seed (int): Seed for the random number generator, for reproducibility.\n\n    Returns:\n        pandas.DataFrame: Columns 'Month', 'Category', and 'Sales'. Each 'Sales' value\n        is randint(100, 500) + uniform(0, 1), so it lies in the range [100, 501).\n\n    Raises:\n        ValueError: If 'categories' or 'months' is not a list, or is an empty list.\n    \"\"\"\n    if categories is None:\n        categories = ['Electronics', 'Clothing', 'Home & Kitchen',\n                      'Books', 'Beauty & Personal Care']\n    if months is None:\n        months = ['January', 'February', 'March', 'April', 'May', 'June',\n                  'July', 'August', 'September', 'October', 'November', 'December']\n\n    if not isinstance(categories, list) or not categories:\n        raise ValueError(\"Invalid 'categories': must be a non-empty list.\")\n    if not isinstance(months, list) or not months:\n        raise ValueError(\"Invalid 'months': must be a non-empty list.\")\n\n    seed(random_seed)\n\n    sales_data = []\n    for month in months:\n        for category in categories:\n            sales = randint(100, 500) + uniform(0, 1)\n            sales_data.append([month, category, sales])\n\n    return pd.DataFrame(sales_data, columns=['Month', 'Category', 'Sales'])\n\n\nif __name__ == \"__main__\":\n    report = task_func()\n    print(report.head(10))\n```"
+ },
+ "dbcb-other-0003": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9025,
+  "cost_usd": 0.041685599999999996,
+  "has_reasoning_block": true,
+  "in": 534,
+  "latency_ms": 15227.2,
+  "out": 1788,
+  "pass": false,
+  "pred": "data_plotting",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 1 ERRORS 0",
+    "FAIL __test__.TestCases.test_case_3 AssertionError: 14 != 610 : Unexpected number of lines in the plot"
+   ],
+   "status": "fail"
+  },
+  "server_latency_ms": 15153,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841812.6952436,
+  "text": "```python\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom scipy.fft import fft\n\n\ndef task_func(range_start=-10, range_end=10, step=0.1):\n    \"\"\"\n    Build a generator of (x, sin(x), cos(x), |sin(x) - cos(x)|) tuples,\n    plot sin(x), cos(x) and their absolute difference, and compute the\n    magnitudes of the mean and median of the FFT of the absolute difference.\n\n    Returns:\n        tuple: (generator, ax, abs_mean_fft, abs_median_fft)\n            generator: yields tuples (x, sin(x), cos(x), abs(sin(x) - cos(x)))\n            ax: matplotlib Axes object with the plot\n            abs_mean_fft (float): abs of the mean of the 1D FFT of |sin(x) - cos(x)|\n            abs_median_fft (float): abs of the median of the 1D FFT of |sin(x) - cos(x)|\n    \"\"\"\n    if range_start > range_end:\n        raise ValueError(\"range_start cannot be greater than range_end.\")\n\n    x_values = np.arange(range_start, range_end, step)\n\n    def make_generator():\n        return ((x, np.sin(x), np.cos(x), abs(np.sin(x) - np.cos(x))) for x in x_values)\n\n    # Use one generator to collect the plotting data (this exhausts it).\n    xs, sins, coss, diffs = [], [], [], []\n    for x, s, c, d in make_generator():\n        xs.append(x)\n        sins.append(s)\n        coss.append(c)\n        diffs.append(d)\n\n    # Plot the three curves.\n    _, ax = plt.subplots()\n    ax.plot(xs, sins, color=\"b\", label=\"sin(x)\")\n    ax.plot(xs, coss, color=\"r\", label=\"cos(x)\")\n    ax.plot(xs, diffs, color=\"g\", label=\"|sin(x) - cos(x)|\")\n    ax.set_xlabel(\"x\")\n    ax.set_ylabel(\"y\")\n    ax.set_title(\"sin(x), cos(x) and |sin(x) - cos(x)|\")\n    ax.legend()\n\n    # FFT of the absolute difference.\n    fft_values = fft(np.array(diffs))\n    abs_mean_fft = float(np.abs(np.mean(fft_values)))\n    abs_median_fft = float(np.abs(np.median(fft_values)))\n\n    # Return a fresh generator, since the first one was consumed above.\n    return make_generator(), ax, abs_mean_fft, abs_median_fft\n\n\nif __name__ == \"__main__\":\n    gen, ax, mean_fft, median_fft = task_func(0, 5, 0.1)\n    print(next(gen))\n    print(f\"|mean(FFT)|   = {mean_fft:.4f}\")\n    print(f\"|median(FFT)| = {median_fft:.4f}\")\n    plt.show()\n```\n\nNotes:\n- The script raises a `ValueError` if `range_start` is greater than `range_end`.\n- The first generator is used up while collecting the plot data, so the function returns a new, unconsumed generator.\n- `np.median` on complex FFT values orders them by real part first, then imaginary part. The function returns the absolute value of that median."
+ },
+ "dbcb-other-0004": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9831,
+  "cost_usd": 0.0179212,
+  "has_reasoning_block": false,
+  "in": 368,
+  "latency_ms": 6220.2,
+  "out": 741,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 6 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 6134,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841812.795683,
+  "text": "```python\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n\ndef task_func(df, dct, columns=None, plot_histograms=False):\n    \"\"\"\n    Replace values in a DataFrame using a dictionary mapping and optionally\n    plot histograms for specified columns.\n\n    Parameters:\n        df (pd.DataFrame): Input DataFrame.\n        dct (dict): Mapping of values to replace {old_value: new_value}.\n        columns (list, optional): Columns to plot histograms for.\n        plot_histograms (bool): Whether to plot histograms.\n\n    Returns:\n        pd.DataFrame: The DataFrame with replaced values.\n\n    Raises:\n        ValueError: If df is not a pandas DataFrame.\n    \"\"\"\n    if not isinstance(df, pd.DataFrame):\n        raise ValueError(\"The input df is not a DataFrame\")\n\n    # Replace values using the dictionary mapping\n    df_replaced = df.replace(dct)\n\n    # Optionally plot histograms for the specified columns\n    if plot_histograms and columns:\n        for column in columns:\n            if column in df_replaced.columns:\n                plt.figure()\n                df_replaced[column].plot.hist(bins=50)\n                plt.title(column)\n                plt.xlabel(column)\n                plt.ylabel(\"Frequency\")\n\n    return df_replaced\n\n\nif __name__ == \"__main__\":\n    df = pd.DataFrame({'col1': [1, 2, 3, 4], 'col2': [5, 6, 7, 8], 'col3': [9, 10, 11, 12]})\n    dct = {1: 'a', 2: 'b', 3: 'c', 4: 'd', 5: 'e', 6: 'f', 7: 'g', 8: 'h',\n           9: 'i', 10: 'j', 11: 'k', 12: 'l'}\n    print(task_func(df, dct))\n\n    df_num = pd.DataFrame({'col1': [1, 2, 2, 3], 'col2': [4, 4, 5, 6]})\n    result = task_func(df_num, {2: 20, 4: 40}, columns=['col1', 'col2'], plot_histograms=True)\n    print(result)\n    plt.show()\n```"
+ },
+ "dbcb-other-0005": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.835,
+  "cost_usd": 0.0185328,
+  "has_reasoning_block": true,
+  "in": 322,
+  "latency_ms": 6754.1,
+  "out": 778,
+  "pass": true,
+  "pred": "file_system_ops",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 6664,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841813.1178765,
+  "text": "The script below counts top-level keys only. Files whose top-level JSON value is not an object (for example, a list) are skipped.\n\n```python\nimport collections\nimport json\nimport os\n\n\ndef task_func(directory_path: str) -> dict:\n    \"\"\"\n    Count the total appearances of all keys in all JSON files\n    in the specified directory.\n\n    Args:\n        directory_path (str): Path to the directory containing JSON files.\n\n    Returns:\n        dict: A dictionary with the keys from the JSON files as keys\n              and their counts as values.\n    \"\"\"\n    key_counts = collections.defaultdict(int)\n\n    for filename in os.listdir(directory_path):\n        if filename.endswith('.json'):\n            file_path = os.path.join(directory_path, filename)\n            if not os.path.isfile(file_path):\n                continue\n            with open(file_path, 'r', encoding='utf-8') as json_file:\n                data = json.load(json_file)\n                if isinstance(data, dict):\n                    for key in data.keys():\n                        key_counts[key] += 1\n\n    return dict(key_counts)\n\n\nif __name__ == \"__main__\":\n    import tempfile\n\n    # Demo: create a temporary directory with some JSON files\n    with tempfile.TemporaryDirectory() as tmpdir:\n        samples = [\n            {\"name\": \"Alice\", \"age\": 30},\n            {\"name\": \"Bob\", \"city\": \"Paris\"},\n            {\"name\": \"Carol\", \"age\": 25, \"city\": \"Rome\"},\n        ]\n        for i, sample in enumerate(samples):\n            with open(os.path.join(tmpdir, f\"file_{i}.json\"), \"w\") as f:\n                json.dump(sample, f)\n\n        print(task_func(tmpdir))\n        # Output: {'name': 3, 'age': 2, 'city': 2} (order may vary)\n```"
+ },
+ "dbcb-other-0006": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.427,
+  "cost_usd": 9.45e-05,
+  "has_reasoning_block": false,
+  "in": 260,
+  "latency_ms": 1101.2,
+  "out": 137,
+  "pass": true,
+  "pred": "text_and_algorithms",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 1024,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841814.0144274,
+  "text": "```python\nimport collections\nimport random\nfrom queue import PriorityQueue\n\n\ndef task_func(number_teams=5):\n    \"\"\"Return teams ranked by randomly assigned points, highest first.\"\"\"\n    if number_teams < 0:\n        raise ValueError(\"number_teams must be non-negative\")\n\n    ranking = {\n        f\"Team {i}\": random.randint(0, 100)\n        for i in range(1, number_teams + 1)\n    }\n\n    sorted_ranking = sorted(\n        ranking.items(),\n        key=lambda item: item[1],\n        reverse=True,\n    )\n    return collections.OrderedDict(sorted_ranking)\n```"
+ },
+ "dbcb-other-0007": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.4898,
+  "cost_usd": 0.00013580000000000002,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 1648.9,
+  "out": 223,
+  "pass": false,
+  "pred": "text_and_algorithms",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 3",
+    "FAIL __test__.TestCases.test_contours_output_type AttributeError: 'tuple' object has no attribute 'tolist'",
+    "FAIL __test__.TestCases.test_image_shape AttributeError: 'tuple' object has no attribute 'tolist'",
+    "FAIL __test__.TestCases.test_normal_functionality AttributeError: 'tuple' object has no attribute 'tolist'"
+   ],
+   "status": "fail"
+  },
+  "server_latency_ms": 1572,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841815.1158545,
+  "text": "```python\nimport cv2\nimport numpy as np\nimport os\n\n\ndef task_func(img_path):\n    \"\"\"Load an image, convert it to grayscale, and find its contours.\n\n    Args:\n        img_path: Path to the image file.\n\n    Returns:\n        A tuple containing the original image as a NumPy array and a list\n        of contours.\n\n    Raises:\n        FileNotFoundError: If the file does not exist or cannot be read.\n    \"\"\"\n    if not os.path.isfile(img_path):\n        raise FileNotFoundError(f\"Image file not found: {img_path}\")\n\n    original_image = cv2.imread(img_path, cv2.IMREAD_COLOR)\n    if original_image is None:\n        raise FileNotFoundError(f\"Unable to read image file: {img_path}\")\n\n    gray_image = cv2.cvtColor(original_image, cv2.COLOR_BGR2GRAY)\n    contours, _ = cv2.findContours(\n        gray_image, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE\n    )\n\n    return original_image, contours.tolist()\n```"
+ },
+ "dbcb-other-0008": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.8641,
+  "cost_usd": 8.52e-05,
+  "has_reasoning_block": false,
+  "in": 322,
+  "latency_ms": 971.8,
+  "out": 106,
+  "pass": true,
+  "pred": "text_and_algorithms",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 6 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 893,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841816.7650998,
+  "text": "```python\nimport json\nfrom datetime import datetime\nimport numpy as np\nfrom decimal import Decimal\n\n\ndef task_func(my_obj):\n    class CustomJSONEncoder(json.JSONEncoder):\n        def default(self, obj):\n            if isinstance(obj, datetime):\n                return obj.isoformat()\n            if isinstance(obj, np.ndarray):\n                return obj.tolist()\n            if isinstance(obj, Decimal):\n                return float(obj)\n            return super().default(obj)\n\n    return json.dumps(my_obj, cls=CustomJSONEncoder)\n```"
+ },
+ "dbcb-other-0009": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9915,
+  "cost_usd": 0.0115676,
+  "has_reasoning_block": false,
+  "in": 354,
+  "latency_ms": 4527.8,
+  "out": 455,
+  "pass": true,
+  "pred": "data_plotting",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 6 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 4450,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841817.737166,
+  "text": "```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n\ndef task_func(n, seed=0):\n    \"\"\"\n    Generates a simple scatter plot with 'n' random points.\n\n    Parameters:\n        n (int): Number of points to generate.\n        seed (int): Random seed for reproducibility. Defaults to 0.\n\n    Returns:\n        plot (matplotlib.figure.Figure): The scatter plot titled\n            \"Scatter plot of random points\", with x-axis labeled \"X\"\n            and y-axis labeled \"Y\".\n        points (list of tuples): The (x, y) coordinates of the plotted points.\n    \"\"\"\n    np.random.seed(seed)\n    x = np.random.rand(n)\n    y = np.random.rand(n)\n    points = list(zip(x, y))\n\n    fig, ax = plt.subplots()\n    ax.scatter(x, y)\n    ax.set_title(\"Scatter plot of random points\")\n    ax.set_xlabel(\"X\")\n    ax.set_ylabel(\"Y\")\n\n    return fig, points\n\n\nif __name__ == \"__main__\":\n    fig, pts = task_func(5)\n    print(pts)\n    plt.show()\n```\n\nThe script draws all x values first, then all y values, from a seeded NumPy random generator. This makes the output the same on every run for a given seed. It returns the `Figure` object and the list of `(x, y)` tuples."
+ },
+ "dbcb-other-0010": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9117,
+  "cost_usd": 0.013565200000000001,
+  "has_reasoning_block": false,
+  "in": 383,
+  "latency_ms": 4948.5,
+  "out": 540,
+  "pass": true,
+  "pred": "file_system_ops",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 4882,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841817.853648,
+  "text": "```python\nimport xlwt\nimport os\nimport io\nimport csv\n\n\ndef task_func(csv_content, filename):\n    \"\"\"\n    Converts CSV content into an Excel (.xls) file and saves it with the given filename.\n\n    Parameters:\n        csv_content (str): The CSV content as a string.\n        filename (str): The name of the Excel file to create (e.g., 'output.xls').\n\n    Returns:\n        str: The absolute path of the created Excel file.\n\n    Example:\n        >>> csv_content = 'Hello'\n        >>> os.path.isfile(task_func(csv_content, 'single_cell.xls'))\n        True\n    \"\"\"\n    # Create a new workbook and add a sheet\n    book = xlwt.Workbook()\n    sheet = book.add_sheet(\"sheet1\")\n\n    # Read CSV content from the string\n    reader = csv.reader(io.StringIO(csv_content))\n\n    # Write each cell into the sheet\n    for row_index, row in enumerate(reader):\n        for col_index, value in enumerate(row):\n            sheet.write(row_index, col_index, value)\n\n    # Save the workbook and return its absolute path\n    book.save(filename)\n    return os.path.abspath(filename)\n\n\nif __name__ == \"__main__\":\n    # Example: multi-row CSV\n    csv_content = \"ID,Name,Age\\n1,John Doe,30\\n2,Jane Doe,28\"\n    path = task_func(csv_content, \"test_data.xls\")\n    print(path, os.path.isfile(path))\n\n    # Example: single cell\n    path = task_func(\"Hello\", \"single_cell.xls\")\n    print(path, os.path.isfile(path))\n```"
+ },
+ "dbcb-other-0011": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8107,
+  "cost_usd": 0.019426,
+  "has_reasoning_block": true,
+  "in": 375,
+  "latency_ms": 6782.7,
+  "out": 808,
+  "pass": true,
+  "pred": "file_system_ops",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 6715,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841818.8743646,
+  "text": "```python\nimport difflib\nimport gzip\n\n\ndef task_func(file_path1, file_path2):\n    \"\"\"\n    Compare the contents of two gzip files and return a string describing\n    the differences between them.\n\n    Parameters:\n        file_path1 (str): Path to the first gzip file.\n        file_path2 (str): Path to the second gzip file.\n\n    Returns:\n        str: A string describing the differences between the two files'\n             contents. Only differing lines are returned (prefixed with\n             '- ' or '+ '). An empty string means no differences.\n\n    Example:\n        >>> task_func('file1.gz', 'file1.gz')\n        ''\n    \"\"\"\n    with gzip.open(file_path1, 'rt') as f1, gzip.open(file_path2, 'rt') as f2:\n        content1 = f1.readlines()\n        content2 = f2.readlines()\n\n    diff = difflib.ndiff(content1, content2)\n    # Keep only lines that differ (removed or added); skip unchanged lines\n    # ('  ') and intraline hint lines ('? ').\n    differences = [line for line in diff if line.startswith('- ') or line.startswith('+ ')]\n\n    return ''.join(differences)\n\n\nif __name__ == \"__main__\":\n    import os\n    import tempfile\n\n    # Create sample gzip files for demonstration\n    tmpdir = tempfile.mkdtemp()\n    path_a = os.path.join(tmpdir, \"file1.gz\")\n    path_b = os.path.join(tmpdir, \"file2.gz\")\n\n    with gzip.open(path_a, 'wt') as f:\n        f.write(\"line one\\nline two\\nline three\\n\")\n    with gzip.open(path_b, 'wt') as f:\n        f.write(\"line one\\nline 2\\nline three\\n\")\n\n    print(repr(task_func(path_a, path_a)))  # ''\n    print(task_func(path_a, path_b))\n    # - line two\n    # + line 2\n```"
+ },
+ "dbcb-other-0012": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.3997,
+  "cost_usd": 0.023755599999999998,
+  "has_reasoning_block": true,
+  "in": 439,
+  "latency_ms": 9147.0,
+  "out": 992,
+  "pass": true,
+  "pred": "data_plotting",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 7 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 9071,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841819.0161772,
+  "text": "```python\nimport pandas as pd\nimport seaborn as sns\n\n\ndef task_func(array):\n    \"\"\"\n    Build a DataFrame from a 2D list and plot a seaborn heatmap of its correlation matrix.\n\n    Parameters\n    ----------\n    array : list of list\n        A 2D list where each sublist has length 5 (columns 'A'-'E').\n\n    Returns\n    -------\n    df : pandas.DataFrame\n        DataFrame constructed from the input 2D list with columns 'A'-'E'.\n    heatmap : matplotlib.axes.Axes\n        Seaborn heatmap of the DataFrame's correlation matrix.\n\n    Raises\n    ------\n    ValueError\n        If the input array is empty or contains sublists of varying lengths.\n    \"\"\"\n    columns = [\"A\", \"B\", \"C\", \"D\", \"E\"]\n\n    # Validate input: must be a non-empty list of sublists.\n    if not array or len(array) == 0:\n        raise ValueError(\"Input array must not be empty.\")\n\n    # Every row must be a sublist; anything else counts as invalid input.\n    try:\n        lengths = {len(sub) for sub in array}\n    except TypeError:\n        raise ValueError(\"Input array must be a 2D list of sublists.\")\n\n    if len(lengths) != 1:\n        raise ValueError(\"All sublists must have the same length.\")\n\n    if lengths.pop() != len(columns):\n        raise ValueError(f\"Each sublist must have exactly {len(columns)} elements.\")\n\n    df = pd.DataFrame(array, columns=columns)\n\n    corr = df.corr()\n    heatmap = sns.heatmap(corr, annot=True, cmap=\"coolwarm\")\n\n    return df, heatmap\n\n\nif __name__ == \"__main__\":\n    import matplotlib.pyplot as plt\n\n    data = [\n        [1, 2, 3, 4, 5],\n        [5, 4, 3, 2, 1],\n        [2, 3, 5, 1, 4],\n        [4, 1, 2, 5, 3],\n    ]\n    df, ax = task_func(data)\n    print(df)\n    plt.show()\n```\n\nNotes:\n- `task_func` raises `ValueError` if the input is empty, if the sublists have different lengths, or if any element is not a sublist.\n- It also raises `ValueError` if the sublists are all the same length but that length is not 5, because the columns are fixed as 'A' to 'E'.\n- `sns.heatmap` returns a matplotlib `Axes` object, which is what the function returns as the heatmap."
+ },
+ "dbcb-other-0013": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.648,
+  "cost_usd": 0.0234476,
+  "has_reasoning_block": true,
+  "in": 344,
+  "latency_ms": 8142.0,
+  "out": 997,
+  "pass": true,
+  "pred": "data_plotting",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 9 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 8064,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841819.8722348,
+  "text": "```python\nimport sqlite3\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n\ndef task_func(db_name, table_name):\n    \"\"\"\n    Plot the relationship between the first and second numerical columns\n    of an SQLite3 table, excluding the 'id' column.\n\n    Parameters:\n        db_name (str): Path to the SQLite3 database file.\n        table_name (str): Name of the table to read.\n\n    Returns:\n        matplotlib.axes._axes.Axes: Scatterplot with the column names\n        labeled on their respective axes.\n\n    Raises:\n        ValueError: If the table has fewer than two numerical columns\n                    (after excluding 'id').\n    \"\"\"\n    conn = sqlite3.connect(db_name)\n    try:\n        # Quote the table name to handle special characters safely\n        safe_name = table_name.replace('\"', '\"\"')\n        df = pd.read_sql_query(f'SELECT * FROM \"{safe_name}\"', conn)\n    finally:\n        conn.close()\n\n    # Exclude the 'id' column if present\n    if \"id\" in df.columns:\n        df = df.drop(columns=[\"id\"])\n\n    numerical_columns = df.select_dtypes(include=[\"number\"]).columns.tolist()\n    if len(numerical_columns) < 2:\n        raise ValueError(\"The table must have at least two numerical columns to plot.\")\n\n    x_col, y_col = numerical_columns[0], numerical_columns[1]\n\n    fig, ax = plt.subplots()\n    ax.scatter(df[x_col], df[y_col])\n    ax.set_xlabel(x_col)\n    ax.set_ylabel(y_col)\n    ax.set_title(f\"{y_col} vs {x_col}\")\n\n    return ax\n\n\nif __name__ == \"__main__\":\n    # Example usage: create a small demo database and plot it\n    demo_db = \"demo.db\"\n    with sqlite3.connect(demo_db) as c:\n        c.execute(\"DROP TABLE IF EXISTS People\")\n        c.execute(\"CREATE TABLE People (id INTEGER PRIMARY KEY, name TEXT, age INTEGER, height REAL)\")\n        c.executemany(\n            \"INSERT INTO People (name, age, height) VALUES (?, ?, ?)\",\n            [(\"Alice\", 25, 5.5), (\"Bob\", 30, 6.0), (\"Carol\", 35, 5.8), (\"Dave\", 40, 5.9)],\n        )\n        c.commit()\n\n    ax = task_func(demo_db, \"People\")\n    print(ax.get_xlabel(), ax.get_ylabel())  # age height\n    plt.show()\n```"
+ },
+ "dbcb-other-0014": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.955,
+  "cost_usd": 0.0202224,
+  "has_reasoning_block": true,
+  "in": 336,
+  "latency_ms": 7427.6,
+  "out": 852,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 7353,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841821.5351973,
+  "text": "```python\nimport pandas as pd\nimport time\n\ndef task_func(df, letter):\n    \"\"\"\n    Filter rows of a dict-of-lists whose 'Word' values start with `letter`,\n    then return a dictionary mapping word lengths to their counts.\n\n    Parameters:\n        df (dict): Dictionary of lists containing a 'Word' key.\n        letter (str): The starting letter to filter words by.\n\n    Returns:\n        dict: A dictionary of word lengths and their counts.\n\n    Example:\n        >>> d = {'Word': ['apple', 'banana', 'cherry', 'date', 'fig', 'grape', 'kiwi']}\n        >>> task_func(d, 'a')\n        {5: 1}\n    \"\"\"\n    start_time = time.time()\n\n    # Convert the dict of lists to a DataFrame\n    df = pd.DataFrame(df)\n\n    # Keep rows whose 'Word' starts with the given letter (NaN values are excluded)\n    words = df['Word'].astype('string')\n    filtered_df = df[words.str.startswith(letter, na=False)]\n\n    # Calculate word lengths and count each length\n    word_lengths = filtered_df['Word'].str.len()\n    count_dict = word_lengths.value_counts().to_dict()\n\n    # Execution time (kept for reference; not part of the returned value)\n    _elapsed = time.time() - start_time\n\n    return count_dict\n\n\nif __name__ == \"__main__\":\n    data = {'Word': ['apple', 'banana', 'cherry', 'date', 'fig', 'grape', 'kiwi', 'avocado', 'apricot']}\n    print(task_func(data, 'a'))  # {7: 2, 5: 1}\n```"
+ },
+ "dbcb-other-0015": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8723,
+  "cost_usd": 0.033726,
+  "has_reasoning_block": true,
+  "in": 375,
+  "latency_ms": 13077.8,
+  "out": 1458,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 13000,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841822.2652502,
+  "text": "```python\nfrom itertools import combinations\nfrom random import sample\n\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n\ndef task_func(df, tuples, n_plots):\n    \"\"\"\n    Remove rows from `df` whose values exactly match any tuple in `tuples`,\n    then create up to `n_plots` scatter plots for random pairs of columns.\n\n    Parameters\n    ----------\n    df : pd.DataFrame\n        Input DataFrame.\n    tuples : list of tuple\n        Each tuple holds the full row values to match and remove.\n    n_plots : int\n        Maximum number of scatter plots to generate.\n\n    Returns\n    -------\n    pd.DataFrame\n        The DataFrame after the matching rows have been removed.\n    list\n        A list of ((col1, col2), Axes) tuples, one per plot.\n    \"\"\"\n    # Normalise the tuples so that lists also match.\n    to_remove = {tuple(t) for t in tuples}\n\n    # Keep only rows whose value-tuple is not in the removal set.\n    mask = [\n        row not in to_remove\n        for row in df.itertuples(index=False, name=None)\n    ]\n    df_filtered = df[mask]\n\n    # Choose random column pairs, never more than are available.\n    col_pairs = list(combinations(df_filtered.columns, 2))\n    n = max(0, min(int(n_plots), len(col_pairs)))\n    selected_pairs = sample(col_pairs, n)\n\n    plots = []\n    for col_x, col_y in selected_pairs:\n        fig, ax = plt.subplots()\n        ax.scatter(df_filtered[col_x], df_filtered[col_y])\n        ax.set_xlabel(col_x)\n        ax.set_ylabel(col_y)\n        ax.set_title(f\"{col_x} vs {col_y}\")\n        plots.append(((col_x, col_y), ax))\n\n    return df_filtered, plots\n\n\nif __name__ == \"__main__\":\n    import numpy as np\n\n    np.random.seed(0)\n    data = pd.DataFrame(\n        np.random.randint(0, 10, size=(20, 5)), columns=list(\"ABCDE\")\n    )\n    # Remove the first two rows by their exact values.\n    rows_to_remove = [tuple(data.iloc[0]), tuple(data.iloc[1])]\n\n    result_df, plot_list = task_func(data, rows_to_remove, 3)\n    print(result_df)\n    for (cx, cy), ax in plot_list:\n        print(f\"Plotted {cx} vs {cy}: {ax}\")\n    plt.show()\n```\n\nHow it works:\n\n- **Row removal:** Each row is turned into a tuple of its values. A row is dropped if that tuple appears in `tuples`. Converting `tuples` to a set of tuples makes lookups fast and lets lists match too.\n- **Plotting:** All two-column combinations are listed. Up to `n_plots` of them are picked at random, and each pair gets its own scatter plot. Each plot is returned as `((col1, col2), Axes)`."
+ },
+ "dbcb-other-0016": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.6,
+  "cost_usd": 0.0134948,
+  "has_reasoning_block": true,
+  "in": 332,
+  "latency_ms": 5321.1,
+  "out": 547,
+  "pass": true,
+  "pred": "file_system_ops",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 5247,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841822.7881103,
+  "text": "```python\nimport os\nimport time\nOUTPUT_DIR = './output'\n\ndef task_func(dataset, filename, output_dir=OUTPUT_DIR):\n    \"\"\"\n    Writes multiple Pandas DataFrames to a single CSV file, separating each\n    DataFrame by a line of hyphens (\"------\").\n\n    Parameters:\n        dataset (list of pd.DataFrame): DataFrames to write.\n        filename (str): Name of the output CSV file.\n        output_dir (str): Directory to write the file into (created if missing).\n\n    Returns:\n        None\n    \"\"\"\n    if not os.path.exists(output_dir):\n        os.makedirs(output_dir)\n\n    filepath = os.path.join(output_dir, filename)\n\n    with open(filepath, 'w', newline='') as f:\n        for i, df in enumerate(dataset):\n            if i > 0:\n                f.write('------\\n')\n            df.to_csv(f, index=False, lineterminator='\\n')\n\n    return None\n\n\nif __name__ == \"__main__\":\n    import pandas as pd\n    df1 = pd.DataFrame({\"A\": [1, 2], \"B\": [3, 4]})\n    df2 = pd.DataFrame({\"C\": [5, 6], \"D\": [7, 8]})\n    task_func([df1, df2], \"sample.csv\")\n    with open(os.path.join(OUTPUT_DIR, \"sample.csv\")) as f:\n        print(f.read())\n```\n\nNote: the `lineterminator` argument requires pandas 1.5 or later. On older versions, rename it to `line_terminator`."
+ },
+ "dbcb-other-0017": {
+  "cell": "gpt-6-luna:none",
+  "conf": 0.9699,
+  "cost_usd": 0.00010290000000000001,
+  "has_reasoning_block": false,
+  "in": 319,
+  "latency_ms": 1246.4,
+  "out": 142,
+  "pass": true,
+  "pred": "text_and_algorithms",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 1167,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841822.8024108,
+  "text": "```python\nimport re\nimport string\nimport nltk\nfrom nltk.sentiment.vader import SentimentIntensityAnalyzer\n\nnltk.download('vader_lexicon')\n\n# Constants\nALPHANUMERIC = re.compile('[\\W_]+')\nPUNCTUATIONS = string.punctuation\n\n\ndef task_func(text: str, sia: SentimentIntensityAnalyzer) -> dict:\n    \"\"\"Clean text and return its VADER sentiment scores.\"\"\"\n    cleaned_text = ALPHANUMERIC.sub(' ', text).lower()\n    cleaned_text = cleaned_text.translate(str.maketrans('', '', PUNCTUATIONS))\n    return sia.polarity_scores(cleaned_text)\n```"
+ },
+ "dbcb-other-0018": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.8967,
+  "cost_usd": 0.011946,
+  "has_reasoning_block": true,
+  "in": 310,
+  "latency_ms": 4625.6,
+  "out": 481,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 4558,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841824.0491252,
+  "text": "```python\nimport numpy as np\nfrom scipy import stats\n\n\ndef task_func(df, column, alpha):\n    \"\"\"\n    Test the normality of a numeric DataFrame column using the Shapiro-Wilk test.\n\n    Parameters:\n        df (pd.DataFrame): The input DataFrame.\n        column (str): Name of the numeric column to test.\n        alpha (float): Significance level for the test.\n\n    Returns:\n        bool: True if the column passes the normality test (p-value > alpha),\n              False otherwise.\n    \"\"\"\n    # Artificial step to explicitly use np: convert the column to a NumPy array\n    # and keep only finite values.\n    data = np.array(df[column], dtype=float)\n    data = data[np.isfinite(data)]\n\n    # Shapiro-Wilk test\n    _, p_value = stats.shapiro(data)\n\n    return bool(p_value > alpha)\n\n\nif __name__ == \"__main__\":\n    import pandas as pd\n\n    np.random.seed(0)\n    df = pd.DataFrame({\n        \"normal\": np.random.normal(0, 1, 1000),\n        \"uniform\": np.random.uniform(0, 1, 1000),\n    })\n    print(task_func(df, \"normal\", 0.05))   # Expected: True\n    print(task_func(df, \"uniform\", 0.05))  # Expected: False\n```"
+ },
+ "dbcb-other-0019": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.4267,
+  "cost_usd": 0.0240328,
+  "has_reasoning_block": true,
+  "in": 407,
+  "latency_ms": 8515.6,
+  "out": 1011,
+  "pass": true,
+  "pred": "dataframe_processing",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 8446,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841825.6574266,
+  "text": "```python\nimport os\nimport random\nimport pandas as pd\n\ndef task_func(data_dir,\n          csv_files=['file1.csv', 'file2.csv', 'file3.csv'],\n          seed=None):\n    \"\"\"\n    Randomly select one CSV file from csv_files (located in data_dir) and\n    return a random sample of its rows.\n\n    Parameters:\n        data_dir (str): Directory containing the CSV files.\n        csv_files (list of str): CSV file names to choose from.\n        seed (int, optional): Seed for reproducibility.\n\n    Returns:\n        tuple: (str, DataFrame)\n            - str: The name of the randomly selected file.\n            - DataFrame: A pandas DataFrame with the selected rows\n              (empty if the file is empty).\n    \"\"\"\n    random.seed(seed)\n\n    # Randomly pick a file\n    file = csv_files[random.randint(0, len(csv_files) - 1)]\n    file_path = os.path.join(data_dir, file)\n\n    # Read the file and handle a completely empty file\n    try:\n        df = pd.read_csv(file_path)\n    except pd.errors.EmptyDataError:\n        return file, pd.DataFrame()\n\n    # Handle a file that has a header but no data rows\n    if df.empty:\n        return file, pd.DataFrame()\n\n    # Randomly choose how many rows to select, then sample them\n    n_rows = random.randint(1, len(df))\n    selected_rows = df.sample(n=n_rows, random_state=seed)\n\n    return file, selected_rows\n\n\nif __name__ == \"__main__\":\n    import tempfile\n\n    with tempfile.TemporaryDirectory() as tmp:\n        # Create sample files\n        pd.DataFrame({\"Name\": [\"Alice\", \"Bob\", \"Carol\"], \"Age\": [30, 25, 35]}) \\\n            .to_csv(os.path.join(tmp, \"file1.csv\"), index=False)\n        pd.DataFrame({\"Name\": [\"Dave\", \"Eve\"], \"Age\": [40, 22]}) \\\n            .to_csv(os.path.join(tmp, \"file2.csv\"), index=False)\n        open(os.path.join(tmp, \"file3.csv\"), \"w\").close()  # empty file\n\n        name, df = task_func(tmp, seed=42)\n        print(\"Selected file:\", name)\n        print(df)\n```"
+ },
+ "dbcb-other-0020": {
+  "cell": "opus-5.5:medium",
+  "conf": 0.9851,
+  "cost_usd": 0.0162052,
+  "has_reasoning_block": true,
+  "in": 383,
+  "latency_ms": 5682.4,
+  "out": 660,
+  "pass": true,
+  "pred": "data_plotting",
+  "retries": 0,
+  "router_config_sha256": "18d7fb930187e2993dea35c173580c3dc9ab5afa10ce5baf7184c657776e8a9a",
+  "score": {
+   "detail": [
+    "TESTS_RUN 5 FAILURES 0 ERRORS 0"
+   ],
+   "status": "pass"
+  },
+  "server_latency_ms": 5606,
+  "slice": "bigcodebench",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794841827.922765,
+  "text": "The function turns the list of dictionaries into a DataFrame and draws one line per key. Keys that are missing from the data are skipped. Each line is labeled so the legend shows which key it represents.\n\n```python\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n\ndef task_func(d, keys=['x', 'y', 'z']):\n    \"\"\"\n    Plot values from a list of dictionaries based on specified keys.\n\n    Parameters:\n        d (list of dict): Input data, e.g. [{'x': 1, 'y': 2}, {'x': 3, 'y': 4}].\n        keys (list of str): Keys whose values should be plotted.\n\n    Returns:\n        matplotlib.axes.Axes: The plot showing the values of the specified keys.\n    \"\"\"\n    df = pd.DataFrame(d)\n    fig, ax = plt.subplots()\n\n    for key in keys:\n        if key in df.columns:\n            ax.plot(df[key], label=key)\n\n    if ax.get_lines():\n        ax.legend()\n\n    return ax\n\n\nif __name__ == \"__main__\":\n    data = [\n        {'x': 1, 'y': 10, 'z': 5},\n        {'x': 3, 'y': 15, 'z': 6},\n        {'x': 2, 'y': 1, 'z': 7},\n    ]\n    ax = task_func(data, keys=['x', 'y'])\n    print(type(ax))  # <class 'matplotlib.axes._axes.Axes'>\n    plt.show()\n```"
+ }
+}

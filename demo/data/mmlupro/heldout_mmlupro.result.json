@@ -1,0 +1,495 @@
+{
+ "_label": "heldout_mmlupro: arms ['luna', 'opus', 'sonnet', 'routed'], metric exact_match_letter_aj, no judge",
+ "n": 300,
+ "n_items_total": 300,
+ "scorable_mask": false,
+ "router_config_sha256": "25e7be64146d35c5978129cd85138a22e6ad67b1eb6facbb17656e44d0e040d1",
+ "arms": {
+  "luna": {
+   "pass_rate": 0.7833333333333333,
+   "pass": 235,
+   "wilson95": [
+    0.7332891734257104,
+    0.826212882908906
+   ],
+   "answers_usd": 0.0168909,
+   "p50_ms": 701.4,
+   "p95_ms": 1480.9950000000006,
+   "truncated": 0,
+   "cells": {
+    "gpt-6-luna:none": 300
+   }
+  },
+  "opus": {
+   "pass_rate": 0.9266666666666666,
+   "pass": 278,
+   "wilson95": [
+    0.8914679042010732,
+    0.9510763688675256
+   ],
+   "answers_usd": 2.7607976,
+   "p50_ms": 3311.85,
+   "p95_ms": 7981.115000000004,
+   "truncated": 0,
+   "cells": {
+    "opus-5.5:medium": 300
+   }
+  },
+  "sonnet": {
+   "pass_rate": 0.8733333333333333,
+   "pass": 262,
+   "wilson95": [
+    0.8309179640519985,
+    0.9063082748830255
+   ],
+   "answers_usd": 0.955288,
+   "p50_ms": 2034.5,
+   "p95_ms": 4854.500000000001,
+   "truncated": 0,
+   "cells": {
+    "sonnet-5.5:medium": 300
+   }
+  },
+  "routed": {
+   "pass_rate": 0.7833333333333333,
+   "pass": 235,
+   "wilson95": [
+    0.7332891734257104,
+    0.826212882908906
+   ],
+   "answers_usd": 0.2998618,
+   "p50_ms": 812.45,
+   "p95_ms": 3563.01,
+   "truncated": 0,
+   "cells": {
+    "gpt-6-luna:none": 262,
+    "opus-5.5:medium": 38
+   }
+  }
+ },
+ "paired": {
+  "routed_vs_luna": {
+   "dquality_pct": 0.0,
+   "dquality_pp": 0.0,
+   "dcost_pct": 1675.286100799839,
+   "dp50_pct": 15.832620473339047,
+   "dp95_pct": 140.58217617210042,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -3.3333333333333326,
+     "hi95": 3.0000000000000027
+    },
+    "dcost_pct": {
+     "lo95": 1143.0670491851765,
+     "hi95": 2222.842510210251
+    },
+    "dp50_pct": {
+     "lo95": 7.306531284302964,
+     "hi95": 26.437445824906096
+    },
+    "dp95_pct": {
+     "lo95": 90.75919897277589,
+     "hi95": 197.25341003989973
+    }
+   }
+  },
+  "routed_vs_opus": {
+   "dquality_pct": -15.467625899280575,
+   "dquality_pp": -14.333333333333332,
+   "dcost_pct": -89.13858082171616,
+   "dp50_pct": -75.46839379802829,
+   "dp95_pct": -55.35698959355932,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -18.666666666666675,
+     "hi95": -9.999999999999998
+    },
+    "dcost_pct": {
+     "lo95": -92.37360216649039,
+     "hi95": -85.60616439827004
+    },
+    "dp50_pct": {
+     "lo95": -77.22063468190704,
+     "hi95": -73.5784249516075
+    },
+    "dp95_pct": {
+     "lo95": -65.53040161543636,
+     "hi95": -46.28020386205969
+    }
+   }
+  },
+  "routed_vs_sonnet": {
+   "dquality_pct": -10.305343511450378,
+   "dquality_pp": -8.999999999999996,
+   "dcost_pct": -68.61032484444482,
+   "dp50_pct": -60.06635536986975,
+   "dp95_pct": -26.60397569265631,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -13.33333333333333,
+     "hi95": -4.666666666666663
+    },
+    "dcost_pct": {
+     "lo95": -77.89532478983811,
+     "hi95": -58.58322202749609
+    },
+    "dp50_pct": {
+     "lo95": -62.96387318751536,
+     "hi95": -56.756756756756765
+    },
+    "dp95_pct": {
+     "lo95": -41.16057650546103,
+     "hi95": -11.749313931967583
+    }
+   }
+  },
+  "luna_vs_opus": {
+   "dquality_pct": -15.467625899280575,
+   "dquality_pp": -14.333333333333332,
+   "dcost_pct": -99.38818767446047,
+   "dp50_pct": -78.82150459712848,
+   "dp95_pct": -81.44375817163392,
+   "ci95": {
+    "dquality_pp": {
+     "lo95": -18.666666666666675,
+     "hi95": -10.000000000000009
+    },
+    "dcost_pct": {
+     "lo95": -99.42635466032574,
+     "hi95": -99.34848667982926
+    },
+    "dp50_pct": {
+     "lo95": -80.13841431632594,
+     "hi95": -77.57473072733875
+    },
+    "dp95_pct": {
+     "lo95": -85.04808292743847,
+     "hi95": -78.13043196632256
+    }
+   }
+  }
+ },
+ "by_subset": {
+  "biology": {
+   "luna": {
+    "n": 18,
+    "pass_rate": 0.8888888888888888,
+    "answers_usd": 0.0008984
+   },
+   "opus": {
+    "n": 18,
+    "pass_rate": 1.0,
+    "answers_usd": 0.1555268
+   },
+   "sonnet": {
+    "n": 18,
+    "pass_rate": 0.8333333333333334,
+    "answers_usd": 0.056574
+   },
+   "routed": {
+    "n": 18,
+    "pass_rate": 0.8333333333333334,
+    "answers_usd": 0.027183600000000002
+   }
+  },
+  "business": {
+   "luna": {
+    "n": 20,
+    "pass_rate": 0.65,
+    "answers_usd": 0.0010329
+   },
+   "opus": {
+    "n": 20,
+    "pass_rate": 0.85,
+    "answers_usd": 0.1620608
+   },
+   "sonnet": {
+    "n": 20,
+    "pass_rate": 0.85,
+    "answers_usd": 0.052864
+   },
+   "routed": {
+    "n": 20,
+    "pass_rate": 0.6,
+    "answers_usd": 0.0156819
+   }
+  },
+  "chemistry": {
+   "luna": {
+    "n": 28,
+    "pass_rate": 0.8214285714285714,
+    "answers_usd": 0.0019169
+   },
+   "opus": {
+    "n": 28,
+    "pass_rate": 0.9642857142857143,
+    "answers_usd": 0.2641364
+   },
+   "sonnet": {
+    "n": 28,
+    "pass_rate": 0.9642857142857143,
+    "answers_usd": 0.083192
+   },
+   "routed": {
+    "n": 28,
+    "pass_rate": 0.7857142857142857,
+    "answers_usd": 0.009979299999999998
+   }
+  },
+  "computer science": {
+   "luna": {
+    "n": 10,
+    "pass_rate": 0.7,
+    "answers_usd": 0.0004936
+   },
+   "opus": {
+    "n": 10,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0766172
+   },
+   "sonnet": {
+    "n": 10,
+    "pass_rate": 1.0,
+    "answers_usd": 0.026296
+   },
+   "routed": {
+    "n": 10,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0506338
+   }
+  },
+  "economics": {
+   "luna": {
+    "n": 21,
+    "pass_rate": 0.8095238095238095,
+    "answers_usd": 0.0010375
+   },
+   "opus": {
+    "n": 21,
+    "pass_rate": 0.9047619047619048,
+    "answers_usd": 0.17715720000000001
+   },
+   "sonnet": {
+    "n": 21,
+    "pass_rate": 0.9047619047619048,
+    "answers_usd": 0.068236
+   },
+   "routed": {
+    "n": 21,
+    "pass_rate": 0.8095238095238095,
+    "answers_usd": 0.0241848
+   }
+  },
+  "engineering": {
+   "luna": {
+    "n": 24,
+    "pass_rate": 0.625,
+    "answers_usd": 0.0018956
+   },
+   "opus": {
+    "n": 24,
+    "pass_rate": 0.875,
+    "answers_usd": 0.4205916
+   },
+   "sonnet": {
+    "n": 24,
+    "pass_rate": 0.8333333333333334,
+    "answers_usd": 0.129838
+   },
+   "routed": {
+    "n": 24,
+    "pass_rate": 0.7083333333333334,
+    "answers_usd": 0.0168572
+   }
+  },
+  "health": {
+   "luna": {
+    "n": 20,
+    "pass_rate": 0.85,
+    "answers_usd": 0.0008206
+   },
+   "opus": {
+    "n": 20,
+    "pass_rate": 0.85,
+    "answers_usd": 0.1576916
+   },
+   "sonnet": {
+    "n": 20,
+    "pass_rate": 0.8,
+    "answers_usd": 0.050768
+   },
+   "routed": {
+    "n": 20,
+    "pass_rate": 0.85,
+    "answers_usd": 0.01064
+   }
+  },
+  "history": {
+   "luna": {
+    "n": 10,
+    "pass_rate": 0.6,
+    "answers_usd": 0.00048620000000000005
+   },
+   "opus": {
+    "n": 10,
+    "pass_rate": 0.9,
+    "answers_usd": 0.1013276
+   },
+   "sonnet": {
+    "n": 10,
+    "pass_rate": 0.7,
+    "answers_usd": 0.030528
+   },
+   "routed": {
+    "n": 10,
+    "pass_rate": 0.7,
+    "answers_usd": 0.0118025
+   }
+  },
+  "law": {
+   "luna": {
+    "n": 28,
+    "pass_rate": 0.6785714285714286,
+    "answers_usd": 0.0020258
+   },
+   "opus": {
+    "n": 28,
+    "pass_rate": 0.8928571428571429,
+    "answers_usd": 0.347842
+   },
+   "sonnet": {
+    "n": 28,
+    "pass_rate": 0.7857142857142857,
+    "answers_usd": 0.13348000000000002
+   },
+   "routed": {
+    "n": 28,
+    "pass_rate": 0.6785714285714286,
+    "answers_usd": 0.0020133
+   }
+  },
+  "math": {
+   "luna": {
+    "n": 34,
+    "pass_rate": 0.8235294117647058,
+    "answers_usd": 0.0017986
+   },
+   "opus": {
+    "n": 34,
+    "pass_rate": 1.0,
+    "answers_usd": 0.2259224
+   },
+   "sonnet": {
+    "n": 34,
+    "pass_rate": 0.9705882352941176,
+    "answers_usd": 0.079412
+   },
+   "routed": {
+    "n": 34,
+    "pass_rate": 0.8235294117647058,
+    "answers_usd": 0.0278845
+   }
+  },
+  "other": {
+   "luna": {
+    "n": 23,
+    "pass_rate": 0.782608695652174,
+    "answers_usd": 0.0009556
+   },
+   "opus": {
+    "n": 23,
+    "pass_rate": 0.782608695652174,
+    "answers_usd": 0.1779888
+   },
+   "sonnet": {
+    "n": 23,
+    "pass_rate": 0.6956521739130435,
+    "answers_usd": 0.062134
+   },
+   "routed": {
+    "n": 23,
+    "pass_rate": 0.7391304347826086,
+    "answers_usd": 0.0197247
+   }
+  },
+  "philosophy": {
+   "luna": {
+    "n": 12,
+    "pass_rate": 0.8333333333333334,
+    "answers_usd": 0.0005229
+   },
+   "opus": {
+    "n": 12,
+    "pass_rate": 1.0,
+    "answers_usd": 0.0813604
+   },
+   "sonnet": {
+    "n": 12,
+    "pass_rate": 0.9166666666666666,
+    "answers_usd": 0.028862000000000002
+   },
+   "routed": {
+    "n": 12,
+    "pass_rate": 0.75,
+    "answers_usd": 0.0403851
+   }
+  },
+  "physics": {
+   "luna": {
+    "n": 32,
+    "pass_rate": 0.875,
+    "answers_usd": 0.0021495999999999998
+   },
+   "opus": {
+    "n": 32,
+    "pass_rate": 1.0,
+    "answers_usd": 0.2850232
+   },
+   "sonnet": {
+    "n": 32,
+    "pass_rate": 0.9375,
+    "answers_usd": 0.101386
+   },
+   "routed": {
+    "n": 32,
+    "pass_rate": 0.84375,
+    "answers_usd": 0.0328186
+   }
+  },
+  "psychology": {
+   "luna": {
+    "n": 20,
+    "pass_rate": 0.9,
+    "answers_usd": 0.0008567000000000001
+   },
+   "opus": {
+    "n": 20,
+    "pass_rate": 0.95,
+    "answers_usd": 0.12755160000000001
+   },
+   "sonnet": {
+    "n": 20,
+    "pass_rate": 0.95,
+    "answers_usd": 0.051718
+   },
+   "routed": {
+    "n": 20,
+    "pass_rate": 0.9,
+    "answers_usd": 0.0100725
+   }
+  }
+ },
+ "routing_split": {
+  "pred": {
+   "factual_recall": 84,
+   "quantitative_calculation": 117,
+   "logical_technical_reasoning": 38,
+   "applied_case_analysis": 61
+  },
+  "cell": {
+   "gpt-6-luna:none": 262,
+   "opus-5.5:medium": 38
+  }
+ },
+ "ledger_spent_usd": 280.1713893099998
+}

@@ -1,38 +1,30 @@
-"""Part 2 — The idea (script.md, 0:06–0:08)."""
+"""Part 2 — The question: a curve (storyboard-v7.md, 0:04–0:09).
+
+X% and Y% stay blank. No measured results.
+"""
 from __future__ import annotations
 
-from board import Board, K, R
+from board import Board, K, R, G, B, GREY
+import tts
 
-META = {"id": "part2", "number": 2, "title": "The idea", "time": "0:06 – 0:08"}
+META = {"id": "part2", "number": 2, "title": "The question: a curve, not one number", "time": "0:04 – 0:09"}
 
 
 def board(static: bool = False) -> Board:
-    s = Board(1000, 560)
-    s.begin("router", static)
-    s.text(110, 290, "request", 32)
-    s.arrow(180, 280, 300, 280)
-    s.box(300, 230, 200, 100, "router", K, 34)
-    s.begin("branches", static)
-    for y, lab, cost in [(140, "small", "$"), (280, "medium", "$$"), (420, "large", "$$$")]:
-        s.arrow(500, 280, 660, y - 8)
-        s.text(680, y, lab, 32, K, "start")
-        s.text(830, y, cost, 32, R, "start", weight="bold")
-    s.begin("question", static)
-    s.text(400, 410, "?", 90, K, weight="bold")
-    s.text(400, 490, "which branch is SAFE ?", 30)
+    s = Board(1100, 680)
+    s.begin("axes", static=True)
+    s.line(80, 520, 620, 520, K)
+    s.line(80, 520, 80, 80, K)
+    s.text(340, 580, "cost + latency", 24, R)
+    s.text(100, 70, "quality", 24, G, "start")
+    s.text(560, 120, "always the largest", 22, K)
+    s.begin("point", static=True)
+    s.circle(280, 300, 16, B, sw=4)
+    s.text(700, 220, "X% less quality", 32, G, "start", weight="bold")
+    s.text(700, 280, "for Y% less cost", 32, R, "start", weight="bold")
+    s.text(700, 340, "and latency: acceptable?", 28, K, "start")
+    s.text(700, 430, "a human picks the point", 26, B, "start")
     return s
 
 
-ITEMS = [
-    {"say": "LUCA", "text":
-        "So, Olivier, if the answer is \"use smaller models when you can\", why doesn't everyone just do that?"},
-    {"say": "OLIVIER", "draw": {"Let me show you": ["router"]}, "text":
-        "Because the routing part looks hard, but it isn't. Let me show you."},
-    {"say": "OLIVIER", "draw": {"This is a router": ["branches"], "The hard part": ["question"]}, "text":
-        "This is a router. It's an if-statement. Anyone in this room can write it in ten minutes. "
-        "The hard part is this question mark: knowing which branch is safe for which request."},
-    {"say": "OLIVIER", "text":
-        "So this isn't a routing problem. It's an eval problem. A router is an if-statement; knowing which branch "
-        "is safe is an eval problem. That's the one sentence we'd like you to take home, and the rest of the hour "
-        "is about building the evidence for that question mark."},
-]
+ITEMS = tts.spoken_items(2)

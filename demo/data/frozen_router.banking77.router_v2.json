@@ -1,0 +1,179 @@
+{
+ "_label": "FROZEN Banking77 router v2 (criteria v3 round 1, 150-item dev tier map) before any held-out decision or routed answer. Do not edit.",
+ "frozen_at": "2026-11-16T18:24:09+0100",
+ "router": {
+  "answer_system_prompt_sha256": "79cf0f41a651721f54ebb1e32e3b96d308bf1649ba7439ba6379f5a4696fa3a6",
+  "cells": {
+   "gpt-6-luna:none": {
+    "level": "none",
+    "max_tokens": 1500,
+    "model_id": "global.openai.gpt-6-luna",
+    "price_in_out_per_1M": [
+     0.1,
+     0.5
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 1500
+     },
+     {
+      "reasoning": {
+       "effort": "none"
+      }
+     }
+    ]
+   },
+   "opus-5.5:medium": {
+    "level": "medium",
+    "max_tokens": 4000,
+    "model_id": "us.anthropic.claude-opus-5-5",
+    "price_in_out_per_1M": [
+     4.4,
+     22.0
+    ],
+    "request_shape": [
+     {
+      "maxTokens": 4000
+     },
+     {
+      "output_config": {
+       "effort": "medium"
+      }
+     }
+    ]
+   }
+  },
+  "config": "banking77_v2:criteria_v3_r1+dev150_tier_map(margin max(1,floor(0.05n))):luna6none/opus55medium",
+  "criteria_round": 1,
+  "decider": {
+   "criteria": {
+    "account_identity_admin": "Requests about account administration and identity: verifying identity or why it is required, updating personal details, opening or deleting accounts, linking cards, how to top up or set up salary. e.g. 'how do I verify my identity', 'update my address'.",
+    "card_pin_atm": "Messages about physical or virtual card handling: activating, reactivating, ordering, delivery, expiry, lost or stolen cards, card not working, PIN viewing, changing or blocking, passcodes, ATM or contactless use. e.g. 'I found my lost card, can I reactivate it', 'can the PIN be sent separately'.",
+    "fees_rates_policies": "General informational questions about costs, fees, limits, exchange rates, currency exchange, refund policy, supported countries or card types. No specific incident is described. e.g. 'is there a fee for physical cards', 'what is your refund policy'.",
+    "transfer_payment_status": "Messages about a transfer, top-up, payment or deposit that is pending, late, declined, failed, reversed or not yet available, including transfers to beneficiaries. Asks why it failed or when funds arrive. e.g. 'my transfer to a beneficiary didn't go through', 'when will the money be available'.",
+    "unexplained_money_movement": "Messages about money or charges the customer did not expect or cannot explain: unknown or unrecognised debits, extra or odd fees, duplicate charges, unexplained deposits, money that vanished, a wrong exchange rate on a purchase. e.g. 'a debit I didn't make', 'why is there cash I didn't deposit'."
+   },
+   "field_used": "conf (calibrated confidence), pred",
+   "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+   "question": "Which kind of request is this?",
+   "url": "http://127.0.0.1:8765/v1/systemone"
+  },
+  "derived_from": {
+   "criteria_file": "criteria.banking77.v3.r1.json",
+   "criteria_sha256": "1b92e8a6aa3b6bef6de034314adb235a7bcb1a68dfc37249a107a4ce68e57057",
+   "dataset": "banking77",
+   "dev_decisions_sha256": "73276075463a647a8ea3d8cd91f83e646775aca3c83a03fe02b875fa79dd87ec",
+   "dev_file_sha256": "70f16818fdfb53163022d91571dd44be08b0351ee59ead94b403641c92d4a6b2",
+   "dev_records_sha256": {
+    "luna": "af977ba42bb33f2f31dda2da32a6bd46c06fa36f8e266f9bb452ce26277a2b71",
+    "opus": "3874b49bbcaa1b63183da80ae8ed911ba3618413e77c6102ec1bdaace1ccb197"
+   },
+   "dev_set": "dev150_banking77",
+   "heldout_used": false,
+   "plan_d_router_config_sha256": "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27",
+   "pre_registration": "ROUTER-V2.md"
+  },
+  "judge": {
+   "max_tokens": 1200,
+   "model_id": "us.anthropic.claude-opus-5-5",
+   "price_in_out_per_1M": [
+    4.4,
+    22.0
+   ],
+   "prompt": "models.judge default preamble, row rubric + dataset reference",
+   "rubrics_sha256": "45cce11c857ef7b8046db35064b7016917f4c807224716ad6ad87660689c4736"
+  },
+  "learning_judge_on_path": false,
+  "policy_by_predicted_type": {
+   "account_identity_admin": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 12,
+     "dev_n": 14,
+     "dev_opus_pass": 13
+    },
+    "margin": 1,
+    "policy": "always_small",
+    "reason": "Opus 13 vs Luna 12 of 14; margin 1 -> cheap",
+    "strong": "opus-5.5:medium"
+   },
+   "card_pin_atm": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 28,
+     "dev_n": 32,
+     "dev_opus_pass": 32
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 32 vs Luna 28 of 32; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "fees_rates_policies": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 35,
+     "dev_n": 46,
+     "dev_opus_pass": 39
+    },
+    "margin": 2,
+    "policy": "always_large",
+    "reason": "Opus 39 vs Luna 35 of 46; margin 2 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "transfer_payment_status": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 29,
+     "dev_n": 42,
+     "dev_opus_pass": 32
+    },
+    "margin": 2,
+    "policy": "always_large",
+    "reason": "Opus 32 vs Luna 29 of 42; margin 2 -> strong",
+    "strong": "opus-5.5:medium"
+   },
+   "unexplained_money_movement": {
+    "cheap": "gpt-6-luna:none",
+    "dev_evidence": {
+     "dev_luna_pass": 9,
+     "dev_n": 16,
+     "dev_opus_pass": 13
+    },
+    "margin": 1,
+    "policy": "always_large",
+    "reason": "Opus 13 vs Luna 9 of 16; margin 1 -> strong",
+    "strong": "opus-5.5:medium"
+   }
+  },
+  "source": {
+   "file": "demo/data/generic/frontier.dev.no_nova.opus_only.json",
+   "recommended_pick": {
+    "extraction": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "static:0.9"
+    ],
+    "faq": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "out_of_scope": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ],
+    "reasoning": [
+     "sonnet-5.5:medium+ministral-3-14b:none",
+     "always_small"
+    ]
+   },
+   "sha256": "c25634a2284cbccffe7451b7d596fc01dd88df529c724f1994567e24db98d9d3"
+  },
+  "type_not_in_policy": "strong",
+  "warmup": {
+   "items": "generic_matrix.latency_sample()[0][:10] (DEV), discarded",
+   "n": 10
+  },
+  "workers": 6
+ },
+ "router_config_sha256": "2f0b3958dcc2dbd4560ec8d48050657c1f4e57a82e4eead46d824be8383add0b"
+}

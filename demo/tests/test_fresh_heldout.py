@@ -2,14 +2,11 @@
 with live50; right splits, sizes and stratification; v1/dev untouched. No network, no model calls."""
 import hashlib
 import json
-import sys
 from collections import Counter
 
-import evalsets
+from routing_demo.core import evalsets
 
-sys.path.insert(0, str(evalsets.DATA_DIR))
-import build_heldout as bh  # noqa: E402
-
+import build_heldout as bh
 NEW = evalsets.load("heldout_v2")
 OLD = evalsets.load("heldout")
 DEV = evalsets.load("dev")
@@ -81,8 +78,8 @@ def test_files_match_manifests_and_v1_untouched():
 
 
 def test_fresh_estimate_is_offline_and_consistent(monkeypatch):
-    import heldout_plan
-    import models
+    from routing_demo.harness import heldout_plan
+    from routing_demo.core import models
     monkeypatch.setattr(models, "client", lambda *a, **k: (_ for _ in ()).throw(AssertionError("no API calls")))
     r = heldout_plan.fresh_estimate()
     assert r["config"] == "routed:sonnet-5.5:medium@0.98" and r["decider_usd"] == 0.0

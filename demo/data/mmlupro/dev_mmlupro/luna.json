@@ -1,0 +1,762 @@
+{
+ "dmmp-0001": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.46e-05,
+  "has_reasoning_block": false,
+  "in": 231,
+  "latency_ms": 876.6,
+  "out": 43,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 785,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838467.590882,
+  "text": "The ring \\(2\\mathbb Z\\) has characteristic \\(0\\), since no positive integer multiple of its multiplicative identity \\(2\\) equals \\(0\\).\n\nFinal answer: A"
+ },
+ "dmmp-0002": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.3400000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 289,
+  "latency_ms": 1382.9,
+  "out": 49,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 1310,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838467.5899346,
+  "text": "For any polynomial \\(p\\), \\(ST(p)=(xp)'=p+xp'\\), while \\(TS(p)=x p'\\). Thus \\(ST-TS\\) is the identity map.\n\nFinal answer: H"
+ },
+ "dmmp-0003": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.0799999999999994e-05,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 923.1,
+  "out": 73,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 846,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838467.5919297,
+  "text": "A particular solution is \\((m,n)=(-2,3)\\), so all integer solutions are \\(m=-2+12t,\\ n=3-7t\\). Thus \\(m+n=1+5t\\). The greatest negative value occurs at \\(t=-1\\), giving \\(-4\\).\n\nFinal answer: E"
+ },
+ "dmmp-0004": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4e-05,
+  "has_reasoning_block": false,
+  "in": 290,
+  "latency_ms": 490.6,
+  "out": 22,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 414,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "math",
+  "t_start": 1794838467.5927403,
+  "text": "30 players divided by 5 players per team gives 6 teams.\n\nFinal answer: B"
+ },
+ "dmmp-0005": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.06e-05,
+  "has_reasoning_block": false,
+  "in": 206,
+  "latency_ms": 881.9,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 806,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838467.5937328,
+  "text": "The pituitary gland is located in the cranial cavity.\n\nFinal answer: J"
+ },
+ "dmmp-0006": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.41e-05,
+  "has_reasoning_block": false,
+  "in": 301,
+  "latency_ms": 430.7,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 354,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838468.0836797,
+  "text": "Final answer: F"
+ },
+ "dmmp-0007": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.02e-05,
+  "has_reasoning_block": false,
+  "in": 227,
+  "latency_ms": 614.8,
+  "out": 35,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 540,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "health",
+  "t_start": 1794838468.467747,
+  "text": "Guidance commonly recommends limiting attempts to two before asking a more experienced colleague to take over. Confirm local policy, as it may vary.\n\nFinal answer: F"
+ },
+ "dmmp-0008": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.5400000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 249,
+  "latency_ms": 644.7,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 569,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838468.4763057,
+  "text": "Light-gathering power is proportional to aperture area. The diameter ratio is \\(50\\text{ cm}/0.5\\text{ cm}=100\\), so the telescope gathers \\(100^2=10{,}000\\) times more light.\n\nFinal answer: E"
+ },
+ "dmmp-0009": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.8700000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 382,
+  "latency_ms": 627.2,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 552,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838468.515704,
+  "text": "Short-period comets mostly come from the Kuiper belt, and their orbits tend to lie near the plane of the solar system. **A** is correct.\n\nFinal answer: A"
+ },
+ "dmmp-0010": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.31e-05,
+  "has_reasoning_block": false,
+  "in": 226,
+  "latency_ms": 667.2,
+  "out": 61,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 590,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838468.5165584,
+  "text": "For an astronomical telescope in normal adjustment, the lens separation is \\(f_o+f_e=100\\) cm. Thus \\(f_o=80\\) cm, and the angular magnification is \\(f_o/f_e=80/20=4\\).\n\nFinal answer: H"
+ },
+ "dmmp-0011": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.82e-05,
+  "has_reasoning_block": false,
+  "in": 232,
+  "latency_ms": 546.9,
+  "out": 30,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 478,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "physics",
+  "t_start": 1794838468.9734483,
+  "text": "Power is \\(P = VI = 120 \\times 2 = 240\\text{ W}\\).\n\nFinal answer: A"
+ },
+ "dmmp-0012": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.11e-05,
+  "has_reasoning_block": false,
+  "in": 341,
+  "latency_ms": 1172.8,
+  "out": 34,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 1098,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838469.0830812,
+  "text": "Boycotts punish unfavourable behaviour, while buycotts reward favourable behaviour. Digital technology can help campaigns drive increased sales.\n\nFinal answer: F"
+ },
+ "dmmp-0013": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.55e-05,
+  "has_reasoning_block": false,
+  "in": 215,
+  "latency_ms": 418.1,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 343,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838469.1214728,
+  "text": "Final answer: D"
+ },
+ "dmmp-0014": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.86e-05,
+  "has_reasoning_block": false,
+  "in": 216,
+  "latency_ms": 421.6,
+  "out": 14,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 348,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "business",
+  "t_start": 1794838469.1432889,
+  "text": "H. Decision-making unit.\n\nFinal answer: H"
+ },
+ "dmmp-0015": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.5400000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 244,
+  "latency_ms": 1079.6,
+  "out": 42,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 1005,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838469.18754,
+  "text": "Arthropods have an open circulatory system with a dorsal heart. Their exoskeleton is primarily chitin, and they have paired, jointed appendages.\n\nFinal answer: B"
+ },
+ "dmmp-0016": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.6299999999999994e-05,
+  "has_reasoning_block": false,
+  "in": 308,
+  "latency_ms": 671.9,
+  "out": 31,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 602,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "biology",
+  "t_start": 1794838469.520607,
+  "text": "A distant amino acid substitution can alter the protein\u2019s folding or shape, indirectly changing the active site and substrate specificity.\n\nFinal answer: D"
+ },
+ "dmmp-0017": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.7600000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 221,
+  "latency_ms": 818.5,
+  "out": 71,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 743,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838469.5397909,
+  "text": "The carbon-13 nucleus has spin \\(I=\\tfrac12\\), giving 2 lines. The three equivalent hydrogen nuclei each have spin \\(I=\\tfrac12\\), giving \\(3+1=4\\) lines. With no overlap, the total is \\(2\\times4=8\\).\n\nFinal answer: B"
+ },
+ "dmmp-0018": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.57e-05,
+  "has_reasoning_block": false,
+  "in": 372,
+  "latency_ms": 1338.8,
+  "out": 77,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 1263,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838469.5650952,
+  "text": "Thermal stability of group-14 hydrides decreases down the group: CH\u2084 > SiH\u2084 > GeH\u2084 > SnH\u2084 > PbH\u2084. Thus, from lowest to highest: PbH\u2084 < SnH\u2084 < GeH\u2084 < SiH\u2084 < CH\u2084.\n\nFinal answer: J"
+ },
+ "dmmp-0019": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.1299999999999994e-05,
+  "has_reasoning_block": false,
+  "in": 208,
+  "latency_ms": 590.9,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 520,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838470.1927907,
+  "text": "An acid anhydride is a nonmetal oxide that forms an acid when it reacts with water. SO\u2082 reacts with water to form H\u2082SO\u2083.\n\nFinal answer: E"
+ },
+ "dmmp-0020": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 7.64e-05,
+  "has_reasoning_block": false,
+  "in": 274,
+  "latency_ms": 852.7,
+  "out": 98,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 781,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "chemistry",
+  "t_start": 1794838470.256109,
+  "text": "The initial concentration is \\(0.0050/0.500=0.0100\\ \\mathrm{M}\\). From pH 3.89, \\([H^+]=1.29\\times10^{-4}\\ \\mathrm{M}\\). Thus \\(K_a=\\frac{x^2}{C-x}\\approx1.68\\times10^{-6}\\), giving \\(pK_a\\approx5.78\\).\n\nFinal answer: A"
+ },
+ "dmmp-0021": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 9.259999999999999e-05,
+  "has_reasoning_block": false,
+  "in": 276,
+  "latency_ms": 1686.4,
+  "out": 130,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 1582,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "computer science",
+  "t_start": 1794838470.2673695,
+  "text": "Each addition or multiplication requires an arithmetic instruction, and the two subexpressions must be combined with a subtraction: 7 arithmetic instructions total. Loading operands and storing the result adds 6 instructions, for 13 total\u2014but one operand can be loaded initially without an extra instruction? In a single-accumulator machine, each of the six variables must be loaded at some point, and the result stored, so the total is 14. However, the provided choices do not include these counts; a standard optimized sequence uses 11 instructions if arithmetic instructions can address a memory operand, with six loads/stores included.\n\nFinal answer: E"
+ },
+ "dmmp-0022": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.47e-05,
+  "has_reasoning_block": false,
+  "in": 222,
+  "latency_ms": 1211.2,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 1135,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838470.358517,
+  "text": "For a stationary autoregressive process, shocks have transitory effects and eventually die away.\n\nFinal answer: F"
+ },
+ "dmmp-0023": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.61e-05,
+  "has_reasoning_block": false,
+  "in": 256,
+  "latency_ms": 582.3,
+  "out": 41,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 513,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838470.7839913,
+  "text": "For a stationary AR(1), the unconditional mean is \\(0.2/(1-0.4)=1/3\\approx 0.33\\).\n\nFinal answer: H"
+ },
+ "dmmp-0024": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.21e-05,
+  "has_reasoning_block": false,
+  "in": 196,
+  "latency_ms": 634.3,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 560,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "economics",
+  "t_start": 1794838470.9045238,
+  "text": "A monopoly has a 100% concentration ratio because one firm controls the entire market.\n\nFinal answer: F"
+ },
+ "dmmp-0025": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.23e-05,
+  "has_reasoning_block": false,
+  "in": 258,
+  "latency_ms": 682.6,
+  "out": 53,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 606,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838471.1090882,
+  "text": "Using \\(F=\\frac{m_1m_2}{4\\pi\\mu_0 r^2}\\) for pole strengths measured in webers gives \\(F=7.5\\text{ N}\\).\n\nFinal answer: E"
+ },
+ "dmmp-0026": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.23e-05,
+  "has_reasoning_block": false,
+  "in": 253,
+  "latency_ms": 747.7,
+  "out": 54,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 676,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838471.366906,
+  "text": "For a NOR-gate SR latch, the forbidden condition is when both inputs are high. The options use unusual values, but treating nonzero values as high, that is **C (S=1, R=1)**.\n\nFinal answer: C"
+ },
+ "dmmp-0027": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.77e-05,
+  "has_reasoning_block": false,
+  "in": 232,
+  "latency_ms": 651.7,
+  "out": 69,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "A"
+  },
+  "server_latency_ms": 578,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "engineering",
+  "t_start": 1794838471.539139,
+  "text": "In a 2-pole lap winding, there are 2 parallel paths. Each path has 100/2 = 50 conductors in series, so its resistance is 50 \u00d7 2 = 100 \u03a9. The two paths are in parallel, giving a total resistance of 50 \u03a9.\n\nFinal answer: A"
+ },
+ "dmmp-0028": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 4.3299999999999995e-05,
+  "has_reasoning_block": false,
+  "in": 243,
+  "latency_ms": 567.2,
+  "out": 38,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "E"
+  },
+  "server_latency_ms": 495,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838471.570162,
+  "text": "\u201cUnless they are injured\u201d means if they are not injured, turtles live long lives and are happy creatures. None of the choices expresses that conditional.\n\nFinal answer: E"
+ },
+ "dmmp-0029": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.1400000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 214,
+  "latency_ms": 463.5,
+  "out": 20,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 391,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "philosophy",
+  "t_start": 1794838471.791927,
+  "text": "The sign of the covenant for Jewish males is circumcision.\n\nFinal answer: D"
+ },
+ "dmmp-0030": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.68e-05,
+  "has_reasoning_block": false,
+  "in": 208,
+  "latency_ms": 576.1,
+  "out": 32,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 497,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838471.9540424,
+  "text": "A dove symbol is an idea or representation, not a physical object, so it is an example of nonmaterial culture.\n\nFinal answer: B"
+ },
+ "dmmp-0031": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8100000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 256,
+  "latency_ms": 464.5,
+  "out": 25,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "B"
+  },
+  "server_latency_ms": 398,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838472.1151204,
+  "text": "Miranda v. Arizona established these rights and the requirement to inform suspects of them.\n\nFinal answer: B"
+ },
+ "dmmp-0032": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 2.4e-05,
+  "has_reasoning_block": false,
+  "in": 200,
+  "latency_ms": 401.9,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 326,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "other",
+  "t_start": 1794838472.1376421,
+  "text": "Final answer: J"
+ },
+ "dmmp-0033": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6.530000000000002e-05,
+  "has_reasoning_block": false,
+  "in": 613,
+  "latency_ms": 402.1,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "C"
+  },
+  "server_latency_ms": 327,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "history",
+  "t_start": 1794838472.191056,
+  "text": "Final answer: C"
+ },
+ "dmmp-0034": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.46e-05,
+  "has_reasoning_block": false,
+  "in": 306,
+  "latency_ms": 981.3,
+  "out": 8,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "H"
+  },
+  "server_latency_ms": 897,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838472.256001,
+  "text": "Final answer: H"
+ },
+ "dmmp-0035": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.8700000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 242,
+  "latency_ms": 542.7,
+  "out": 29,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "J"
+  },
+  "server_latency_ms": 464,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838472.5304148,
+  "text": "Ani\u2019s belief that her own attitudes and behavior influence what happens to her reflects an internal locus of control.\n\nFinal answer: J"
+ },
+ "dmmp-0036": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.4200000000000005e-05,
+  "has_reasoning_block": false,
+  "in": 232,
+  "latency_ms": 658.3,
+  "out": 22,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 582,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "psychology",
+  "t_start": 1794838472.5397375,
+  "text": "The United States scores especially high on individualism and masculinity.  \nFinal answer: F"
+ },
+ "dmmp-0037": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 5.4800000000000004e-05,
+  "has_reasoning_block": false,
+  "in": 348,
+  "latency_ms": 625.9,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "I"
+  },
+  "server_latency_ms": 558,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838472.579884,
+  "text": "A party to an ICJ contentious case without a national judge on the bench may nominate a judge ad hoc for that case. This is described by option I.\n\nFinal answer: I"
+ },
+ "dmmp-0038": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.7900000000000006e-05,
+  "has_reasoning_block": false,
+  "in": 224,
+  "latency_ms": 629.6,
+  "out": 31,
+  "pass": false,
+  "retries": 0,
+  "score": {
+   "pred": "D"
+  },
+  "server_latency_ms": 552,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838472.5933685,
+  "text": "D. The law may protect individual freedoms, but its function is not to maximize them without regard to other interests.\n\nFinal answer: D"
+ },
+ "dmmp-0039": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 3.21e-05,
+  "has_reasoning_block": false,
+  "in": 201,
+  "latency_ms": 505.0,
+  "out": 24,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "G"
+  },
+  "server_latency_ms": 427,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838473.0734293,
+  "text": "Weber linked the development of formally rational law to the needs of modern capitalism.\n\nFinal answer: G"
+ },
+ "dmmp-0040": {
+  "cell": "gpt-6-luna:none",
+  "cost_usd": 6e-05,
+  "has_reasoning_block": false,
+  "in": 400,
+  "latency_ms": 654.8,
+  "out": 40,
+  "pass": true,
+  "retries": 0,
+  "score": {
+   "pred": "F"
+  },
+  "server_latency_ms": 577,
+  "slice": "mmlu_pro",
+  "stop": "end_turn",
+  "subset": "law",
+  "t_start": 1794838473.198656,
+  "text": "The strongest challenge is under the Commerce Clause: the state law burdens interstate commerce by prohibiting the disposal of out-of-state firms\u2019 nuclear waste within the state.\n\nFinal answer: F"
+ }
+}

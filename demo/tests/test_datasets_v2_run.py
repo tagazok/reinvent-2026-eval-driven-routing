@@ -3,8 +3,8 @@ import json
 
 import pytest
 
-import datasets_v2_run as run
-import evalsets
+from routing_demo.harness import datasets_v2_run as run
+from routing_demo.core import evalsets
 
 
 def dev():

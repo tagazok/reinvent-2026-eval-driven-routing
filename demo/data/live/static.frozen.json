@@ -1,0 +1,102 @@
+{
+ "dev_default": {
+  "arc": "luna",
+  "banking77": "opus",
+  "bbh": "opus",
+  "bcb": "opus",
+  "clinc": "opus",
+  "drop": "sonnet",
+  "ifeval": "opus",
+  "mmlupro": "opus",
+  "squad": "opus"
+ },
+ "dev_evidence": {
+  "arc": {
+   "dev_pass_rate": {
+    "luna": 0.9866666666666667,
+    "opus": 0.9933333333333333,
+    "sonnet": 0.9933333333333333
+   },
+   "n_dev": 150
+  },
+  "banking77": {
+   "dev_pass_rate": {
+    "luna": 0.7533333333333333,
+    "opus": 0.86,
+    "sonnet": 0.8066666666666666
+   },
+   "n_dev": 150
+  },
+  "bbh": {
+   "dev_pass_rate": {
+    "luna": 0.7266666666666667,
+    "opus": 0.9733333333333334,
+    "sonnet": 0.94
+   },
+   "n_dev": 150
+  },
+  "bcb": {
+   "dev_pass_rate": {
+    "luna": 0.5133333333333333,
+    "opus": 0.92,
+    "sonnet": 0.66
+   },
+   "n_dev": 150
+  },
+  "clinc": {
+   "dev_pass_rate": {
+    "luna": 0.86,
+    "opus": 0.96,
+    "sonnet": 0.9066666666666666
+   },
+   "n_dev": 150
+  },
+  "drop": {
+   "dev_pass_rate": {
+    "luna": 0.5666666666666667,
+    "opus": 0.8666666666666667,
+    "sonnet": 0.8733333333333333
+   },
+   "n_dev": 150
+  },
+  "ifeval": {
+   "dev_pass_rate": {
+    "luna": 0.8,
+    "opus": 0.9533333333333334,
+    "sonnet": 0.8466666666666667
+   },
+   "n_dev": 150
+  },
+  "mmlupro": {
+   "dev_pass_rate": {
+    "luna": 0.7533333333333333,
+    "opus": 0.96,
+    "sonnet": 0.9133333333333333
+   },
+   "n_dev": 150
+  },
+  "squad": {
+   "dev_pass_rate": {
+    "luna": 0.7066666666666667,
+    "opus": 0.88,
+    "sonnet": 0.7933333333333333
+   },
+   "n_dev": 150
+  }
+ },
+ "policy": {
+  "arc": "luna",
+  "banking77": "opus",
+  "bbh": "opus",
+  "bcb": "opus",
+  "clinc": "opus",
+  "drop": "sonnet",
+  "ifeval": "opus",
+  "mmlupro": "opus",
+  "squad": "opus"
+ },
+ "router": "static",
+ "router_config_sha256": "e8ec11d853ee9566f56496cbebb3991251fd1119657fd83f81a9a1a0756e72f1",
+ "rule": "every request of a dataset goes to the model mapped to it; the mapping is set by the user, and unmapped datasets use the dev default (cheapest within 2.0 pp of the best dev150 pass rate)",
+ "user_mapping": {}
+}

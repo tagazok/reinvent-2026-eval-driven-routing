@@ -3,8 +3,7 @@
   "price_date": "2026-10-31",
   "region": "us-east-1",
   "aws_profile": "hero-main",
-  "aws_account_id": "012889498144",
-  "_aws_note": "Luca's decision 2026-10-31: real runs use profile hero-main (account 012889498144, us-east-1). Override per shell with DEMO_AWS_PROFILE=<profile>; preflight.sh checks the account id.",
+  "_aws_note": "Profile name only. Override per shell with DEMO_AWS_PROFILE. The account id is not stored here: set DEMO_AWS_ACCOUNT_ID and preflight.sh checks the caller against it.",
   "models": {
     "small": {
       "id": "us.amazon.nova-micro-v1:0",
@@ -129,8 +128,8 @@
     "small",
     "large"
   ],
-  "budget_usd": 500.0,
-  "_budget_note": "Luca 2026-11-03 (re:Invent room, his words: \"500$\", plan \"D\"): cap raised from $200 to $500 cumulative, ledger $156.05 before plan D. Earlier: Luca 2026-10-31 23:02 Rome (1:1 chat, his words): 'Sì: tetto $200, ...'. Cap raised from $65 to $200 cumulative. models.check_budget() enforces it from data/spend_ledger.jsonl (actual cost of every paid call). Earlier: 17:20 approval of ~$65.",
+  "budget_usd": 700.0,
+  "_budget_note": "Luca 2026-11-29 09:19 PT (re:Invent room, his words: \"move the 300 cap and set it to 700\"): there is no $300 cap. The global cumulative ledger cap is raised from $500 to $700. The $535.13 DEMO_BUDGET_USD figure was the router v2/v3 job ceiling, not this cap. Ceiling only; no paid run authorised. Earlier: Luca 2026-11-03 (re:Invent room, his words: \"500$\", plan \"D\"): cap raised from $200 to $500 cumulative, ledger $156.05 before plan D. Earlier: Luca 2026-10-31 23:02 Rome (1:1 chat, his words): 'Sì: tetto $200, ...'. Cap raised from $65 to $200 cumulative. models.check_budget() enforces it from data/spend_ledger.jsonl (actual cost of every paid call). Earlier: 17:20 approval of ~$65.",
   "learning_judge": {
     "_status": "PROPOSED, pending Luca (DECISIONS.md open item 'which small model is the learning judge').",
     "_role": "The dynamic router's learning signal (DECISIONS.md 18): sees the request AND the answer, outputs correct/incorrect. No dataset label, no reference answer. Separate from the routing Decider (Qwen 3.5 based) and from both candidates (Amazon Nova, Anthropic Opus) and from the final-vote judge (OpenAI GPT-5.6 Sol).",
@@ -193,7 +192,7 @@
   "small_candidates": {
     "_status": "PROPOSED, NOT RUN (Luca 2026-10-31: new small candidates). Nothing here is called by any pipeline; only candidates.py run --confirm-paid uses it, on DEV only.",
     "_rule": "Selection on dev only (select_policy.py CV). Held-out once, with model, reasoning level, prompts and per-type policy frozen.",
-    "_availability_source": "aws bedrock list-foundation-models / list-inference-profiles / get-foundation-model-availability / list-foundation-model-agreement-offers, profile hero-main, account 012889498144, us-east-1, 2026-10-31 (control plane, $0).",
+    "_availability_source": "aws bedrock list-foundation-models / list-inference-profiles / get-foundation-model-availability / list-foundation-model-agreement-offers, profile hero-main, us-east-1, 2026-10-31 (control plane, $0).",
     "reasoning_tokens_assumption": {
       "_label": "ASSUMPTION, not measured: extra reasoning (thinking) output tokens per call, billed as output. Replace with measured means after a preflight.",
       "answerer": {
@@ -1064,6 +1063,35 @@
           "param": "additionalModelRequestFields.reasoning.effort (inferred from the card's documented reasoning.summary path; UNVERIFIED)"
         },
         "_note": "Sol as answerer is graded by Sol (self-judging): DeepSeek min rule applies."
+      }
+    ],
+    "_addendum_status": "Luca 2026-11-29 (re:Invent room, his words: \"Now redo the tests with Haiku and different levels of thinking\", after an estimate of ~$1-1.50 per cell and a suggested $5 cap). Dev only. Addendum cells run through the same pipeline (answer, Sol verdict, Ministral verdict) but stay OUT of cells() and every 26-cell analysis (report, frontier, router replay). Hard cap $5.00 of new ledger spend: data/generic/addendum.spend.json.",
+    "addendum_models": [
+      {
+        "key": "haiku-5.5",
+        "id": "global.anthropic.claude-haiku-5-5",
+        "class": "small",
+        "family": "Anthropic",
+        "in": 0.1,
+        "out": 0.5,
+        "price_source": "AWS Price List API, service AmazonBedrockFoundationModels, 'Claude Haiku 5.5 (Amazon Bedrock Edition)', USE1-MP:USE1_input_tokens_global_standard / output_tokens_global_standard = $0.10 / $0.50 per 1M (geo 0.11 / 0.55), effective 2026-11-01. Retrieved 2026-11-29 (hero-main).",
+        "availability": {
+          "status": "invocable",
+          "detail": "get-foundation-model-availability (hero-main, us-east-1, 2026-11-29): AUTHORIZED, entitlement AVAILABLE; Luca used the model in the console on 2026-11-29, which accepted the offer; one Converse call to global.anthropic.claude-haiku-5-5 succeeded the same day."
+        },
+        "reasoning": {
+          "control": "anthropic_effort",
+          "levels": [
+            "off",
+            "low",
+            "medium",
+            "high"
+          ],
+          "assumption": "anthropic_adaptive",
+          "param": "off: additionalModelRequestFields.thinking {type: disabled}; low|medium|high: output_config.effort (adaptive thinking on by default), the shape accepted for Sonnet/Opus 5.5 in smoke.json",
+          "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.html",
+          "note": "Card: adaptive thinking on by default, can be turned off; effort low|medium|high|xhigh|max, default medium. The card documents effort levels (not budget_tokens), so the Haiku 5.5 levels mirror the Sonnet/Opus effort cells plus 'off' instead of the Haiku 4.5 budget cells."
+        }
       }
     ],
     "_cap_note": "maxTokens per call (visible + reasoning). Same cap for every model at a level, so no model gets more room than another at the same level. Haiku budgets: budget + 1500.",

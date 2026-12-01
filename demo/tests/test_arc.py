@@ -4,15 +4,14 @@ from pathlib import Path
 
 import pytest
 
-import arc_run
-import evalsets
-import heldout_headline as hh
-import heldout_plan as hp
-import scorers_v2 as sc
+from routing_demo import paths
+from routing_demo.routers.v1 import arc_run
+from routing_demo.core import evalsets
+from routing_demo.harness import heldout_headline as hh
+from routing_demo.harness import heldout_plan as hp
+from routing_demo.core import scorers_v2 as sc
 
-import sys
-sys.path.insert(0, str(evalsets.DATA_DIR))
-import build_arc as bard  # noqa: E402
+import build_arc as bard  # data/build_arc.py, on pytest's pythonpath
 
 DEV = evalsets.load("dev_arc")
 HELD = evalsets.load("heldout_arc")
@@ -53,6 +52,7 @@ def test_manifest_overlap_zero_and_hashes():
 
 
 def test_rebuild_is_deterministic():
+    pytest.importorskip("pyarrow")
     a = bard.build_set("dev")
     b = bard.build_set("dev")
     assert [r["id"] for r in a] == [r["id"] for r in b] == [r["id"] for r in DEV]
@@ -88,9 +88,13 @@ def test_frozen_router_still_reproduces():
     assert fz["router_config_sha256"] == "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27"
     assert fz["router"]["config"] == "routed:sonnet-5.5:medium@0.98"
     # strict code-hash check in a fresh process (imports of other test modules can mutate models.RUBRICS)
-    import subprocess, sys
-    r = subprocess.run([sys.executable, str(Path(arc_run.__file__).resolve()), "verify"],
-                       cwd=str(Path(arc_run.__file__).resolve().parent), capture_output=True, text=True)
+    import os
+    import subprocess
+    import sys
+    src = str(Path(arc_run.__file__).resolve().parents[3])   # <demo>/src, so the child imports the same package
+    env = {**os.environ, "PYTHONPATH": os.pathsep.join(filter(None, [src, os.environ.get("PYTHONPATH", "")]))}
+    r = subprocess.run([sys.executable, "-m", "routing_demo.routers.v1.arc_run", "verify"],
+                       cwd=str(paths.DEMO_ROOT), env=env, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
     assert "201743fe3dfe43685adf3836bdb5bbf81bc2abb421031736c803787f3f024c27" in r.stdout
 
@@ -105,8 +109,8 @@ def test_dry_run_is_offline_and_builds_frozen_requests(tmp_path, monkeypatch):
         called["client"] += 1
         raise AssertionError("Bedrock client constructed during dry-run")
 
-    monkeypatch.setattr("models.client", boom)
-    monkeypatch.setattr("generic_matrix.answer", boom)
+    monkeypatch.setattr("routing_demo.core.models.client", boom)
+    monkeypatch.setattr("routing_demo.harness.generic_matrix.answer", boom)
     out = arc_run.dry_run()
     assert out["bedrock_calls"] == 0 and out["offline"] is True
     assert out["n_dev"] == 40 and out["n_heldout"] == 300
@@ -142,10 +146,10 @@ def test_estimate_stays_under_flag_and_matches_ledger():
     assert 0 < t["low"] < t["expected"] < t["high"] < t["worst_at_cap"]
     assert e["flag_expected_exceeds_50"] is False
     # ledger grows with every paid ARC step; the estimate must report the live ledger
-    import models
+    from routing_demo.core import models
     assert e["ledger_spent_usd"] == pytest.approx(models.spent_usd(), abs=5e-4)
     assert e["ledger_spent_usd"] >= 226.0299
-    assert e["cap_usd"] == 500.0
+    assert e["cap_usd"] == 700.0
     # three arms are priced; expected is well under $50 on this short-form analogue
     assert t["expected"] < 50
     xref = e["crosscheck_plan_d_per_item_reasoning"]["total_three_arms"]

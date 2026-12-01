@@ -1,0 +1,113 @@
+{
+ "item": "dv1-gsm8-0001",
+ "at": "2026-11-29T16:45:49-0800",
+ "cells": {
+  "haiku-5.5:off": {
+   "tried": [
+    {
+     "shape": [
+      {
+       "maxTokens": 1500,
+       "temperature": 0
+      },
+      {
+       "thinking": {
+        "type": "disabled"
+       }
+      }
+     ],
+     "error": "ValidationException: An error occurred (ValidationException) when calling the Converse operation: The model returned the following errors: `temperature` is deprecated for this model."
+    }
+   ],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 1500
+    },
+    {
+     "thinking": {
+      "type": "disabled"
+     }
+    }
+   ],
+   "in": 215,
+   "out": 86,
+   "cost_usd": 6.45e-05,
+   "latency_ms": 1176.0,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Michael's chickens increase by 150 each year, so after 9 years the increase is 150 \u00d7 9 = 1,350 chickens.\n\nAdding this to the current 550 gives 550 + 1,350 = 1,900 chickens.\n\nFinal answer: 1900"
+  },
+  "haiku-5.5:low": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 3000
+    },
+    {
+     "output_config": {
+      "effort": "low"
+     }
+    }
+   ],
+   "in": 216,
+   "out": 93,
+   "cost_usd": 6.809999999999999e-05,
+   "latency_ms": 1041.3,
+   "stop": "end_turn",
+   "has_reasoning_block": false,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Starting number: 550 chickens. Increase per year: 150 chickens.\n\nAfter 9 years, the total increase is 9 \u00d7 150 = 1,350 chickens.\n\nTotal after 9 years: 550 + 1,350 = 1,900 chickens.\n\nFinal answer: 1900"
+  },
+  "haiku-5.5:medium": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 6000
+    },
+    {
+     "output_config": {
+      "effort": "medium"
+     }
+    }
+   ],
+   "in": 216,
+   "out": 114,
+   "cost_usd": 7.86e-05,
+   "latency_ms": 1517.1,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "Each year the flock grows by 150 chickens, so after 9 years it grows by 150 \u00d7 9 = 1,350.\n\n550 + 1,350 = 1,900\n\nFinal answer: 1900"
+  },
+  "haiku-5.5:high": {
+   "tried": [],
+   "ok": true,
+   "shape": [
+    {
+     "maxTokens": 12000
+    },
+    {
+     "output_config": {
+      "effort": "high"
+     }
+    }
+   ],
+   "in": 216,
+   "out": 112,
+   "cost_usd": 7.759999999999999e-05,
+   "latency_ms": 1222.8,
+   "stop": "end_turn",
+   "has_reasoning_block": true,
+   "retries": 0,
+   "sol_pass": true,
+   "text": "After 9 years, Michael will have 550 + (150 \u00d7 9) = 550 + 1,350 = 1,900 chickens.\n\nFinal answer: 1900"
+  }
+ }
+}

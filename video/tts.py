@@ -1,11 +1,56 @@
-"""Text-to-speech through Amazon Polly (aws CLI), cached on disk by voice + text."""
+"""Text-to-speech through Amazon Polly (aws CLI), cached on disk by voice + text.
+
+Spoken lines come from storyboard-v7.md. script.md and storyboard-v6.md are not read.
+"""
 from __future__ import annotations
 
 import hashlib
 import re
 import subprocess
+from pathlib import Path
 
 import config
+
+STORYBOARD = Path(__file__).resolve().parent / "storyboard-v7.md"
+
+
+def read_storyboard() -> str:
+    """The talk script. Grey boxes in that file are not spoken."""
+    if not STORYBOARD.is_file():
+        raise SystemExit(f"missing {STORYBOARD}")
+    return STORYBOARD.read_text(encoding="utf-8")
+
+
+def _part_body(part_no: int) -> str:
+    text = read_storyboard()
+    parts = re.split(r"(?m)^## Part (\d+)\b", text)
+    # parts[0] is the preamble; then (number, body) pairs
+    for i in range(1, len(parts), 2):
+        if int(parts[i]) == part_no:
+            return parts[i + 1]
+    raise SystemExit(f"storyboard-v7.md has no Part {part_no}")
+
+
+def spoken_items(part_no: int) -> list[dict]:
+    """LUCA / OLIVIER lines for one part, plus a pause for each room prompt.
+
+    Stage directions (lines starting with '>') are not spoken, except a room
+    prompt becomes a silent caption.
+    """
+    items: list[dict] = []
+    for raw in _part_body(part_no).splitlines():
+        line = raw.strip()
+        said = re.match(r"^\*\*(LUCA|OLIVIER):\*\*\s*(.+)$", line)
+        if said:
+            items.append({"say": said.group(1), "text": said.group(2).strip()})
+            continue
+        room = re.match(r"^>\s*❓\s*\*\*ROOM\*\*:?\s*(.*)$", line)
+        if room:
+            caption = room.group(1).strip() or "The room answers."
+            items.append({"pause": 3.0, "caption": caption})
+    if not any("say" in it for it in items):
+        raise SystemExit(f"storyboard-v7.md Part {part_no} has no spoken lines")
+    return items
 
 # Words Polly would mispronounce, spelled the way they should be said. Captions keep the original text.
 SPOKEN = [

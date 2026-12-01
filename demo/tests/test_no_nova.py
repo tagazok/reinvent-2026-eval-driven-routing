@@ -1,7 +1,8 @@
+"""no_nova.py: composition, selection and replay never route to Nova."""
 import pytest
 
-import frontier
-import no_nova as nn
+from routing_demo.routers.per_type import frontier
+from routing_demo.routers.per_type import no_nova as nn
 
 
 def _alw():

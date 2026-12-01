@@ -1,15 +1,12 @@
 """Datasets v2 invariants and the $0 scorers. No network, no model calls."""
 import json
-import sys
 
 import pytest
 
-import evalsets
-import scorers_v2 as sc
+from routing_demo.core import evalsets
+from routing_demo.core import scorers_v2 as sc
 
-sys.path.insert(0, str(evalsets.DATA_DIR))
-import build_datasets_v2 as b2  # noqa: E402
-
+import build_datasets_v2 as b2
 DEV = evalsets.load("dev_v2")
 MAN = json.loads((evalsets.DATA_DIR / "datasets_v2.manifest.json").read_text())
 

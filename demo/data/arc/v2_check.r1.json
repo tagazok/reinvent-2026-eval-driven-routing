@@ -1,0 +1,44 @@
+{
+ "by_category_outcomes": {
+  "body_systems_and_data": {
+   "BOTH_PASS": 2,
+   "CHEAP_FAIL_STRONG_PASS": 2
+  },
+  "quantitative_reasoning": {
+   "BOTH_PASS": 7
+  },
+  "scenario_inference": {
+   "BOTH_PASS": 20
+  },
+  "simple_factual_recall": {
+   "BOTH_PASS": 118,
+   "CHEAP_PASS_STRONG_FAIL": 1
+  }
+ },
+ "cheap_fail_strong_pass": 2,
+ "cheap_fail_strong_pass_to_opus": 2,
+ "checks_failed": [
+  "(a) one category holds 79% of dev items"
+ ],
+ "dataset": "arc",
+ "dev_luna": 0.9866666666666667,
+ "dev_opus": 0.9933333333333333,
+ "dev_opus_minus_luna_pp": 0.6666666666666667,
+ "dev_routed_fit": 1.0,
+ "dev_share_to_opus": 0.02666666666666667,
+ "label_counts": {
+  "body_systems_and_data": 4,
+  "quantitative_reasoning": 7,
+  "scenario_inference": 20,
+  "simple_factual_recall": 119
+ },
+ "n_dev_scored": 150,
+ "passes_checks": false,
+ "policy": {
+  "body_systems_and_data": "Opus 4 vs Luna 2 of 4; margin 1 -> strong",
+  "quantitative_reasoning": "Opus 7 vs Luna 7 of 7; margin 1 -> cheap",
+  "scenario_inference": "Opus 20 vs Luna 20 of 20; margin 1 -> cheap",
+  "simple_factual_recall": "Opus 118 vs Luna 119 of 119; margin 5 -> cheap"
+ },
+ "round": 1
+}

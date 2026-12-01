@@ -5,7 +5,7 @@ Status: **DESIGN ONLY, NOT RUN.** Written 16 Nov 2026 for Luca's request (relaye
 6 Nov 2026), rebuilt outside Kiro and driven by evals. Writing this cost **$0**: no Bedrock or other AWS call was made.
 Every number below comes from committed repo data or `demo/config.json` price tables, and each one names its source.
 Anything not measured is labelled **ESTIMATE** or **ASSUMPTION**. The reproducible projection is
-`demo/cascade_estimate.py`, which writes `demo/data/estimate.cascade_arc.{json,md}`. It uses only the standard library
+`demo/src/routing_demo/harness/estimates/cascade_estimate.py`, which writes `demo/data/estimate.cascade_arc.{json,md}`. It uses only the standard library
 and never imports `models.py` or boto3.
 
 Any paid run needs Luca's own go-ahead and a cost cap. ARC (PR #10) remains the priority.
@@ -58,7 +58,7 @@ What we have to change for single-shot benchmarks:
 | Tier 3 | Claude Opus 5.5 medium, `us.anthropic.claude-opus-5-5`, $4.40 / $22.00, maxTokens 6000 | frozen router cell `opus-5.5:medium` |
 | Check model | chosen per checked answer by family (§1.3, `choose_checker`): DeepSeek V3.2 `deepseek.v3.2` $0.62 / $1.85 (maxTokens 1200), or GPT-6 Luna $0.10 / $0.50 | `config.json cross_family_check`, `small_candidates` |
 
-First-tier options (`demo/cascade_estimate.py FIRST_TIERS`):
+First-tier options (`demo/src/routing_demo/harness/estimates/cascade_estimate.py FIRST_TIERS`):
 
 | `first_tier` | Model | Price per 1M (in / out) | Access on hero-main, us-east-1 | ARC tokens |
 |---|---|---|---|---|
@@ -338,7 +338,7 @@ dev-matrix `reasoning` slice (same 80 items, same generic prompt):
 
 ### 4.2 Projection by first tier
 
-From `python3 demo/cascade_estimate.py` → `demo/data/estimate.cascade_arc.{json,md}`. Checker: DeepSeek V3.2 on
+From `python -m routing_demo.harness.estimates.cascade_estimate` → `demo/data/estimate.cascade_arc.{json,md}`. Checker: DeepSeek V3.2 on
 every check. Totals cover dev 40 + held-out 300 + warmups.
 
 | First tier | Scenario | $/held-out item | Total ARC | Check share of held-out cost |
@@ -403,7 +403,7 @@ These use mean tokens and e2 = 25%; all are ESTIMATES.
 
 - Branch `explore/eval-driven-cascade`, cut from `origin/feat/arc-dataset` at `5f3862a`, as a **draft PR with base
   `feat/arc-dataset`**. Never `main`, no force-push, no merge by agents.
-- This PR contains only this doc and the $0 `demo/cascade_estimate.py` with its outputs.
+- This PR contains only this doc and the $0 `demo/src/routing_demo/harness/estimates/cascade_estimate.py` with its outputs.
 - Implementation would come in a follow-up commit on the same branch, still draft, and only after Luca says go.
 
 ### 4.5 Implementation steps (after Luca's ok, all $0 until step 5)

@@ -1,0 +1,38 @@
+Using CPython 3.12.13
+Creating virtual environment at: .venv
+   Building routing-demo @ file:///Users/aletheia/work/community/reinvent-2026-eval-driven-routing/.worktrees/olivier-run/demo
+      Built routing-demo @ file:///Users/aletheia/work/community/reinvent-2026-eval-driven-routing/.worktrees/olivier-run/demo
+Installed 73 packages in 348ms
+checker deepseek (DeepSeek V3.2): 0 recorded, 2697 to run
+checker qwen235 (Qwen3 235B A22B 2507): 0 recorded, 2697 to run
+checker qwen-next (Qwen3-Next 80B A3B): 0 recorded, 2697 to run
+dev checks: 8091 to run, spent $0.000 of $10.00
+AWS credentials OK (account ending 4823)
+2697 checks not done (first: qwen235: ValidationException: An error occurred (ValidationException) when calling the Converse operation: The provided model identifier is invalid.); rerun to resume
+checker deepseek (DeepSeek V3.2): 2700 recorded, 0 to run
+checker qwen-next (Qwen3-Next 80B A3B): 2700 recorded, 0 to run
+dev checks: 0 to run, spent $1.061 of $10.00
+checker rating (dev150, pooled; tau picked per checker):
+  * deepseek   AUROC 0.715 · catches 58% of wrong answers · escalates 23% of right ones · $0.00031/check · p50 0.62s · tau 0.9/0.95 · dev acc 85.9% · $0.00394/item · meets rule True
+    qwen-next  AUROC 0.673 · catches 26% of wrong answers · escalates 6% of right ones · $0.00008/check · p50 0.47s · tau 0.95/0.95 · dev acc 79.6% · $0.00119/item · meets rule False
+selected deepseek (meets the rule at the lowest pooled dev cost per item) · frozen cascade: tau1 0.9 tau2 0.95 · dev acc 85.9% vs always-Sonnet 85.9% · $0.00394/item · sha 2fa9cc3adc1e
+cascade already frozen: not re-tuned ($0, AWS not touched)
+checker deepseek (DeepSeek V3.2): 2700 recorded, 0 to run
+checker qwen235 (Qwen3 235B A22B 2507): 3 recorded, 2697 to run
+checker qwen-next (Qwen3-Next 80B A3B): 2700 recorded, 0 to run
+dev checks: 2697 to run, spent $1.061 of $10.00
+AWS credentials OK (account ending 4823)
+checker rating (dev150, pooled; tau picked per checker):
+  * deepseek   AUROC 0.715 · catches 58% of wrong answers · escalates 23% of right ones · $0.00031/check · p50 0.62s · tau 0.9/0.95 · dev acc 85.9% · $0.00394/item · meets rule True
+    qwen235    AUROC 0.660 · catches 24% of wrong answers · escalates 4% of right ones · $0.00011/check · p50 0.55s · tau 0.95/0.95 · dev acc 79.1% · $0.00099/item · meets rule False
+    qwen-next  AUROC 0.673 · catches 26% of wrong answers · escalates 6% of right ones · $0.00008/check · p50 0.47s · tau 0.95/0.95 · dev acc 79.6% · $0.00119/item · meets rule False
+selected deepseek (meets the rule at the lowest pooled dev cost per item) · frozen cascade: tau1 0.9 tau2 0.95 · dev acc 85.9% vs always-Sonnet 85.9% · $0.00394/item · sha ebdfb9faa9dd
+=== start Mon Nov 30 19:59:24 PST 2026 · run heldout-2026-11-30 · cap $250 · profile hero
+cascade already frozen: not re-tuned ($0, AWS not touched)
+AWS credentials OK (4823)
+rejudge: 4050 answers to judge with Sol · run spend $1.36 of $250.00
+WARNING: judge price is a promotional rate documented until at least 2026-11-21; re-check PRICING.md
+run spend now $1.36 of $250.00
+no Sol verdicts recorded yet
+=== static Mon Nov 30 20:00:26 PST 2026
+BigCodeBench scoring needs the eval env: set BCB_PYTHON=<env>/bin/python (DATASETS-bigcodebench.md section 2a)

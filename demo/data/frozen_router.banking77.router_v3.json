@@ -1,0 +1,214 @@
+{
+ "_label": "FROZEN Banking77 router v3 (\u03bb rule over Luna/Sonnet/Opus), before any v3 held-out read.",
+ "frozen_at": "2026-11-16T21:22:24+0100",
+ "router": {
+  "categories_from": "v2 frozen criteria round 1",
+  "cells": {
+   "luna": "gpt-6-luna:none",
+   "opus": "opus-5.5:medium",
+   "sonnet": "sonnet-5.5:medium"
+  },
+  "dataset": "banking77",
+  "dev_evidence": {
+   "gold": {
+    "account_identity_admin": {
+     "dc_opus_usd": 0.005767928571428571,
+     "dc_sonnet_usd": 0.0023731,
+     "dq_opus": 7.142857142857143,
+     "dq_sonnet": 7.142857142857143,
+     "n": 14
+    },
+    "card_pin_atm": {
+     "dc_opus_usd": 0.00656519375,
+     "dc_sonnet_usd": 0.0024750312500000002,
+     "dq_opus": 12.5,
+     "dq_sonnet": 0.0,
+     "n": 32
+    },
+    "fees_rates_policies": {
+     "dc_opus_usd": 0.007017180434782609,
+     "dc_sonnet_usd": 0.002604936956521739,
+     "dq_opus": 8.695652173913043,
+     "dq_sonnet": 6.521739130434782,
+     "n": 46
+    },
+    "transfer_payment_status": {
+     "dc_opus_usd": 0.00789717380952381,
+     "dc_sonnet_usd": 0.0027164690476190476,
+     "dq_opus": 7.142857142857143,
+     "dq_sonnet": 4.761904761904762,
+     "n": 42
+    },
+    "unexplained_money_movement": {
+     "dc_opus_usd": 0.0073733125000000005,
+     "dc_sonnet_usd": 0.0026900125,
+     "dq_opus": 25.0,
+     "dq_sonnet": 12.5,
+     "n": 16
+    }
+   },
+   "judge": {
+    "account_identity_admin": {
+     "dc_opus_usd": 0.005767928571428571,
+     "dc_sonnet_usd": 0.0023731,
+     "dq_opus": 9.438571428571429,
+     "dq_sonnet": 12.265714285714285,
+     "n": 14
+    },
+    "card_pin_atm": {
+     "dc_opus_usd": 0.00656519375,
+     "dc_sonnet_usd": 0.0024750312500000002,
+     "dq_opus": 11.571250000000001,
+     "dq_sonnet": 14.114218750000001,
+     "n": 32
+    },
+    "fees_rates_policies": {
+     "dc_opus_usd": 0.007017180434782609,
+     "dc_sonnet_usd": 0.002604936956521739,
+     "dq_opus": 10.386521739130435,
+     "dq_sonnet": 10.277173913043478,
+     "n": 46
+    },
+    "transfer_payment_status": {
+     "dc_opus_usd": 0.00789717380952381,
+     "dc_sonnet_usd": 0.0027164690476190476,
+     "dq_opus": 5.291071428571429,
+     "dq_sonnet": 11.19702380952381,
+     "n": 42
+    },
+    "unexplained_money_movement": {
+     "dc_opus_usd": 0.0073733125000000005,
+     "dc_sonnet_usd": 0.0026900125,
+     "dq_opus": 16.709375,
+     "dq_sonnet": 15.0834375,
+     "n": 16
+    }
+   }
+  },
+  "dev_records_sha256": {
+   "judge_v3": "58b64a88a94058de567cfb992d03107d1e4ca7ab53b2e476bbfa361da753a1ec",
+   "luna": "af977ba42bb33f2f31dda2da32a6bd46c06fa36f8e266f9bb452ce26277a2b71",
+   "opus": "3874b49bbcaa1b63183da80ae8ed911ba3618413e77c6102ec1bdaace1ccb197",
+   "sonnet": "35dd02d03465eff8189dc2219183d9f64c43bab371c1c6cf67c0ae7c6c89140a"
+  },
+  "heldout_used": false,
+  "judge_rubric_sha256": "a1587573e2ee26b091ecb0d2c29f931f3770eb668a96231425dc3a34610ce8c3",
+  "lambda_usd_per_1000_answers_per_point": {
+   "L50": 1.0,
+   "L60": 1.2589254117941675,
+   "L70": 2.5118864315095824,
+   "L80": 5.011872336272725,
+   "L86": null
+  },
+  "pre_registration": "ROUTER-V3.md",
+  "routers": {
+   "gold": {
+    "L50": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "opus",
+      "fees_rates_policies": "sonnet",
+      "transfer_payment_status": "sonnet",
+      "unexplained_money_movement": "opus"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "opus",
+      "fees_rates_policies": "sonnet",
+      "transfer_payment_status": "sonnet",
+      "unexplained_money_movement": "opus"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "opus",
+      "fees_rates_policies": "opus",
+      "transfer_payment_status": "opus",
+      "unexplained_money_movement": "opus"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "opus",
+      "fees_rates_policies": "opus",
+      "transfer_payment_status": "opus",
+      "unexplained_money_movement": "opus"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "opus",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "opus",
+      "fees_rates_policies": "opus",
+      "transfer_payment_status": "opus",
+      "unexplained_money_movement": "opus"
+     }
+    }
+   },
+   "judge": {
+    "L50": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "sonnet",
+      "fees_rates_policies": "sonnet",
+      "transfer_payment_status": "sonnet",
+      "unexplained_money_movement": "sonnet"
+     }
+    },
+    "L60": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "sonnet",
+      "fees_rates_policies": "sonnet",
+      "transfer_payment_status": "sonnet",
+      "unexplained_money_movement": "sonnet"
+     }
+    },
+    "L70": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "sonnet",
+      "fees_rates_policies": "sonnet",
+      "transfer_payment_status": "sonnet",
+      "unexplained_money_movement": "sonnet"
+     }
+    },
+    "L80": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "sonnet",
+      "fees_rates_policies": "sonnet",
+      "transfer_payment_status": "sonnet",
+      "unexplained_money_movement": "opus"
+     }
+    },
+    "L86": {
+     "dataset_level_choice": "sonnet",
+     "policy": {
+      "account_identity_admin": "sonnet",
+      "card_pin_atm": "sonnet",
+      "fees_rates_policies": "opus",
+      "transfer_payment_status": "sonnet",
+      "unexplained_money_movement": "opus"
+     }
+    }
+   }
+  },
+  "rule": "argmax_m dq_m - 1000*dc_m/lambda; Luna (0,0); ties -> cheaper; <5 dev items -> dataset-level choice; label outside policy -> opus",
+  "v2_router_sha256": "2f0b3958dcc2dbd4560ec8d48050657c1f4e57a82e4eead46d824be8383add0b"
+ },
+ "router_config_sha256": "c4e23c6e1540bd8a741b6bc67c61d4a6a62ba7808624c61cdd63957b0d305cd1"
+}

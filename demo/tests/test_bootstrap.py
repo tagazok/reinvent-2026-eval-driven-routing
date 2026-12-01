@@ -1,8 +1,8 @@
 """Clustered bootstrap on the real held-out clusters with synthetic (simulated) pass vectors. No model calls."""
 import random
 
-import bootstrap
-import evalsets
+from routing_demo.core import bootstrap
+from routing_demo.core import evalsets
 
 HELD = evalsets.load("heldout")
 

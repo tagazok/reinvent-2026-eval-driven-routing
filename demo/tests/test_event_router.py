@@ -1,15 +1,14 @@
 """Event-driven router tests. No model calls: synthetic recorded data, or the recorded dev files on disk ($0)."""
 import json
 import random
-from dataclasses import replace
 
 import pytest
 
-import event_router as er
-import evalsets
-import models
-from dynamic_router import DynamicRouter, Params
-from events import EventBus, EventLog, fold_policy, validate
+from routing_demo.routers.per_type import event_router as er
+from routing_demo.core import evalsets
+from routing_demo.core import models
+from routing_demo.routers.per_type.dynamic_router import DynamicRouter, Params
+from routing_demo.routers.per_type.events import EventBus, EventLog, fold_policy, validate
 
 TYPES = er.TYPES
 
@@ -132,7 +131,7 @@ DEV_FILES = [evalsets.BENCHMARK_OUT["dev"], evalsets.DATA_DIR / "learning_judge.
 
 @pytest.mark.skipif(not all(p.exists() for p in DEV_FILES), reason="recorded dev run not on disk")
 def test_event_pipeline_reproduces_simulate_on_recorded_dev():
-    import simulate
+    from routing_demo.routers.per_type import simulate
     stream, dec, rec, p, st, agr = er.dev_context("dev")
     gated, _ = simulate.apply_gate(p, st, True)
     _, ref = simulate.run(stream, dec, simulate.ReplayBackend("dev", False), gated, st)
@@ -154,8 +153,8 @@ def test_dev_coverage_complete():
 
 
 def test_heldout_refused():
-    import prompt_fix
-    import whatif
+    from routing_demo.routers.per_type import prompt_fix
+    from routing_demo.routers.per_type import whatif
     with pytest.raises(SystemExit):
         er.dev_context("heldout")
     with pytest.raises(SystemExit):
@@ -176,7 +175,7 @@ def test_prompt_variant_by_predicted_type():
 
 
 def test_cross_family_sample_includes_same_family(monkeypatch):
-    import prompt_fix
+    from routing_demo.routers.per_type import prompt_fix
     cfg = json.loads(json.dumps(models.CONFIG))
     cfg["judge"]["family"] = "Amazon"                  # pretend the final judge were an Amazon model
     monkeypatch.setattr(prompt_fix, "CONFIG", cfg)
